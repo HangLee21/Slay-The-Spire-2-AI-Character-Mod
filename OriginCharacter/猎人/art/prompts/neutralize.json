@@ -1,0 +1,17 @@
+{
+  "id": "NEUTRALIZE",
+  "name": "中和",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "让沉重的刀与羽毛等重，借天平表现虚弱。空出秤盘之间的暗红底。",
+  "refs": [
+    "art/ancient/wraith_form.png",
+    "../../GPT-mod/art/cards/R08.png"
+  ],
+  "prompt": "Use case: new interpretation of a motif, via the oil handling of our paintings. One HORIZONTAL 25:19 full bleed painted image. Never include text, icons, signature, borders, card frame or typography.\nRef 1 provides ONLY the way the brush moves. The subject of that picture doesn't belong in the new scene. Use the confident, broken strokes of actual expressive oil painting: hard flat planes, scumbled lost edges, thick impasto deposited in long decisive strikes on dark underpaint. Leave quiet areas fairly bare. Use abstraction to convey motion. Let the strokes have different sizes, directions and pressures. No clean digital outlines, no plastic, no uniform canvas grain, no particle effects. Read the whole silhouette at the size of a postage stamp.\nA WEAPON AS LIGHT AS A FEATHER. A visual riddle painted with gravity and restraint. The entire painting is a single large antique gold set of hanging balance scales, seen slightly from above. No person, no hands, no floor, no decorative icons or symbols. A warm old brass ring hangs from ONE short cord at the top center. From that ring a single substantial, almost level, shallow-arched GOLDEN crossbeam, with simple slightly upswept ends, spans the image. Slender taut cords connect each end to a shallow hammered brass pan below, forming two open triangles. No support down the middle, no stand; the gap between pans is dark. Exactly TWO pans suspended at EQUILIBRIUM. Show the full rims and bottoms of both. Bring the left pan slightly closer in perspective. Fill most of the canvas, generous breathing space for the objects.\nOn the LEFT pan lies a single very distinctive BLACKENED STEEL throwing knife, a slightly curved broad steel blade with a sharp gleam along the cutting edge pointing to the left, its short dark grip ending in one little brass ring toward the center of the image. Resting ON TOP of the pan it juts out a little over the lip so you can see the whole outline. On the RIGHT pan lies JUST ONE luminous long white raven feather. Its quill rests in the dish and its tattered white vane sweeps diagonally up towards the right. Make the beautiful silhouette of the feather as large as the dagger. Two pans level, still with equal weight despite what they hold. Both objects absolutely clear against the dark, and not tangled in strings. Nothing else. \nA spare, cunning little allegory. Thinly rubbed in Venetian maroon, oxblood and black plum background, one broad swipe of garnet behind the pale feather, virtually empty. A slash of yellow ochre daylight glancing across the pans and top beam, warm tarnish looking like thick honey, amber half tones. With a knife carve just two flashes of cold white: the serrated edge of the feather and the glint on the blade. Deep, swallowed shadows. Tactile chunks of paint, some hard fresh square brush marks beside long sweeps. Primitive and weighty rather than ornate. Ref 2 is solely a sample of BROAD oil paint on inanimate objects. No jewelry, filigree, glints in the shape of stars, coins, extra feathers, quill pens, runes, scroll, rope knots, books or background scene.",
+  "saved": "art/cards/neutralize.png",
+  "px": [
+    1438,
+    1093
+  ]
+}

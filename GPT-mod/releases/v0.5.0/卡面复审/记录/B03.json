@@ -1,0 +1,11 @@
+{
+  "id": "B03",
+  "prompt": "Revise the FIRST artwork, a user-provided original illustration of the white dragon lady Liubai for her card deck. One finished landscape full-bleed painting, exactly the first image’s wide 25:19 aspect, no border, text, symbols, logos, marks, or split views. Preserve its handmade oil painting language and visual simplicity. Broad confident directional bristle strokes and solid planes of broken color, soft lavender-violet shadows, pearl-white and buttery warm light, strong silhouette at tiny card size. Only a few crisp edges at focus. No glossy digital polish, noise filter, busy sparkles or hard black outlines. Make the FEINT instantly legible at thumbnail size. Keep this very same cheeky over-the-shoulder white dragon woman at right and the wooden spring training dummy at left, under a sunlit violet tower arch. The joke: her half-open pale lilac wing makes an exaggerated high swipe that clearly STOPS SHORT of the dummy's head; the dummy on a visible bent spring flinches backward, red ribbon trailing. Meanwhile a single thick pearly scaled dragon TAIL streams in from BEHIND HER SKIRT at lower right, arcs low along the floor to tap the dummy's spring at its base on the left with ONE tiny golden contact spark. Two very legible separated lines of action high and low. Keep her amused sideways glance at the viewer as if she tricked the dummy. Hands out of view, only two wings naturally anchored to upper back, tasteful high-neck white silk and loose bell sleeves. No extra monsters, no speed graphics, no punctuation. Image 2 model for character anatomy, image 3 for slim pearly tail and target lighting. Additional images are ONLY reference for the identity, costume or brushwork as specified. Do not copy their scene or layout.",
+  "paths": [
+    "../../GPT-mod/art/cards/B03.png",
+    "../../GPT-mod/reference/gpt.png",
+    "../../GPT-mod/art/cards/M03.png"
+  ],
+  "label": "B03",
+  "source": "exec-2194395c-c02c-4812-8d08-ce3369f43a7b.png"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SUPPRESS",
+  "name": "压制",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "把仰视的威压留给猎人，让被拎起来的小草怪独自忙着挣扎。",
+  "alt": "猎人漠然瞥向左下，平伸手臂拎着一只草编小怪。小怪两脚腾空，几片枯叶正往下落。",
+  "refs": [
+    "art/ancient/wraith_form.png",
+    "art/cards/blade_dance.png"
+  ],
+  "prompt": "Use case: style transfer from our approved series to a DIFFERENT illustration. A single full bleed VERTICAL 606:852 painted panel, near 1058×1487. No typography, letters, watermark, logo, card, UI, borders or signature. Use the oil paint handling of the references. Real painterly economy on dark underpaint. Loaded square hog-bristle strokes, occasional long stabs of a palette knife, broken scumble, big masses of dark and unpainted shadow. Irregular edges with different pressures. No texture filter, gradients, bloom, polished digital fantasy rendering, ornament or magical particles. A few big shapes that read vividly at 250px wide.\nSUPPRESS. A wholly new vertical painting in our series. First reference is for powerful expressive paint and the vertical format only, no transformation effects. Use the second image for the identity of an adult huntress, not the pose. Deep brown skin, cropped wisps of white hair, hard green eye under a deep moss-green hood, a weathered elongated deer-bird skull worn askew over one eye with small natural forked antlers, dark scarf, bare brown upper arms and strips of old warm ivory linen wound around forearms above dark half gloves. Taciturn, tense, entirely unsmiling. Simplify, lose face to shadow.\nA very low angle, as if seen from the floor. The huntress towers up the RIGHT side, shown from thigh to head, then sharply extends one cloth-wrapped arm left at shoulder height. Her fist closes around the little topknot of plaited straw of a SMALL squalling seed creature, lifting it clean off the ground with effortlessly straight arm. She looks down her nose at it, entirely impassive, mouth concealed by scarf. Her other arm hanging behind her cloak, out of view. Strong connection, fist directly over creature, visible taut woven loop of straw between the two. A big patch of plain RED under its kicking feet so it is unmistakably dangling. Simple physical humor, not cuteness.\nLeft in the light, the seed imp is a round bundle of rough ochre-yellow straw like a wild chestnut husk, its TWO thin little charcoal twig arms reaching up in indignation and two stumpy black root feet kicking futilely in opposite directions, two tiny pinprick pale eyes deep in the slit between layers of tangled thatch. A few torn wisps of straw falling. The straw ball is a bit larger than her head. Use big wedge-shaped marks and almost no detail. The hero is a huge dark viridian pyramid of ragged fabric against a BLUNT flat ground of red oxide slashed with wedges of hot persimmon-orange. Long strips of green vanish off bottom right. Keep both silhouettes clear of each other, grounded in their weight. In frame antlers. Strong black-green, ivory and straw-gold against scarlet, keep red visible. No blade or weapon, light trail, fire, mist, floating embers, landscape, cartoon faces or magic.",
+  "saved": "art/ancient/suppress.png",
+  "px": [
+    1058,
+    1487
+  ]
+}

@@ -1,0 +1,63 @@
+<section id="night" class="night split">
+  <div>
+    <small>R26　／　稀有能力　　3 费</small>
+    <h2>夜莺形态 <em>Nightingale Form</em></h2>
+    <p class="verse">她一直等到钟楼报时，才肯开口唱。</p>
+    <p class="verse">可是钟声先停了。</p>
+    <blockquote>“……听见多少？”</blockquote>
+    <p class="caption">留白化作白龙，解的结越多，出手越重。她却把扇子展开成一双乌铜色的翅膀，藏进去，只唱给最后一个没走的人。</p>
+  </div>
+  <div class="score">
+    @@songart@@
+    <small>每回合的第一声</small>
+    <h3>手里那两张，先替她开口。</h3>
+    <p>@@formtext@@</p>
+    <p class="upgrade">升级　群伤从 5 点变成 8 点，仍是 3 费。</p>
+    <p class="caption">唱过的牌还在手里。只要以 2 刻结束回合，所有留下的等候牌都能再响一次。刚变身的那张牌即使赴约，也赶不上自己这次歌声。</p>
+    <a href="#play" class="turnlink">试试最后一费 ↓</a>
+  </div>
+</section>
+<section id="play">
+  <small>03　怀表试牌桌　／　可撤回</small>
+  <div class="sheethead"><h2>钟声停在这一刻</h2>
+    <select id="scene" aria-label="试牌场景">@@presets@@</select>
+  </div>
+  <p id="hint" class="caption">大小姐刚刚唱过一次。留出这一费，《隔窗听雨》和《再等一会儿》可以在两刻收手时再响一次。</p>
+  <noscript><p>当前只读。要亲手试牌，可以用允许脚本的浏览器打开本文件。下方还可直接翻阅全牌表。</p></noscript>
+  <div id="board" hidden>
+    <div class="tabletop">
+      <div class="dash">
+        <div class="dial" id="dial"><span id="handLine"></span><b id="dialText"></b></div>
+        <div id="player"></div>
+        <div id="enemies" aria-label="选择目标"></div>
+      </div>
+      <div id="auras"></div>
+      <div class="art-controls"><button type="button" aria-pressed="true" id="cardArtSwitch" aria-controls="inhand">隐藏卡面</button></div>
+      <div id="inhand" aria-label="手牌"></div>
+      <div id="decision" aria-live="polite"></div>
+      <div id="actions"><button id="endturn" type="button">收手</button>
+        <button id="back" type="button">撤回</button><button id="forward" type="button">重做</button>
+        <button id="retry" type="button">复位</button>
+        <button id="rewind" type="button">从头打</button>
+      </div>
+      <p id="latest"></p>
+    </div>
+    <div class="extras">
+      <details id="kit"><summary>换表、升级与药水</summary>
+        <p id="keytext"></p>
+        <div class="toggles">
+          <label>遗物 <select id="pickWatch" aria-label="试牌遗物">
+            <option value="L01">橙花怀表</option><option value="L02">不落座的十二点</option>
+            <option value="L01 L03">怀表＋发条</option><option value="L01 L04">怀表＋银匙</option>
+            <option value="L02 L04">先古＋银匙</option><option value="">无遗物</option>
+          </select></label>
+          <button id="boost" type="button"></button><button id="shuffle" type="button">换个起手</button>
+        </div>
+        <p class="caption">换表或切换升级会重开此题。两瓶药水可以在回合中使用。</p>
+        <div id="vials" class="toggles"></div>
+      </details>
+      <details id="history"><summary>看出牌顺序与牌堆</summary><div id="piles"></div><ol id="trail" reversed></ol></details>
+    </div>
+    <div class="reviewtabs"><a class="turnlink" href="#all">翻牌表 ↓</a><a class="turnlink" id="returnCard" hidden href="#all">回到牌表</a></div><p class="fine">点对手选目标，点手牌打出。灰色表示费用不足。绿色小字是等候，铜色边线标出当前排在歌声前两位的牌。可在下方牌表展开任意一张，单独试打。</p>
+  </div>
+</section>

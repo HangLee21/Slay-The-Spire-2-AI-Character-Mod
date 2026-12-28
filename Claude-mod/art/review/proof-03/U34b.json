@@ -1,0 +1,9 @@
+{
+  "id": "U34b",
+  "file": "art/review/proof-03/U34b.png",
+  "via": "built-in image_gen",
+  "prompt": "Use case: precise local paint correction to an existing fantasy oil illustration for a series. Image 1 is the exact painting to edit. Deliver the complete single full-bleed LANDSCAPE painting 1440x1094 pixels, 25:19 aspect. Preserve original hand-painted thick directional strokes, warm impasto, deep cool shadows, restrained anime facial rendering, proportions, clothing, color and existing details outside the edit. No text, lettering, borders, signatures, collage or UI. New angle. Paint this like a plain dark still life study for an oil painting class. Please show a physical VISIBLE FOLD from the side. ONE single simple cream sheet of fine paper folded once down the middle, opened and laid face down like a tent on a FLAT dark blue tabletop. From low near table height, see CLEARLY into the triangular tent of air formed UNDER the fold. The near edge of the paper must be an unmistakable upside-down V shape ∧ with a left foot on table, a raised pointed peak in the center, and the right foot on the table. It is one continuous connected thin edge, highlighted sharply. Both top faces visible in perspective. A sharp central ridge goes from that peak in the lower middle AWAY from the viewer towards 65% across at the upper middle, dividing two sloping planes of paper. Deep umber triangular shadow under the raised crease. Side light from upper left gives two distinct planes: left warm golden sunlight, right muted mauve. Keep the simple tiny orange blossom printed flat on the paper. Solid deep navy unadorned background. NO horizontal line, NO overlapping pieces of paper, no book or envelope. This should look like a partially unfolded place card at a table, slightly flattened, centered with space around it. No words anywhere.",
+  "referenced_image_paths": [
+    "art/review/proof-02/U34.png"
+  ]
+}

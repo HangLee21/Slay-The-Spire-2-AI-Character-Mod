@@ -1,0 +1,9 @@
+{
+  "id": "U16",
+  "method": "image_gen",
+  "refs": [
+    "art/cards/U16.png"
+  ],
+  "prompt": "Surgical single-detail edit to my original finished oil painting of an adult silver-haired woman with two ivory horns and elf ears. Keep her identically on model. This artwork is approved, and the only edit is this anatomical correction. Fix the line of sight of the tiny face under the snow canopy, looking at the little yellow-green sprout to the RIGHT of the picture. Her eye on the LEFT of this painting is already correct. But the violet iris on the RIGHT of the painting (her own left eye, nearer the yellow-green leaf) is turned inward and too close to her nose. Move ONLY that little iris and pupil a few pixels to the RIGHT within the SAME eye opening so that BOTH violet pupils point toward the sprout. Leave a sliver of white between that iris and the nose. Preserve the amused wonder and round attentive gaze. Keep identical eye size, brows, half-hidden face just peeking over her fluffy scaled tail, one pair of horns, the tiny glowing sprout, its size, the striking lilac snow and dark tree arch, the colors, paint strokes and composition. No visible mouth or hands. This is NOT a redesign.\nKeep the original framing EXACTLY, the pose, rest of face and gaze unless specifically mentioned, smile, eyebrows, clothes and silver hair, accessories, light, palette, background shapes. No general reinterpretation or changes anywhere else. Match original scumbled edges, crisp impasto highlights, large opaque angular paint planes, and hand-painted textures with no additional detail. No digital smoothing. Restore the surrounding brushwork in the tiny area affected. No text, watermark, graphic overlay, border, comparison, close-up or inset. Return ONE complete horizontal image with the original 25:19 aspect, about 1438 by 1093 pixels.",
+  "source": "exec-ae3a4cbe-fc9c-42e3-8c75-56cef7095bb3.png"
+}

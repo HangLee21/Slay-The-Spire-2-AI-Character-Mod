@@ -1,0 +1,10 @@
+{
+  "id": "folds",
+  "prompt": "Use case: game-asset for our own original fantasy character puppet. This is a variation of IMAGE 1's BOTTOM RIGHT pane only, the white flowing skirt. Paint only ONE skirt on transparent background without anything else. No figure, no body, no person, no background, no shadow. \nWe need the EXACT same white skirt asset in a seated or kneeling configuration instead of standing. Camera views from the same low angle, three-quarter view facing right. Imagine someone wearing that skirt is sitting on their folded knees on the floor, a mound of draping white fabric flowing over the knees to the right, the long train sweeping LEFT along the ground and spreading in a soft arc of folds pooled around her. Low and wide shape, bottom horizontal-ish at floor level, no legs visible. Design a CLEAR low triangular / bell-shaped skirt sprite with its width 2.45 times its height. The narrow little WAISTBAND at the top is centered at 55% of the width. The one ivory Celtic knotted flower sits on the viewer LEFT side of that waistband, same as in reference one. More height at top-middle, softly peaked over hips, sweeps down to a very full scalloped ruffled hem, slightly asymmetric spread, broad shapes of lilac against cool lavender with the interior folds in a deep iris purple, confident dark plum tapered ink line. Lovely luminous silk, slight top right peach accents. Match paint style. No extra tassels, no stars, no multiple versions. One fully isolated opaque cloth shape with generous transparent padding on all sides of the canvas. Horizontal wide PNG.",
+  "refs": [
+    "art/rig/joints.png",
+    "art/rig/clasp.png"
+  ],
+  "transparent_background": true,
+  "saved": "art/rig/folds.png"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "SHIV",
+  "name": "小刀",
+  "type": "攻击 · 衍生",
+  "tool": "OpenAI image_gen",
+  "brief": "衍生牌采用短而宽的刃形，绿布和铜环与《中和》呼应，背后用一大笔金黄衬出速度。",
+  "alt": "一柄铜环系着苔绿短带的小刀飞向右下，发亮的刃口横越金色笔触。",
+  "refs": [
+    "art/cards/neutralize.png",
+    "art/cards/fan_of_knives_v2.png"
+  ],
+  "prompt": "A new original image for a small expendable throwing shiv. Hand-painted dark fable, in this same series with the same bold, physical palette knife strokes. Steal the character of the humble blade in image 1 and the graphic simplicity of image 2 ONLY, design a completely fresh composition. One SINGLE compact steel shiv hurtles from upper left to bottom right. The whole weapon visible large at center, almost filling the diagonal, including a modest brass finger-ring pommel, a very short deep green cloth grip, no crossguard. A broad triangular forged leaf blade with a tiny thumb notch at the heel, single strong ridge, one side blackened steel, one side gleams with creamy silver impasto, sharp and small enough to palm. A short loose twist of moss silk streams from the ring to upper left. A dramatic knife-thin golden streak of light catches just the cutting edge. A single forceful broken stroke of sun-yellow ochre paint cuts across a large field of deep midnight blue-black behind the weapon, its torn silhouette like a swallow tail, emphasizing speed. The edge singing against silence. Minimal, iconic, instantly readable in a tiny 250x190 image. Coarse living drybrush mark-making, sparse chipped edges, crisp simple graphic planes and very tactile thick strokes. No starbursts, jewels, figures, hands, scale pans, feathers, fan, second knife, type, signature or frame. Full bleed landscape 25:19 painting.",
+  "prior_prompts": [],
+  "prior_refs": [],
+  "saved": "art/token/shiv.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "no": "93",
+  "sha256": "b2f9f67900f8513a0fe8535c604823e44eeebd2b8193416cf788386b2330294f"
+}

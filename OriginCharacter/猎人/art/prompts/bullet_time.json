@@ -1,0 +1,18 @@
+{
+  "id": "BULLET_TIME",
+  "name": "子弹时间",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "把原图用手拦住弹雨的动作缩到指尖，一线未合的空隙点明时间停在碰触之前。",
+  "refs": [
+    "art/cards/neutralize.png",
+    "art/cards/survivor.png"
+  ],
+  "prompt": "Make a new oil painting for a standalone illustration. Horizontal 25:19 canvas, 1438 x 1093, full bleed. Image one is the reference for the quiet, simple arrangement of forms and the way warm metal is painted. Image two gives the skin tone, cloth and brush texture. New subject and new gesture.\n\nTime has stopped a breath before contact. Extreme close-up in perfect side view. From the LEFT edge a slim dark brown hand with an old ivory linen wrap around the wrist reaches towards the right. Seen from the side, index finger held straight and horizontal at mid-height, other fingers relaxed and curled loosely beneath, anatomically precise. From the RIGHT a single large, blunt round-nosed copper bullet suspended nose-first towards that fingertip. Leave a small, unmistakable AIR GAP exactly in the middle of the image between the fingertip and the brilliant rounded tip. The central copper projectile should be about one quarter the painting's width, a short solid copper slug with flat dark base, rounded nose, a pair of fine grooves by its base, no casing. Two subordinate much smaller dark bronze bullets, one high and one low, hang motionless farther back on the right, parallel and pointing left. No contact anywhere. The three bullets are seen side-on. The fingertip and the facing tip catch the same streak of pale gold light.\n\nForceful simplicity. Background of absolutely empty matte dark petrol teal pigments, laid in huge quiet horizontal strokes, silhouetting the still objects. Warm copper and cream paint set against dark cool teal. A few clear shapes with a silent little gap, memorable at small scale. Opaque thick oils applied with a loaded flat stiff bristle brush, crisp sculptural ridges, broad faceted planes, palette-knife highlights and dry brush scuffs. No face, body or portrait. No gun, smoke, sparks, motion trails, impact, force field, digital glow, text, logos, border, signature, interface or decoration.",
+  "saved": "art/cards/bullet_time.png",
+  "alt": "缠着亚麻布的手从左侧伸出，指尖与悬停的铜色弹头相隔一线，另两枚弹头隐在深青背景里。",
+  "px": [
+    1486,
+    1059
+  ]
+}

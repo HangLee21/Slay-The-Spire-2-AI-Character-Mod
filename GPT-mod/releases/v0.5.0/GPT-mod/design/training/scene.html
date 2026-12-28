@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>留白 · 木偶训练场</title>
+<link rel="icon" href="art/items/L01.png">
+<style><!--THEME--></style>
+</head>
+<body>
+<header class="top">
+ <div class="shell top-line">
+  <a class="identity" href="留白-初见.html" aria-label="回到留白的角色主页"><img src="art/ui/portrait.png" alt=""><b>留白</b></a>
+  <h1 id="roomName">木偶训练场</h1><span id="tripStatus" class="in-battle"></span>
+  <nav><a class="gallery-short" href="留白-卡面集.html" target="_blank" rel="noopener">卡面集</a><a id="switchMode" target="_blank" rel="noopener" href="留白-战斗演练.html#trip">纸船试航</a><button data-act="walkthrough" id="walkthrough" hidden>航记示例</button><a class="movelink" href="留白-试牌手册.html#pool" target="_blank" rel="noopener">试组</a><button class="in-battle" data-act="motion">动作<span class="more-label">预演</span></button><button class="in-battle" data-act="help">规则</button></nav>
+ </div>
+</header>
+<section class="shell" id="watchBar" hidden aria-label="航记逐步演示">
+  <div class="watch-voice"><img id="watchPic" alt="" hidden><div><strong id="watchCaption"></strong><p id="watchNote"></p></div></div>
+  <div class="watch-controls">
+    <div class="watch-track">
+      <select id="watchJump" aria-label="跳到一场战斗"><option value="0">渡口</option></select>
+      <input type="range" id="watchTrack" min="1" step="1" aria-label="航记进度">
+      <small id="watchStep"></small>
+    </div>
+    <div class="watch-actions">
+      <button id="watchPrev" title="左方向键">上一步</button>
+      <button id="watchPlay" title="空格">暂停</button>
+      <button id="watchNext" title="右方向键">下一步</button>
+      <button id="watchRate" aria-label="切换演示速度">×1</button>
+      <button class="primary" id="watchTake">我来打</button>
+    </div>
+  </div>
+</section>
+<section class="shell" id="pickBar" aria-label="同手换牌" hidden>
+  <div id="pickCells"></div><div id="pickOptions"></div>
+  <p id="pickClue" aria-live="polite" hidden></p>
+</section>
+<main id="port" hidden></main>
+<main id="fight" class="shell">
+ <section class="battle" aria-label="塔中庭院">
+  <div id="arena">
+    <div id="stage" aria-hidden="true">
+      <div class="heel" id="shadow"></div>
+      <div id="hero"></div>
+      <div id="dummies"></div>
+      <div id="numbers"></div>
+    </div>
+    <div class="fight-header">
+      <div class="title-bar"><span id="turn"></span><strong id="deckName"></strong><button class="light" data-act="setup">换一局</button></div>
+      <div class="simple-buttons"><button data-act="speed" id="speed">动画 ×1</button><button data-act="undo" id="undo">撤回</button><button data-act="again">重来</button></div>
+    </div>
+    <div id="enemyTargets"></div>
+    <div id="floater" aria-live="polite"></div>
+    <div id="heroLabel"></div>
+    <div id="banner" hidden></div>
+  </div>
+  <div id="stats" aria-label="当前角色状态"></div>
+ </section>
+ <section class="control-frame">
+   <div class="active" id="active"></div>
+   <div id="waiting" hidden></div>
+   <div id="roundButtons" class="line">
+    <div id="pileButtons"></div>
+    <p id="guide"></p>
+    <div id="endButtons"></div>
+   </div>
+   <div id="hand" aria-label="手牌"></div>
+   <div class="feedback"><div id="lastLog" aria-live="polite"></div><button data-act="log">看结算记录</button></div>
+ </section>
+ <footer><span>留白　·　0.2 设计试玩</span><span>本地木偶练习，战况只保留在本页。未连接游戏与存档。</span></footer>
+</main>
+<dialog id="modal" aria-labelledby="sheetTitle">
+  <div class="modal-head"><h2 id="sheetTitle"></h2><button data-act="close" aria-label="关闭" class="close">×</button></div>
+  <div id="sheet"></div>
+</dialog>
+<noscript>训练场需要在允许本地 JavaScript 的浏览器中打开。</noscript>
+<script id="paper" type="application/json"><!--DATA--></script>
+<script><!--RULES--></script>
+<script><!--ANIMATION--></script>
+<script><!--VOYAGE--></script>
+<script><!--INTERFACE--></script>
+</body></html>

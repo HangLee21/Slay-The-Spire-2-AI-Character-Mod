@@ -1,0 +1,18 @@
+{
+  "id": "BLUR",
+  "name": "残影",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "将披风向后拖成大片冷色重影，飞箭穿过尚未散去的虚影，猎人已经侧身避开。",
+  "alt": "猎人在画面左侧压低兜帽，深绿披风向右拖成数道青蓝色残影，一支浅金色羽箭斜穿其间。",
+  "refs": [
+    "art/cards/piercing_wail.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Invent a new kinetic allegory of evasion: the single running huntress has already slipped aside, but the moving imprint of her cloak remains in the path of the shot. First reference supplies only her identity and hand-painted style. The second supplies the gestural brush energy only. Wide landscape, tightly cropped waist-up three-quarter REAR view. The one hunter is pivoting sharply away on the LEFT third, head bowed and low, seen mostly from behind with only the left sliver of the pointed ivory bird-skull mask projecting from a deep pine-green hood. Two slim forked antlers swept back. White hair streak, face completely invisible. No eyes, no mouth. All of the body disappears beneath her one big sweeping dark green triangular cloak flowing to the right edge. Make MOTION BLUR the central physical idea: the cloak and its trailing, dislocated contour are being WIPED HORIZONTALLY to the right as if a very wide stiff brush had dragged wet turquoise and blue-green oils straight across the canvas in three great broken swipes, turning one side of the silhouette into wide bands of compressed pigment. Dry, horizontal, partly transparent strokes leave patches of dark ground in the gaps. One slender sharply painted ivory-gold arrow crosses diagonally from top right to bottom center through this empty smeared imprint, missing the solid form. The moving hunter has already sidestepped it. Strong contrast of sharp thin white arrow and dragged cold paint. Nothing else. Empty midnight blue-black ground. Keep the shapes very bold and sparse. No extra figures, no repeating heads, no posed portrait, no birds, no body detail, no visible legs, no blades, no scenery, no glow, no fine speed lines, no digital blur filter.\nStandalone original hand-painted dark fantasy card illustration, landscape aspect 25:19, 1438 x 1094, one uninterrupted full-bleed canvas. Match the supplied works' physical oil paint, their bold flat shape design and emotional restraint. Broad flat stiff brush, dry scumbled pigment exposing dark ground, a few thick knife-loaded impasto cuts, expressive unfinished contours, big unlit areas. Minimal and stylized, dramatic graphic read even 250px wide. No realism, fine surface detail, digital polish, smooth shading, airbrush gradients, glow, glitter, confetti, frame, text, logo, UI, numbers, signature or panels.",
+  "saved": "art/cards/blur.png",
+  "px": [
+    1542,
+    1020
+  ]
+}

@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>晚音 · 龙娘自审 | 第二轮</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--light:#f7ebd9;--muted:#c2b4a4;--line:#4c3d34;--gold:#ffc387}
+body{margin:0;background:radial-gradient(ellipse at 40% -40%,#483225,transparent 65%),#181614;color:var(--light);font:15px/1.6 "Microsoft Yahei",sans-serif}
+main{max-width:1450px;margin:auto;padding:20px 3vw}
+header,nav,.line,.tools,.row,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.line,footer{justify-content:space-between}
+h1,h2{font:600 29px/1.4 "Songti SC",SimSun,serif;margin:0}
+h1 span,small,footer,label,.dim{font:normal 13px/1.65 "Microsoft Yahei",sans-serif;color:var(--muted)}
+h1 span{margin-left:18px;letter-spacing:1px}
+a{color:var(--gold);text-underline-offset:4px}
+button,input,select{color:inherit;background:#211e1b;border:1px solid var(--line);border-radius:6px;padding:6px 11px;font:inherit}
+button,select,label{cursor:pointer}
+button:hover,button[aria-pressed=true]{border-color:#d29a66;background:#412c1e;color:var(--gold)}
+button:disabled{opacity:.42;cursor:default}
+nav{margin:16px 0;padding-bottom:15px;border-bottom:1px solid var(--line)}
+nav b{margin-left:8px;font-weight:500;font-variant-numeric:tabular-nums}
+#q{min-width:130px;flex:1;width:150px}
+input[type=checkbox]{accent-color:#db995d;vertical-align:middle}
+section{display:grid;grid-template-columns:264px minmax(0,1fr);gap:26px}
+aside{border-right:1px solid var(--line);padding-right:13px}
+#list{height:clamp(464px,calc(100vh - 227px),746px);overflow-y:auto;scrollbar-color:#81624a transparent;padding-right:6px;margin-top:8px}
+.item{width:100%;text-align:left;background:none;border:1px solid transparent;display:grid;grid-template-columns:27px 1fr auto;align-items:center;padding:9px 5px}
+.item i{color:var(--muted);font:14px Georgia,serif}
+.item span,#badge{color:var(--tint);font-size:13px}
+[data-r=先]{--tint:#ffab89}[data-r=润]{--tint:#e9ca8b}[data-r=验]{--tint:#b1cde8}[data-r=留]{--tint:#a4c9b2}
+article{min-width:0}
+#badge{letter-spacing:.08em}
+#note{margin:13px 0 18px;max-width:61em;font-size:16px;line-height:1.85}
+.pair{display:grid;grid-template-columns:minmax(260px,330px) minmax(0,1fr);gap:20px}
+figure{margin:0;min-width:0}
+figcaption{color:var(--muted);font-size:13px;display:flex;align-items:center;justify-content:space-between;height:40px;margin-bottom:5px}
+figcaption button{padding:4px 10px}
+#proof,#canvas{border-radius:8px;overflow:hidden;background-color:#100f0e}
+#proof{width:100%;aspect-ratio:330/448;background-size:500% auto;background-repeat:no-repeat}
+#canvas{position:relative;width:100%;height:448px}
+#art{width:100%;height:100%;object-fit:contain;display:block}
+#canvas.closeup img{position:absolute;left:50%;top:50%;width:auto;height:auto;transform:translate(var(--x),var(--y))}
+#info{margin:9px 0}
+#ratio{color:var(--gold)}
+footer{margin-top:16px;border-top:1px solid var(--line);padding:12px 0}
+[hidden]{display:none!important}
+@media(max-width:1100px){section{grid-template-columns:215px minmax(0,1fr);gap:15px}.item{font-size:13px}.pair{grid-template-columns:245px minmax(0,1fr);gap:10px}#canvas{height:333px}}
+@media(max-width:870px){section{display:block}aside{border:none;padding:0}#list{display:flex;gap:6px;height:auto;overflow:auto;margin-bottom:18px}.item{width:auto;white-space:nowrap;gap:4px}nav{gap:5px}button,input,select{font-size:13px}h1 span{display:block;margin:3px 0}}
+@media(max-width:625px){.pair{display:flex;flex-direction:column-reverse}#proof{max-width:330px;margin:auto}#canvas{height:auto;aspect-ratio:1.32}#canvas.closeup img{max-width:240%}h2{font-size:24px}#note{font-size:15px}#q{flex-basis:60%}}
+/*PROOFS*/
+</style>
+<main>
+<header><h1>晚音 · 龙娘自审<span>第二轮　/　全 94 张</span></h1>
+<small>只读对照　·　31 张新稿 + 63 张沿用稿　·　不写入你的审阅记录</small></header>
+<nav id="filters" aria-label="按建议筛选">
+<input type="search" id="q" placeholder="查编号、牌名、批注" aria-label="查编号、牌名、批注">
+<select id="tag" aria-label="筛选部位"><option value="">全部部位</option></select>
+<label><input type="checkbox" id="newOnly">只看新稿</label>
+</nav>
+<section>
+<aside><div class="line"><small id="total"></small><button id="reset">清除筛选</button></div><div id="list"></div></aside>
+<article id="detail">
+<div class="line"><div><div id="badge"></div><h2 id="title"></h2></div>
+<div class="tools"><button id="prev">← 上一张</button><button id="next">下一张 →</button></div></div>
+<p id="note"></p>
+<div class="pair">
+<figure><figcaption>审阅器套框 <span>非游戏截图</span></figcaption><div id="proof" role="img"></div></figure>
+<figure><figcaption><span>画稿检查</span><div class="tools"><button id="full">完整原画</button><button id="zoom">看局部</button></div></figcaption>
+<div id="canvas"><img id="art" alt=""></div>
+<div class="line" id="info"><small id="size"></small><div class="tools"><a target="_blank" id="old">首轮原图</a><a target="_blank" id="open">本稿原图 ↗</a></div></div><small id="ratio"></small></figure>
+</div>
+</article>
+<p hidden id="empty">当前筛选下没有这张牌。清除筛选可回到全套。</p>
+</section>
+<footer><span>按 ← → 切换　·　手指重叠时沿手腕、掌根和握点判断。设定左右均以角色本人为准。</span><div class="tools"><a href="reference/claude.png" target="_blank">晚音三视图</a><a href="../GPT-mod/reference/gpt.png" target="_blank">留白三视图</a><a href="art/review/proof-02/龙娘自审.tsv">逐张批注表</a></div></footer>
+</main>
+<script>
+const cards=/*CARDS*/, $=id=>document.getElementById(id);
+const labels={先:'优先调整',润:'局部建议',验:'游戏待核',留:'建议保留','':'全部'};
+let rank=location.hash?'':'先',chosen=cards.find(c=>+c.no===Number(location.hash.slice(1)))||cards[45],visible=[],closeup=false;
+const filters=Object.entries(labels).map(([k,title])=>{
+ const b=document.createElement('button');
+ b.dataset.rank=k;
+ b.onclick=()=>{rank=k;refresh()};
+ $('filters').insertBefore(b,$('q'));
+ return [k,title,b];
+});
+for(const tag of new Set(cards.map(c=>c.tag))) $('tag').add(new Option(tag,tag));
+function zoom(on){
+ closeup=on;
+ $('canvas').classList.toggle('closeup',on);
+ $('zoom').setAttribute('aria-pressed',on);
+ $('full').setAttribute('aria-pressed',!on);
+}
+function show(c){
+ chosen=c;
+ $('empty').hidden=!!c;$('detail').hidden=!c;
+ if(!c)return;
+ const index=visible.indexOf(c);
+ $('prev').disabled=index<=0;$('next').disabled=index===visible.length-1;
+ [...$('list').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===index));
+ const row=$('list').children[index],list=$('list');
+ if(row){
+  const a=row.getBoundingClientRect(),b=list.getBoundingClientRect();
+  if(a.top<b.top||a.bottom>b.bottom)list.scrollTop+=a.top-b.top-b.height/2+a.height/2;
+  if(a.left<b.left||a.right>b.right)list.scrollLeft+=a.left-b.left-b.width/2+a.width/2;
+ }
+ $('badge').dataset.r=c.rank;
+ $('badge').textContent=labels[c.rank]+'　/　'+c.tag+'　·　'+(c.old?'新稿':'沿用稿')+'　·　'+(index+1)+' / '+visible.length;
+ $('title').textContent=c.no+'　'+c.name;
+ $('note').textContent=c.note;
+ const n=Number(c.no)-1;
+ $('proof').className='f'+(Math.floor(n/10)*10+1);
+ $('proof').style.backgroundPosition=(n%5*25)+'% '+(n%10<5?0:100)+'%';
+ $('proof').setAttribute('aria-label',c.name+'套框预览');
+ $('art').alt=c.name;
+ $('art').src=$('open').href=c.file;
+ $('canvas').style.setProperty('--x',-c.x+'%');$('canvas').style.setProperty('--y',-c.y+'%');
+ $('old').hidden=!c.old;$('old').href=c.old||c.file;
+ $('size').textContent=c.w+' × '+c.h+'　'+(c.wide?'待适配':'');
+ $('ratio').textContent=c.wide?'打包前需适配 25∶19。居中铺满会左右各裁约 3%，注意两侧细节。':'';
+ zoom(closeup);
+}
+function refresh(){
+ const q=$('q').value.trim().toLowerCase();
+ const base=cards.filter(c=>(!$('newOnly').checked||c.old)&&(!$('tag').value||c.tag===$('tag').value)&&[c.no,c.name,c.note,c.tag].join(' ').toLowerCase().includes(q));
+ for(const [k,title,b] of filters){
+  b.textContent=title;
+  const num=document.createElement('b');num.textContent=base.filter(c=>!k||k===c.rank).length;b.append(num);
+  b.setAttribute('aria-pressed',rank===k);
+ }
+ visible=base.filter(c=>!rank||rank===c.rank);
+ $('total').textContent='共 '+visible.length+' 张';
+ $('list').replaceChildren(...visible.map(c=>{
+  const b=document.createElement('button'),i=document.createElement('i'),t=document.createElement('span');
+  i.textContent=c.no;t.textContent=c.tag;b.dataset.r=c.rank;b.className='item';
+  b.append(i,c.name,t);b.onclick=()=>show(c);return b;
+ }));
+ show(visible.includes(chosen)?chosen:visible[0]);
+}
+$('reset').onclick=()=>{rank='';$('q').value=$('tag').value='';$('newOnly').checked=false;refresh()};
+$('q').oninput=$('tag').onchange=$('newOnly').onchange=refresh;
+$('full').onclick=()=>zoom(false);$('zoom').onclick=()=>zoom(true);
+$('prev').onclick=()=>show(visible[visible.indexOf(chosen)-1]);$('next').onclick=()=>show(visible[visible.indexOf(chosen)+1]);
+document.onkeydown=e=>{
+ if(/INPUT|SELECT/.test(e.target.tagName)||e.altKey||e.ctrlKey||e.metaKey||!chosen)return;
+ if(e.key==='ArrowLeft')$('prev').click();
+ if(e.key==='ArrowRight')$('next').click();
+};
+refresh();
+</script></html>

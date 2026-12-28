@@ -1,0 +1,18 @@
+{
+  "id": "POUNCE",
+  "name": "猛扑",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "把猎人下扑和野兽反咬压进同一条斜线，用一线钴蓝隔开骨面和獠牙。",
+  "alt": "绿披风猎人从右上俯冲，缠着亚麻布的手臂举刀迎向左下方张口的黑色野兽。",
+  "refs": [
+    "art/cards/shadow_step.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "A new original standalone painting of the precise instant of a ferocious aerial POUNCE. First reference is solely for adult huntress design and human proportions. Second reference solely for its ferocious rough palette knife energy. A completely different pose, color scheme and design from both.\n\nExtreme close side view. Two opposing dark wedges, a fraction of an inch before impact. From upper RIGHT an adult hooded huntress is plunging steeply headfirst DOWN-LEFT, angled like a diving falcon, shoulders and head well below her hips. Strong curved back under a ragged pine-green cloak. Her body continues out past upper right frame edge at hip level. From the lower LEFT corner, a massive cropped wolf-like shadow beast snaps UP-RIGHT at her, dark angular snout, one slash of yellow eye, black open jaws with a few big broken ivory fangs in profile. Leave just a sliver of vivid blue air between the lunging faces. The hunter's mask and the beast's fangs are the two brightest shapes.\nHer head is thrust low and forward, in profile, her unmistakable long pointed ivory bird-beast skull mask under a dark green hood covers her entire face, ending in a beak aimed down at the wolf. Two slim forked ivory antlers and white locks whip back toward the upper right. Her one visible arm, warm light wheat tan, dirty linen wraps at the forearm, comes powerfully out of her cloak with elbow bent, fist low, thrusting a short silver dagger down-left at the near side of the beast, just shy of contact. One simple clenched hand with believable grip. Other arm lost behind cloak. Tight chest-up crop. No legs, no feet, no exposed face or teeth on human, no gore, no injury. No standing, no running on ground. The whole diagonal air-gap between these midnight silhouettes is a single forceful ragged wedge of saturated cobalt and cerulean blue, painted upward-right against their collision. No scenery. Physical, abbreviated impasto oil sketch on black gesso. Very broad loaded square hog-bristle drag marks, broken dry edges, knife ridges of raised light paint only at the focal point. Leave half the picture in bold nearly black masses with visible directional brushwork. Very few large shapes, emphatic and legible at 250 by 190 pixels. No photorealism, soft blending, 3D gloss, gradients, light effects, gold dust, scattered flecks, tiny details or outlines. Edge-to-edge single landscape painting in 25:19 aspect ratio (approximately 1438 by 1094), opaque. No frame, writing, numbers, UI, emblem, signature or panels.",
+  "saved": "art/cards/pounce.png",
+  "px": [
+    1438,
+    1093
+  ]
+}

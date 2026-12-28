@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>留白 · 白龙形态同手试打</title>
+<link rel="icon" href="画稿/knot.png">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body class="trial">
+<header class="nav shell">
+  <div class="brand"><img alt="" src="画稿/knot.png"><b>留白</b><span>白龙试牌桌</span></div>
+  <nav><button class="jump" data-act="jump" data-to="hand">去手牌 ↓</button><button data-act="help">玩法与边界</button><a href="五官修画对照.html" target="_blank" rel="noopener">五官修画对照 <span>↗</span></a></nav>
+</header>
+<main class="shell">
+  <div class="tops">
+    <section class="hero">
+      <div class="hero-art"></div>
+      <div class="hero-txt">
+        <div class="eyebrow"><span class="gem">3</span> 稀有能力 <i>·</i> <span id="which"></span></div>
+        <h1>白龙形态<span class="mid">·</span><em id="name"></em></h1>
+        <p id="text"></p>
+      </div>
+      <div id="toggles" class="toggles"></div>
+    </section>
+    <section class="score panel" aria-label="四案对照">
+      <div class="spread score-head"><h2>同手对照</h2><span id="comparison"></span></div>
+      <div id="rows"></div>
+    </section>
+  </div>
+  <section class="desk panel">
+    <div class="spread toolbar">
+      <div class="tou">
+        <label class="select"><select id="scene" aria-label="选择局面"></select></label>
+        <button class="plain" data-act="config" id="gear">换牌与开局</button>
+      </div>
+      <div class="actions">
+        <button data-act="demo" id="demo" class="watch"></button>
+        <button data-act="alt" id="alt"></button>
+        <span class="sep"></span>
+        <button data-act="undo" title="撤回一步（Z）">↶ 撤回</button>
+        <button data-act="redo" title="重做一步（Y）">↷ 重做</button>
+        <button data-act="reset">重来</button>
+      </div>
+    </div>
+    <div id="goal" class="goal"></div>
+    <div class="field" id="field"></div>
+    <div class="spread rack">
+      <div id="energy"></div>
+      <div id="tip" aria-live="polite"></div>
+      <div class="piles" id="piles"></div>
+      <button data-act="end" class="end" id="end">结束回合 <span>→</span></button>
+    </div>
+    <div id="hand" aria-label="手牌"></div>
+    <div class="trail">
+      <span>牌序</span>
+      <div id="moves"></div>
+      <button data-act="jump" class="plain jump" data-to="top">看对照 ↑</button><button data-act="log" class="plain">查看结算 ↗</button>
+    </div>
+  </section>
+  <section id="notes" class="notes"></section>
+  <footer>留白 · 本地对比试玩　<span>同一种子，各自结算。页面不会修改游戏、存档或正式牌表。</span><button class="plain" data-act="link">复制本局链接</button></footer>
+</main>
+<dialog id="modal"><div class="spread dialog-title"><h2 id="modalTitle"></h2><button class="close" data-act="close" aria-label="关闭">×</button></div><div id="body"></div></dialog>
+<div id="toast" role="status"></div>
+<script src="src/cards.js"></script>
+<script src="src/rules.js"></script>
+<script src="src/trial.js"></script>
+<script src="src/session.js"></script>
+<script src="src/table.js"></script>
+</body>
+</html>

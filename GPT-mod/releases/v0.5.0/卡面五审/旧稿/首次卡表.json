@@ -1,0 +1,36 @@
+{
+  "id": "liubai.portrait",
+  "title": "留白",
+  "round": "遮雨 · 黄雨衣",
+  "roundId": "v0.5.0-art-5-rain",
+  "view": "art",
+  "ratio": [
+    25,
+    19
+  ],
+  "intro": "左边是晚音穿雨衣的新稿，右边是最初的黄雨衣原画。单独对比这张，四审进度不变。",
+  "frameNote": "示意卡框 · 标准插画 250 × 190，先古 299 × 421。状态和诅咒借用技能框。点图查看完整画面。",
+  "cards": [
+    {
+      "id": "M01",
+      "name": "遮雨",
+      "en": "Under My Wing",
+      "cost": 1,
+      "type": "技能",
+      "rarity": "罕见",
+      "tags": "联机 格挡 支援  留白牌库",
+      "description": "你和另一名指定队友各获得6点格挡。",
+      "frame": "skill",
+      "file": "卡面五审/改稿/M01.png",
+      "no": "088",
+      "alt": "留白 · 遮雨",
+      "old": "GPT-mod/art/cards/M01.png",
+      "feedback": "最早小黄人雨衣版构图最好看",
+      "primaryTitle": "晚音穿雨衣",
+      "alternateTitle": "黄雨衣初版"
+    }
+  ],
+  "focus": [
+    "M01"
+  ]
+}

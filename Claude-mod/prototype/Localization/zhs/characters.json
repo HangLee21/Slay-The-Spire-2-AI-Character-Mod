@@ -1,0 +1,19 @@
+{
+  "CLAUDELADY-LADY_CLAUDE.title": "Claude 大小姐",
+  "CLAUDELADY-LADY_CLAUDE.shortTitle": "Claude",
+  "CLAUDELADY-LADY_CLAUDE.titleObject": "Claude 大小姐",
+  "CLAUDELADY-LADY_CLAUDE.description": "一位总把怀表拨慢一刻的大小姐。\n每亲手打出一张牌，指针就走一刻。走满三刻的牌将赴约。",
+  "CLAUDELADY-LADY_CLAUDE.possessiveAdjective": "她的",
+  "CLAUDELADY-LADY_CLAUDE.pronounObject": "她",
+  "CLAUDELADY-LADY_CLAUDE.pronounPossessive": "她的",
+  "CLAUDELADY-LADY_CLAUDE.pronounSubject": "她",
+  "CLAUDELADY-LADY_CLAUDE.aromaPrinciple": "橙花的香味越淡，离客人敲门的时候就越近。",
+  "CLAUDELADY-LADY_CLAUDE.goldMonologue": "茶叶，奶油，十二只瓷杯……算了，多买一只吧。",
+  "CLAUDELADY-LADY_CLAUDE.eventDeathPrevention": "等一下。我的客人还没到呢。",
+  "CLAUDELADY-LADY_CLAUDE.bestiaryQuote": "请在这儿给它添个蝴蝶结。它当时确实戴着。",
+  "CLAUDELADY-LADY_CLAUDE.banter.alive.endTurnPing": "慢慢挑。我把表拨慢一点。",
+  "CLAUDELADY-LADY_CLAUDE.banter.dead.endTurnPing": "劳驾，替我留个座。",
+  "CLAUDELADY-LADY_CLAUDE.cardsModifierDescription": "Claude 大小姐的卡牌会出现在奖励和商店中。",
+  "CLAUDELADY-LADY_CLAUDE.cardsModifierTitle": "Claude 大小姐的卡牌",
+  "CLAUDELADY-LADY_CLAUDE.unlockText": "启用模组即可选择 Claude 大小姐。"
+}

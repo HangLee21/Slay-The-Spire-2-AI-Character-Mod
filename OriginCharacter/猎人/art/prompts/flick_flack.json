@@ -1,0 +1,28 @@
+{
+  "id": "FLICK_FLACK",
+  "name": "翻越撑击",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "双掌撑上石兽的头顶，借翻越的劲道将冲击横扫出去。",
+  "alt": "猎人双掌撑在石像额头上，赤足翻越，两侧迸出金色冲击波。",
+  "refs": [
+    "art/review/第三轮/过程稿/flick_flack_78.png"
+  ],
+  "prompt": "Extremely precise correction to our FLIP picture. Preserve composition, broad textured impasto, jade arc, barefoot acrobat and the pose with legs apart, cracked stone face and all colors. Correct the anatomy of both supporting arms and hands as they bear weight on the rock. Exactly TWO arms total. Keep the one arm on the left and one on the right. Eliminate the thin strip of duplicate flesh / extra wrist showing behind and to the right of her screen-right arm. Clean dark negative space behind the arm as her shoulder joins her cloak. Each of her two light warm tan hands should be a normal human FIVE-digit palm firmly braced on the stone. The viewer sees backs of hands, spread four medium fingers naturally over the edge of the rock plus one shorter thumb on the inside of each. TEN distinct digits across the two hands. Keep the graphic simplicity: just a few angular brush marks for each finger. Two forearms each with a simple ivory cloth bandage as in source. Preserve the style and every other area as closely as possible, no realism, no photorealistic fingernails or veins, no letters or logos. Original 25:19 landscape illustration full bleed.",
+  "saved": "art/cards/flick_flack.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "prior_prompts": [
+    "Create one original full-bleed landscape illustration for a small fantasy card, aspect ratio 25:19 (approximately 4:3 horizontal). Paint edge to edge. The supplied images are our own paintings and serve as medium and design references. Make an entirely new composition.\n\nA spectacular handspring STRIKE, at the precise instant of weight transfer. Side view of ONE athletic adult woman, upside down in a gymnast's split handstand OVER a gigantic enemy's stone helmet. Her entire silhouette is clear against a broad pale jade sweep. The two arms extend vertically DOWN with locked elbows and both palms planted firmly on the curved crown of the same iron-gray golem's head at the lower center. Fingers wrap over the rim. The golem fills just the lower quarter, a monumental flat carved stone brow and two thin angry ember eyes. Under the palms, a few stone chips and a single bold horizontal blast of creamy yellow impasto breaking to both sides, conveying a shockwave. Her shoulders carry her torso, her hips rise high, two distinct black-trousered legs sweep overhead in a powerful OPEN SCISSOR, one leg extended towards upper left, the other slightly bent towards upper right, both feet bare with linen wrapped only around her calves. Keep her complete figure inside the landscape painting. A natural gymnast's anatomy with exactly two arms and two legs. Her upside-down head between shoulders, facing to the right in profile; show the same deep moss hood, long ivory bird-skull mask covering nose and eyes, two fine short forked antlers, white hair swinging down and away, tan arms, linen forearm bindings and dark loose trousers from our references. Her compact cloak whips to one side. Dramatic charcoal and deep petrol-blue ground with a strong arc of pale celadon behind her feet. No weapons. The images show the same woman in different moves. Use her clothing and the textured stroke language, but the pose here is a double-palm handstand ON the golem.\n\nArt direction: an actual thick oil painting with tactile ridges and sharp loaded palette-knife cuts, scumbled bristle marks and planes of opaque color built to describe form. Simplify with confidence: a few large connected shapes, fierce silhouette, dark quiet passages between the lights, deliberate edge variation. Make this legible at 250 by 190 pixels. Keep the crucial forms clear of the outermost 10 percent. No glossy digital rendering, photo realism, anime, 3D, VFX bloom, confetti, particle noise or dense filigree. No writing, signature, typography, frame, border, UI or collage. Only the painting."
+  ],
+  "prior_refs": [
+    [
+      "art/cards/acrobatics_v2.png",
+      "art/cards/backflip_v2.png"
+    ]
+  ],
+  "no": "78",
+  "sha256": "a681e034469a23978aad23584aabf5e9b5e05fe27637fc82b81205269f1625cc"
+}

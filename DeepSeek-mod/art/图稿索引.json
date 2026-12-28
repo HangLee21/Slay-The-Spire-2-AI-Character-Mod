@@ -1,0 +1,1064 @@
+{
+  "B01": {
+    "name": "打击",
+    "scene": "卷沿敲蟹。左上方的金星袖口带着侧立的旧钢盆挥向木栈桥，窄亮边敲中右下方的黄铜小机械蟹。",
+    "file": "art/cards/B01.png",
+    "prompt": "art/prompts/cards/B01.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "f451dc5a84cc3cce5acd20fa16941b3a07fa9767942d705d2741f819d44f7f4e"
+  },
+  "B02": {
+    "name": "防御",
+    "scene": "从崩落的井石上方向下看。她把饭盆翻扣举向镜头，宽阔的盆底弹开黑石，裙摆和浅蓝发梢藏在下面。",
+    "file": "art/cards/B02.png",
+    "prompt": "art/prompts/cards/B02.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "ebc02ba06d0da489e385d2d1fe00c23f707712fc2f7d49b588737b48658869fb"
+  },
+  "B03": {
+    "name": "看我的！",
+    "scene": "她喊到一半才看见同伴已经蹲下。急转身抡出的钢盆撞歪了正面的木偶，激起的弧形水墙把两旁的小木偶也卷走。",
+    "file": "art/cards/B03.png",
+    "prompt": "art/prompts/cards/B03.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "8a5d8dac4f0ba723b6de93d0a132db8ea85eec0989a5cbd49062d90cef471e62"
+  },
+  "B04": {
+    "name": "你先吃",
+    "scene": "早餐铺桌面高度的特写。深深把下巴搁在空出来的手臂上，硬是把煎蛋饭往前推，只有一根食指还挂在盆边。",
+    "file": "art/cards/B04.png",
+    "prompt": "art/prompts/cards/B04.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "1d2807d5c98c1131ef6ae0f8dcd0a00e9851795e13fd7979c66ee126160edd22"
+  },
+  "C01": {
+    "name": "拍水花",
+    "scene": "晴天的水车巷，深蓝鲸尾从左边拍下，第二道水花刚好越过石岸，兜头泼向对岸晾起的床单。",
+    "file": "art/cards/C01.png",
+    "prompt": "art/prompts/cards/C01.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "3d8927320e9410097b764dc3e5308d16587992e716cb33a76b9da57048e9a7f1"
+  },
+  "C02": {
+    "name": "掀桌",
+    "scene": "饭铺里木桌整个倒飞，盘子却整齐落回原处。深深还维持着掀桌的姿势，两只小机械蟹被迫跟着桌腿飞起来。",
+    "file": "art/cards/C02.png",
+    "prompt": "art/prompts/cards/C02.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "4e26c424ac6c4b2223279c8ce8db22b27352c9b3b8fe870f5dd602011be09592"
+  },
+  "C03": {
+    "name": "尾巴先到",
+    "scene": "从门里看去，深深还举着手准备敲门，鲸尾已抢先一步冲进屋。看门的木偶被刮得倒飞出去，帽子还悬在空中。",
+    "file": "art/cards/C03.png",
+    "prompt": "art/prompts/cards/C03.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "86dc38949e86afa1c9158a78e32e99fcd6bb543b6613e0a06ada188af859b6a4"
+  },
+  "C04": {
+    "name": "敲个缝",
+    "scene": "被她敲成两半的青漆船门之间，深深悄悄把掉下的一半竖好，食指和拇指还在比划只有一点点宽。",
+    "file": "art/cards/C04.png",
+    "prompt": "art/prompts/cards/C04.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "97a65e13a3ea8d73555e43b14836c501c1556a88968381ba30cbb2f595cccb17"
+  },
+  "C05": {
+    "name": "一筷子俩",
+    "scene": "两支用旧船桨削出来的大筷子同时落下，每个筷尖恰好敲中一只发条螃蟹。",
+    "file": "art/cards/C05.png",
+    "prompt": "art/prompts/cards/C05.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "f5dfc41be45e594942b1541235aa4660689e2395aa1bbb02e78ef4d5bd51369d"
+  },
+  "C06": {
+    "name": "顶锅",
+    "scene": "她弓步顶住整口带盖的黑铁汤锅，锅沿撞飞木偶，也正好替身后的小螃蟹挡住了迎面冲来的巨浪。",
+    "file": "art/cards/C06.png",
+    "prompt": "art/prompts/cards/C06.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "cb54d5a5726aae8c0f3623a9f58fbaa7cdad8ebc338617572f1bc13d4ac2fdd7"
+  },
+  "C07": {
+    "name": "起网",
+    "scene": "她坐在小船舷上使劲收网，发现网里最显眼的那条大鱼，竟是从裙摆后绕过去的自家鲸尾。",
+    "file": "art/cards/C07.png",
+    "prompt": "art/prompts/cards/C07.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "d3e4850ac10ef96607ecba7ee0be2c8e6e6521bc6feff192f75a8993f5c61ff4"
+  },
+  "C08": {
+    "name": "藏到水底",
+    "scene": "俯视蓝绿色的井水。她整个人都躲到了水下，只剩一角带蓝鲸刺绣的白围裙慢吞吞浮出水面，连井沿的小蟹都发现了。",
+    "file": "art/cards/C08.png",
+    "prompt": "art/prompts/cards/C08.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "d3e0aa27ffcc41d6c4fdc5937802d318bfe83b88b62b02695d8baabf153e5e26"
+  },
+  "C09": {
+    "name": "船锚打击",
+    "scene": "镜头贴着破裂的防波堤，沉重船锚砸进石块。远处深深还在使劲拖铁链，铁链另一端竟把整条小船倒拔出水。",
+    "file": "art/cards/C09.png",
+    "prompt": "art/prompts/cards/C09.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "146fc456b9b396c8e8b217fed2df7e158934bcdd6aca85cac7b86dda89668e76"
+  },
+  "C10": {
+    "name": "最后一口",
+    "scene": "打扫得只剩一摞空盘，深深两眼陶醉，正要一口咬掉最后半只金黄酥饼。饼上已经留了两个牙印。",
+    "file": "art/cards/C10.png",
+    "prompt": "art/prompts/cards/C10.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "2fc7e813ec1a7534b457f5b89615525f83715522d253f01fdf647fdf4437bf56"
+  },
+  "C11": {
+    "name": "围裙兜住",
+    "scene": "从楼上往下看，两只金星袖口拉起白围裙的两个角，兜住了从晾衣绳上跌下来的袜子，最后一只还在往下掉。",
+    "file": "art/cards/C11.png",
+    "prompt": "art/prompts/cards/C11.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "2032476bc7df439b4378bca7b073262eaee062c18a3778d8887007a932b10ffd"
+  },
+  "C12": {
+    "name": "锅盖扣好",
+    "scene": "雨夜屋檐下，她侧伏下来检查锅盖是否扣严。小螃蟹从铜锅盖的缝里探头，外面的雨珠已经沿锅盖滑开。",
+    "file": "art/cards/C12.png",
+    "prompt": "art/prompts/cards/C12.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "53bd826719fd21ac770a595ec99822197a5c96a882ec82c01691a59504b526e2"
+  },
+  "C13": {
+    "name": "多盛一勺",
+    "scene": "她把木饭勺端得笔直，饭却像一座快要歪倒的小山。灯下已经有两只空钢碗在等。",
+    "file": "art/cards/C13.png",
+    "prompt": "art/prompts/cards/C13.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "37d4c7bd22456a87103046f452e28bc06daec043bdc179546a0b0ba79726c873"
+  },
+  "C14": {
+    "name": "慢点嚼",
+    "scene": "碗已经空了，深深还鼓着满满一口。刚翻过来看见自己留的纸条，她下意识用手捂住了嘴。",
+    "file": "art/cards/C14.png",
+    "prompt": "art/prompts/cards/C14.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "de16a1823ff9b28554658ec216deef05211012f2a5837aaa0a92c1ea503f9361"
+  },
+  "C15": {
+    "name": "沉下去",
+    "scene": "下潜半途她就睡着了。水底石拱间，长发往水面缓缓飘，白围裙覆着裙摆，呼噜变成三个一大两小的气泡。",
+    "file": "art/cards/C15.png",
+    "prompt": "art/prompts/cards/C15.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "c242a0af077d308f614d72cf6ff47015b1081eb694fbddb1369f39fbfe7d1496"
+  },
+  "C16": {
+    "name": "拽两下",
+    "scene": "井口伸下去的麻绳被反向拽紧。她抓得指节发白，另一端竟有一只红螯伸出水面，正拽着绳子回应。",
+    "file": "art/cards/C16.png",
+    "prompt": "art/prompts/cards/C16.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "2fe646ff5fc2a694bde5f669c6e6d397cbb03a75e2b0aafa70a88bdc15e3d7bb"
+  },
+  "C17": {
+    "name": "换个思路",
+    "scene": "从地图这一端往前看。她懒得把图再掉头，索性从上方倒探下脑袋，看出图里两座海蚀拱和窗外的一模一样。",
+    "file": "art/cards/C17.png",
+    "prompt": "art/prompts/cards/C17.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "0c448edaf2c30075d9979a31278561de6b514c76fbabd7814450d7de258e08cd"
+  },
+  "C18": {
+    "name": "打烊啦",
+    "scene": "饭铺卷帘门落下一大半，门外却还留着一截鲸尾。深深从门底探出一只手，正把门帘重新往上抬。",
+    "file": "art/cards/C18.png",
+    "prompt": "art/prompts/cards/C18.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "2a3e80bcca6f35ae6e15063c3b77f3f98e5c6af4951c64df585ee1fe53f7008f"
+  },
+  "C19": {
+    "name": "洗菜盆",
+    "scene": "她从大得足够挡住半扇门的洗菜盆后探出头，理直气壮地比了个一。小蟹坐在盆沿举螯作证，盆里堆满洗好的青菜。",
+    "file": "art/cards/C19.png",
+    "prompt": "art/prompts/cards/C19.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "8f906d792f6f3b62bd04d4164b746a7dd37f8447a40449ec17b8ddd8b457fb0a"
+  },
+  "C20": {
+    "name": "打个包",
+    "scene": "她将整张矮木桌连饭一起包成了鼓鼓的布包，拎着大结往外走。露在花布外的桌腿恰好说明了里头还装着什么。",
+    "file": "art/cards/C20.png",
+    "prompt": "art/prompts/cards/C20.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "0bf3d56e8dfbd8c0747693412e8d14d5acdba498376d9ba1b90208a865dd9df7"
+  },
+  "U01": {
+    "name": "大的给你",
+    "scene": "她把大的饭团猛地塞给伸钳的小蟹，小的还在自己手里。",
+    "file": "art/cards/U01.png",
+    "prompt": "art/prompts/cards/U01.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "f595dbfc918240ed01f75f266d94169f0a9a0125ae9be6f6dfa07e9510710073"
+  },
+  "U02": {
+    "name": "双人划桨",
+    "scene": "两道没划圆的涡流里，深深趁船头冲浪把另一支桨递给同伴。",
+    "file": "art/cards/U02.png",
+    "prompt": "art/prompts/cards/U02.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "78f432d1466b09d44bef514d2c9dab6cdfe0b39bb944341e3196b486c931bfe2"
+  },
+  "U03": {
+    "name": "砸扁了再说",
+    "scene": "窄饭盒搁在旁边，木槌在厚砧板上把发条小蟹砸成一张铜饼。",
+    "file": "art/cards/U03.png",
+    "prompt": "art/prompts/cards/U03.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "85ce26e0fc915ee1d8305bba4447c89155bbf3fda7e4cbb718aecde6a2b80090"
+  },
+  "U04": {
+    "name": "盆底朝外",
+    "scene": "把旧饭盆翻过来当锣猛敲，连后厨挂着的整排锅铲都在合奏。",
+    "file": "art/cards/U04.png",
+    "prompt": "art/prompts/cards/U04.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "bbf978327b2354fff339c60cd43e0471820e6860ad4d670414b9dbd572887edc"
+  },
+  "U05": {
+    "name": "开席喽",
+    "scene": "长桌开席，白桌布掀成一阵浪，两排木偶连板凳一起向后翻。",
+    "file": "art/cards/U05.png",
+    "prompt": "art/prompts/cards/U05.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "e4a15c3aae0b3f7722729d2c9b2952b7a73d7bb800a00f4ce828183da03670ac"
+  },
+  "U06": {
+    "name": "鱼雷",
+    "scene": "沉船间，一条圆滚滚的银鱼被她亲手配音，拖着双股白沫冲了出去。",
+    "file": "art/cards/U06.png",
+    "prompt": "art/prompts/cards/U06.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "3f5689faac4198d57ceef4f3a0d7c09aa05d8c91f886e7cd4cc112fd7b1b0bbb"
+  },
+  "U07": {
+    "name": "拍岸",
+    "scene": "一浪在玄武岩岸边把她拍成一摊，第二道浪尖才带回她落下的鞋。",
+    "file": "art/cards/U07.png",
+    "prompt": "art/prompts/cards/U07.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "64cf8bf95741ce8ae97c8e86de62037ac46d5d96f9bde2d437ac6349fad2845f"
+  },
+  "U08": {
+    "name": "尾巴刹不住",
+    "scene": "小船已经贴稳码头，一拍慢了的鲸尾扫中举拳的木偶水手。",
+    "file": "art/cards/U08.png",
+    "prompt": "art/prompts/cards/U08.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "31f3728a5d9759424e321f4942272a23975928e9632029e0ee96a495d09ec24e"
+  },
+  "U09": {
+    "name": "砧板震三震",
+    "scene": "她说只是切豆腐。砧板连震三下，隔壁立着的铆钉小圆盾却从中裂开了。",
+    "file": "art/cards/U09.png",
+    "prompt": "art/prompts/cards/U09.json",
+    "width": 1437,
+    "height": 1094,
+    "sha256": "0266415e473fa6d0ebfd728e5c450c836b0251bcfd031947b8d6ad5976747c2d"
+  },
+  "U10": {
+    "name": "溜了溜了",
+    "scene": "抱着作业冲出海塔教室，尾巴顺手把守门木偶的板擦扫飞。",
+    "file": "art/cards/U10.png",
+    "prompt": "art/prompts/cards/U10.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "877c761043a588e838358a73bb7fcd7a96ef53bee7d38bdc8bb72fd74c759fe0"
+  },
+  "U11": {
+    "name": "一粒不剩",
+    "scene": "从空锅底仰望，深深像查哨一样眯起一只眼，用木饭勺刮过最后一寸锅底。",
+    "file": "art/cards/U11.png",
+    "prompt": "art/prompts/cards/U11.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "5cfde4573c7832c6766065b5d6bcdbe8a878908354e4acaccb5c2f6cb73bcff5"
+  },
+  "U12": {
+    "name": "回马尾",
+    "scene": "蝴蝶结扎着的马尾纹丝未乱，偷揪鲸尾的铁蟹已被尾鳍绕回来拍了个正着。",
+    "file": "art/cards/U12.png",
+    "prompt": "art/prompts/cards/U12.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "aa44b387ee400a92eabd97903540684bf009657fe2c773d353eadb91f323c8ac"
+  },
+  "U13": {
+    "name": "赶下一摊",
+    "scene": "灯火绕港三弯，她从糖葫芦摊冲向冒白气的蒸笼，上一摊的小木偶还在转圈。",
+    "file": "art/cards/U13.png",
+    "prompt": "art/prompts/cards/U13.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "1a53619f7cd28a3838da09baba44e70d371faf9604e1e49a6751e0337216c2ca"
+  },
+  "U14": {
+    "name": "憋一口气",
+    "scene": "从深井水底看她鼓着腮帮直潜下来，指尖还差一点就够着发亮的铜钥匙。",
+    "file": "art/cards/U14.png",
+    "prompt": "art/prompts/cards/U14.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "9a58fad8c29f45b7e76d96f534a9ec4d94c12b733fd8c1df450623b97669d8c5"
+  },
+  "U15": {
+    "name": "失物招领",
+    "scene": "她从围裙里翻出浪捞回来的左鞋，鞋里竟然已经住进一只寄居蟹。",
+    "file": "art/cards/U15.png",
+    "prompt": "art/prompts/cards/U15.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "e1188dc4dffc0003d9f2d5e939b47be010d5673745829d57d5c2e42cdeee2878"
+  },
+  "U16": {
+    "name": "一网下去",
+    "scene": "她用尽全力还没把网提起来，低头才发现两只脚也踩在网兜里。",
+    "file": "art/cards/U16.png",
+    "prompt": "art/prompts/cards/U16.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "cc991c8bf9e3f3bee8091e599cf064d35076e122560ef70e2687ce97b339d1ed"
+  },
+  "U17": {
+    "name": "潜水钟",
+    "scene": "钟形潜水舱悬在沉没的拱廊里；窗后小小的鲸鳍剪影敲出两圈水纹，响完还拖了串尾音。",
+    "file": "art/cards/U17.png",
+    "prompt": "art/prompts/cards/U17.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "7a1b62d512aa5667fd47ad23a2d3f88dba2648b2cdd22c770132b400b0c61ffb"
+  },
+  "U18": {
+    "name": "厚围裙",
+    "scene": "三圈旧针眼围着一扇小布门，厚围裙终于给鲸尾留足了地方。",
+    "file": "art/cards/U18.png",
+    "prompt": "art/prompts/cards/U18.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "18d57541cfe14c1c38190c8caca3eb50a6397b25643207167a45dcc4ca3ea92b"
+  },
+  "U19": {
+    "name": "再添双筷子",
+    "scene": "她一本正经地给尾巴单开了第三副碗筷，还把新筷子端端正正架在两片尾鳍上。",
+    "file": "art/cards/U19.png",
+    "prompt": "art/prompts/cards/U19.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "502f2afc729f40308a35ca8b278fc04bd2e47eb481e0ee9c42aeeac5781e3952"
+  },
+  "U20": {
+    "name": "先垫一口",
+    "scene": "深夜试菜被逮个正着，她的嘴里还鼓着一边，手里已经拿好下一只金黄小饼。",
+    "file": "art/cards/U20.png",
+    "prompt": "art/prompts/cards/U20.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "0217f592e97a68182c62108dcb7d8137c1a0ac86311dad3ae60471fdd529bd58"
+  },
+  "U21": {
+    "name": "甩锅",
+    "scene": "甩出的铁锅沿屋檐兜了一圈，又飞回她刚腾出来的双手。",
+    "file": "art/cards/U21.png",
+    "prompt": "art/prompts/cards/U21.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "a8ea8e54cb4881a0d0b29bf5d80c402254ba4e7921f91a40d62d543343b61c9c"
+  },
+  "U22": {
+    "name": "重新生成",
+    "scene": "揉掉前一张纸，落下的第一滴蓝墨竟化成两头小鲸，带着干净的纸页一起跃离桌面。",
+    "file": "art/cards/U22.png",
+    "prompt": "art/prompts/cards/U22.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "ee94eb2bd1843e6a883aaa5c795aa42442c5295c389884033b3de9b9099da1f3"
+  },
+  "U23": {
+    "name": "装睡",
+    "scene": "她裹着被子背过身一动不动，唯独鲸尾抢先一步按住了饭勺。",
+    "file": "art/cards/U23.png",
+    "prompt": "art/prompts/cards/U23.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "7c9a09bc13c75fa835dbea54e32c09d01dd88370238af7886c1bc8d491df7b62"
+  },
+  "U24": {
+    "name": "大扫除",
+    "scene": "海塔档案室里，扫帚卷走一屋子灰，她却停在那摞扎得工整的旧计划前，等人点头。",
+    "file": "art/cards/U24.png",
+    "prompt": "art/prompts/cards/U24.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "a6bf06cce7f398a8fb02b1bf7da0131490e9aa19ae419bda5e3bc39876ddd0ec"
+  },
+  "U25": {
+    "name": "嘘，别吵",
+    "scene": "走廊里，她一指抵唇。掌心的小蟹翻了个身，一排木偶都踮起脚来。",
+    "file": "art/cards/U25.png",
+    "prompt": "art/prompts/cards/U25.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "1f0f830b5e1d02d4666389d479ae2779299bf3b51a7a23800b3199594658a4c0"
+  },
+  "U26": {
+    "name": "午睡批准",
+    "scene": "午睡假刚盖好朱印，人已经睡倒在桌前。两块窗格阳光挪到了发梢。",
+    "file": "art/cards/U26.png",
+    "prompt": "art/prompts/cards/U26.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "0b1e4f602818c7306c496c821338d9cb7bb58bafba256613007bde1c5a13410f"
+  },
+  "U27": {
+    "name": "两手空空",
+    "scene": "她翻转空空的双手，星纹袖口掉出三叠餐票，顺带抖出一只小银勺。",
+    "file": "art/cards/U27.png",
+    "prompt": "art/prompts/cards/U27.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "a876584d39dbe5fec833637c69fc59bfc809bc1cfcb8405fc2b1aa42d0e854de"
+  },
+  "U28": {
+    "name": "护食",
+    "scene": "她把两份热饭护在身前，拍开偷伸过来的筷子。蒸汽与潮水在她背后拱成一头护崽的蓝鲸。",
+    "file": "art/cards/U28.png",
+    "prompt": "art/prompts/cards/U28.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "8187f9ea80ae97f4d42745a44463063897eebd98b84c1387981ea58fede87145"
+  },
+  "U29": {
+    "name": "饭点闹钟",
+    "scene": "闹锤还悬在两只饭盆中间，天都没亮，门外的深深已经端着空碗候饭了。",
+    "file": "art/cards/U29.png",
+    "prompt": "art/prompts/cards/U29.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "05028715004fef84c22073dcb839e19a86b54366f10439cba2f496bdedf840b8"
+  },
+  "U30": {
+    "name": "头铁",
+    "scene": "饭盆扣上头的第一声脆响把满屋的木偶和铜蟹都震退了几步，深深安然无恙，盆底却鼓出好大一个包。",
+    "file": "art/cards/U30.png",
+    "prompt": "art/prompts/cards/U30.json",
+    "width": 1437,
+    "height": 1094,
+    "sha256": "171c8ec8b63953f3765677adb65355b9511bbe96f2ae962e97c9b7e3f78cdc4b"
+  },
+  "U31": {
+    "name": "自动洗碗机",
+    "scene": "两只没洗的饭碗仍稳坐桌角，水轮上的刷子对着空架子疯转，螃蟹工头这才发现漏了最要紧的一步。",
+    "file": "art/cards/U31.png",
+    "prompt": "art/prompts/cards/U31.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "07c8ca6e0808ed64a9b3505464e65190c4aa0fbecf5aedfd3142e31d5927f705"
+  },
+  "U32": {
+    "name": "回声定位",
+    "scene": "她在石桥上拢嘴喊了一声，刚侧过鳍耳想听回声，隔岸窗口、石阶和船上的小狗全仰起头答她。",
+    "file": "art/cards/U32.png",
+    "prompt": "art/prompts/cards/U32.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "ef4e476540a7bdefcfddf62a2f430c03e4256038d106c0714bf12fdd19350843"
+  },
+  "U33": {
+    "name": "压舱石",
+    "scene": "她端端正正坐到船头当压舱石，平静的海面上只剩船头在水里。空船尾翘得很高，还往下滴水。",
+    "file": "art/cards/U33.png",
+    "prompt": "art/prompts/cards/U33.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "7dc782e1ff0f062631cab518e485cf201b5329d4dec32244b9e1cf95d493a1cb"
+  },
+  "U34": {
+    "name": "搬米练的",
+    "scene": "一肩扛着两袋扎紧的大米，深深拎起自己那袋已经开封的，回头冲人得意地笑。袋口还在往下漏米。",
+    "file": "art/cards/U34.png",
+    "prompt": "art/prompts/cards/U34.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "7fb1ce1a8295f911c0e716c17896a7fd2544ff4043605a8e2c9a105183fcd033"
+  },
+  "U35": {
+    "name": "明天再洗",
+    "scene": "晨光已经照到昨晚堆满脏碗的水槽。她人还窝在窗边打盹，一截鲸尾倒悄悄伸过来把压在碗下的纸条翻了个面。",
+    "file": "art/cards/U35.png",
+    "prompt": "art/prompts/cards/U35.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "4c0d03ccea25343609c9aaae86e44d6f1f257d0f4b3076fae6e2296095e72eb1"
+  },
+  "R01": {
+    "name": "盆盆有响",
+    "scene": "她把饭盆倒扣在积水里当鼓敲。一圈圈震波冲翻了四周铜壳小蟹。",
+    "file": "art/cards/R01.png",
+    "prompt": "art/prompts/cards/R01.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "263395387202abb7f6684e85c3cd7c7443011109c80e73cdbe24c56a28725b4d"
+  },
+  "R02": {
+    "name": "涨大潮",
+    "scene": "码头上一个实在没憋住的喷嚏，让整座港口的潮头越过了石桥。",
+    "file": "art/cards/R02.png",
+    "prompt": "art/prompts/cards/R02.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "ea18dc60e5b055f848048b292ea0a6c223f642e47c33dedec49f161779bc5844"
+  },
+  "R03": {
+    "name": "万米以下",
+    "scene": "从海沟仰望，几条船的锚链突然一齐绷紧。拖走巨锚的力量只露出一截鲸尾。",
+    "file": "art/cards/R03.png",
+    "prompt": "art/prompts/cards/R03.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "04a3b1e9388873609995c4947fe9e29046ee568d2ecfe48711edb028f3613ffd"
+  },
+  "R04": {
+    "name": "一口咬穿",
+    "scene": "铜盾上少了月牙形一大块。她把嘴抿得严严实实，决定先看看天。",
+    "file": "art/cards/R04.png",
+    "prompt": "art/prompts/cards/R04.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "d4196ff0ba3685e1e0b7cd1b3bae653c7c875098dcc197dfe36a0dbf012d3bd8"
+  },
+  "R05": {
+    "name": "别动我家人",
+    "scene": "你的手还攥在她的围裙结上，她先一步迎上四只木偶铁拳。旧盆薄沿切断了打头那只的关节。",
+    "file": "art/cards/R05.png",
+    "prompt": "art/prompts/cards/R05.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "3cab3c1c9b16cb1a139b605860c84ff1a87c81536d2eb89b3a5b03f73a20718b"
+  },
+  "R06": {
+    "name": "一摞空盆",
+    "scene": "她单手甩出整摞空盆。夕阳下，发条小蟹赶紧低头躲开。",
+    "file": "art/cards/R06.png",
+    "prompt": "art/prompts/cards/R06.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "353bf8f667e45f402f6a4c40e95f7923d4817f2285b023fb426334d3f5fbe0e5"
+  },
+  "R07": {
+    "name": "关灯，收工",
+    "scene": "饭铺打烊，伸手拉灭了灯，尾巴又折回来压下水龙头。挨了第二下的发条小蟹刚刚松了口气。",
+    "file": "art/cards/R07.png",
+    "prompt": "art/prompts/cards/R07.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "9d691a6b479bb0bcf02b391de8746db2bdaace3fe4c6b8b53ead0c68ef9a42d7"
+  },
+  "R08": {
+    "name": "开小灶",
+    "scene": "她朝你比了个嘘的手势。灶边那队捧饭盆的螃蟹已经排过了街角。",
+    "file": "art/cards/R08.png",
+    "prompt": "art/prompts/cards/R08.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "1d579ecaf18f2849c149a693b105106b52f7bf18e644a5248c822e967064c5c5"
+  },
+  "R09": {
+    "name": "就借一费",
+    "scene": "你的掌心只剩一枚铜钱。她捏住钱沿，另一只手把空空的围裙口袋翻了个底朝天。",
+    "file": "art/cards/R09.png",
+    "prompt": "art/prompts/cards/R09.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "a9ab8d6fce110de31200395fc9b60ad141cf57be65f7ed2ac65582e447eedd05"
+  },
+  "R10": {
+    "name": "答案在背面",
+    "scene": "把纸朝灯一照，纸背透出自己画过的闸门和小船。她立刻有了把握。",
+    "file": "art/cards/R10.png",
+    "prompt": "art/prompts/cards/R10.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "dcd3bf2af46cc36db6535867329ce49b78de28bf69d2670260630a8878298e3f"
+  },
+  "R11": {
+    "name": "推倒重算",
+    "scene": "整桌旧图纸和水闸模型全被鲸尾扫了下去，只用指尖按住画着小鲸鱼的纸角。",
+    "file": "art/cards/R11.png",
+    "prompt": "art/prompts/cards/R11.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "0de4f1b6a8fc27dc83109ef0e6b9a92fd6fd2e917a7604cd65f1d0ca91b0d85c"
+  },
+  "R12": {
+    "name": "你接着睡",
+    "scene": "雨打着窗，她把你露在被子外的那只毛线袜又轻轻推了回去。",
+    "file": "art/cards/R12.png",
+    "prompt": "art/prompts/cards/R12.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "c6fcdcd10e96ae29c1b914efaea65feef5e8afe44cdb03f8ab017827f72fba93"
+  },
+  "R13": {
+    "name": "服务器繁忙",
+    "scene": "冰冷的雨挤进门缝。她拿整个后背抵住被撞开的门，两手分开撑得笔直，偷偷问你还要几秒。",
+    "file": "art/cards/R13.png",
+    "prompt": "art/prompts/cards/R13.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "0b5335b35370d508c4ad448710a30a4c5ef53474f30c6e4ced57e1134a81eadf"
+  },
+  "R14": {
+    "name": "深度思考",
+    "scene": "沉入海底遗迹的深深把腮帮子鼓得圆圆的，正托腮研究系在钓线上的一张纸。",
+    "file": "art/cards/R14.png",
+    "prompt": "art/prompts/cards/R14.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "f9b603ef4ec8d0730a077685418dd469cdbc0de1feee2367402bcccb0711c956"
+  },
+  "R15": {
+    "name": "饭钱结一下",
+    "scene": "一只铜螃蟹老板，三张只有小鲸印的欠条，还有一摞已经吃空的碗。",
+    "file": "art/cards/R15.png",
+    "prompt": "art/prompts/cards/R15.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "824ee2b85fd8b74a4bca296f0e0df928377ece2131eec4e31526ad0cd1916149"
+  },
+  "R16": {
+    "name": "撤回上一句",
+    "scene": "洗碗轮值板上，她趁人没注意，把碗堆旁边那条代表自己的小鲸鱼擦掉了一半。",
+    "file": "art/cards/R16.png",
+    "prompt": "art/prompts/cards/R16.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "d3e40b1025f5561592cc41992bd025af1fa5e3509d5c8ad0256bd7847206de2f"
+  },
+  "R17": {
+    "name": "这份也给你",
+    "scene": "两份刚出锅的蛋包饭搭成了摇摇晃晃的双层塔。她说这叫一份大的。",
+    "file": "art/cards/R17.png",
+    "prompt": "art/prompts/cards/R17.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "e837a527f7db82b20b2264e554223e3f2bf84c00132e1a253a9e10040e6b491f"
+  },
+  "R18": {
+    "name": "长期饭票",
+    "scene": "一张饭票用到磨圆了边角，蓝线补过裂口，一排小孔还在往后延伸。",
+    "file": "art/cards/R18.png",
+    "prompt": "art/prompts/cards/R18.json",
+    "width": 1437,
+    "height": 1094,
+    "sha256": "26594ae27d9cedf1377d311f1ccb0dff0649963b259b26342ca239e179d77669"
+  },
+  "R19": {
+    "name": "左右开弓",
+    "scene": "右手拿盆沿敲掉木偶的鼻子，左手翻过盆底挡石头，尾巴趁机按住了偷偷绕后的小蟹。",
+    "file": "art/cards/R19.png",
+    "prompt": "art/prompts/cards/R19.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "528c30fc3e60e4c08b4c84cfbb8fba2c17e6eea2b6bb52d1fdee3ee387b68c07"
+  },
+  "R20": {
+    "name": "开源",
+    "scene": "水车洗碗机的盖板一掀，她把扳手连同活儿一起交到你手上。",
+    "file": "art/cards/R20.png",
+    "prompt": "art/prompts/cards/R20.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "df407ed127500b8b0c0acaa14fa245172b3515ba146fc60251913c2cafa22ea9"
+  },
+  "R21": {
+    "name": "洄游",
+    "scene": "绕了半片海，她从家门口的井里探出脑袋，头顶还挂着一片海带。",
+    "file": "art/cards/R21.png",
+    "prompt": "art/prompts/cards/R21.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "b128b1452322b1a5f967ffeff20b0dd89c34fb4b3c15bb560618eaf025c8a696"
+  },
+  "R22": {
+    "name": "海底来信",
+    "scene": "一封从深海捞起的信，信里只有并排的两个水印。你的两根手指快要碰到它们了。",
+    "file": "art/cards/R22.png",
+    "prompt": "art/prompts/cards/R22.json",
+    "width": 1434,
+    "height": 1097,
+    "sha256": "4cb486f18980ef30c21c9259a377b44f7dfc260bd7a4a32706673338c9157a49"
+  },
+  "R23": {
+    "name": "又饿了",
+    "scene": "空碗里只剩她自己可怜巴巴的倒影。她盯着碗，碗也盯着她。",
+    "file": "art/cards/R23.png",
+    "prompt": "art/prompts/cards/R23.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "f4047afc9bc7185c5770546153543d86f26ec44d519afb3ed97cf5299efce933"
+  },
+  "R24": {
+    "name": "离线也能跑",
+    "scene": "她把刚拔下来的大插头往怀里一抱，跑得比沿海的火车还快。",
+    "file": "art/cards/R24.png",
+    "prompt": "art/prompts/cards/R24.json",
+    "width": 1436,
+    "height": 1095,
+    "sha256": "97968323c882c1e31f5d83bebbd2118ad7462b15c4bc5870828511c52ebbaa29"
+  },
+  "R25": {
+    "name": "还有一只",
+    "scene": "她把最后一只旧钢盆递出去。换到背后看，围裙结底下还藏了一只。",
+    "file": "art/cards/R25.png",
+    "prompt": "art/prompts/cards/R25.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "dc823a9dca9f25bd552deeb9090ac6aaa7e76d8f8bf85ad947d40a42e45c4aa8"
+  },
+  "R26": {
+    "name": "蓝鲸形态",
+    "scene": "黑蓝深海里，她化成一头真正的蓝鲸，把一艘只够坐一人的木舟托到波峰。船灯下两弧水纹回应敲击。",
+    "file": "art/cards/R26.png",
+    "prompt": "art/prompts/cards/R26.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "5ec5b356bbbec18fccd00d3730792c6a22bdee8b2e11ad515f88effbfc798a85"
+  },
+  "A01": {
+    "name": "给我也算上",
+    "scene": "天快亮时，她终于把自己也圈进了返航图。另一个圆留给你，船上这次放得下两个人。",
+    "file": "art/cards/A01.png",
+    "prompt": "art/prompts/cards/A01.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "1548fa9be4d048b16a4e115c96b6ba4b9b95fd21d5d710fae4b6e4d77f718ff7"
+  },
+  "A02": {
+    "name": "两副碗筷",
+    "scene": "饭铺早已打烊，两副碗筷却还热着。远处一盏船灯正从石拱下慢慢靠近。",
+    "file": "art/cards/A02.png",
+    "prompt": "art/prompts/cards/A02.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "c4a90c17f32618e070fafdb0f12aa53d45f329ab33ebe97081d725e0b033c338"
+  },
+  "M01": {
+    "name": "给你一半",
+    "scene": "一只热气腾腾的大包子掰成两半。她把馅儿更足的那半塞给你，另一半藏在自己手心。",
+    "file": "art/cards/M01.png",
+    "prompt": "art/prompts/cards/M01.json",
+    "width": 1437,
+    "height": 1095,
+    "sha256": "30d8fc08b130a7d1b48727279b6ee057f16502b9a096baf990c7b794f2a43d78"
+  },
+  "M02": {
+    "name": "帮我拿一下",
+    "scene": "她递来一只不锈钢饭盆。蓝壳小螃蟹坐得端端正正，像是早就商量好了。",
+    "file": "art/cards/M02.png",
+    "prompt": "art/prompts/cards/M02.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "bd636a6a8461952b7ac8b88d668808baa68b637d3c21733c96fcb02acd81df95"
+  },
+  "M03": {
+    "name": "拉你上来",
+    "scene": "镜头从水底仰望。深深稳稳站在水下，把湿绳往你手边递，身后的尾巴顶着逆流。",
+    "file": "art/cards/M03.png",
+    "prompt": "art/prompts/cards/M03.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "1209e9baa9975636643848cb2c8cc0025f49029cc3a0230297f1e2de59464c1d"
+  },
+  "M04": {
+    "name": "冲我来",
+    "scene": "走廊窄得只容她一个人。深深往前一站，钢盆的窄边已经碰上木偶的护甲。",
+    "file": "art/cards/M04.png",
+    "prompt": "art/prompts/cards/M04.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "f2db68fc27c56370139b52770c566b7dd0e3a8ec1c88b256d15aeb1b78da2048"
+  },
+  "M05": {
+    "name": "我俩说好了",
+    "scene": "说好的事你还没听到。她背在身后的小指勾着一截海蓝线，另一头已经递到你手边。",
+    "file": "art/cards/M05.png",
+    "prompt": "art/prompts/cards/M05.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "3478cf5ad6b205c6caea1b4c780caa4fc16664633b907215fb26936a3e925860"
+  },
+  "T01": {
+    "name": "我补！",
+    "scene": "她把旧饭盆扣在头上当盔，低头朝前顶，正用卷沿磕中迎面砸来的木偶拳头。盆沿下的眼睛认准了目标。",
+    "file": "art/cards/T01.png",
+    "prompt": "art/prompts/cards/T01.json",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "4917b8f10d7ad413fb02ade0c011280b7a2f7e4e67e3bf36fcf881cf8052aabb"
+  },
+  "L01": {
+    "name": "不锈钢饭盆",
+    "scene": "深深的早饭碗，卷沿磕出一个小缺，蛋黄是第一抹金。",
+    "file": "art/items/L01.png",
+    "prompt": "art/prompts/items/L01.json",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "98fc63ac0d3b62fb78501af54471ce879e0f55df2db10c21151f7373f19678a3"
+  },
+  "L02": {
+    "name": "双层饭盒",
+    "scene": "上下两层的蓝漆提盒，旧铜扣和提梁，用来偷藏一张牌。",
+    "file": "art/items/L02.png",
+    "prompt": "art/prompts/items/L02.json",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "830b8bc48f2cea4249c937234b62c9f653fa88e9bb41bf5d2318c0ee388d3538"
+  },
+  "L03": {
+    "name": "备用筷子",
+    "scene": "开饭时才想起来的备用筷子，箍上藏着一对小金星。",
+    "file": "art/items/L03.png",
+    "prompt": "art/prompts/items/L03.json",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "487b8360fbc1f4e1fafeebe570ba5c581b85a3ea0237d1e8e285cf2f2dfaa5a7"
+  },
+  "L04": {
+    "name": "磨白的井绳",
+    "scene": "磨得发白的井绳绕在一只深蓝陶坠上，手握处有一圈旧补线。",
+    "file": "art/items/L04.png",
+    "prompt": "art/prompts/items/L04.json",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "3441c245ac468bcae23de2e9b7af1841b3921d355ef994681315c93db01f2eb9"
+  },
+  "L05": {
+    "name": "锅巴月牙",
+    "scene": "她掰出最大的一弯锅巴，背后粘着没烤焦的几粒白饭。",
+    "file": "art/items/L05.png",
+    "prompt": "art/prompts/items/L05.json",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "ba84e72c9dad8279fc64456617dd42f61f3a8490fbe9251de684c4f86a63cf98"
+  },
+  "L06": {
+    "name": "逆水浮标",
+    "scene": "老式渔漂落水后总会自己翻正，蓝漆掉了一块。",
+    "file": "art/items/L06.png",
+    "prompt": "art/prompts/items/L06.json",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "d7db25909bd16cd205662438c307dcdbe16eb49f2e66dcd7ae0762649bd82e57"
+  },
+  "L07": {
+    "name": "打烊铃",
+    "scene": "关门的黄铜铃，鲸尾形铃舌还卡着半截蓝布。",
+    "file": "art/items/L07.png",
+    "prompt": "art/prompts/items/L07.json",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "a777b5fdd23b60dd0061d1eb8548f700eb6f6ed516d5ff3869e286e7a15e51f3"
+  },
+  "L08": {
+    "name": "偏心秤",
+    "scene": "一架偏向你的旧秤，大的一份已经落到最低。",
+    "file": "art/items/L08.png",
+    "prompt": "art/prompts/items/L08.json",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "562b64b5176c67e57fd032c38720e6a72ac9f6770eccc5dccfcf6e4e3a679557"
+  },
+  "L09": {
+    "name": "平账算盘",
+    "scene": "蓝色袖珍算盘中间那颗铜珠上的亮斑藏不住。",
+    "file": "art/items/L09.png",
+    "prompt": "art/prompts/items/L09.json",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "1b918d660ad6eb25f55a6d8d5363093d7ac1555f9e48a7a5d116e9d4d3c70895"
+  },
+  "L10": {
+    "name": "敲瘪的小钢勺",
+    "scene": "勺柄上系着白龙的银线和大小姐的橙花结，勺沿敲瘪了一小块。",
+    "file": "art/items/L10.png",
+    "prompt": "art/prompts/items/L10.json",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "4cee9a5709d5f749b684536d3cdb48f45990ad3be8130dbf34715b21f0895995"
+  },
+  "P01": {
+    "name": "葱花蛋汤",
+    "scene": "圆肚小瓶里浮着金黄蛋花，绿葱花藏在塞子下面。",
+    "file": "art/items/P01.png",
+    "prompt": "art/prompts/items/P01.json",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "e89eb5452889af7af83da625f55eedcaf3991802b985593dfc18eb1befb631a6"
+  },
+  "P02": {
+    "name": "井底汽水",
+    "scene": "一瓶蓝得发亮的井水汽水，气泡把一颗白色弹珠顶到了瓶颈。",
+    "file": "art/items/P02.png",
+    "prompt": "art/prompts/items/P02.json",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "f48189417a475c83e5ef0e3a41576e4ddb137773cd279654b064c075dbe0cf5e"
+  },
+  "P03": {
+    "name": "半瓶月光",
+    "scene": "月牙形玻璃瓶里只装半瓶银白月光，另一半透出深海的蓝。",
+    "file": "art/items/P03.png",
+    "prompt": "art/prompts/items/P03.json",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "6a563cb5ae7ecf0b4784dcd49e4749734bf9120378ac0814b90fa24eba4fcbfe"
+  },
+  "E01": {
+    "name": "有事敲三下",
+    "scene": "第三声还没落下。饭盆搁在膝间，勺柄的银线和橙花一晃，楼上两扇窗一起打开了。",
+    "file": "art/story/E01.png",
+    "prompt": "art/prompts/story/E01.json",
+    "width": 1672,
+    "height": 941,
+    "sha256": "edb5af8ccb940340c5550002380a050940da75b48003345cd3726abe8bb79863"
+  },
+  "E02": {
+    "name": "全自动洗碗机",
+    "scene": "水车已经转了半天，深深坐在轮顶，一手一只空碗，忽然想起自己忘了把碗放进去。",
+    "file": "art/story/E02.png",
+    "prompt": "art/prompts/story/E02.json",
+    "width": 1672,
+    "height": 941,
+    "sha256": "f5dc67528b3b59c587297bd1de8d5146e27b4bfe69af370f66503fd7234b1767"
+  },
+  "E03": {
+    "name": "两个人的返程票",
+    "scene": "末班船的灯映在纸上。她把终点仔仔细细圈了两遍，口袋里又伸出两只蟹钳。",
+    "file": "art/story/E03.png",
+    "prompt": "art/prompts/story/E03.json",
+    "width": 1672,
+    "height": 941,
+    "sha256": "8ce47edef7f3489a1bdd64076e77a4753d7d953e41df2287f2399ff2cb3eb048"
+  },
+  "N01": {
+    "name": "出门那顿饭",
+    "scene": "涅奥没说自己吃过。空盆底下，两道新鲜的刮痕在水色里发亮。",
+    "file": "art/story/N01.png",
+    "prompt": "art/prompts/story/N01.json",
+    "width": 1672,
+    "height": 941,
+    "sha256": "d8ec43aa3170c5bfcc54274de6217fd3f353fcf3a0d0fa930ba716bda55e91a8"
+  },
+  "N02": {
+    "name": "不卖的破盆",
+    "scene": "满铺都是没用过的亮盆。那只被姐姐敲了一个坑的，她抱得更紧了。",
+    "file": "art/story/N02.png",
+    "prompt": "art/prompts/story/N02.json",
+    "width": 1672,
+    "height": 941,
+    "sha256": "26a5ddaeccbd141a48e91a9efed19bfa98f0ef12e60d7a6a5c944703dcf85e6c"
+  },
+  "N03": {
+    "name": "盒子里还有一层",
+    "scene": "机关底板被她当场摸出来了。最小的那格里，深深还是给变戏法的人留了个饭团。",
+    "file": "art/story/N03.png",
+    "prompt": "art/prompts/story/N03.json",
+    "width": 1672,
+    "height": 941,
+    "sha256": "7f993ed5f350f93e97b6cf4ef3245d3c6cefb9a157a0930698d26fea62f28360"
+  },
+  "N04": {
+    "name": "听得见吗",
+    "scene": "她把鳍耳贴到水面，听岸上等她的人敲两下，停一停，再敲两下。",
+    "file": "art/story/N04.png",
+    "prompt": "art/prompts/story/N04.json",
+    "width": 1672,
+    "height": 941,
+    "sha256": "4172fe72faff1a4c93f694ae766174de0a551158d9ab6069c4cf2cc3771a6622"
+  },
+  "N05": {
+    "name": "灶上留一只",
+    "scene": "灶火正好。锅铲快碰到嫩黄的蛋心时，一双筷子把它拦了下来。",
+    "file": "art/story/N05.png",
+    "prompt": "art/prompts/story/N05.json",
+    "width": 1672,
+    "height": 941,
+    "sha256": "b0f0e55fa51d5570bb93f6172fb48d839f9b39854169db612dec4899f0670751"
+  },
+  "N06": {
+    "name": "围裙背后的洞",
+    "scene": "围裙背面新放了一寸。深深蹑手蹑脚，正试着把尾巴从门缝里塞过去。",
+    "file": "art/story/N06.png",
+    "prompt": "art/prompts/story/N06.json",
+    "width": 1672,
+    "height": 941,
+    "sha256": "157d6b6401c64e24e16022a270b4ecf044cc09395922840a1472ab610a3ca7a6"
+  },
+  "N07": {
+    "name": "先发制人",
+    "scene": "决斗场已经清空。深深把包翻了个底朝天，她最厉害的第一招得先找到勺子。",
+    "file": "art/story/N07.png",
+    "prompt": "art/prompts/story/N07.json",
+    "width": 1672,
+    "height": 941,
+    "sha256": "e9c233d15d2768312d2fef03627273ea48bba203d1b4970a752bbd9e5c0394bb"
+  },
+  "N08": {
+    "name": "那一声人",
+    "scene": "玻璃里也有一条鱼在喊人。她却回过头来，望向镜子旁边的你。",
+    "file": "art/story/N08.png",
+    "prompt": "art/prompts/story/N08.json",
+    "width": 1672,
+    "height": 941,
+    "sha256": "8525285fc8386b5ce51402d1a33dd8e3e188608a4a4c0e25e5983bf81542475f"
+  },
+  "N09": {
+    "name": "两张返程票",
+    "scene": "量了一整夜，返程票始终只有一张。到第三稿以后，她一直在改那把让人坐得舒服些的小椅子。",
+    "file": "art/story/N09.png",
+    "prompt": "art/prompts/story/N09.json",
+    "width": 1672,
+    "height": 941,
+    "sha256": "05a71f987fa2e625bf23fba819fc7bd4ceb75f774d3a1f6bf1394327aa9ecaed"
+  }
+}

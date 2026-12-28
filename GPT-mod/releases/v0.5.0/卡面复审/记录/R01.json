@@ -1,0 +1,10 @@
+{
+  "id": "R01",
+  "prompt": "Revise the FIRST artwork, a user-provided original illustration of the white dragon lady Liubai for her card deck. One finished landscape full-bleed painting, exactly the first image’s wide 25:19 aspect, no border, text, symbols, logos, marks, or split views. Preserve its handmade oil painting language and visual simplicity. Broad confident directional bristle strokes and solid planes of broken color, soft lavender-violet shadows, pearl-white and buttery warm light, strong silhouette at tiny card size. Only a few crisp edges at focus. No glossy digital polish, noise filter, busy sparkles or hard black outlines. Keep the centered straight-on intimate framing, paired ivory horns, little ahoge curl, silver hair, violet eyes, ivory knot and tassel on her left temple and quiet dark colonnade of image 1. Replace the white scaled tail in front of her lips completely with a natural slender HUMAN right hand performing an iconic esports victory shush gesture. One index finger straight upright gently touching the middle of closed lips, remaining three fingers curl softly into palm with thumb tucked naturally crossing them. Slim wrist in the detached ivory sleeve. Calm, quietly victorious, tiny knowing smile, confident gaze into the viewer, chin slightly lowered. Adult delicate elegant east Asian anime heroine, keep face of 1 with eye style of image 2. No human celebrity, no other figure, no claw, no tail in foreground. Additional images are ONLY reference for the identity, costume or brushwork as specified. Do not copy their scene or layout.",
+  "paths": [
+    "../../GPT-mod/art/cards/R01.png",
+    "../../GPT-mod/art/cards/U17.png"
+  ],
+  "label": "R01",
+  "source": "exec-526b7441-0166-4ccf-b82a-010b602d9b90.png"
+}

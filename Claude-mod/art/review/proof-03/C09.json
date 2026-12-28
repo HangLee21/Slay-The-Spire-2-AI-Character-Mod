@@ -1,0 +1,9 @@
+{
+  "id": "C09",
+  "file": "art/review/proof-03/C09.png",
+  "via": "built-in image_gen",
+  "prompt": "Precise localized correction of the supplied original painting. Output one full-bleed landscape card illustration in exactly 25:19 aspect ratio, about 1440 x 1094. Image 1 is the edit target. Preserve the painter's style exactly, the bold directional impasto oil-brush marks, copper-orange light against deep cool shadows, deliberate strokes and crisp small silhouette accents. No borders, lettering, frames, watermarks or UI. Preserve the scene, colors, subject identity, scale, expression, crop and all unstated details as closely as possible. Only retouch the specified hand, keeping a single anatomically correct thumb and four fingers, natural joint bends, finger lengths, gravity and occlusion. On the LEFT of the image where the young woman's right hand lifts the dark green teapot, repaint the grip over the top of its upright semicircular brass bail as a textbook overhand suitcase grip. Keep knuckles up and wrist aligned with hand. The four slim fingers curl DOWN naturally across the visible near side of the brass and tuck underneath it, knuckles staggered gently, with just a hint of separate opposing thumb bracing behind the hoop. Dark contact shadow under the fingers and an unbroken short glint along the brass at either side. The dark kettle hangs level directly below this grip and its round knob is well clear of the hand. Preserve her left hand on the right pushing the steaming white pot on the tray, modest downcast amber eyes at 34% image height, blush, smile, flower and hair, quiet velvety blue room. Only add a sliver more space above her head to fit the 25:19 canvas.",
+  "referenced_image_paths": [
+    "art/review/proof-02/C09.png"
+  ]
+}

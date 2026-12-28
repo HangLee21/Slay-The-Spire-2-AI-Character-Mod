@@ -1,0 +1,1190 @@
+[
+  {
+    "no": "001",
+    "id": "B01",
+    "name": "打击",
+    "file": "art/cards/B01.png",
+    "source": "GPT-mod/art/cards/B01.png",
+    "sha256": "c6fdcd1772ea888bdd84451e7e6ba1a7cba85f24497f4cb052d7baa0d021e72e",
+    "original": "c6fdcd1772ea888bdd84451e7e6ba1a7cba85f24497f4cb052d7baa0d021e72e"
+  },
+  {
+    "no": "002",
+    "id": "B02",
+    "name": "防御",
+    "file": "art/cards/B02.png",
+    "source": "GPT-mod/art/cards/B02.png",
+    "sha256": "6b82fdb223107b3e15f4c7835bf6215b70fba90b24db486fa324b5bda13e1994",
+    "original": "6b82fdb223107b3e15f4c7835bf6215b70fba90b24db486fa324b5bda13e1994"
+  },
+  {
+    "no": "003",
+    "id": "B03",
+    "name": "佯攻",
+    "file": "art/cards/B03.png",
+    "source": "卡面三审/改稿/B03.png",
+    "sha256": "577a0c6ac7f1599b8af5e1d7855036d5e421c8b129da7e73f9b40f812ad07c75",
+    "original": "57c3cfed0424c1ba561bc848ee7a6e9eeaad33d5ad83d1412e2e39cb843777a8"
+  },
+  {
+    "no": "004",
+    "id": "B04",
+    "name": "翼下藏锋",
+    "file": "art/cards/B04.png",
+    "source": "卡面四审/改稿/B04.png",
+    "sha256": "1558025547bedd190f14490043287a380c97b1abb7d6c12c03f9d4df6b6f9061",
+    "original": "2354fe4d007335be0d39f0588034a9f02cf8a05665b1375c3c427a84f78d1f1c"
+  },
+  {
+    "no": "005",
+    "id": "C01",
+    "name": "追问",
+    "file": "art/cards/C01.png",
+    "source": "卡面复审/改稿/C01.png",
+    "sha256": "1472c8d062e866f73a179add313de6ae95b065f816527ee15d9f75ec09b7f90f",
+    "original": "8f03146003fae80f41628a3c0c89cbee7e112a1aa46b02b6fb4d06e8fdf2816d"
+  },
+  {
+    "no": "006",
+    "id": "C02",
+    "name": "扫尾",
+    "file": "art/cards/C02.png",
+    "source": "卡面复审/改稿/C02.png",
+    "sha256": "c4a69eaf91aab68af0ac03c76660f67840b1d78ceb48f5906656e53a56db379e",
+    "original": "aeff2f7ea6edfb5b9d4e81615967eef5cea095528079af37a4af2faa273dc115"
+  },
+  {
+    "no": "007",
+    "id": "C03",
+    "name": "抢白",
+    "file": "art/cards/C03.png",
+    "source": "GPT-mod/art/cards/C03.png",
+    "sha256": "1d49a1e016e2eb7e7d41138c813c5c6086b95fa2e1e468fd48349a1f059d1ec5",
+    "original": "1d49a1e016e2eb7e7d41138c813c5c6086b95fa2e1e468fd48349a1f059d1ec5"
+  },
+  {
+    "no": "008",
+    "id": "C04",
+    "name": "裂帛",
+    "file": "art/cards/C04.png",
+    "source": "GPT-mod/art/cards/C04.png",
+    "sha256": "0bf08253ba7d16ad2e52f4f734131947b80888c77a3598614f75537f26e78998",
+    "original": "0bf08253ba7d16ad2e52f4f734131947b80888c77a3598614f75537f26e78998"
+  },
+  {
+    "no": "009",
+    "id": "C05",
+    "name": "飞剪",
+    "file": "art/cards/C05.png",
+    "source": "GPT-mod/art/cards/C05.png",
+    "sha256": "1c307338cb4a935f7615e75b9b19b646f0123f36e07ad3a83e2d18f716b6c2d9",
+    "original": "1c307338cb4a935f7615e75b9b19b646f0123f36e07ad3a83e2d18f716b6c2d9"
+  },
+  {
+    "no": "010",
+    "id": "C06",
+    "name": "叩门打击",
+    "file": "art/cards/C06.png",
+    "source": "GPT-mod/art/cards/C06.png",
+    "sha256": "1c674f2b81cd4365a29d563f1c2ffe50ed1cbb87aad312ea05e7e2884c109681",
+    "original": "1c674f2b81cd4365a29d563f1c2ffe50ed1cbb87aad312ea05e7e2884c109681"
+  },
+  {
+    "no": "011",
+    "id": "C07",
+    "name": "削鳞",
+    "file": "art/cards/C07.png",
+    "source": "GPT-mod/art/cards/C07.png",
+    "sha256": "01b513cec8834e5c55b8eb67042109513443363eb19d859619b41bb8b29f89bc",
+    "original": "01b513cec8834e5c55b8eb67042109513443363eb19d859619b41bb8b29f89bc"
+  },
+  {
+    "no": "012",
+    "id": "C08",
+    "name": "掠雪",
+    "file": "art/cards/C08.png",
+    "source": "GPT-mod/art/cards/C08.png",
+    "sha256": "ffa06c197ef7d867b35abadc840146bee1ec0af662c39fc95c19f508f3005895",
+    "original": "ffa06c197ef7d867b35abadc840146bee1ec0af662c39fc95c19f508f3005895"
+  },
+  {
+    "no": "013",
+    "id": "C09",
+    "name": "回钩",
+    "file": "art/cards/C09.png",
+    "source": "GPT-mod/art/cards/C09.png",
+    "sha256": "fe3c0f597dd70ca20ddc9dc61aba860f07c8893313c3c93fcad1cb10e6769c8f",
+    "original": "fe3c0f597dd70ca20ddc9dc61aba860f07c8893313c3c93fcad1cb10e6769c8f"
+  },
+  {
+    "no": "014",
+    "id": "C10",
+    "name": "霜牙",
+    "file": "art/cards/C10.png",
+    "source": "卡面复审/改稿/C10.png",
+    "sha256": "0611f62b3ef38c176e7910e79cec817f2162807e59bfa47385d03fc6141a8132",
+    "original": "13b674f90412cf0dc27b9be726e7ad93e5aa0674d018bc8d9529563e16271eb6"
+  },
+  {
+    "no": "015",
+    "id": "C11",
+    "name": "折返",
+    "file": "art/cards/C11.png",
+    "source": "GPT-mod/art/cards/C11.png",
+    "sha256": "ba2889c22cd55abe2202f2e57eee677984251ec3c7d544ff5148d735bcadd286",
+    "original": "ba2889c22cd55abe2202f2e57eee677984251ec3c7d544ff5148d735bcadd286"
+  },
+  {
+    "no": "016",
+    "id": "C12",
+    "name": "吹雪",
+    "file": "art/cards/C12.png",
+    "source": "GPT-mod/art/cards/C12.png",
+    "sha256": "f180bfcd1ef5d72a8bdebbbec1d4585c504df419bd5077f821597c608d432428",
+    "original": "f180bfcd1ef5d72a8bdebbbec1d4585c504df419bd5077f821597c608d432428"
+  },
+  {
+    "no": "017",
+    "id": "C13",
+    "name": "半句话",
+    "file": "art/cards/C13.png",
+    "source": "GPT-mod/art/cards/C13.png",
+    "sha256": "0023329298925fb7becff108c9dd4d26e6d3b1b0d9fe087317fd9912416f26e1",
+    "original": "0023329298925fb7becff108c9dd4d26e6d3b1b0d9fe087317fd9912416f26e1"
+  },
+  {
+    "no": "018",
+    "id": "C14",
+    "name": "蜕衣",
+    "file": "art/cards/C14.png",
+    "source": "GPT-mod/art/cards/C14.png",
+    "sha256": "6df02daad319ac7e563a4f09b8071e12d3996a1ec95db9f080bc5fbe31fb8850",
+    "original": "6df02daad319ac7e563a4f09b8071e12d3996a1ec95db9f080bc5fbe31fb8850"
+  },
+  {
+    "no": "019",
+    "id": "C15",
+    "name": "振翼",
+    "file": "art/cards/C15.png",
+    "source": "卡面三审/改稿/C15.png",
+    "sha256": "cbc66c6b24d747cec728dd60d71289de0deeeecfe55a71484c7e96d548e7da3b",
+    "original": "5e93de6e128747bb9f55e089b8899abff42b773dde71bcf3e5dc0b3703fad8e3"
+  },
+  {
+    "no": "020",
+    "id": "C16",
+    "name": "贴地",
+    "file": "art/cards/C16.png",
+    "source": "GPT-mod/art/cards/C16.png",
+    "sha256": "6fe3809cec2a93e45a3eaaa690b211e1d52843ec005569c677512d68ba320f7c",
+    "original": "6fe3809cec2a93e45a3eaaa690b211e1d52843ec005569c677512d68ba320f7c"
+  },
+  {
+    "no": "021",
+    "id": "C17",
+    "name": "换气",
+    "file": "art/cards/C17.png",
+    "source": "GPT-mod/art/cards/C17.png",
+    "sha256": "353ce860367969cade5f85bc6dade97d3ca5e347844ed155aefec4a5f6d04735",
+    "original": "353ce860367969cade5f85bc6dade97d3ca5e347844ed155aefec4a5f6d04735"
+  },
+  {
+    "no": "022",
+    "id": "C18",
+    "name": "鳞雨",
+    "file": "art/cards/C18.png",
+    "source": "GPT-mod/art/cards/C18.png",
+    "sha256": "ebd1ed8567c0c4785c5707dab8808d5811b00d91a781262a711ebfdcdd3118bc",
+    "original": "ebd1ed8567c0c4785c5707dab8808d5811b00d91a781262a711ebfdcdd3118bc"
+  },
+  {
+    "no": "023",
+    "id": "C19",
+    "name": "伏山",
+    "file": "art/cards/C19.png",
+    "source": "GPT-mod/art/cards/C19.png",
+    "sha256": "c34e6715c39c0c9048203a450960c1dcf49b4e1806a557267ce6305786b89973",
+    "original": "c34e6715c39c0c9048203a450960c1dcf49b4e1806a557267ce6305786b89973"
+  },
+  {
+    "no": "024",
+    "id": "C20",
+    "name": "侧身",
+    "file": "art/cards/C20.png",
+    "source": "GPT-mod/art/cards/C20.png",
+    "sha256": "670019c492151cc05cb780e641790f06afdb999a94a64fd15819720f3dc62db6",
+    "original": "670019c492151cc05cb780e641790f06afdb999a94a64fd15819720f3dc62db6"
+  },
+  {
+    "no": "025",
+    "id": "U01",
+    "name": "裂冰",
+    "file": "art/cards/U01.png",
+    "source": "GPT-mod/art/cards/U01.png",
+    "sha256": "4229131f72cc56369d576e0db336d5d4f386fbc94925ce03c37beed4abf59fbe",
+    "original": "4229131f72cc56369d576e0db336d5d4f386fbc94925ce03c37beed4abf59fbe"
+  },
+  {
+    "no": "026",
+    "id": "U02",
+    "name": "绕梁",
+    "file": "art/cards/U02.png",
+    "source": "GPT-mod/art/cards/U02.png",
+    "sha256": "ed15239f15ee327eab960ba1a60d0d12b764a86ac5e9bfffb320f0a335a7d734",
+    "original": "ed15239f15ee327eab960ba1a60d0d12b764a86ac5e9bfffb320f0a335a7d734"
+  },
+  {
+    "no": "027",
+    "id": "U03",
+    "name": "借势",
+    "file": "art/cards/U03.png",
+    "source": "GPT-mod/art/cards/U03.png",
+    "sha256": "eefab2b8c5ed4f32b0e5ad2e5f061bd5a5376129543d2435533c331259f658d4",
+    "original": "eefab2b8c5ed4f32b0e5ad2e5f061bd5a5376129543d2435533c331259f658d4"
+  },
+  {
+    "no": "028",
+    "id": "U04",
+    "name": "破晓",
+    "file": "art/cards/U04.png",
+    "source": "GPT-mod/art/cards/U04.png",
+    "sha256": "115630523d10e14fa4664d0ede79f343148cc30a12a288c43afd15fd2676971d",
+    "original": "115630523d10e14fa4664d0ede79f343148cc30a12a288c43afd15fd2676971d"
+  },
+  {
+    "no": "029",
+    "id": "U05",
+    "name": "断线",
+    "file": "art/cards/U05.png",
+    "source": "GPT-mod/art/cards/U05.png",
+    "sha256": "13a2f45b4e04909499f0f5df131d63d147f7a6ef68092dd2d9dc6ab3f7fcc630",
+    "original": "13a2f45b4e04909499f0f5df131d63d147f7a6ef68092dd2d9dc6ab3f7fcc630"
+  },
+  {
+    "no": "030",
+    "id": "U06",
+    "name": "压风",
+    "file": "art/cards/U06.png",
+    "source": "卡面三审/改稿/U06.png",
+    "sha256": "f03dcd1c3759081b91eaee068cfa3bf1b5254ba358b60a07403253f4adcbfaa6",
+    "original": "eb6a3b1643d1206830cb80da5f7046852b3f203e120640d28725471690498e42"
+  },
+  {
+    "no": "031",
+    "id": "U07",
+    "name": "藏锋不露",
+    "file": "art/cards/U07.png",
+    "source": "GPT-mod/art/cards/U07.png",
+    "sha256": "731fba3f6bd1cba05f5b0c455d7039dc9383771d88a8d98ae2b94e32381015a5",
+    "original": "731fba3f6bd1cba05f5b0c455d7039dc9383771d88a8d98ae2b94e32381015a5"
+  },
+  {
+    "no": "032",
+    "id": "U08",
+    "name": "余响打击",
+    "file": "art/cards/U08.png",
+    "source": "GPT-mod/art/cards/U08.png",
+    "sha256": "31ca41514f7202e735b42cbb379327d98d3f69f5b1d4e7663685a11ed6c158e4",
+    "original": "31ca41514f7202e735b42cbb379327d98d3f69f5b1d4e7663685a11ed6c158e4"
+  },
+  {
+    "no": "033",
+    "id": "U09",
+    "name": "摘星",
+    "file": "art/cards/U09.png",
+    "source": "GPT-mod/art/cards/U09.png",
+    "sha256": "331ef29e299ec45f170e228f8830433ed58c1a08f097a385265dc334161eb991",
+    "original": "331ef29e299ec45f170e228f8830433ed58c1a08f097a385265dc334161eb991"
+  },
+  {
+    "no": "034",
+    "id": "U10",
+    "name": "裂谷",
+    "file": "art/cards/U10.png",
+    "source": "GPT-mod/art/cards/U10.png",
+    "sha256": "043e0039ce2dc6ba4e4df16be869afc0b6084919455f090cf6c1315bab928382",
+    "original": "043e0039ce2dc6ba4e4df16be869afc0b6084919455f090cf6c1315bab928382"
+  },
+  {
+    "no": "035",
+    "id": "U11",
+    "name": "掀帘",
+    "file": "art/cards/U11.png",
+    "source": "卡面四审/改稿/U11.png",
+    "sha256": "c7be107e9709456151a9fcd0f6359217b77733bcedf7a8484c275648bbc18d94",
+    "original": "f001bf46c4b5a6a921e4268e48e406fd00bfd1c14b1ab73fd5de9da9d72be391"
+  },
+  {
+    "no": "036",
+    "id": "U12",
+    "name": "咬尾",
+    "file": "art/cards/U12.png",
+    "source": "GPT-mod/art/cards/U12.png",
+    "sha256": "8340abe9ab0c2d6a6bb0178e81af7e72f8f8394cc359ed3c6c50569601c9fc08",
+    "original": "8340abe9ab0c2d6a6bb0178e81af7e72f8f8394cc359ed3c6c50569601c9fc08"
+  },
+  {
+    "no": "037",
+    "id": "U13",
+    "name": "回雪",
+    "file": "art/cards/U13.png",
+    "source": "GPT-mod/art/cards/U13.png",
+    "sha256": "09632ede7f57132fa7eadd02a398f4770abc6a957bc7c8e5227b84c2a92340c0",
+    "original": "09632ede7f57132fa7eadd02a398f4770abc6a957bc7c8e5227b84c2a92340c0"
+  },
+  {
+    "no": "038",
+    "id": "U14",
+    "name": "抖落",
+    "file": "art/cards/U14.png",
+    "source": "GPT-mod/art/cards/U14.png",
+    "sha256": "de7f2b625679ef4bd509521b5cca8b361be63837e40aedb4b7d1a53963d32078",
+    "original": "de7f2b625679ef4bd509521b5cca8b361be63837e40aedb4b7d1a53963d32078"
+  },
+  {
+    "no": "039",
+    "id": "U15",
+    "name": "偷闲",
+    "file": "art/cards/U15.png",
+    "source": "GPT-mod/art/cards/U15.png",
+    "sha256": "35f957884d6f35d37a130e4b1d72c91db1bea41484c50f24d0daab44809f0c28",
+    "original": "35f957884d6f35d37a130e4b1d72c91db1bea41484c50f24d0daab44809f0c28"
+  },
+  {
+    "no": "040",
+    "id": "U16",
+    "name": "越冬",
+    "file": "art/cards/U16.png",
+    "source": "GPT-mod/art/cards/U16.png",
+    "sha256": "f77693685bc57142a10bab0ae4dcd48c905c95a61ed6c5f33f724d1df92c0a00",
+    "original": "f77693685bc57142a10bab0ae4dcd48c905c95a61ed6c5f33f724d1df92c0a00"
+  },
+  {
+    "no": "041",
+    "id": "U17",
+    "name": "霜镜",
+    "file": "art/cards/U17.png",
+    "source": "GPT-mod/art/cards/U17.png",
+    "sha256": "f62f7afbc22702520f82e96e2c6341dd4b38b350748bbf93bb17a317772f400f",
+    "original": "f62f7afbc22702520f82e96e2c6341dd4b38b350748bbf93bb17a317772f400f"
+  },
+  {
+    "no": "042",
+    "id": "U18",
+    "name": "留一手",
+    "file": "art/cards/U18.png",
+    "source": "GPT-mod/art/cards/U18.png",
+    "sha256": "29b310b675bffaaeff8597538d6ee0e01b171cf748cdf95760ae170d3272cd03",
+    "original": "29b310b675bffaaeff8597538d6ee0e01b171cf748cdf95760ae170d3272cd03"
+  },
+  {
+    "no": "043",
+    "id": "U19",
+    "name": "逆风",
+    "file": "art/cards/U19.png",
+    "source": "GPT-mod/art/cards/U19.png",
+    "sha256": "d4a912dbb4dffeda99714e4c29f8d465cd60f65f49f2057406314c8f863c6f2c",
+    "original": "d4a912dbb4dffeda99714e4c29f8d465cd60f65f49f2057406314c8f863c6f2c"
+  },
+  {
+    "no": "044",
+    "id": "U20",
+    "name": "照夜",
+    "file": "art/cards/U20.png",
+    "source": "GPT-mod/art/cards/U20.png",
+    "sha256": "83d66066770acce70c709b6c69164fadf458fb229719ff80e5115aeb81c51432",
+    "original": "83d66066770acce70c709b6c69164fadf458fb229719ff80e5115aeb81c51432"
+  },
+  {
+    "no": "045",
+    "id": "U21",
+    "name": "退潮",
+    "file": "art/cards/U21.png",
+    "source": "卡面复审/改稿/U21.png",
+    "sha256": "e31f1fd7161742fe4dbfd3e726a1687090aca08e4c8a09e35167e1215e9a38f3",
+    "original": "a156094097bf7571ca0ede3ff4e5fab77ac75ff9b0b891c159eca4da8540d9b6"
+  },
+  {
+    "no": "046",
+    "id": "U22",
+    "name": "袖中风",
+    "file": "art/cards/U22.png",
+    "source": "GPT-mod/art/cards/U22.png",
+    "sha256": "b66752846fbd3badd7830c19da0f1034ac5017fa7db8a0ab5dbfbfaaa3c63e02",
+    "original": "b66752846fbd3badd7830c19da0f1034ac5017fa7db8a0ab5dbfbfaaa3c63e02"
+  },
+  {
+    "no": "047",
+    "id": "U23",
+    "name": "细嚼慢咽",
+    "file": "art/cards/U23.png",
+    "source": "GPT-mod/art/cards/U23.png",
+    "sha256": "89c7eef5e5dec94d4265490025334fcd188b397a4c991cbbd97009353434aacd",
+    "original": "89c7eef5e5dec94d4265490025334fcd188b397a4c991cbbd97009353434aacd"
+  },
+  {
+    "no": "048",
+    "id": "U24",
+    "name": "抄近路",
+    "file": "art/cards/U24.png",
+    "source": "GPT-mod/art/cards/U24.png",
+    "sha256": "76491df2202a677e071676783f56d2e0eadac6ba20fd4023d374ddcc796c60a2",
+    "original": "76491df2202a677e071676783f56d2e0eadac6ba20fd4023d374ddcc796c60a2"
+  },
+  {
+    "no": "049",
+    "id": "U25",
+    "name": "化雪",
+    "file": "art/cards/U25.png",
+    "source": "GPT-mod/art/cards/U25.png",
+    "sha256": "98cf2c6405ea688549d235931bd5117ad801b08a4ad87bb8bc63b224006f227f",
+    "original": "98cf2c6405ea688549d235931bd5117ad801b08a4ad87bb8bc63b224006f227f"
+  },
+  {
+    "no": "050",
+    "id": "U26",
+    "name": "换鳞",
+    "file": "art/cards/U26.png",
+    "source": "GPT-mod/art/cards/U26.png",
+    "sha256": "371fdd9dd3906c384ff490a1cc0d0c28960f9d0278491b9ef5864e5fca70a014",
+    "original": "371fdd9dd3906c384ff490a1cc0d0c28960f9d0278491b9ef5864e5fca70a014"
+  },
+  {
+    "no": "051",
+    "id": "U27",
+    "name": "白息",
+    "file": "art/cards/U27.png",
+    "source": "GPT-mod/art/cards/U27.png",
+    "sha256": "7ee9907644118e8c545bd595781816df7c8f0a9e556c952b2de0d9555c47e2e8",
+    "original": "7ee9907644118e8c545bd595781816df7c8f0a9e556c952b2de0d9555c47e2e8"
+  },
+  {
+    "no": "052",
+    "id": "U28",
+    "name": "逆鳞",
+    "file": "art/cards/U28.png",
+    "source": "GPT-mod/art/cards/U28.png",
+    "sha256": "75344f57315a2c023f933722cb4074b3707ffc6cdef9aba8671f155867aac8d3",
+    "original": "75344f57315a2c023f933722cb4074b3707ffc6cdef9aba8671f155867aac8d3"
+  },
+  {
+    "no": "053",
+    "id": "U29",
+    "name": "旧伤成甲",
+    "file": "art/cards/U29.png",
+    "source": "GPT-mod/art/cards/U29.png",
+    "sha256": "1a82b27f98927adaf44aa252e421019051540ac2715701d81c861ab95e1a26cb",
+    "original": "1a82b27f98927adaf44aa252e421019051540ac2715701d81c861ab95e1a26cb"
+  },
+  {
+    "no": "054",
+    "id": "U30",
+    "name": "风读",
+    "file": "art/cards/U30.png",
+    "source": "GPT-mod/art/cards/U30.png",
+    "sha256": "86e65d9ca9b575a1e561fd680a3edc715d618661e4c0d76793c9b237d9d57beb",
+    "original": "86e65d9ca9b575a1e561fd680a3edc715d618661e4c0d76793c9b237d9d57beb"
+  },
+  {
+    "no": "055",
+    "id": "U31",
+    "name": "晨练",
+    "file": "art/cards/U31.png",
+    "source": "GPT-mod/art/cards/U31.png",
+    "sha256": "ea1a005c7cf15e9d2fca8bfb3fb308f06ed61de0d9722fb8cdacc950a7862c9d",
+    "original": "ea1a005c7cf15e9d2fca8bfb3fb308f06ed61de0d9722fb8cdacc950a7862c9d"
+  },
+  {
+    "no": "056",
+    "id": "U32",
+    "name": "枕书",
+    "file": "art/cards/U32.png",
+    "source": "GPT-mod/art/cards/U32.png",
+    "sha256": "7f0f2fcba77163a88646c4795b9f259bf4fa0ff077047c479ec929ae9846bfc1",
+    "original": "7f0f2fcba77163a88646c4795b9f259bf4fa0ff077047c479ec929ae9846bfc1"
+  },
+  {
+    "no": "057",
+    "id": "U33",
+    "name": "腹稿",
+    "file": "art/cards/U33.png",
+    "source": "GPT-mod/art/cards/U33.png",
+    "sha256": "dc6d7c3e328252bbbc3a77fdfd4b3bdb6e793673d06ac084cc90acd3a869a27a",
+    "original": "dc6d7c3e328252bbbc3a77fdfd4b3bdb6e793673d06ac084cc90acd3a869a27a"
+  },
+  {
+    "no": "058",
+    "id": "U34",
+    "name": "掉书袋",
+    "file": "art/cards/U34.png",
+    "source": "GPT-mod/art/cards/U34.png",
+    "sha256": "74fec99a0f401811f54e7990e89e3d234411788bb2f20a79315511d3fd9c832b",
+    "original": "74fec99a0f401811f54e7990e89e3d234411788bb2f20a79315511d3fd9c832b"
+  },
+  {
+    "no": "059",
+    "id": "U35",
+    "name": "偏锋",
+    "file": "art/cards/U35.png",
+    "source": "GPT-mod/art/cards/U35.png",
+    "sha256": "e9e39240e09e3b0133b6b05d60bcac468c7f6bdbea00d0ecd794db2e74b118fe",
+    "original": "e9e39240e09e3b0133b6b05d60bcac468c7f6bdbea00d0ecd794db2e74b118fe"
+  },
+  {
+    "no": "060",
+    "id": "R01",
+    "name": "万籁俱寂",
+    "file": "art/cards/R01.png",
+    "source": "卡面四审/改稿/R01.png",
+    "sha256": "dd27d17c73a5060d02ddee65fbcad4c23b992899883d19b30542fd797e035a17",
+    "original": "12fcfb9c46bfdd94c94838366bd4916f20372e30afd283c416d4eddd2fe5eabd"
+  },
+  {
+    "no": "061",
+    "id": "R02",
+    "name": "白虹贯日",
+    "file": "art/cards/R02.png",
+    "source": "GPT-mod/art/cards/R02.png",
+    "sha256": "187a49cdaaa44d71c23d2d9c76311af49bdf02fbfe6ccfc8b3379449093a7b37",
+    "original": "187a49cdaaa44d71c23d2d9c76311af49bdf02fbfe6ccfc8b3379449093a7b37"
+  },
+  {
+    "no": "062",
+    "id": "R03",
+    "name": "倾盆",
+    "file": "art/cards/R03.png",
+    "source": "GPT-mod/art/cards/R03.png",
+    "sha256": "bc48ec0bec9c8fbb578e90467f2aff21c3fc4db2615f1cf57e2428f52e0b7126",
+    "original": "bc48ec0bec9c8fbb578e90467f2aff21c3fc4db2615f1cf57e2428f52e0b7126"
+  },
+  {
+    "no": "063",
+    "id": "R04",
+    "name": "溃堤",
+    "file": "art/cards/R04.png",
+    "source": "GPT-mod/art/cards/R04.png",
+    "sha256": "d39ee50be5b51365378277aa653dd47a6a23b2fd563f952c7e314b56bc946895",
+    "original": "d39ee50be5b51365378277aa653dd47a6a23b2fd563f952c7e314b56bc946895"
+  },
+  {
+    "no": "064",
+    "id": "R05",
+    "name": "借来的明天",
+    "file": "art/cards/R05.png",
+    "source": "卡面三审/改稿/R05.png",
+    "sha256": "39eac65a8ae25a4de4841a8740d859694a68119b84e3c3b9c7b739cbc9331253",
+    "original": "979d76fd75d7aeba171efffac5525aab0aeabf5916bb037017600762c9502d3b"
+  },
+  {
+    "no": "065",
+    "id": "R06",
+    "name": "剥茧",
+    "file": "art/cards/R06.png",
+    "source": "GPT-mod/art/cards/R06.png",
+    "sha256": "7b580c19088c6e4f061f4a64fa92257168bf938163ccc6bd6471863f61912429",
+    "original": "7b580c19088c6e4f061f4a64fa92257168bf938163ccc6bd6471863f61912429"
+  },
+  {
+    "no": "066",
+    "id": "R07",
+    "name": "雪盲",
+    "file": "art/cards/R07.png",
+    "source": "卡面复审/改稿/R07.png",
+    "sha256": "1af47fa92e88c42dc8a080d6f5823b3f4d0907a03c2fa358d84a3eb4357a5106",
+    "original": "b8122cc151ac212ba1bca642a0e44fe9100428618217f43f0dc3e9f137862d38"
+  },
+  {
+    "no": "067",
+    "id": "R08",
+    "name": "旧誓",
+    "file": "art/cards/R08.png",
+    "source": "GPT-mod/art/cards/R08.png",
+    "sha256": "9405d92ae27ae937f72b6e0f614f7fe1ac3dc65071013e3dc58dbde28351c045",
+    "original": "9405d92ae27ae937f72b6e0f614f7fe1ac3dc65071013e3dc58dbde28351c045"
+  },
+  {
+    "no": "068",
+    "id": "R09",
+    "name": "换骨",
+    "file": "art/cards/R09.png",
+    "source": "GPT-mod/art/cards/R09.png",
+    "sha256": "eb88022b4362e403a8986d17d20d7cbf371d12599f1832c850f68128c2c87e4d",
+    "original": "eb88022b4362e403a8986d17d20d7cbf371d12599f1832c850f68128c2c87e4d"
+  },
+  {
+    "no": "069",
+    "id": "R10",
+    "name": "登云梯",
+    "file": "art/cards/R10.png",
+    "source": "卡面复审/改稿/R10.png",
+    "sha256": "14c6a3d43465e0581e8ed5f3a2ad73b9636a83df927aa7734b76f43c58e53a31",
+    "original": "7dee82308b2fd505137bb7d8f47cf9c3b3783e3ea30cdc95a1c61623af3fe337"
+  },
+  {
+    "no": "070",
+    "id": "R11",
+    "name": "龙眠",
+    "file": "art/cards/R11.png",
+    "source": "卡面复审/改稿/R11.png",
+    "sha256": "c24ef3d601162c675961fe5b3ddc4d4ef5bc0c59501e8fadb4c470d6f9037814",
+    "original": "aa2367132171cd744a2c11fc2d8991e77ea9bda51bf7afdedc6c0112fb40920f"
+  },
+  {
+    "no": "071",
+    "id": "R12",
+    "name": "故纸堆",
+    "file": "art/cards/R12.png",
+    "source": "GPT-mod/art/cards/R12.png",
+    "sha256": "bbf2369780b44fce4c964c493f1cc30c97686e9748d5510050cdd23cbe991442",
+    "original": "bbf2369780b44fce4c964c493f1cc30c97686e9748d5510050cdd23cbe991442"
+  },
+  {
+    "no": "072",
+    "id": "R13",
+    "name": "留白",
+    "file": "art/cards/R13.png",
+    "source": "卡面复审/改稿/R13.png",
+    "sha256": "5fd68a135c9eafad68eccf24cc3b658808c05c2c3180fdb776e4171dc57c0aa7",
+    "original": "76bb3e7fd3c7d4aedf0843fe1f06189dc58a6986259664c7d8f0a9e930deb99a"
+  },
+  {
+    "no": "073",
+    "id": "R14",
+    "name": "倒悬",
+    "file": "art/cards/R14.png",
+    "source": "GPT-mod/art/cards/R14.png",
+    "sha256": "3974c0107c159534b0e3ce77c21d0397ae70d300ccd866c7ea585235be5686a4",
+    "original": "3974c0107c159534b0e3ce77c21d0397ae70d300ccd866c7ea585235be5686a4"
+  },
+  {
+    "no": "074",
+    "id": "R15",
+    "name": "落雪无声",
+    "file": "art/cards/R15.png",
+    "source": "GPT-mod/art/cards/R15.png",
+    "sha256": "94473c96da0f62209ea84d09c5ea4a777f76bfeb8fb226b615184b55d56650d5",
+    "original": "94473c96da0f62209ea84d09c5ea4a777f76bfeb8fb226b615184b55d56650d5"
+  },
+  {
+    "no": "075",
+    "id": "R16",
+    "name": "回信",
+    "file": "art/cards/R16.png",
+    "source": "GPT-mod/art/cards/R16.png",
+    "sha256": "5b495334d10cba13f0b2389e4bd1b2b93770123c12de12dd5af6c4a0cb342db1",
+    "original": "5b495334d10cba13f0b2389e4bd1b2b93770123c12de12dd5af6c4a0cb342db1"
+  },
+  {
+    "no": "076",
+    "id": "R17",
+    "name": "避风港",
+    "file": "art/cards/R17.png",
+    "source": "GPT-mod/art/cards/R17.png",
+    "sha256": "816ddd598d8677ce6273cb9fcc9ebc04fbcb127a4e1ae1369cbeb24d19c44522",
+    "original": "816ddd598d8677ce6273cb9fcc9ebc04fbcb127a4e1ae1369cbeb24d19c44522"
+  },
+  {
+    "no": "077",
+    "id": "R18",
+    "name": "龙骨长城",
+    "file": "art/cards/R18.png",
+    "source": "GPT-mod/art/cards/R18.png",
+    "sha256": "a1848379a0ed33b74aaa9e8194872a0d8bc4d50d79fd4466880da2c99c2f8fdc",
+    "original": "a1848379a0ed33b74aaa9e8194872a0d8bc4d50d79fd4466880da2c99c2f8fdc"
+  },
+  {
+    "no": "078",
+    "id": "R19",
+    "name": "一字千钧",
+    "file": "art/cards/R19.png",
+    "source": "GPT-mod/art/cards/R19.png",
+    "sha256": "c9da4cd9e61cb63ab7b855f52908f900eebb345be8fd7c2462467557dc4a76aa",
+    "original": "c9da4cd9e61cb63ab7b855f52908f900eebb345be8fd7c2462467557dc4a76aa"
+  },
+  {
+    "no": "079",
+    "id": "R20",
+    "name": "长夜将尽",
+    "file": "art/cards/R20.png",
+    "source": "GPT-mod/art/cards/R20.png",
+    "sha256": "066ab73ab5bdbde66bfd731dde8c8ff206e9c3d90bb14866e243526712a62ec9",
+    "original": "066ab73ab5bdbde66bfd731dde8c8ff206e9c3d90bb14866e243526712a62ec9"
+  },
+  {
+    "no": "080",
+    "id": "R21",
+    "name": "薄冰",
+    "file": "art/cards/R21.png",
+    "source": "GPT-mod/art/cards/R21.png",
+    "sha256": "1cd7041b26bdf1427fcca37c8149e87934906fca7a266d0bc1ec91b68829513b",
+    "original": "1cd7041b26bdf1427fcca37c8149e87934906fca7a266d0bc1ec91b68829513b"
+  },
+  {
+    "no": "081",
+    "id": "R22",
+    "name": "风眼",
+    "file": "art/cards/R22.png",
+    "source": "GPT-mod/art/cards/R22.png",
+    "sha256": "7a2c4cf405053fc86e01f81b05062b7a808d46d5a4619f723bc4ab34cf81fca5",
+    "original": "7a2c4cf405053fc86e01f81b05062b7a808d46d5a4619f723bc4ab34cf81fca5"
+  },
+  {
+    "no": "082",
+    "id": "R23",
+    "name": "重读",
+    "file": "art/cards/R23.png",
+    "source": "GPT-mod/art/cards/R23.png",
+    "sha256": "eaa11958de4420de527b5cd5f42ecea19456ce33afcc60d5c2d474921ab19af2",
+    "original": "eaa11958de4420de527b5cd5f42ecea19456ce33afcc60d5c2d474921ab19af2"
+  },
+  {
+    "no": "083",
+    "id": "R24",
+    "name": "吞云吐雾",
+    "file": "art/cards/R24.png",
+    "source": "卡面三审/改稿/R24.png",
+    "sha256": "10980ee1a99e42170a590aaffce2c4bdec18255b439bdeafd0720113cd86da2a",
+    "original": "b682f902f376e5707bff122769d5b421872926778683dc12ec178d304a0a8e1a"
+  },
+  {
+    "no": "084",
+    "id": "R25",
+    "name": "白龙过隙",
+    "file": "art/cards/R25.png",
+    "source": "GPT-mod/art/cards/R25.png",
+    "sha256": "bc0747d3171c27ecdf84895462553464b9a7e261b24302a415bc4fbbbd5ef5fd",
+    "original": "bc0747d3171c27ecdf84895462553464b9a7e261b24302a415bc4fbbbd5ef5fd"
+  },
+  {
+    "no": "085",
+    "id": "R26",
+    "name": "白龙形态",
+    "file": "art/cards/R26.png",
+    "source": "GPT-mod/art/cards/R26.png",
+    "sha256": "d998e49418b93c33dc43efcf3f2ab75f4a50cd718ce6762dbbfcdfc57ac1dfaf",
+    "original": "d998e49418b93c33dc43efcf3f2ab75f4a50cd718ce6762dbbfcdfc57ac1dfaf"
+  },
+  {
+    "no": "086",
+    "id": "A01",
+    "name": "一翼遮天",
+    "file": "art/ancient/A01.png",
+    "source": "GPT-mod/art/ancient/A01.png",
+    "sha256": "c8272f6b4bc5eeab7b4c8d6c336c3a187b7251062077739441ff148ab83b4ba5",
+    "original": "c8272f6b4bc5eeab7b4c8d6c336c3a187b7251062077739441ff148ab83b4ba5"
+  },
+  {
+    "no": "087",
+    "id": "A02",
+    "name": "未完之书",
+    "file": "art/ancient/A02.png",
+    "source": "GPT-mod/art/ancient/A02.png",
+    "sha256": "3c49b161efbb9896e944713cb7699e634bc112cabf6f606823153a9a9dc0d459",
+    "original": "3c49b161efbb9896e944713cb7699e634bc112cabf6f606823153a9a9dc0d459"
+  },
+  {
+    "no": "088",
+    "id": "M01",
+    "name": "遮雨",
+    "file": "art/cards/M01.png",
+    "source": "卡面五审/改稿/M01c.png",
+    "sha256": "61d85454b258325ff9826c40ff07b025f96e113f1d0ad1cf97a6ff35ee7e351e",
+    "original": "b74564d13ca1b4bc5eff4c834a083d57ebf73b9843a61f84687dcd9b6637ea64"
+  },
+  {
+    "no": "089",
+    "id": "M02",
+    "name": "抛绳",
+    "file": "art/cards/M02.png",
+    "source": "卡面复审/改稿/M02.png",
+    "sha256": "57d071eb67d81b2e92b07630ad6249b93cb3c789b06dd1393d1a2177a1357eed",
+    "original": "bcb7607903b8b816a26eddccf49b188cf7b7459b9880a190c0fb698d0bd36d0d"
+  },
+  {
+    "no": "090",
+    "id": "M03",
+    "name": "指路",
+    "file": "art/cards/M03.png",
+    "source": "GPT-mod/art/cards/M03.png",
+    "sha256": "e95526bd10a36ecfa845c2a57724053edb14b0eaa00d49763b507f521f074ab5",
+    "original": "e95526bd10a36ecfa845c2a57724053edb14b0eaa00d49763b507f521f074ab5"
+  },
+  {
+    "no": "091",
+    "id": "M04",
+    "name": "同舟",
+    "file": "art/cards/M04.png",
+    "source": "GPT-mod/art/cards/M04.png",
+    "sha256": "d468870f3e59b526929d0d45baac4968cb505f6acab6442267f8c1ad29254ccf",
+    "original": "d468870f3e59b526929d0d45baac4968cb505f6acab6442267f8c1ad29254ccf"
+  },
+  {
+    "no": "092",
+    "id": "M05",
+    "name": "接力",
+    "file": "art/cards/M05.png",
+    "source": "GPT-mod/art/cards/M05.png",
+    "sha256": "d476a684cd50f2fa30c321a7a7834a6faefa9303f8abcb307962a42d5287ca2d",
+    "original": "d476a684cd50f2fa30c321a7a7834a6faefa9303f8abcb307962a42d5287ca2d"
+  },
+  {
+    "no": "093",
+    "id": "T01",
+    "name": "落鳞",
+    "file": "art/cards/T01.png",
+    "source": "GPT-mod/art/cards/T01.png",
+    "sha256": "2ee8929ecfdae250598ad307c7f36cfa960ee95d1800980d4aa1426bb3e21eee",
+    "original": "2ee8929ecfdae250598ad307c7f36cfa960ee95d1800980d4aa1426bb3e21eee"
+  },
+  {
+    "no": "094",
+    "id": "D01",
+    "name": "趁天还没亮",
+    "file": "art/cards/D01.png",
+    "source": "GPT-mod/art/cards/D01.png",
+    "sha256": "9484c845e5a77b62b0058181e5166a7f88a09427b07e91ff07f27390a7dfed80",
+    "original": "9484c845e5a77b62b0058181e5166a7f88a09427b07e91ff07f27390a7dfed80"
+  },
+  {
+    "no": "095",
+    "id": "AILMENT-WITHER1",
+    "name": "凋萎 · 一",
+    "file": "art/ailments/Wither1.png",
+    "source": "GPT-mod/art/ailments/Wither1.png",
+    "sha256": "3cd53aa816de34ba3f665d2ba478518630cb3a653894a3bd4d4899deded2740a",
+    "original": "3cd53aa816de34ba3f665d2ba478518630cb3a653894a3bd4d4899deded2740a"
+  },
+  {
+    "no": "096",
+    "id": "AILMENT-WITHER2",
+    "name": "凋萎 · 二",
+    "file": "art/ailments/Wither2.png",
+    "source": "GPT-mod/art/ailments/Wither2.png",
+    "sha256": "1e74bc291c8c49aa48633b6ee374b799f136f3415ba76ba4dc76fe2d5d8f8d4d",
+    "original": "1e74bc291c8c49aa48633b6ee374b799f136f3415ba76ba4dc76fe2d5d8f8d4d"
+  },
+  {
+    "no": "097",
+    "id": "AILMENT-WITHER3",
+    "name": "凋萎 · 三",
+    "file": "art/ailments/Wither3.png",
+    "source": "GPT-mod/art/ailments/Wither3.png",
+    "sha256": "3501b842cb8cdece625e297894998aa1782f7480fd99783944bbb0adf90dfc69",
+    "original": "3501b842cb8cdece625e297894998aa1782f7480fd99783944bbb0adf90dfc69"
+  },
+  {
+    "no": "098",
+    "id": "AILMENT-WOUND",
+    "name": "伤口",
+    "file": "art/ailments/Wound.png",
+    "source": "GPT-mod/art/ailments/Wound.png",
+    "sha256": "1a3a66d84ee1be39c015c3ad31f9f0afb599570fa3018c0663a9c001ec9da3e9",
+    "original": "1a3a66d84ee1be39c015c3ad31f9f0afb599570fa3018c0663a9c001ec9da3e9"
+  },
+  {
+    "no": "099",
+    "id": "AILMENT-BURN",
+    "name": "灼伤",
+    "file": "art/ailments/Burn.png",
+    "source": "GPT-mod/art/ailments/Burn.png",
+    "sha256": "b59fae38131424a47759d0f78f1af129800319f5ddeae94ba73347d7ef6c6006",
+    "original": "b59fae38131424a47759d0f78f1af129800319f5ddeae94ba73347d7ef6c6006"
+  },
+  {
+    "no": "100",
+    "id": "AILMENT-DAZED",
+    "name": "晕眩",
+    "file": "art/ailments/Dazed.png",
+    "source": "GPT-mod/art/ailments/Dazed.png",
+    "sha256": "0e34a8b0a8aebdae8f3499981b948ef9ca762c0b3500a601ef3a9be9f9f557d0",
+    "original": "0e34a8b0a8aebdae8f3499981b948ef9ca762c0b3500a601ef3a9be9f9f557d0"
+  },
+  {
+    "no": "101",
+    "id": "AILMENT-SLIMED",
+    "name": "黏液",
+    "file": "art/ailments/Slimed.png",
+    "source": "GPT-mod/art/ailments/Slimed.png",
+    "sha256": "7c6e1843e759d7ce011116a67ac43809fd33a945bf671c2e77a3de6824bbdc33",
+    "original": "7c6e1843e759d7ce011116a67ac43809fd33a945bf671c2e77a3de6824bbdc33"
+  },
+  {
+    "no": "102",
+    "id": "AILMENT-VOID",
+    "name": "虚空",
+    "file": "art/ailments/Void.png",
+    "source": "GPT-mod/art/ailments/Void.png",
+    "sha256": "af7f8e0caeb83fede6fa39e7295ba6799f24af94868989826d2555b9e520f0d6",
+    "original": "af7f8e0caeb83fede6fa39e7295ba6799f24af94868989826d2555b9e520f0d6"
+  },
+  {
+    "no": "103",
+    "id": "AILMENT-SADNESS",
+    "name": "悲伤",
+    "file": "art/ailments/Sadness.png",
+    "source": "GPT-mod/art/ailments/Sadness.png",
+    "sha256": "a2fb70c01530ddaeb4a3f764ad528003d764f4ea84ff5e341d4fda1422b4233c",
+    "original": "a2fb70c01530ddaeb4a3f764ad528003d764f4ea84ff5e341d4fda1422b4233c"
+  },
+  {
+    "no": "104",
+    "id": "AILMENT-BECKON",
+    "name": "呼唤",
+    "file": "art/ailments/Beckon.png",
+    "source": "GPT-mod/art/ailments/Beckon.png",
+    "sha256": "212f1bc6152171d9849372d5245cdb8a82d3d89c2fcfa8010d83e042af26da97",
+    "original": "212f1bc6152171d9849372d5245cdb8a82d3d89c2fcfa8010d83e042af26da97"
+  },
+  {
+    "no": "105",
+    "id": "AILMENT-DEBRIS",
+    "name": "碎屑",
+    "file": "art/ailments/Debris.png",
+    "source": "GPT-mod/art/ailments/Debris.png",
+    "sha256": "a8a5cb28934dfea74fa59bf7c2138e2295a9af9e370e87c02329fca802c0d11e",
+    "original": "a8a5cb28934dfea74fa59bf7c2138e2295a9af9e370e87c02329fca802c0d11e"
+  },
+  {
+    "no": "106",
+    "id": "AILMENT-FRANTIC_ESCAPE",
+    "name": "狂乱逃离",
+    "file": "art/ailments/FranticEscape.png",
+    "source": "GPT-mod/art/ailments/FranticEscape.png",
+    "sha256": "85bc494a1807bad077cfb6ec94bceb6621f743eacdbac82ef1ec6a001b1950bd",
+    "original": "85bc494a1807bad077cfb6ec94bceb6621f743eacdbac82ef1ec6a001b1950bd"
+  },
+  {
+    "no": "107",
+    "id": "AILMENT-INFECTION",
+    "name": "感染",
+    "file": "art/ailments/Infection.png",
+    "source": "GPT-mod/art/ailments/Infection.png",
+    "sha256": "b2048b80e1005d586f19fdeb89785d15149a7be8b952d4273a6bcfac9ede304b",
+    "original": "b2048b80e1005d586f19fdeb89785d15149a7be8b952d4273a6bcfac9ede304b"
+  },
+  {
+    "no": "108",
+    "id": "AILMENT-SOOT",
+    "name": "煤灰",
+    "file": "art/ailments/Soot.png",
+    "source": "GPT-mod/art/ailments/Soot.png",
+    "sha256": "b5654bc9c1adc08076ebe515b4151f6e8961ec36fd733ead674e1fc963b177bc",
+    "original": "b5654bc9c1adc08076ebe515b4151f6e8961ec36fd733ead674e1fc963b177bc"
+  },
+  {
+    "no": "109",
+    "id": "AILMENT-TOXIC",
+    "name": "毒素",
+    "file": "art/ailments/Toxic.png",
+    "source": "GPT-mod/art/ailments/Toxic.png",
+    "sha256": "8c7480e42228e5698f9379aae15beb04289c79462a9e122c7f0adc46fb7154b8",
+    "original": "8c7480e42228e5698f9379aae15beb04289c79462a9e122c7f0adc46fb7154b8"
+  },
+  {
+    "no": "110",
+    "id": "AILMENT-AMNESIA",
+    "name": "失忆",
+    "file": "art/ailments/Amnesia.png",
+    "source": "GPT-mod/art/ailments/Amnesia.png",
+    "sha256": "25d38f0be82ef0c34e66a05e8046fe54dad5f1a89c5ce45647c37f74bfa74bcc",
+    "original": "25d38f0be82ef0c34e66a05e8046fe54dad5f1a89c5ce45647c37f74bfa74bcc"
+  },
+  {
+    "no": "111",
+    "id": "AILMENT-DISINTEGRATION",
+    "name": "瓦解",
+    "file": "art/ailments/Disintegration.png",
+    "source": "GPT-mod/art/ailments/Disintegration.png",
+    "sha256": "a260ebff443d54e72f66405e3841849b7a18d8c95b68dfc627073cca9e92eb94",
+    "original": "a260ebff443d54e72f66405e3841849b7a18d8c95b68dfc627073cca9e92eb94"
+  },
+  {
+    "no": "112",
+    "id": "AILMENT-MIND_ROT",
+    "name": "心灵腐化",
+    "file": "art/ailments/MindRot.png",
+    "source": "GPT-mod/art/ailments/MindRot.png",
+    "sha256": "2e8f3660c94446775a6e57b73eae48a85e07f4950ca617ed8d69bdaa0871f11d",
+    "original": "2e8f3660c94446775a6e57b73eae48a85e07f4950ca617ed8d69bdaa0871f11d"
+  },
+  {
+    "no": "113",
+    "id": "AILMENT-SLOTH",
+    "name": "懒惰",
+    "file": "art/ailments/Sloth.png",
+    "source": "GPT-mod/art/ailments/Sloth.png",
+    "sha256": "45b75975a89e4cfd8c75b4329d89bb1cd493af14779ddcd0e8dab285c0a2d07f",
+    "original": "45b75975a89e4cfd8c75b4329d89bb1cd493af14779ddcd0e8dab285c0a2d07f"
+  },
+  {
+    "no": "114",
+    "id": "AILMENT-WASTE_AWAY",
+    "name": "衰朽",
+    "file": "art/ailments/WasteAway.png",
+    "source": "GPT-mod/art/ailments/WasteAway.png",
+    "sha256": "835e9f5c666122ddb06c5e01a9c87006f4d4cc9d1d5e1deedb83a568381e7672",
+    "original": "835e9f5c666122ddb06c5e01a9c87006f4d4cc9d1d5e1deedb83a568381e7672"
+  },
+  {
+    "no": "115",
+    "id": "AILMENT-ASCENDERS_BANE",
+    "name": "进阶之灾",
+    "file": "art/ailments/AscendersBane.png",
+    "source": "GPT-mod/art/ailments/AscendersBane.png",
+    "sha256": "fb8a7e9c5f1d6a9b33da12f654005101f730c9d18d322d9f43a2ceea6fa155e6",
+    "original": "fb8a7e9c5f1d6a9b33da12f654005101f730c9d18d322d9f43a2ceea6fa155e6"
+  },
+  {
+    "no": "116",
+    "id": "AILMENT-BAD_LUCK",
+    "name": "霉运",
+    "file": "art/ailments/BadLuck.png",
+    "source": "GPT-mod/art/ailments/BadLuck.png",
+    "sha256": "58381c48c69c7c0194612624aed96eaeb1a12b68ba8557f3f7c4a48f3600633a",
+    "original": "58381c48c69c7c0194612624aed96eaeb1a12b68ba8557f3f7c4a48f3600633a"
+  },
+  {
+    "no": "117",
+    "id": "AILMENT-CLUMSY",
+    "name": "笨拙",
+    "file": "art/ailments/Clumsy.png",
+    "source": "GPT-mod/art/ailments/Clumsy.png",
+    "sha256": "edee81f32435e023cedb4d6373fdab74df2a0567203b9a7b878ad6d231ae125c",
+    "original": "edee81f32435e023cedb4d6373fdab74df2a0567203b9a7b878ad6d231ae125c"
+  },
+  {
+    "no": "118",
+    "id": "AILMENT-CURSE_OF_THE_BELL",
+    "name": "铃铛的诅咒",
+    "file": "art/ailments/CurseOfTheBell.png",
+    "source": "GPT-mod/art/ailments/CurseOfTheBell.png",
+    "sha256": "6f7d919cebf39e79cd4050728bf65ffece765bb86c99339251414732f47786b6",
+    "original": "6f7d919cebf39e79cd4050728bf65ffece765bb86c99339251414732f47786b6"
+  },
+  {
+    "no": "119",
+    "id": "AILMENT-DEBT",
+    "name": "债务",
+    "file": "art/ailments/Debt.png",
+    "source": "GPT-mod/art/ailments/Debt.png",
+    "sha256": "9e0e5d8609e3a6f050abaf6c16983722e9971a01a2d9d2105ff461d804a45b2a",
+    "original": "9e0e5d8609e3a6f050abaf6c16983722e9971a01a2d9d2105ff461d804a45b2a"
+  },
+  {
+    "no": "120",
+    "id": "AILMENT-DECAY",
+    "name": "腐朽",
+    "file": "art/ailments/Decay.png",
+    "source": "GPT-mod/art/ailments/Decay.png",
+    "sha256": "0ef29b5bab8d4880354391af9ef3dc50c62e681a9373347c70cc0ac69a35e81c",
+    "original": "0ef29b5bab8d4880354391af9ef3dc50c62e681a9373347c70cc0ac69a35e81c"
+  },
+  {
+    "no": "121",
+    "id": "AILMENT-DOUBT",
+    "name": "疑虑",
+    "file": "art/ailments/Doubt.png",
+    "source": "GPT-mod/art/ailments/Doubt.png",
+    "sha256": "55a9301a01b66e37f54078b9f5c0880a349d97033f99c2794d2ebd4d864093d1",
+    "original": "55a9301a01b66e37f54078b9f5c0880a349d97033f99c2794d2ebd4d864093d1"
+  },
+  {
+    "no": "122",
+    "id": "AILMENT-ENTHRALLED",
+    "name": "执迷",
+    "file": "art/ailments/Enthralled.png",
+    "source": "GPT-mod/art/ailments/Enthralled.png",
+    "sha256": "53f7e30b7aec518525c07cb9bbe14fc51b15b6817a896614132a05460a46935f",
+    "original": "53f7e30b7aec518525c07cb9bbe14fc51b15b6817a896614132a05460a46935f"
+  },
+  {
+    "no": "123",
+    "id": "AILMENT-FOLLY",
+    "name": "愚行",
+    "file": "art/ailments/Folly.png",
+    "source": "GPT-mod/art/ailments/Folly.png",
+    "sha256": "f759ff27ca23306fe4405968f609c0a15e6da06ee177775da14002233c40fe04",
+    "original": "f759ff27ca23306fe4405968f609c0a15e6da06ee177775da14002233c40fe04"
+  },
+  {
+    "no": "124",
+    "id": "AILMENT-GREED",
+    "name": "贪婪",
+    "file": "art/ailments/Greed.png",
+    "source": "GPT-mod/art/ailments/Greed.png",
+    "sha256": "d8cf808888946188fadf65a45772bee0055e4583ba217b048008e39cd037048b",
+    "original": "d8cf808888946188fadf65a45772bee0055e4583ba217b048008e39cd037048b"
+  },
+  {
+    "no": "125",
+    "id": "AILMENT-GUILTY",
+    "name": "愧疚",
+    "file": "art/ailments/Guilty.png",
+    "source": "GPT-mod/art/ailments/Guilty.png",
+    "sha256": "4fa731fe6c0de2a7daae6d3f770b1049e7ebf6d3e2c50a2903a8078a29fd44a9",
+    "original": "4fa731fe6c0de2a7daae6d3f770b1049e7ebf6d3e2c50a2903a8078a29fd44a9"
+  },
+  {
+    "no": "126",
+    "id": "AILMENT-INJURY",
+    "name": "受伤",
+    "file": "art/ailments/Injury.png",
+    "source": "GPT-mod/art/ailments/Injury.png",
+    "sha256": "5a150c19188a1e62fb1e9f40d3803eef66823165485dd5ea1576954d30d9ea20",
+    "original": "5a150c19188a1e62fb1e9f40d3803eef66823165485dd5ea1576954d30d9ea20"
+  },
+  {
+    "no": "127",
+    "id": "AILMENT-NORMALITY",
+    "name": "凡庸",
+    "file": "art/ailments/Normality.png",
+    "source": "GPT-mod/art/ailments/Normality.png",
+    "sha256": "220f895376e48557bfc8c1d5c32c1ee907b95c62e98bde77cc59570e8f36e390",
+    "original": "220f895376e48557bfc8c1d5c32c1ee907b95c62e98bde77cc59570e8f36e390"
+  },
+  {
+    "no": "128",
+    "id": "AILMENT-POOR_SLEEP",
+    "name": "睡眠不佳",
+    "file": "art/ailments/PoorSleep.png",
+    "source": "GPT-mod/art/ailments/PoorSleep.png",
+    "sha256": "c759be0901e66f0832cedc29f7d8870aee30e6a122c5c2783ddbf99489b9d827",
+    "original": "c759be0901e66f0832cedc29f7d8870aee30e6a122c5c2783ddbf99489b9d827"
+  },
+  {
+    "no": "129",
+    "id": "AILMENT-REGRET",
+    "name": "悔恨",
+    "file": "art/ailments/Regret.png",
+    "source": "GPT-mod/art/ailments/Regret.png",
+    "sha256": "a7fc06b7597264f40e79665fb3863e8b91382f2d8fa1267a0014e71bc2c7de2f",
+    "original": "a7fc06b7597264f40e79665fb3863e8b91382f2d8fa1267a0014e71bc2c7de2f"
+  },
+  {
+    "no": "130",
+    "id": "AILMENT-SHAME",
+    "name": "羞耻",
+    "file": "art/ailments/Shame.png",
+    "source": "GPT-mod/art/ailments/Shame.png",
+    "sha256": "83324a3e78874e999781e5553b78d7c80b1391aa55c500ddc7800c2071960f46",
+    "original": "83324a3e78874e999781e5553b78d7c80b1391aa55c500ddc7800c2071960f46"
+  },
+  {
+    "no": "131",
+    "id": "AILMENT-SPORE_MIND",
+    "name": "孢子心灵",
+    "file": "art/ailments/SporeMind.png",
+    "source": "GPT-mod/art/ailments/SporeMind.png",
+    "sha256": "f132fe2b2d0b1d21a3afcc4efaccba0a36ca38c1ae7769f3c0c4c1ebf37c0dd6",
+    "original": "f132fe2b2d0b1d21a3afcc4efaccba0a36ca38c1ae7769f3c0c4c1ebf37c0dd6"
+  },
+  {
+    "no": "132",
+    "id": "AILMENT-WRITHE",
+    "name": "苦恼",
+    "file": "art/ailments/Writhe.png",
+    "source": "GPT-mod/art/ailments/Writhe.png",
+    "sha256": "cc580c0b0473d451e121c97341c5c9d6657c7282adfa2371557183307fca6604",
+    "original": "cc580c0b0473d451e121c97341c5c9d6657c7282adfa2371557183307fca6604"
+  }
+]

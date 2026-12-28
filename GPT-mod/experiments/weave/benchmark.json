@@ -1,0 +1,46 @@
+{
+  "samples": 100,
+  "turns": 6,
+  "decks": [
+    "B03 B04 C01 C16 U13 C03 C06 B01 B02 U17",
+    "B03 B04 C01 C16 U13 C03 C06 B01 B02 U17 C04 C02 C05 B01 B02 B01 B02 C07 C08 U04 U11 C20 C19 C12 C01"
+  ],
+  "rows": [
+    {
+      "size": 10,
+      "dragon": "新白龙",
+      "plays": 26.55,
+      "opens": 13.56,
+      "bursts": 6,
+      "hit": 33.39,
+      "guard": 29.61
+    },
+    {
+      "size": 10,
+      "dragon": "旧白龙",
+      "plays": 26.55,
+      "opens": 13.56,
+      "bursts": 13.56,
+      "hit": 137.67,
+      "guard": 108.36
+    },
+    {
+      "size": 25,
+      "dragon": "新白龙",
+      "plays": 20.56,
+      "opens": 8.17,
+      "bursts": 6,
+      "hit": 26.64,
+      "guard": 36.36
+    },
+    {
+      "size": 25,
+      "dragon": "旧白龙",
+      "plays": 20.56,
+      "opens": 8.17,
+      "bursts": 8.17,
+      "hit": 51.63,
+      "guard": 42.14
+    }
+  ]
+}

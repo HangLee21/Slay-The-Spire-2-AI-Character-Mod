@@ -1,0 +1,13 @@
+{
+  "LIUBAI-P01.space": "手牌还有 {Slots} 个空位。",
+  "LIUBAI-P02.selectionScreenPrompt": "从弃牌堆选择1张牌加入手牌。它本回合少耗1点能量。",
+  "LIUBAI-P01.title": "鳞光露",
+  "LIUBAI-P01.description": "战斗中将2张落鳞+加入手牌。",
+  "LIUBAI-P01.shortDescription": "战斗中将2张落鳞+加入手牌。",
+  "LIUBAI-P02.title": "倒流沙",
+  "LIUBAI-P02.description": "战斗中从弃牌堆选择1张牌加入手牌。它本回合少耗1点能量。",
+  "LIUBAI-P02.shortDescription": "战斗中从弃牌堆选择1张牌加入手牌。它本回合少耗1点能量。",
+  "LIUBAI-P03.title": "明日酿",
+  "LIUBAI-P03.description": "本回合结束时可保留至多3张手牌。下回合开始时获得2点能量。",
+  "LIUBAI-P03.shortDescription": "本回合结束时可保留至多3张手牌。下回合开始时获得2点能量。"
+}

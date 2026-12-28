@@ -1,0 +1,9 @@
+{
+  "id": "tide",
+  "prompt": "Use case: precise-object-removal, fantasy game background clean plate for the artist's original interactive title illustration.\nEdit target: the attached wide original lavender sunrise painting of the harbor with a white dragon woman holding an origami boat on the right.\nRemove the entire foreground dragon woman and ALL of her accessories, her horns, hair, body, the little paper boat in her hands, her wings, tail, shoes, dress and their shadow from the right half of this painting. There must be no people or animals. Continue the lavender harbor, luminous sky, gently glimmering lavender water, distant stone arches and stone dock into that uncovered area. The dock runs across the bottom foreground up to the mooring post already at the far right. Keep the actual old sailing ship on the WATER at center and exactly the same existing architecture. No new ships, no new focal points. Preserve exact framing, composition, horizon, brush strokes, color temperatures and high quality impasto anime gouache of every unoccluded pixel. Especially preserve unpainted-over LEFT 50% and top edge pixel-for-pixel if possible, do not move the skyline or the ship, do not relight. Natural dimmer violet shadows on the right side to separate the future foreground character. Same landscape 16:9 full-bleed frame as input. No text or frame or logo or UI. This is ONLY the clean unoccupied harbor background.",
+  "refs": [
+    "art/world/select.png"
+  ],
+  "transparent_background": false,
+  "saved": "art/stage/tide.png"
+}

@@ -1,0 +1,19 @@
+{
+  "SEA_GLASS.CLAUDELADY-LADY_CLAUDE.title": "琥珀海玻璃",
+  "CLAUDELADY-L01.title": "橙花怀表",
+  "CLAUDELADY-L01.description": "每回合仅首次赴约有奖。攻击对生命最低的可攻击敌人造成 4 点固定伤害，技能获得 5 点固定格挡，能力抽 1 张牌。",
+  "CLAUDELADY-L01.flavor": "修表匠挑出卡住分针的花瓣。她等他一转身，又悄悄塞了回去。",
+  "CLAUDELADY-L01.descriptionWithAmount": "每回合仅首次赴约有奖。攻击对生命最低的可攻击敌人造成 4 点固定伤害，技能获得 5 点固定格挡，能力抽 1 张牌。",
+  "CLAUDELADY-L02.title": "不落座的十二点",
+  "CLAUDELADY-L02.description": "替换橙花怀表。每回合首次赴约照常领奖（攻击追击 4、技能固定格挡 5、能力抽 1）。若本回合亲手打出的第一张牌仍在弃牌堆，将那张牌拿回手中。",
+  "CLAUDELADY-L02.flavor": "“座位已经撤了。”她把自己的椅子往旁边挪了半寸。",
+  "CLAUDELADY-L02.descriptionWithAmount": "替换橙花怀表。每回合首次赴约照常领奖（攻击追击 4、技能固定格挡 5、能力抽 1）。若本回合亲手打出的第一张牌仍在弃牌堆，将那张牌拿回手中。",
+  "CLAUDELADY-L03.title": "上紧的发条",
+  "CLAUDELADY-L03.description": "每场战斗的首回合开始时，拨快 1 刻。",
+  "CLAUDELADY-L03.flavor": "她答应发条鸟，等宴会散了就还给它。",
+  "CLAUDELADY-L03.descriptionWithAmount": "每场战斗的首回合开始时，拨快 1 刻。",
+  "CLAUDELADY-L04.title": "第二把银匙",
+  "CLAUDELADY-L04.description": "每回合第二次赴约时，获得 1 点能量。",
+  "CLAUDELADY-L04.flavor": "一把搅茶，另一把敲醒睡着的客人。",
+  "CLAUDELADY-L04.descriptionWithAmount": "每回合第二次赴约时，获得 1 点能量。"
+}

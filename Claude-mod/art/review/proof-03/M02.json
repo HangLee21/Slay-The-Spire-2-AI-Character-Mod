@@ -1,0 +1,10 @@
+{
+  "id": "M02",
+  "file": "art/review/proof-03/M02.png",
+  "via": "built-in image_gen",
+  "prompt": "Identity preserving edit of image 1. Single complete borderless landscape fantasy card painting, exact aspect 25:19 (1440 x 1094). Keep original composition and the richly brushed, copper orange and blue shadow alla prima anime oil painting of image 1, directional pigment strokes, luminous impasto highlights, same delicate faces. Edit ONLY the surface of the curved tail in Image 1. This is a still life of two unsigned place cards with gilded rims and little burnt orange flowers, held up by a dragon's white tail, in a gently lit twilight dinner hall. Replace the fluffy feather-like texture on the entire curled tail with snug pearlescent white DRAGON SCALES, continuous surface like the curling tail shown in image 2 (anatomy of scales only). The silhouette is smooth. Arrange small regular interlocking staggered rows of rounded diamond-shaped slightly pointed scales wrapped flush over the cylindrical form and flowing with the curl. The scales shrink gradually toward the narrow tip. Sunlit ivory upper planes and soft lavender reflected shadows, tiny copper glints catching a few edges. Match elegant oil brushwork and light of image 1. Preserve its curling gesture, the tip touching the face of the lower card with a tiny contact shadow. Preserve the exact two BLANK unsigned place cards, their geometry, the orange-gold borders and rosettes, cropped fan, the deep blue green fabric, warm reflections and candlelit dining hall. No birds, no feathers, no leaves or fur on the tail, no fins, spines, extra limbs, people, bodies, characters or dragon heads anywhere. Single piece of fantasy still-life art exactly like Image 1. No text, no card frame, no lettering, no split panels or white borders. Keep the key gestures and expressions within middle 60 percent of height.",
+  "referenced_image_paths": [
+    "art/cards/M02.png",
+    "../GPT-mod/reference/gpt.png"
+  ]
+}

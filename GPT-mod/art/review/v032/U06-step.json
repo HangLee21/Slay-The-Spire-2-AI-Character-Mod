@@ -1,0 +1,9 @@
+{
+  "id": "U06-step",
+  "method": "image_gen",
+  "refs": [
+    "art/review/v032/U06.png"
+  ],
+  "prompt": "Edit the supplied original oil painting only. Keep the exact width, height and landscape framing of this image at 25:19, 1438 by 1093. Do not deviate in character identity, painterly quality, camera, pose outside the edit, palette or lighting. Preserve its delicate broken oil brushwork, rim-lit silhouettes and highlights, shapes and negative spaces. Avoid added spectacle or costume details. No lettering, border or text.\nOnly a small local addition in the bottom left. Anatomical continuity: just BELOW the belt, beneath the topmost billowing skirt layer at the back of her hips, show the exposed upper section of her ONE white dragon tail. The base emerges from the center of the back of the pelvis through an opening in the skirt, curves down and sweeps out the bottom left edge. Show overlapping smooth little ivory pearlescent scales picking up the golden rim light. This remains a restrained, secondary detail, much narrower than the hips. It is not attached to the belt or wing. Do not change the visible floral belt, white dress, two bat wings, sunrise, wind, ears, face, castle, entire upper body, or grass. Absolutely preserve the wing as the main focal point.",
+  "saved": "art/review/v032/U06-step.png"
+}

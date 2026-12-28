@@ -1,0 +1,20 @@
+{
+  "id": "EXPOSE",
+  "name": "暴露",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "透过放大镜看见铜甲虫开裂的外壳和裸露的发光核心。",
+  "refs": [
+    "art/cards/pinpoint_v2.png",
+    "art/cards/deadly_poison.png"
+  ],
+  "prompt": "Use case: stylized-concept. Create one original standalone full-bleed fantasy oil painting. Horizontal landscape, 25:19 ratio very close to 4:3. Clear and forceful even as a 250 x 190 thumbnail.\nExpose. Reference 1 for the sculpted golden metal. Reference 2 solely for the bold chartreuse contrast. Totally different composition. A single fantastical copper scarab automaton on deep midnight blue slate, seen obliquely from above. Its small triangular head toward bottom left, dark bronze legs reduced to ink-like hooks, its large domed back center-right. A single thick dark blued-steel magnifying glass with a handle projecting off the lower RIGHT edge is held OVER its back. The circular lens should fill HALF the canvas. Inside that lens the copper wing covers are visibly pried apart in two broken slabs, exposing a single brilliant yellow-green faceted crystal heart in a dark hollow, impossibly vulnerable. Outside that circle, the beetle's armor appears dark, smooth and closed. Use one powerful pale blue crescent on the glass rim to convey the lens without hiding the exposed core. Tiny bolts at most. Emphasize copper against dark Prussian blue, a single searing slash of yellow-green. A simple strong visual puzzle. No hands, humans, faces, skulls, arrows, floating coins, grid, targeting reticles, light rays, gears or letters.\nMatch the attached references in physical paint handling. Heavily loaded palette knife, palpable broken ridges, coarse bristle scrapes and dry edges. Carve out angular planes with a few decisive strokes, deep quiet shadows and an unmistakable silhouette. A single punchy visual idea. Absolutely no letters, text, numerals, logos, frames, borders, interface, panels, collage, signatures or watermark. Avoid smooth vector outlines, airbrushing, photorealism, rendered CGI, fine clutter and cinematic special effects.",
+  "saved": "art/cards/expose.png",
+  "alt": "放大镜下的铜甲虫外壳开裂，露出一块黄绿色的晶石。",
+  "px": [
+    1438,
+    1093
+  ],
+  "no": "73",
+  "sha256": "e8c95f3035e1fe7d1580b1e2400f9a13a2f2a937a27fb220903d36f60789360f"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "paper",
+  "refs": [
+    "art/hands/point.png"
+  ],
+  "prompt": "Edit the supplied arm sprite to make ONE new gesture. Same 743 by 2116 vertical format, TRUE transparency. Change ONLY the bare hand in the top 30% of the image, keep the wrist, knotted silk cord, forearm, sleeve, position, size, clothing and bottom 70% exactly where they are. DO NOT enlarge hand. Maintain original OIL PAINT texture and the same lighting. Keep the BACK of the RIGHT hand facing us. No other objects or effects. Replace the pointing pose ENTIRELY. Gesture: PAPER. Open spread hand. Exactly 5 widely splayed fingers with beautiful clear gaps between, fully extended and visible, the natural bare hand seen from the back with all five short nails visible. The THUMB fans far LEFT, lower and shorter. The four long fingers are all separated, pointing up like a gentle fan, index left, longest middle finger in center, ring just right of middle, shorter little pinky angled right. Thumb plus FOUR other digits, 5 in total. All fingertips stay inside the frame, clear transparent space at either side. No cropped fingers.",
+  "saved": "art/hands/paper.png"
+}

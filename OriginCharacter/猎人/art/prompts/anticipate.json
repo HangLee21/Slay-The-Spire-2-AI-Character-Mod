@@ -1,0 +1,20 @@
+{
+  "id": "ANTICIPATE",
+  "name": "预判",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "把即将来袭的火团画进骨面具的眼窝，表现猎人的预判。",
+  "refs": [
+    "art/cards/piercing_wail.png",
+    "art/cards/deadly_poison.png"
+  ],
+  "prompt": "Use case: stylized-concept. Create one original standalone full-bleed fantasy oil painting. Horizontal landscape, 25:19 ratio very close to 4:3. Clear and forceful even as a 250 x 190 thumbnail.\nAnticipate, a quiet instant of foresight. Reference 1 shows the adult huntress's ivory pointed avian half-mask, dark moss hood and long white hair. Reference 2 is solely for how physical thick paint curls into a whirlpool. A new, EXTREME close-up that fills the canvas: a single black almond-shaped eye opening in the carved ivory bird mask occupies the central half of the painting. Beak slopes off the left margin, just a few cream hair ribbons and a strip of moss hood along the top, crop out mouth, body and antlers. In the deep ink-violet eye opening we see a perfectly legible reflection of one incoming fireball, its round hot golden center and tangerine whorl trailing a tapering comet tail toward the upper left, tiny licking edge of flame. No literal eyeball, no iris, no eyelashes. The brilliant amber reflection kisses the lower ridge of the bone. One dominant shape of bone in pale chalk, raw umber and muted lavender against dark aubergine shadows. Stillness, menace, graphic simplicity. No skull-smoke face, no birds, no distant scene.\nMatch the attached references in physical paint handling. Heavily loaded palette knife, palpable broken ridges, coarse bristle scrapes and dry edges. Carve out angular planes with a few decisive strokes, deep quiet shadows and an unmistakable silhouette. A single punchy visual idea. Absolutely no letters, text, numerals, logos, frames, borders, interface, panels, collage, signatures or watermark. Avoid smooth vector outlines, airbrushing, photorealism, rendered CGI, fine clutter and cinematic special effects.",
+  "saved": "art/cards/anticipate.png",
+  "alt": "象牙色骨面具的眼窝映出一团拖着橙金色尾焰的火球。",
+  "px": [
+    1438,
+    1093
+  ],
+  "no": "67",
+  "sha256": "e1ba39304da9a5a86d387aa3838e73131da27e187a524000c23f95f4624b84d5"
+}

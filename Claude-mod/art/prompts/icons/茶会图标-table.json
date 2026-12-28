@@ -1,0 +1,104 @@
+[
+  {
+    "id": "U10",
+    "file": "art/icons/U10.png",
+    "caption": "留座用的橙缎带，结下两条短尾随风卷起。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/icons/U10.png",
+        "prompt": "Use case: style-transfer. Create a single new miniature fantasy game ability icon ISOLATED ON GENUINE TRANSPARENT ALPHA, 1:1 square canvas. Image 1 is our existing hand-painted inventory icon; match its visual weight, dark contour, oil strokes, narrow rim light, warm palette and transparent background only. No pocket watch, dial or crown. Image 2 shows the new subject in our painting, extract and simplify that motif into its own unique game icon. A single plump BRIGHT TANGERINE SATIN BOW, the bow that reserves a chair in the second image. Face on, tipped slightly anticlockwise. Two big round folded loops on either side, pinched by a strong chunky central silk knot with one honey glint. Exactly two broad, short, uneven ribbon tails curve down and apart in an airy elegant S, the right one turned up to reveal the red-orange reverse like the windblown ribbon in image 2. Big simple gleaming orange forms, deep russet inner folds. Just the knotted orange ribbon standing alone, no band running behind it, no chair, card, flower, snow, landscape, accessories or gold ornament. One compact and instantly readable silhouette at 48 pixels. Center it, completely visible, filling about 88 percent of the square with a clear margin on every side. Use a few strong luminous planes and rich dark shapes. Chunky alla prima brush strokes, thick lively honey gold and ivory highlights on the upper left, inky plum shadows, firm very dark brown painted contour as in image 1. Genuine transparent background all around and in any openings. No trim outside the silhouette. No image tile, base plate, UI frame, backdrop, floor, glow, rays, floating sparks, cast shadow, decorative border, sticker edge, scene, lettering, numbers, watermark, figures, hands, lifelike photo or 3D render.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png",
+          "art/cards/U10.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U11",
+    "file": "art/icons/U11.png",
+    "caption": "一只蓝花小瓷盘碎成三片，金边还围着同一朵花。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/icons/U11.png",
+        "prompt": "Use case: style-transfer. Create a single new miniature fantasy game ability icon ISOLATED ON GENUINE TRANSPARENT ALPHA, 1:1 square canvas. Image 1 is our existing hand-painted inventory icon; match its visual weight, dark contour, oil strokes, narrow rim light, warm palette and transparent background only. No pocket watch, dial or crown. Image 2 shows the new subject in our painting, extract and simplify that motif into its own unique game icon. A little white porcelain side plate painted with ONE bold cobalt blue five-petal flower and two broad blue leaves that run across its center. Outermost rim a single narrow brushed-gold line. Shattered in the dance: show this ONE ceramic plate in exactly THREE chunky irregular pieces, almost reassembled into its original circle. A curved central piece, one distinct wedge at upper right and a second smaller one at lower left. Two broad jagged TRANSPARENT clefts separate the pieces, visible from edge to edge at thumbnail size. Tilt the loose shards slightly as if whirling in a circle. Face on, blue-grey bevels show the broken edges. Keep those three forms large, compact and legible. No person, tiny shards, cup handle, dancer, legs, leaves beyond the painted design, background or debris. One compact and instantly readable silhouette at 48 pixels. Center it, completely visible, filling about 88 percent of the square with a clear margin on every side. Use a few strong luminous planes and rich dark shapes. Chunky alla prima brush strokes, thick lively honey gold and ivory highlights on the upper left, inky plum shadows, firm very dark brown painted contour as in image 1. Genuine transparent background all around and in any openings. No trim outside the silhouette. No image tile, base plate, UI frame, backdrop, floor, glow, rays, floating sparks, cast shadow, decorative border, sticker edge, scene, lettering, numbers, watermark, figures, hands, lifelike photo or 3D render.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png",
+          "art/cards/U11.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U12",
+    "file": "art/icons/U12.png",
+    "caption": "琥珀茶汤落进金边花杯，漾出一圈涟漪。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/icons/U12.png",
+        "prompt": "Use case: style-transfer. Create a single new miniature fantasy game ability icon ISOLATED ON GENUINE TRANSPARENT ALPHA, 1:1 square canvas. Image 1 is our existing hand-painted inventory icon; match its visual weight, dark contour, oil strokes, narrow rim light, warm palette and transparent background only. No pocket watch, dial or crown. Image 2 shows the new subject in our painting, extract and simplify that motif into its own unique game icon. A single plump ivory TEACUP being refilled, golden curled handle on the right with a true transparent hole, broad gilt rim, short pedestal foot. Tilt the cup towards us in three quarters, so the liquid surface is clearly visible in a wide ellipse. On the white belly a single motif of three big painted orange petals just like the porcelain in image 2. A short graceful curving stream of bright AMBER TEA plunging into the dark red tea inside the cup; one round bright ripple at impact. The thick golden stream arcs down from upper left to center like the tapered comma of a liquid splash, its large rounded upper end entirely visible, inside the canvas. Make the falling arc and the cup one combined silhouette. Keep all of these forms large and clear. No teapot, spout, spoon, saucer, table, window, room, steam, reflection of scenery or separate droplets. One compact and instantly readable silhouette at 48 pixels. Center it, completely visible, filling about 88 percent of the square with a clear margin on every side. Use a few strong luminous planes and rich dark shapes. Chunky alla prima brush strokes, thick lively honey gold and ivory highlights on the upper left, inky plum shadows, firm very dark brown painted contour as in image 1. Genuine transparent background all around and in any openings. No trim outside the silhouette. No image tile, base plate, UI frame, backdrop, floor, glow, rays, floating sparks, cast shadow, decorative border, sticker edge, scene, lettering, numbers, watermark, figures, hands, lifelike photo or 3D render.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png",
+          "art/cards/U12.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U32",
+    "file": "art/icons/U32.png",
+    "caption": "银叉和餐刀交叠在一起，两只柄端都嵌着小金花。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/icons/U32.png",
+        "prompt": "Use case: style-transfer. Create a single new miniature fantasy game ability icon ISOLATED ON GENUINE TRANSPARENT ALPHA, 1:1 square canvas. Image 1 is our existing hand-painted inventory icon; match its visual weight, dark contour, oil strokes, narrow rim light, warm palette and transparent background only. No pocket watch, dial or crown. Image 2 shows the new subject in our painting, extract and simplify that motif into its own unique game icon. One EXTRA SET of silver cutlery. Exactly TWO implements only. Cross a single beautiful dinner fork and a single matching, broad, round-ended blunt butter knife into a strong, symmetrical X. Fork on top, running from upper LEFT to lower RIGHT, four bold separated tines with clearly visible transparent gaps. SILVER dinner knife runs behind from upper RIGHT to lower LEFT; both handles visibly continue in straight lines across the middle. Both antique silver handles are short, thick and smoothly rounded at the ends, each with a single little stamped orange-gold daisy and a warm golden edge, exactly like the pair in image 2. Large bright ivory, silver and pale lavender planes on the blade and prongs, deep indigo on the shadow sides. The meeting point of the two pieces is at the exact center. Leave the four spaces in the X completely transparent. No plate, other silverware, swords, background disc, napkin, hands, fingers or fabric. One compact and instantly readable silhouette at 48 pixels. Center it, completely visible, filling about 88 percent of the square with a clear margin on every side. Use a few strong luminous planes and rich dark shapes. Chunky alla prima brush strokes, thick lively honey gold and ivory highlights on the upper left, inky plum shadows, firm very dark brown painted contour as in image 1. Genuine transparent background all around and in any openings. No trim outside the silhouette. No image tile, base plate, UI frame, backdrop, floor, glow, rays, floating sparks, cast shadow, decorative border, sticker edge, scene, lettering, numbers, watermark, figures, hands, lifelike photo or 3D render.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png",
+          "art/cards/U32.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U34",
+    "file": "art/icons/U34.png",
+    "caption": "两道折痕分出四块夕照，右下角印着一朵橙色小花。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/icons/U34.png",
+        "prompt": "Use case: style-transfer. Create a single new miniature fantasy game ability icon ISOLATED ON GENUINE TRANSPARENT ALPHA, 1:1 square canvas. Image 1 is our existing hand-painted inventory icon; match its visual weight, dark contour, oil strokes, narrow rim light, warm palette and transparent background only. No pocket watch, dial or crown. Image 2 shows the new subject in our painting, extract and simplify that motif into its own unique game icon. A single little square of handmade ivory paper unfolded after being folded twice, tilted by about 12 degrees anticlockwise. The two strong crossed creases meeting at the center divide the sheet into exactly FOUR nearly square panels, each set at a different angle, with a broad highlight along one ridge and a deep warm shadow in the other crease. The four unmistakable paper planes catch four shades of sunset: warm white, honey yellow, apricot peach, light lavender. Give the outside silhouette life by gently flexing the corners at the creases. A thin glimmer of gold at the very edge of the sheet. In the LOWER RIGHT panel ONLY, ONE simple flat painted orange flower with a dot center and eight bold petals, enlarged from the mark in the reference to fill that panel. Other three panels unmarked. Crisp luminous paper against alpha, like a freshly unfolded note. No lines of writing, no fruit or peel, no frame, window, table, pen or folded envelope. One compact and instantly readable silhouette at 48 pixels. Center it, completely visible, filling about 88 percent of the square with a clear margin on every side. Use a few strong luminous planes and rich dark shapes. Chunky alla prima brush strokes, thick lively honey gold and ivory highlights on the upper left, inky plum shadows, firm very dark brown painted contour as in image 1. Genuine transparent background all around and in any openings. No trim outside the silhouette. No image tile, base plate, UI frame, backdrop, floor, glow, rays, floating sparks, cast shadow, decorative border, sticker edge, scene, lettering, numbers, watermark, figures, hands, lifelike photo or 3D render.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png",
+          "art/cards/U34.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "A02",
+    "file": "art/icons/A02.png",
+    "caption": "深蓝切面墨瓶里，浮着一朵金蕊白花。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/icons/A02.png",
+        "prompt": "Use case: style-transfer. Create a single new miniature fantasy game ability icon ISOLATED ON GENUINE TRANSPARENT ALPHA, 1:1 square canvas. Image 1 is our existing hand-painted inventory icon; match its visual weight, dark contour, oil strokes, narrow rim light, warm palette and transparent background only. No pocket watch, dial or crown. Image 2 shows the new subject in our painting, extract and simplify that motif into its own unique game icon. The antique open cobalt-blue cut glass INKWELL with one ivory-white orange blossom floating in the dark ink, the object visible at lower right in image 2. Show that one bottle by itself. Chunky squat softly faceted dark sapphire body, broad shoulders, a short wide neck and a large polished brass lip, viewed from above in three quarters. One brilliant loose WHITE five-petal flower with a cluster of golden stamens floats visibly on the midnight ink inside the circular mouth, two petals just overlapping the far edge. Make the opening and that one star-shaped flower deliberately big so this is instantly legible on a game status bar. Very dark indigo ink under the white petals, vivid cobalt reflected light in the cut sides of the glass, a golden gleam on the warm lip. No leaves, stem, cap, label, watch, book, quill, pen, hands, window or table. One compact and instantly readable silhouette at 48 pixels. Center it, completely visible, filling about 88 percent of the square with a clear margin on every side. Use a few strong luminous planes and rich dark shapes. Chunky alla prima brush strokes, thick lively honey gold and ivory highlights on the upper left, inky plum shadows, firm very dark brown painted contour as in image 1. Genuine transparent background all around and in any openings. No trim outside the silhouette. No image tile, base plate, UI frame, backdrop, floor, glow, rays, floating sparks, cast shadow, decorative border, sticker edge, scene, lettering, numbers, watermark, figures, hands, lifelike photo or 3D render.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png",
+          "art/cards/A02.png"
+        ]
+      }
+    ]
+  }
+]

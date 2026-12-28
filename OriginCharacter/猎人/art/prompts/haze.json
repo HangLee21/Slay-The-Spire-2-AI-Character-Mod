@@ -1,0 +1,18 @@
+{
+  "id": "HAZE",
+  "name": "迷雾",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "用一道道灰绿厚涂抹掉伸向前方的口鼻，让一双双眼睛沿雾气渐次淡去。",
+  "alt": "三头长耳兽隐在浅绿色浓雾里，前方暗色的长吻下方露出一只爪子。",
+  "refs": [
+    "art/cards/mirage.png",
+    "art/cards/noxious_fumes.png"
+  ],
+  "prompt": "Use case: style-transfer. Make ONE original horizontal landscape illustration in our established small card painting series. Full bleed to all four edges, landscape 25:19, 1438 by 1094. Use the supplied paintings for the quality of the paint and character continuity only. Design for a tiny 250 x 190 viewing size. Large blocky shadows, sharp stylized silhouettes cut from fields of directional brushwork. A real loaded broad flat brush, thick raised palette-knife streaks, dry bristle breaks, scratched negative edges like woodcut, two or three rich colors against almost black. Bold brushstrokes can lose whole contours. Very few small accents, almost unfinished in the shadows. No text, borders, UI, frames, typography, logos, signatures or symbols. No photographic anatomy, 3D, airbrush, photorealism, digital glows, clutter, sparkles, particle effects or smooth generic fantasy art.\nHAZE. A deliberately pale, high-key picture of an ambush in a green fog. Ghostly and strange, like a Japanese woodcut cut into very thick oil paint. A small pack of THREE menacing long-eared jackal-like beasts has suddenly gone blind. Seen side-on from just below the drifting bank of fog. The nearest large thin angular navy-black muzzle and tall triangular ears thrust into the picture from the RIGHT edge sniffing vainly to the left, ONE lonely sliver of yellow eye. A broad sweeping band of opaque pale mint-green poison haze wipes ACROSS that muzzle so we lose the mouth. Lower in the fog just a hint of a claw. At middle distance a smaller slate-teal beast silhouette with its nose lifted, turned the opposite way. The furthest animal, only two ears and a single mark like a bone in the pale distance. The beasts' shoulders and bodies are gone, swallowed whole in the haze. Aim for different jagged and unmistakably animal outlines emerging at different depths. Three fat, slowly overlapping low horizontal seas of icy celadon, faint wasabi yellow and muted green-grey pigment incompletely scraped over each other. A single vein of very yellow-green fumes passing under them. Dramatic cut edges and palette knife impasto, sharp silhouettes with ragged fur, no soft gradients. Plentiful light empty fog left of center. Fog that feels quiet and HEAVY, no mountain, ground, water, sky, background detail, humanoids, flowers or trees. Reference 1 only for the hidden contours and paint, reference 2 only for weight of the vapour, no specific objects from either. No beetles, arrows, antlers, masks, hunters, blood, or weapons. Pure moody illustration.",
+  "saved": "art/cards/haze.png",
+  "px": [
+    1486,
+    1058
+  ]
+}

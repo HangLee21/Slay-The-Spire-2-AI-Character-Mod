@@ -1,0 +1,12 @@
+{
+  "id": "U13",
+  "prompt": "Revise the FIRST artwork, a user-provided original illustration of the white dragon lady Liubai for her card deck. One finished landscape full-bleed painting, exactly the first image’s wide 25:19 aspect, no border, text, symbols, logos, marks, or split views. Preserve its handmade oil painting language and visual simplicity. Broad confident directional bristle strokes and solid planes of broken color, soft lavender-violet shadows, pearl-white and buttery warm light, strong silhouette at tiny card size. Only a few crisp edges at focus. No glossy digital polish, noise filter, busy sparkles or hard black outlines. Completely rethink RETURNING SNOW around the dragon lady. The original three separate sweeping crescent gusts inspire the action. A dynamic close waist-up view of Liubai in mid spin, centered slightly left looking over her right shoulder. Silver hair and sleeve, two lilac wings and her skirt echo the rotation. A single wide swirling ribbon of windblown SNOW sweeps from behind at left and spirals across the foreground at the lower edge. THREE distinct white, crescent-shaped scale blades of snow fan outward to the right in perspective, a lyrical triple ricochet, clear against a dark violet snow-covered mountain pass. She herself is the largest shape and her silhouette is clean. Keep her amethyst eyes, confident smile, swept silver hair, high white collar, horns and silk knot as references 2,3. Reference 4 establishes her anatomy. Hands and feet out of crop. No crowds, no tiny confetti, no other creatures, no blizzard clutter. Additional images are ONLY reference for the identity, costume or brushwork as specified. Do not copy their scene or layout.",
+  "paths": [
+    "../../GPT-mod/art/cards/U13.png",
+    "../../GPT-mod/art/cards/D01.png",
+    "../../GPT-mod/art/cards/R02.png",
+    "../../GPT-mod/reference/gpt.png"
+  ],
+  "label": "U13",
+  "source": "exec-19c5cd44-f03b-4a88-9bb8-8a04738d146b.png"
+}

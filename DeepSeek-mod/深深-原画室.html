@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self' file: 'unsafe-inline';style-src 'unsafe-inline';img-src 'self' file:;base-uri 'none'">
+<title>海巷饭铺 · 深深原画室</title>
+<style>
+:root{color-scheme:dark;--ink:#f7f2e4;--sea:#94d5da;--amber:#ffda97;--line:#344459;--dim:#adc1cd;font:16px/1.6 "Microsoft YaHei UI","PingFang SC",sans-serif;color:var(--ink);background:#0e1c2a}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(#172b42,#0c1826 min(76vw,960px))}main{max-width:1480px;width:92vw;margin:auto}h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:"Source Han Serif SC","STZhongsong","SimSun",serif}h1{font-size:clamp(32px,5vw,76px);letter-spacing:.06em;line-height:1.25}h2{font-size:clamp(25px,3vw,40px);line-height:1.25}h3{font-size:20px}
+a,button{font:inherit;text-decoration:none;cursor:pointer;color:var(--sea)}a:hover,button:hover{color:var(--amber)}
+button{border:0;background:transparent;padding:0}button:focus-visible,a:focus-visible{outline:2px solid var(--amber);outline-offset:4px}img{display:block;width:100%}
+header,.links,nav,footer,.caption,.shelf,.bottom{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px}header,.shelf,.bottom,footer{justify-content:space-between}header{padding:22px 0;font-size:14px}.sign{font:700 22px/1.4 "SimSun",serif;letter-spacing:.22em;color:var(--amber)}
+.feature{display:grid;grid-template-columns:1.65fr 1fr;background:#102038;border-radius:12px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 65px #08132066}.feature button img{min-height:100%;object-fit:cover}.feature button{display:flex;cursor:zoom-in}.feature article{margin:auto;padding:28px clamp(22px,3.3vw,64px)}.over{color:var(--amber);letter-spacing:.22em;font-size:14px;margin-bottom:14px}.feature p{font:500 clamp(17px,1.55vw,23px)/1.85 "SimSun",serif;margin:16px 0 24px}
+.shelf{margin:42px 0 18px}.shelf p,small{color:var(--dim);font-size:14px}nav{padding:8px 0 24px;gap:7px 8px}nav button,dialog button{padding:6px 13px;border-radius:6px;border:1px solid var(--line);font-size:14px}
+nav button[aria-pressed=true]{color:#102238;border-color:var(--amber);background:var(--amber)}
+#wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 18px}#wall.story{grid-template-columns:repeat(2,minmax(0,1fr))}
+.shot{display:block;cursor:zoom-in;width:100%;overflow:hidden;background:#08121f;border-radius:6px;box-shadow:0 6px 12px #08132044}.shot img{aspect-ratio:1.32;object-fit:cover}.shot img:not([src]){visibility:hidden}.story .shot img{aspect-ratio:16/9}.gear .shot{background:radial-gradient(ellipse at center,#2942596b,transparent 70%);box-shadow:none}.gear .shot img{object-fit:contain}.shot:hover img{filter:brightness(1.09)}
+.caption{padding:9px 1px 0;gap:5px 12px}.caption small{font-family:Consolas,monospace;color:var(--amber)}.caption a{margin-left:auto;font-size:13px}footer{border-top:1px solid var(--line);padding:24px 0;margin-top:44px;font-size:14px}
+dialog{max-width:97vw;max-height:96dvh;overflow:auto;width:fit-content;margin:auto;padding:0;background:#102034;border:1px solid var(--line);border-radius:7px}dialog::backdrop{background:#030b14de}#large{width:auto;max-height:78dvh;max-width:96vw;margin:auto;object-fit:contain;cursor:zoom-out}.bottom{padding:14px 18px;gap:8px;max-width:95vw}.bottom span{font:600 19px "SimSun",serif}.bottom .links{gap:10px}
+@media(max-width:1050px){#wall{grid-template-columns:repeat(3,minmax(0,1fr))}.feature{grid-template-columns:1.26fr 1fr}.feature article{padding:20px}}
+@media(max-width:760px){#wall{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 10px}#wall.story{grid-template-columns:1fr}.feature{display:block}.feature p{margin:8px 0 12px}.over{margin-bottom:8px;font-size:12px}header{padding:12px 0}.sign{font-size:20px}.shelf{margin:22px 0 10px}.links{gap:14px}nav{padding-bottom:15px;gap:6px}nav button{padding:5px 9px;font-size:13px}.caption{gap:2px 6px}.caption a{display:none}h3{font-size:16px}.caption small{font-size:12px}#large{max-height:68dvh}.bottom{padding:11px;justify-content:center;font-size:14px}}
+</style>
+</head>
+<body><main>
+<header><div class="sign">深深　·　原画室</div><div class="links"><a href="深深-轻量画册.html#gallery/faces">翻带字牌面</a><a href="深深-轻量画册.html#play/spoon">试一手 ↗</a></div></header>
+<section class="feature"><button id="opener" aria-label="看大图"><img src="art/story/E01.png" alt="深深敲了两下饭盆，两位姐姐探出窗来"></button><article><div class="over">海巷饭铺　/　第一幕</div><h1>有事敲三下</h1><p>哐。哐。<br>第三下还没落下，<br>楼上两扇窗户已经推开了。</p><a href="深深-轻量画册.html#adventure/E01">“人，现在说早安，来得及吗？”　→</a></article></section>
+<section class="shelf" id="shelf"><h2 id="heading">原画</h2><p>点图放大，左右翻页。原始 PNG 可单独打开。</p></section>
+<nav aria-label="画稿分类"></nav><div id="wall"></div>
+<footer><span>深深　·　你那份是三</span><a href="深深-轻量画册.html">回到轻量画册和试牌桌　→</a></footer>
+</main>
+<dialog><img id="large" alt="点击退出" tabindex="0"><div class="bottom"><span id="caption"></span><div class="links"><button id="prev" aria-label="上一幅">←</button><button id="next" aria-label="下一幅">→</button><a id="raw" target="_blank" rel="noopener">原始 PNG</a><a id="jump">看文字</a><button id="close">关闭</button></div></div></dialog>
+<script src="art/画名.js"></script>
+<script>
+const $=id=>document.getElementById(id),pane=document.querySelector("dialog"),names=window.ART_TITLES||{};
+const bins=[["B",4,"初始"],["C",20,"普通"],["U",35,"罕见"],["R",26,"稀有"],["A",2,"先古"],["M",5,"联机"],["T",1,"衍生"],["L",10,"遗物"],["P",3,"药水"],["E",3,"奇遇"],["N",9,"先古之民"]];
+const lists=Object.fromEntries(bins.map(([k,n])=>[k,Array.from({length:n},(_,i)=>k+String(i+1).padStart(2,"0"))]));
+const file=id=>"art/"+("LP".includes(id[0])?"items":"EN".includes(id[0])?"story":"cards")+"/"+id+".png";
+const link=id=>"深深-轻量画册.html#"+("LP".includes(id[0])?"gallery/"+id:"EN".includes(id[0])?"adventure/"+id:"book/"+id);
+const row=[["all",93,"全部牌"],...bins];let group=[],shown=[],idx=0,active="all";
+const observer=typeof IntersectionObserver==="function"?new IntersectionObserver(entries=>{
+ for(const {target:img,isIntersecting} of entries){
+  if(!img.isConnected)continue;
+  if(isIntersecting)img.src=img.dataset.path;
+  else img.removeAttribute("src");
+ }
+},{rootMargin:"90px 0px"}):null;
+function view(k){
+ observer?.disconnect();
+ active=Object.hasOwn(lists,k)?k:"all";
+ group=active==="all"?bins.slice(0,7).flatMap(([s])=>lists[s]):lists[active];
+ $("heading").textContent=row.find(([s])=>s===active)[2]+"　·　"+group.length+" 幅";
+ document.querySelector("nav").innerHTML=row.map(([key,n,t])=>'<button aria-pressed="'+(key===active)+'" data-group="'+key+'">'+t+' '+n+'</button>').join("");
+ $("wall").className="EN".includes(active)?"story":"LP".includes(active)?"gear":"";
+ $("wall").innerHTML=group.map(id=>'<figure><button class="shot" data-art="'+id+'"><img loading="lazy" decoding="async" data-path="'+file(id)+'" alt="'+(names[id]||id)+'"></button><figcaption class="caption"><small>'+id+'</small><h3>'+(names[id]||"")+'</h3><a href="'+file(id)+'" target="_blank" rel="noopener">PNG ↗</a></figcaption></figure>').join("");
+ for(const img of $("wall").querySelectorAll("img")){if(observer)observer.observe(img);else img.src=img.dataset.path}
+}
+function show(id,seq){
+ shown=seq;idx=shown.indexOf(id);
+ $("large").src=file(id);$("large").alt=names[id]||id;$("caption").textContent=id+"　"+(names[id]||"")+"　"+(idx+1)+"/"+shown.length;
+ $("raw").href=file(id);$("jump").href=link(id);if(!pane.open)pane.showModal();pane.scrollTop=0;
+ window.history.replaceState(null,"","#"+active+"/"+id);
+}
+function shift(dx){show(shown[(idx+dx+shown.length)%shown.length],shown)}
+$("prev").onclick=()=>shift(-1);$("next").onclick=()=>shift(1);$("close").onclick=$("large").onclick=()=>pane.close();
+$("opener").onclick=()=>show("E01",lists.E);
+pane.onclose=()=>{if(!pane.open){$("large").removeAttribute("src");window.history.replaceState(null,"","#"+active)}};
+document.querySelector("nav").onclick=e=>{if(e.target.dataset.group){view(e.target.dataset.group);window.history.replaceState(null,"","#"+active)}};
+$("wall").onclick=e=>{const id=e.target.closest("[data-art]")?.dataset.art;if(id)show(id,group)};
+document.onkeydown=e=>{if(!pane.open)return;if(e.key==="ArrowLeft")shift(-1);if(e.key==="ArrowRight")shift(1)};
+let start;pane.ontouchstart=e=>start=e.touches.length===1?e.touches[0]:null;pane.ontouchend=e=>{if(!start)return;const t=e.changedTouches[0],dx=t.clientX-start.clientX;if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(t.clientY-start.clientY)*1.5){if(e.cancelable)e.preventDefault();shift(dx<0?1:-1)}start=null};
+function loadView(){
+ const [k,detail]=location.hash.slice(1).split("/");
+ const id=Object.hasOwn(names,k)?k:detail;
+ view(id===k?k[0]:k);
+ if(id&&group.includes(id))show(id,group);
+ else if(id&&lists.E.includes(id))show(id,lists.E);
+ else if(pane.open)pane.close();
+}
+window.addEventListener("hashchange",loadView);
+loadView();
+</script></body></html>

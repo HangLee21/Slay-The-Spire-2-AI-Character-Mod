@@ -1,0 +1,10 @@
+{
+  "id": "M05",
+  "file": "art/review/proof-03/rejected-92/M05.png",
+  "status": "rejected",
+  "via": "built-in image_gen",
+  "prompt": "Precise localized correction of the supplied original painting. Output one full-bleed landscape card illustration in exactly 25:19 aspect ratio, about 1440 x 1094. Image 1 is the edit target. Preserve the painter's style exactly, the bold directional impasto oil-brush marks, copper-orange light against deep cool shadows, deliberate strokes and crisp small silhouette accents. No borders, lettering, frames, watermarks or UI. Preserve the scene, colors, subject identity, scale, expression, crop and all unstated details as closely as possible. Only retouch the specified hand, keeping a single anatomically correct thumb and four fingers, natural joint bends, finger lengths, gravity and occlusion. Edit ONLY the lower receiving hand entering from the left underneath the candy. Keep the hand delicate and palm up, but give the four raised fingertips distinct silhouettes in a relaxed cupped arc. The ring finger should end just short of the middle finger with the soft pad of its tip visible. The near little finger in the foreground is shorter and bends slightly towards the palm, its tip a little LOWER, and a thin wedge of cool shadow separates it from the adjacent ring finger. The thumb stays at the far left of these four fingertips, clearly distinct, lightly raised. Preserve the hovering gap between the hands and candy. Preserve exactly the other hand on the upper right delicately pinching the wrapper, the single orange caramel candy in a gold wrapper with one cream bow, the pale lavender Chinese-knot cuff, the ivory cuff with orange embroidery and all the other details. Exactly two hands, no faces.",
+  "referenced_image_paths": [
+    "art/cards/M05.png"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "HAND_TRICK",
+  "name": "手上技法",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "指尖转动一枚四刃飞星，恰好拨开来袭的刀尖。",
+  "alt": "缠着亚麻布的手以食指托起一枚银色四刃飞星，格开右上方刺来的刀尖。",
+  "refs": [
+    "art/cards/footwork.png",
+    "art/cards/pinpoint_v2.png"
+  ],
+  "prompt": "Create one original full-bleed landscape illustration for a small fantasy card, aspect ratio 25:19 (approximately 4:3 horizontal). Paint edge to edge. The supplied images are our own paintings and serve as medium and design references. Make an entirely new composition.\n\nSleight of hand. One close-up human hand and the small ingenious weapon it controls, NOTHING else but a single incoming blade point. The tan hand of an adult female rogue rises from lower left with one extended upright index finger balancing a spinning four-pointed SILVER SHURIKEN at its safe round brass central hub. Show the pinwheel star face-on, its lower side slightly tilted toward the viewer; all FOUR curved steel points separate and clear against midnight indigo. The index fingertip supports the hub. The other three fingers are naturally curled toward her palm and the thumb visibly tucked to the side, five digits total, well observed anatomy, elegant angular planes. Cream linen bindings at the wrist and a fold of moss cloak at the bottom. The spinning star is JUST PARRYING a single darker blade that enters from upper right, a tiny hard ivory chip of light showing where steel meets steel. Two broken arcs of pale mint-green paint around the star describe its spin. A dark ultramarine painted void with touches of lavender. Strong contrast between warm fingers, frosty bright steel and ink-dark field. Use the first image only for the severe economy of the brush marks and mint-colored motion, second for warm and cool metallic facets only. No coins, darts, feet, faces or writing.\n\nArt direction: an actual thick oil painting with tactile ridges and sharp loaded palette-knife cuts, scumbled bristle marks and planes of opaque color built to describe form. Simplify with confidence: a few large connected shapes, fierce silhouette, dark quiet passages between the lights, deliberate edge variation. Make this legible at 250 by 190 pixels. Keep the crucial forms clear of the outermost 10 percent. No glossy digital rendering, photo realism, anime, 3D, VFX bloom, confetti, particle noise or dense filigree. No writing, signature, typography, frame, border, UI or collage. Only the painting.",
+  "saved": "art/cards/hand_trick.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "no": "79",
+  "sha256": "8267da0246fd20261b8971d3997fe2d88e4bdd48843ab729a80ea1ee54a3a9d6"
+}

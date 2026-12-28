@@ -1,0 +1,746 @@
+[
+  {
+    "no": "01",
+    "id": "neutralize",
+    "pool": "silent",
+    "name": "中和",
+    "file": "art/cards/neutralize.png",
+    "sha256": "06484654b682bccab99ca9478efade663b422622cdcc25b92b41791661ef27c2"
+  },
+  {
+    "no": "02",
+    "id": "deadly_poison",
+    "pool": "silent",
+    "name": "致命毒药",
+    "file": "art/cards/deadly_poison.png",
+    "sha256": "1d1b7da20a5d0a70e1646a3e0ec6c88bf09893bbe0984dc00ac2280b170bbbf4"
+  },
+  {
+    "no": "03",
+    "id": "survivor",
+    "pool": "silent",
+    "name": "生存者",
+    "file": "art/cards/survivor.png",
+    "sha256": "dac53d633a6c8cb30c6ddfa73c5e84dd8c3e4510dc7503dd5f2d037c4a43925b"
+  },
+  {
+    "no": "04",
+    "id": "blade_dance",
+    "pool": "silent",
+    "name": "刀刃之舞",
+    "file": "art/cards/blade_dance.png",
+    "sha256": "f9476e3eb17a8fbcc83f0cb27db0fa5330e0f42ff4c2cd08c0f5bfd38aa2aac3"
+  },
+  {
+    "no": "05",
+    "id": "wraith_form",
+    "pool": "silent",
+    "name": "幽魂形态",
+    "file": "art/ancient/wraith_form.png",
+    "sha256": "e1c03b6668ec77fdbdbe73f653f08764228ea0bed434e036fb4878bfae0d811d"
+  },
+  {
+    "no": "06",
+    "id": "strike_silent",
+    "pool": "silent",
+    "name": "打击",
+    "file": "art/cards/strike_silent.png",
+    "sha256": "075832ac8ec44d80eb896d755e7c5d29546dbc4106beecc3f300de319559b57e"
+  },
+  {
+    "no": "07",
+    "id": "defend_silent",
+    "pool": "silent",
+    "name": "防御",
+    "file": "art/cards/defend_silent.png",
+    "sha256": "7de223d4b89f06d926c4e53fcf3e73650b912e96fdac5a3755af635799d58af1"
+  },
+  {
+    "no": "08",
+    "id": "cloak_and_dagger",
+    "pool": "silent",
+    "name": "斗篷与匕首",
+    "file": "art/cards/cloak_and_dagger_v2.png",
+    "sha256": "74ae0ae6f1c4d513ddbad347d3d7c291cbb9fc376087f65a8206daba4b0009a4"
+  },
+  {
+    "no": "09",
+    "id": "backstab",
+    "pool": "silent",
+    "name": "背刺",
+    "file": "art/cards/backstab.png",
+    "sha256": "391deeab8a24c5e11a070a01a1608872605209ebb54297d6fd726098d75a7f80"
+  },
+  {
+    "no": "10",
+    "id": "suppress",
+    "pool": "silent",
+    "name": "压制",
+    "file": "art/ancient/suppress_v2.png",
+    "sha256": "5278b295d2f18ca81e617392f6a3ad4b68c894426c7a71036128a5ac93ce872d"
+  },
+  {
+    "no": "11",
+    "id": "footwork",
+    "pool": "silent",
+    "name": "灵动步法",
+    "file": "art/cards/footwork.png",
+    "sha256": "c98a5a9066cbd541c1772b941f09ea51514493f7c28cb3bde37bba6ab59295d3"
+  },
+  {
+    "no": "12",
+    "id": "backflip",
+    "pool": "silent",
+    "name": "后空翻",
+    "file": "art/cards/backflip_v2.png",
+    "sha256": "615e9e6195f04776fcc1b72bf6eebf81eb229860c16f5f4ef8433d06026ccd9a"
+  },
+  {
+    "no": "13",
+    "id": "afterimage",
+    "pool": "silent",
+    "name": "余像",
+    "file": "art/cards/afterimage.png",
+    "sha256": "b1afa3490f69dc7b5fd9282ca4fd3a9ccc7a6494291e9689ab1912b41c1545fe"
+  },
+  {
+    "no": "14",
+    "id": "bullet_time",
+    "pool": "silent",
+    "name": "子弹时间",
+    "file": "art/cards/bullet_time_v2.png",
+    "sha256": "47122b8e0e5503c4ab403983d45a94837983c334b8016e6f6bdf8079a75a2164"
+  },
+  {
+    "no": "15",
+    "id": "adrenaline",
+    "pool": "silent",
+    "name": "肾上腺素",
+    "file": "art/cards/adrenaline.png",
+    "sha256": "2db18150fb0aabe7e4651d708e59f0eb738660c4a024e3c6a7fb344068c7a609"
+  },
+  {
+    "no": "16",
+    "id": "bouncing_flask",
+    "pool": "silent",
+    "name": "弹跳药瓶",
+    "file": "art/cards/bouncing_flask.png",
+    "sha256": "2a8225181601be1eb4ce48b388381defd39819862739dd107385f563c0f84fe5"
+  },
+  {
+    "no": "17",
+    "id": "envenom",
+    "pool": "silent",
+    "name": "涂毒",
+    "file": "art/cards/envenom.png",
+    "sha256": "72f4e1042026216f9021f1583477015feb6ec5e78e20081bca7642cdb3024306"
+  },
+  {
+    "no": "18",
+    "id": "noxious_fumes",
+    "pool": "silent",
+    "name": "毒雾",
+    "file": "art/cards/noxious_fumes.png",
+    "sha256": "68a718bf20b54820d7a4e0023fd171cd0f6340015f646e92a0357316f7a4642c"
+  },
+  {
+    "no": "19",
+    "id": "blade_of_ink",
+    "pool": "silent",
+    "name": "墨之刃",
+    "file": "art/cards/blade_of_ink.png",
+    "sha256": "2c9ca91292cfe3bea3471c18405831cdeabdfcd403567b3f6f2b1394609e962f"
+  },
+  {
+    "no": "20",
+    "id": "serpent_form",
+    "pool": "silent",
+    "name": "群蛇形态",
+    "file": "art/cards/serpent_form.png",
+    "sha256": "70338752fb44436a9bf442a71c4eaea73b71ae70be2db9e31271fa766edd0752"
+  },
+  {
+    "no": "21",
+    "id": "calculated_gamble",
+    "pool": "silent",
+    "name": "计算下注",
+    "file": "art/cards/calculated_gamble.png",
+    "sha256": "5c7f388aa1b794a43ad33c573cc20e0085152435ffa259d9d09530dc652ea4c0"
+  },
+  {
+    "no": "22",
+    "id": "memento_mori",
+    "pool": "silent",
+    "name": "铭记死亡",
+    "file": "art/cards/memento_mori.png",
+    "sha256": "184e3726879965378b0a63f45b1cce616d150b8ca1485aa2cad3fa886c7f5cfc"
+  },
+  {
+    "no": "23",
+    "id": "nightmare",
+    "pool": "silent",
+    "name": "夜魇",
+    "file": "art/cards/nightmare.png",
+    "sha256": "7bdf84cc6d50b8db8d2fbf7af5b9e3c4bc1a3584c7ca64e6095cbc9d8b363513"
+  },
+  {
+    "no": "24",
+    "id": "piercing_wail",
+    "pool": "silent",
+    "name": "尖啸",
+    "file": "art/cards/piercing_wail.png",
+    "sha256": "daa35df1951fb054242ace3f2f737bb02083101a289ca4f847c7be49626d44bc"
+  },
+  {
+    "no": "25",
+    "id": "grand_finale",
+    "pool": "silent",
+    "name": "华丽收场",
+    "file": "art/cards/grand_finale_v2.png",
+    "sha256": "7b13547f65be71937ca21df64eba96d285aa4715809bc00cc81dc6ab66addadc"
+  },
+  {
+    "no": "26",
+    "id": "acrobatics",
+    "pool": "silent",
+    "name": "杂技",
+    "file": "art/cards/acrobatics_v2.png",
+    "sha256": "4e5b8d5104910253f5445c197beb2b0c4929e867971da2b49c331d9fd69ac166"
+  },
+  {
+    "no": "27",
+    "id": "dash",
+    "pool": "silent",
+    "name": "冲刺",
+    "file": "art/cards/dash_v2.png",
+    "sha256": "3e37295b9769543ea4409b30a7ee33a1c00eddf6d2d8b6800d00876da6d828ff"
+  },
+  {
+    "no": "28",
+    "id": "leg_sweep",
+    "pool": "silent",
+    "name": "扫腿",
+    "file": "art/cards/leg_sweep_v4.png",
+    "sha256": "1a5a61c3b7c00de22800a54bf19f8d8446283e8533876c49cead136a31286550"
+  },
+  {
+    "no": "29",
+    "id": "deflect",
+    "pool": "silent",
+    "name": "偏折",
+    "file": "art/cards/deflect.png",
+    "sha256": "cc8da95e189f8a5ab94a23cc40532aa38cbb9ee385f91bfc18b4b150e2e489cc"
+  },
+  {
+    "no": "30",
+    "id": "blur",
+    "pool": "silent",
+    "name": "残影",
+    "file": "art/cards/blur.png",
+    "sha256": "b394e1da779fb50a333503c4b3bb068c5a83a7168a5c128380b1867d273629ca"
+  },
+  {
+    "no": "31",
+    "id": "dagger_throw",
+    "pool": "silent",
+    "name": "投掷匕首",
+    "file": "art/cards/dagger_throw_v3.png",
+    "sha256": "71e48c586832869077b1ca1e0f71bee1a51e0ebc43192e712acb3f8a1ee9c477"
+  },
+  {
+    "no": "32",
+    "id": "dagger_spray",
+    "pool": "silent",
+    "name": "匕首雨",
+    "file": "art/cards/dagger_spray.png",
+    "sha256": "d2bdc222b36c5decb7dbfe96778ed157a102900d408efc68d03fba5477ee7a57"
+  },
+  {
+    "no": "33",
+    "id": "accuracy",
+    "pool": "silent",
+    "name": "精准",
+    "file": "art/cards/accuracy.png",
+    "sha256": "c7b9a596a43d060ff974d2cd1cd221c381b109ea4bb5001c0bd8b0541364f62f"
+  },
+  {
+    "no": "34",
+    "id": "infinite_blades",
+    "pool": "silent",
+    "name": "无尽刀刃",
+    "file": "art/cards/infinite_blades.png",
+    "sha256": "8ba485445a70bd2f3a2cb40af595efd5d998261e45eb161d3ff412215280885e"
+  },
+  {
+    "no": "35",
+    "id": "storm_of_steel",
+    "pool": "silent",
+    "name": "钢铁风暴",
+    "file": "art/cards/storm_of_steel.png",
+    "sha256": "ac8cfbec148aa4c21239dbf8e46093e8f10b3a862180f8018b2685b53ad913a4"
+  },
+  {
+    "no": "36",
+    "id": "snakebite",
+    "pool": "silent",
+    "name": "蛇咬",
+    "file": "art/cards/snakebite.png",
+    "sha256": "9972e7ef8bac4b6f582e7bf6fe276cb1d5a427aec379118891805330d6d7d77b"
+  },
+  {
+    "no": "37",
+    "id": "bubble_bubble",
+    "pool": "silent",
+    "name": "咕嘟冒泡",
+    "file": "art/cards/bubble_bubble.png",
+    "sha256": "c506ffab319a5a2e2fdc9d87f023239cae8b0a62ee92045e2b915a3318225e6f"
+  },
+  {
+    "no": "38",
+    "id": "accelerant",
+    "pool": "silent",
+    "name": "触媒",
+    "file": "art/cards/accelerant.png",
+    "sha256": "4f5fb7dd55dca4b20cca74d327d6ac2c66fcd356909d087bb5335db0e4cdab56"
+  },
+  {
+    "no": "39",
+    "id": "corrosive_wave",
+    "pool": "silent",
+    "name": "腐蚀波",
+    "file": "art/cards/corrosive_wave.png",
+    "sha256": "a67298cc9de2261fa5f63e878bf2f4c8bed8941c4a0a97f98d2f20836fc01107"
+  },
+  {
+    "no": "40",
+    "id": "mirage",
+    "pool": "silent",
+    "name": "蜃景",
+    "file": "art/cards/mirage.png",
+    "sha256": "835f727e69dfe681f65445d005e0dfbd3d2a094e249fabb4a701f873ffb886c6"
+  },
+  {
+    "no": "41",
+    "id": "tracking",
+    "pool": "silent",
+    "name": "跟踪",
+    "file": "art/cards/tracking.png",
+    "sha256": "8c5857839fe60e9c88eece696b07ae54a594b823d49cc380c2bbf85527cc17ef"
+  },
+  {
+    "no": "42",
+    "id": "tools_of_the_trade",
+    "pool": "silent",
+    "name": "必备工具",
+    "file": "art/cards/tools_of_the_trade.png",
+    "sha256": "2fd0e08104680567868f944258260d78571f37c8410fd3e97f617639e46593b7"
+  },
+  {
+    "no": "43",
+    "id": "escape_plan",
+    "pool": "silent",
+    "name": "逃脱计划",
+    "file": "art/cards/escape_plan.png",
+    "sha256": "127005cb39775228c6d7294e7e77efc56b86880c7e2b226ae0d2e4aa3829a76c"
+  },
+  {
+    "no": "44",
+    "id": "shadow_step",
+    "pool": "silent",
+    "name": "暗影步",
+    "file": "art/cards/shadow_step.png",
+    "sha256": "867d12188745d733f26dded02e1f47ffcc37f7e553648f1dcb3004b5e5bb007c"
+  },
+  {
+    "no": "45",
+    "id": "the_hunt",
+    "pool": "silent",
+    "name": "狩猎",
+    "file": "art/cards/the_hunt_v2.png",
+    "sha256": "4245356c663a8c3b733506f0841cb67864a8d508c829b29553c05cc0586e5cd1"
+  },
+  {
+    "no": "46",
+    "id": "predator",
+    "pool": "silent",
+    "name": "猎杀者",
+    "file": "art/cards/predator.png",
+    "sha256": "e42eb699f1b710c3ab14245cd1b71c67a7efc4f037060b8b0882bd4f956c45ec"
+  },
+  {
+    "no": "47",
+    "id": "pounce",
+    "pool": "silent",
+    "name": "猛扑",
+    "file": "art/cards/pounce.png",
+    "sha256": "4d2941aa5837e45f3adb49489b06829194e9a326fe568ce2fc68c5132a44b1a2"
+  },
+  {
+    "no": "48",
+    "id": "pinpoint",
+    "pool": "silent",
+    "name": "精密瞄准",
+    "file": "art/cards/pinpoint_v2.png",
+    "sha256": "64a40c1cc4bdb37c288c4cfd461e2950b1fc56514b887007249a7723eaa7869d"
+  },
+  {
+    "no": "49",
+    "id": "ricochet",
+    "pool": "silent",
+    "name": "连续反弹",
+    "file": "art/cards/ricochet.png",
+    "sha256": "c667689809973806ab286f2a3fa94d57282547fa8c484911a1a53c07bcc3216f"
+  },
+  {
+    "no": "50",
+    "id": "echoing_slash",
+    "pool": "silent",
+    "name": "回响斩击",
+    "file": "art/cards/echoing_slash.png",
+    "sha256": "c20f07d808061bfbf9b4341ad3e4a006cdbb854f06714bcf6fa5084eb741c48d"
+  },
+  {
+    "no": "51",
+    "id": "hidden_daggers",
+    "pool": "silent",
+    "name": "隐秘匕首",
+    "file": "art/cards/hidden_daggers.png",
+    "sha256": "232bb537e88fb9d7396dc97b5d4a2cc6f8f434395d27c543bae49c0c2ab19ba3"
+  },
+  {
+    "no": "52",
+    "id": "fan_of_knives",
+    "pool": "silent",
+    "name": "刀扇",
+    "file": "art/cards/fan_of_knives_v2.png",
+    "sha256": "89a5cb06692660c48baa9f4511820d6644d44b40f89ca79bec674ff994ea3003"
+  },
+  {
+    "no": "53",
+    "id": "knife_trap",
+    "pool": "silent",
+    "name": "刀刃陷阱",
+    "file": "art/cards/knife_trap.png",
+    "sha256": "b1763d995fed68b805109e33eb792f8656d886d76af2fb6c8290ca8ac2ed21fe"
+  },
+  {
+    "no": "54",
+    "id": "phantom_blades",
+    "pool": "silent",
+    "name": "幻影之刃",
+    "file": "art/cards/phantom_blades.png",
+    "sha256": "d948d5f6d963dee28c1bf54807aee0a13e229da4b63fba3280e72a1ee52b015d"
+  },
+  {
+    "no": "55",
+    "id": "blade_symphony",
+    "pool": "silent",
+    "name": "刀刃交响曲",
+    "file": "art/cards/blade_symphony.png",
+    "sha256": "0e3378cb50e9d3f49789891ca8882d4c44079d4cbf6908bd09b2e30f0f4fc4d4"
+  },
+  {
+    "no": "56",
+    "id": "prepared",
+    "pool": "silent",
+    "name": "早有准备",
+    "file": "art/cards/prepared.png",
+    "sha256": "a00549a07cab8dea5b3a3deea771682bdf52009474c48dcf58c7ca1b5d075c39"
+  },
+  {
+    "no": "57",
+    "id": "tactician",
+    "pool": "silent",
+    "name": "战术大师",
+    "file": "art/cards/tactician.png",
+    "sha256": "36e0d6bb4629a6f2d4775c2b1abe820717eaf4eb7b349d14d07b30d7ffea7dc3"
+  },
+  {
+    "no": "58",
+    "id": "well_laid_plans",
+    "pool": "silent",
+    "name": "计划妥当",
+    "file": "art/cards/well_laid_plans.png",
+    "sha256": "b9db14cdb0b1a6454bdc9a349b1bdb5c204c2112384fb8fbd70cf33ac4a276a5"
+  },
+  {
+    "no": "59",
+    "id": "reflex",
+    "pool": "silent",
+    "name": "本能反应",
+    "file": "art/cards/reflex.png",
+    "sha256": "94059c5246e417215497509134ca22ad7bb72ac12f1aa24895e9f85c3b831b0a"
+  },
+  {
+    "no": "60",
+    "id": "the_gambit",
+    "pool": "colorless",
+    "name": "孤注一掷",
+    "file": "art/cards/the_gambit.png",
+    "sha256": "bc65f236b09d254a66e6734294786956c24b200d5c852cf3807b743bb0ce27e5"
+  },
+  {
+    "no": "61",
+    "id": "poisoned_stab",
+    "pool": "silent",
+    "name": "带毒刺击",
+    "file": "art/cards/poisoned_stab_v3.png",
+    "sha256": "1570767d96aee60c825013d020d867c53b8bc24caaebbe4054c84ecb6d46ab0f"
+  },
+  {
+    "no": "62",
+    "id": "outbreak",
+    "pool": "silent",
+    "name": "毒性爆发",
+    "file": "art/cards/outbreak.png",
+    "sha256": "07bd5abf2971bcfa3b9b05525bf7cf25c63f32e42e97c34e15ce6648c18bf426"
+  },
+  {
+    "no": "63",
+    "id": "haze",
+    "pool": "silent",
+    "name": "迷雾",
+    "file": "art/cards/haze.png",
+    "sha256": "8f4389ecd55dd13265d088113d7ae27acc3c8384c469d4b39d1719dc37124438"
+  },
+  {
+    "no": "64",
+    "id": "malaise",
+    "pool": "silent",
+    "name": "萎靡",
+    "file": "art/cards/malaise.png",
+    "sha256": "bfb0d503c0ce8ed790f8def263e806ca493531ea805253a9da27e56840b84aca"
+  },
+  {
+    "no": "65",
+    "id": "shadowmeld",
+    "pool": "silent",
+    "name": "融入暗影",
+    "file": "art/cards/shadowmeld.png",
+    "sha256": "8a0614b4a136ad87821c53a1409027311b14a1f687ec20c463b48142d3c59406"
+  },
+  {
+    "no": "66",
+    "id": "abrasive",
+    "pool": "silent",
+    "name": "磨蚀",
+    "file": "art/cards/abrasive.png",
+    "sha256": "c10891336a174afd36233a9dca57c61640d2f107a799114851a58d4458d44851"
+  },
+  {
+    "no": "67",
+    "id": "anticipate",
+    "pool": "silent",
+    "name": "预判",
+    "file": "art/cards/anticipate.png",
+    "sha256": "e1ba39304da9a5a86d387aa3838e73131da27e187a524000c23f95f4624b84d5"
+  },
+  {
+    "no": "68",
+    "id": "assassinate",
+    "pool": "silent",
+    "name": "刺杀",
+    "file": "art/cards/assassinate.png",
+    "sha256": "b17876a55d03599c7be1e3a56736a7252c5061ed8d5d3eb300a886506d235f05"
+  },
+  {
+    "no": "69",
+    "id": "burst",
+    "pool": "silent",
+    "name": "爆发",
+    "file": "art/cards/burst.png",
+    "sha256": "b56d860d822e6a1331d4490d332b6097f78dafd1e861a3ac475311b90c11e145"
+  },
+  {
+    "no": "70",
+    "id": "concoct",
+    "pool": "silent",
+    "name": "调制",
+    "file": "art/cards/concoct.png",
+    "sha256": "429131405d90f4c1bd410fe7b3df21356aed11c26ac0a85024a9fb7303c88018"
+  },
+  {
+    "no": "71",
+    "id": "dodge_and_roll",
+    "pool": "silent",
+    "name": "闪躲翻滚",
+    "file": "art/cards/dodge_and_roll.png",
+    "sha256": "2a41635dc3e402fc707714cd10312e22881d41258613a681a65ff62e3d2b75a5"
+  },
+  {
+    "no": "72",
+    "id": "expertise",
+    "pool": "silent",
+    "name": "独门技术",
+    "file": "art/cards/expertise.png",
+    "sha256": "d15c4246e7a909593ed1011e4bc8b31f5c4d6e318c258a956a0b7e32db855aec"
+  },
+  {
+    "no": "73",
+    "id": "expose",
+    "pool": "silent",
+    "name": "暴露",
+    "file": "art/cards/expose.png",
+    "sha256": "e8c95f3035e1fe7d1580b1e2400f9a13a2f2a937a27fb220903d36f60789360f"
+  },
+  {
+    "no": "74",
+    "id": "fade",
+    "pool": "silent",
+    "name": "消影",
+    "file": "art/cards/fade.png",
+    "sha256": "fd881ebc00f9384d5a88bce4b0aa40ad89f056cc9e7d5213eccd0dd852b4b911"
+  },
+  {
+    "no": "75",
+    "id": "finisher",
+    "pool": "silent",
+    "name": "终结技",
+    "file": "art/cards/finisher.png",
+    "sha256": "6c55793652ccb33bb3b08019f1be43b42123dbb040839bb0291b71c379198c05"
+  },
+  {
+    "no": "76",
+    "id": "flanking",
+    "pool": "silent",
+    "name": "夹击",
+    "file": "art/cards/flanking.png",
+    "sha256": "808d3318c727ffb41899a51ea7daeb07eb481610626f0a17a965e429ded54970"
+  },
+  {
+    "no": "77",
+    "id": "flechettes",
+    "pool": "silent",
+    "name": "飞镖",
+    "file": "art/cards/flechettes.png",
+    "sha256": "35bd302e71174a796237ca27dc391405113033b635f71e9dad82f3b5a3aaebde"
+  },
+  {
+    "no": "78",
+    "id": "flick_flack",
+    "pool": "silent",
+    "name": "翻越撑击",
+    "file": "art/cards/flick_flack.png",
+    "sha256": "a681e034469a23978aad23584aabf5e9b5e05fe27637fc82b81205269f1625cc"
+  },
+  {
+    "no": "79",
+    "id": "hand_trick",
+    "pool": "silent",
+    "name": "手上技法",
+    "file": "art/cards/hand_trick.png",
+    "sha256": "8267da0246fd20261b8971d3997fe2d88e4bdd48843ab729a80ea1ee54a3a9d6"
+  },
+  {
+    "no": "80",
+    "id": "leading_strike",
+    "pool": "silent",
+    "name": "先制打击",
+    "file": "art/cards/leading_strike.png",
+    "sha256": "a47b5edb1da274b392ab0f27a3e3e2a85e7c9844695ee3d6be0d668e07719f99"
+  },
+  {
+    "no": "81",
+    "id": "master_planner",
+    "pool": "silent",
+    "name": "谋划专家",
+    "file": "art/cards/master_planner.png",
+    "sha256": "c9db8dd92d1a4831f450e49d746c1d0d433ee8850eb5cd540e8f9e4cff063946"
+  },
+  {
+    "no": "82",
+    "id": "murder",
+    "pool": "silent",
+    "name": "谋杀",
+    "file": "art/cards/murder.png",
+    "sha256": "c290258ab5ea2283c6244f0fc2a5efa3ab2ba08792044297d384a643f77d9d1b"
+  },
+  {
+    "no": "83",
+    "id": "precise_cut",
+    "pool": "silent",
+    "name": "精确切击",
+    "file": "art/cards/precise_cut.png",
+    "sha256": "3f7cac603cf1264ec949091cafdcfc5785bf9e03e3b834f35684468281842713"
+  },
+  {
+    "no": "84",
+    "id": "sidestep",
+    "pool": "silent",
+    "name": "侧步",
+    "file": "art/cards/sidestep_v2.png",
+    "sha256": "759e39adf212725d582aa70ea9eeb80669efc24d43691f7a583b8f48227335fc"
+  },
+  {
+    "no": "85",
+    "id": "skewer",
+    "pool": "silent",
+    "name": "串刺",
+    "file": "art/cards/skewer.png",
+    "sha256": "6b634d6f86754cd628825a2b73f4c340bf4f40698c617708dc81d44834214a06"
+  },
+  {
+    "no": "86",
+    "id": "slice",
+    "pool": "silent",
+    "name": "切割",
+    "file": "art/cards/slice.png",
+    "sha256": "8258fb6a750209092adcaccec4ef0b688993cbb9982bcec8fd100489128d9887"
+  },
+  {
+    "no": "87",
+    "id": "sneaky",
+    "pool": "silent",
+    "name": "鬼祟",
+    "file": "art/cards/sneaky.png",
+    "sha256": "01b05cfdb0b5617f1f2ec15e84ce18eadd8224a00ea5ca326d1e7c56ada68447"
+  },
+  {
+    "no": "88",
+    "id": "speedster",
+    "pool": "silent",
+    "name": "速行者",
+    "file": "art/cards/speedster.png",
+    "sha256": "2ed314cbf5ee54ebde318e514dfda83cd7373c78e2d0910e4db1a0b4669b75e2"
+  },
+  {
+    "no": "89",
+    "id": "strangle",
+    "pool": "silent",
+    "name": "紧勒",
+    "file": "art/cards/strangle.png",
+    "sha256": "2cdf90cd10c8e8bb4099c68778bc789e0b1ad4be089d163336756006a74b3a9a"
+  },
+  {
+    "no": "90",
+    "id": "sucker_punch",
+    "pool": "silent",
+    "name": "突然一拳",
+    "file": "art/cards/sucker_punch.png",
+    "sha256": "23287903dffa164617f3cef93c9994aa2285198fd31f03db9f56835f2deced33"
+  },
+  {
+    "no": "91",
+    "id": "untouchable",
+    "pool": "silent",
+    "name": "触不可及",
+    "file": "art/cards/untouchable_v2.png",
+    "sha256": "193085bbe32a597b99234c3baf0d99829eec156226e6bf4a8f52c8e36fcafc02"
+  },
+  {
+    "no": "92",
+    "id": "up_my_sleeve",
+    "pool": "silent",
+    "name": "袖里乾坤",
+    "file": "art/cards/up_my_sleeve.png",
+    "sha256": "0f6437137020ef75e6d09260ddc8cc660bd1be6d58546b6d856aab8225c7dcf0"
+  },
+  {
+    "no": "93",
+    "id": "shiv",
+    "pool": "token",
+    "name": "小刀",
+    "file": "art/token/shiv.png",
+    "sha256": "b2f9f67900f8513a0fe8535c604823e44eeebd2b8193416cf788386b2330294f"
+  }
+]

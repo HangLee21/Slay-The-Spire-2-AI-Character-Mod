@@ -1,0 +1,13 @@
+{
+  "id": "L03",
+  "file": "art/items/L03.png",
+  "via": "内置 imagegen",
+  "refs": [
+    "../GPT-mod/art/items/L01.png",
+    "../Claude-mod/art/icons/L01.png",
+    "art/等一下，我在松了.png"
+  ],
+  "scene": "开饭时才想起来的备用筷子，箍上藏着一对小金星。",
+  "prompt": "Use case: stylized-concept. Paint a SINGLE hand-painted oil inventory icon on a 1:1 square with real transparent alpha. The first two reference PNGs belong to our sibling collections. They are references ONLY for elegant, broad directional impasto brushwork, chunky readable graphic masses and edges. The third painting is OUR blue whale maid's setting, reference ONLY for materials, color and style. The new subject is specified below. Do not reproduce their characters, motifs, knots, timepieces or clothes. No people or hands. \nDelightfully tangible, warmly lit painterly fantasy oil on panel. Opaque angular planes of color follow form. Confident flat bristle marks, drier scumbled edges and a few thick decisive highlights. Shadows are saturated midnight navy to peacock-blue with muted purple reflected color, warm ship-kitchen light from top left, tiny glints of egg-yolk gold and creamy white. Strong compact distinctive silhouette readable at 56 pixels. The outer edge is deep painted indigo, not a sticker border. No words, numbers, watermark, stamps, game UI, logo, circular badge or frame. No photorealism, glossy 3D, plastic gradients, flat vector or thin anime outlines.\nPaint the entire object floating alone in the exact center, with a completely clean TRANSPARENT margin on ALL FOUR sides at least 9% of image width. All tips and loops completely visible, not cropped, nothing touching the edges. No background color, floor, shadow outside, checkerboard texture, free floating sparks, halo or extra objects.\\nObject: A spare matching pair of two substantial honey-lacquered bamboo CHOPSTICKS, broad at the decorated upper ends, gently tapering to narrower rounded tips. Seen in a clear long diagonal, tips at lower left, tops at upper right. They splay apart in a shallow V near the upper end, held by one fitted small wide cyan cloth band just below their middle. Deep navy lacquer panels at the two separate blunt tops, each with a single little inlaid brass four-point star. Only two sticks, no chopstick rest, no strap loops, no food. Leave enough clear space at both ends.",
+  "transparent_background": true
+}

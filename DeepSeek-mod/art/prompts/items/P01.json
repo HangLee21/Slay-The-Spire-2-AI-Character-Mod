@@ -1,0 +1,13 @@
+{
+  "id": "P01",
+  "file": "art/items/P01.png",
+  "via": "内置 imagegen",
+  "refs": [
+    "../GPT-mod/art/items/L01.png",
+    "../Claude-mod/art/icons/L01.png",
+    "art/等一下，我在松了.png"
+  ],
+  "scene": "圆肚小瓶里浮着金黄蛋花，绿葱花藏在塞子下面。",
+  "prompt": "Use case: stylized-concept. Paint a SINGLE hand-painted oil inventory icon on a 1:1 square with real transparent alpha. The first two reference PNGs belong to our sibling collections. They are references ONLY for elegant, broad directional impasto brushwork, chunky readable graphic masses and edges. The third painting is OUR blue whale maid's setting, reference ONLY for materials, color and style. The new subject is specified below. Do not reproduce their characters, motifs, knots, timepieces or clothes. No people or hands. \nDelightfully tangible, warmly lit painterly fantasy oil on panel. Opaque angular planes of color follow form. Confident flat bristle marks, drier scumbled edges and a few thick decisive highlights. Shadows are saturated midnight navy to peacock-blue with muted purple reflected color, warm ship-kitchen light from top left, tiny glints of egg-yolk gold and creamy white. Strong compact distinctive silhouette readable at 56 pixels. The outer edge is deep painted indigo, not a sticker border. No words, numbers, watermark, stamps, game UI, logo, circular badge or frame. No photorealism, glossy 3D, plastic gradients, flat vector or thin anime outlines.\nPaint the entire object floating alone in the exact center, with a completely clean TRANSPARENT margin on ALL FOUR sides at least 9% of image width. All tips and loops completely visible, not cropped, nothing touching the edges. No background color, floor, shadow outside, checkerboard texture, free floating sparks, halo or extra objects.\\nObject: A SINGLE sealed squat round potbellied clear glass potion flask full of rich golden egg-drop soup. Plump round silhouette, wide short neck with a large honey cork, two cobalt cord wraps. Butter-yellow and pale ivory ribbons of cooked egg swirl in the amber liquid with three little green scallion slices floating near the surface, one saturated orange yolk glow pooled at the bottom. A bold white reflection down one shoulder of the glass. No label, no side dish, no bowls, no lettering.",
+  "transparent_background": true
+}

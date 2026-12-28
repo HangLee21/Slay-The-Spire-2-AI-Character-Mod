@@ -1,0 +1,9 @@
+{
+  "id": "Soot",
+  "method": "image_gen",
+  "refs": [
+    "art/ailments/Soot.png"
+  ],
+  "prompt": "Surgical single-detail edit to my original finished oil painting of an adult silver-haired woman with two ivory horns and elf ears. Keep her identically on model. This artwork is approved, and the only edit is this anatomical correction. On the right of the picture the one small warm pink elf ear sits low relative to her angled eyes. Raise the whole ear by HALF its height, a gentle upward shift of about 35–40 pixels, following the eye line to the flower knot. The root must sit naturally behind the bottom of the flower, the tip angles just a little upward. Leave all the large pearl beads and tassel hanging vertically as now. She is exhaling a small grey puff of soot from her pursed lips towards the left. Let the faint tapered end of the puff align with and brush the lip opening lightly so it is clear where it came from. Preserve the pout, the mouth, the disgruntled violet eyes with furrowed silver eyebrows, all the dark smudges on her face and hair, the stove, brickwork and the orange reflected light exactly. No other changes.\nKeep the original framing EXACTLY, the pose, rest of face and gaze unless specifically mentioned, smile, eyebrows, clothes and silver hair, accessories, light, palette, background shapes. No general reinterpretation or changes anywhere else. Match original scumbled edges, crisp impasto highlights, large opaque angular paint planes, and hand-painted textures with no additional detail. No digital smoothing. Restore the surrounding brushwork in the tiny area affected. No text, watermark, graphic overlay, border, comparison, close-up or inset. Return ONE complete horizontal image with the original 25:19 aspect, about 1438 by 1093 pixels.",
+  "source": "exec-4b06c75a-cada-4a71-b7ca-1e379dbc33f1.png"
+}

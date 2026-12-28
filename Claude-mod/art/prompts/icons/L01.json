@@ -1,0 +1,13 @@
+{
+  "file": "art/icons/L01.png",
+  "via": "built-in image_gen",
+  "steps": [
+    {
+      "prompt": "Use case: style-transfer. Adapt our painting into one unique miniature game inventory icon, ISOLATED ON GENUINE TRANSPARENT ALPHA. Square 1:1. Image 1 is our original character painting for palette, themed props and hand painted oil texture only. No people or body parts. A single nearly face-on round, closed-back antique gold pocket watch with a big bow loop and crown at the top, cream enamel dial with ONE short dark hand and exactly three bold tangerine petal markers pointing toward the center at twelve, four and eight. One tiny white orange blossom with two deep teal leaves tucked into the casing at lower left. The heavy brass rim and very legible flower dial define the silhouette. No watch chain, no flap lid, no numeric markings.  A compact recognizable object, almost filling the square canvas, completely inside with 6 percent breathing space. Simplify details to strong light planes and large dark shapes so that the object reads vividly at 48 pixels. Chunky alla prima oil illustration. Firm dark brown painted contour with narrow ivory rim light, brass highlights, rich inky cool shadows, lively rather than photoreal. No floor or backdrop, no glow, no cast shadow, no rays, no lettering, no extra marks, no text, no numbers, no base plate, no square or circular UI frame.",
+      "referenced_image_paths": [
+        "../Claude-mod/art/hero.png"
+      ],
+      "transparent_background": true
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>窗前 · 晚音与留白</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(115deg,#281e20 0,#14131d 45%,#1d1b30);color:#fcf1e8;font:15px/1.7 'Microsoft YaHei',sans-serif;min-height:100vh}
+main{max-width:1680px;padding:3vw 3.5vw;margin:auto}header,footer,.actions,figcaption{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+header{padding-bottom:19px;border-bottom:1px solid #eecaa72e}
+h1,b{font:normal 32px SimSun,serif;letter-spacing:3px}h1{margin:0}h1 small{font:14px 'Microsoft YaHei';letter-spacing:2px;color:#c5b7b2}
+section{display:grid;grid-template-columns:1fr 1fr;gap:1.75vw;margin:27px 0 20px}
+figure{margin:0;min-width:0;--ink:#f5b67f}figure+figure{--ink:#c8bbfd}
+img{display:block;width:100%;aspect-ratio:25/19;object-fit:cover;border-radius:4px}
+figcaption{margin:13px 0;color:var(--ink)}b{font-size:23px;font-weight:600}
+small,footer{font-size:14px;color:#c2b7b7}footer{border-top:1px solid #eecaa72e;padding-top:17px}
+button,a{font:inherit;text-decoration:none;color:#e5d2bc}
+button{background:transparent;cursor:pointer;border:1px solid #decfb448;border-radius:5px;padding:6px 12px}
+button[aria-pressed=true],button:hover{background:#f2d0a617;color:#ffddaa;border-color:#f7c99396}
+body.mini section{max-width:525px;grid-template-columns:repeat(2,250px);gap:25px;margin:65px auto}body.mini figcaption small{display:none}
+@media(max-width:770px){section{grid-template-columns:1fr}body.mini section{grid-template-columns:1fr;max-width:250px;margin:25px auto}header{display:block}.actions{margin-top:12px;justify-content:start}b{font-size:20px}}
+</style>
+<main><header><h1>窗前　<small>晚音 × 留白　/　专属牌对照</small></h1><div class="actions">
+<button id="old" aria-pressed="false">对照旧稿</button><button id="size" aria-pressed="false">缩至卡窗</button><a href="晚音-第三轮复审.html">本轮复审 ↗</a></div></header>
+<section>
+<figure><a id="source" href="art/review/proof-03/D01.png" target="_blank"><img id="letter" src="art/review/proof-03/D01.png" alt="晚音把盖上橙花印的信轻轻推到留白面前。"></a>
+<figcaption><b>只许你来</b><small id="legend">晚音　·　第三稿</small></figcaption></figure>
+<figure><a href="../GPT-mod/releases/v0.5.0/GPT-mod/art/cards/D01.png" target="_blank"><img src="../GPT-mod/releases/v0.5.0/GPT-mod/art/cards/D01.png" alt="留白送回了一条佩着橙花印的纸龙。"></a>
+<figcaption><b>趁天还没亮</b><small>留白　·　双结</small></figcaption></figure>
+</section><footer><span>她递出一封信。天亮前，窗台上多了一条纸龙，胸口还别着那枚橙花印。</span><span>点击画面查看原图</span></footer></main>
+<script>
+const $=id=>document.getElementById(id);
+$('old').onclick=()=>{
+ const old=$('old').getAttribute('aria-pressed')!=='true';
+ $('old').setAttribute('aria-pressed',old);
+ $('old').textContent=old?'回到新稿':'对照旧稿';
+ $('letter').src=$('source').href=old?'art/cards/D01.png':'art/review/proof-03/D01.png';
+ $('legend').textContent='晚音　·　'+(old?'上轮稿':'第三稿');
+};
+$('size').onclick=()=>{
+ const mini=document.body.classList.toggle('mini');
+ $('size').setAttribute('aria-pressed',mini);
+ $('size').textContent=mini?'恢复大图':'缩至卡窗';
+};
+</script></html>

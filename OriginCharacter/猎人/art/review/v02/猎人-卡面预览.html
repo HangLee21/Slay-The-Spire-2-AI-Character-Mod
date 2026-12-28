@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>静默猎手 · 卡面试绘</title>
+<style>
+:root{--paper:#101917;--ink:#faf1da;--dim:#a8bfb0;--gold:#dfc38a;--rule:#384e44;--serif:"Noto Serif SC","Songti SC","STSong","SimSun",serif;--gap:clamp(14px,1.3vw,26px);--cap:clamp(38px,3vw,58px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC",sans-serif}
+button,a{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button{background:none;border:0;padding:0}
+a{text-decoration:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+[hidden]{display:none!important}
+main{width:min(94%,1680px,calc(184svh - 291px));min-width:min(94%,900px);margin:auto;padding:clamp(20px,3.2vh,44px) 0 18px}
+header,.title,.switch,.cap,.info,.arrows,footer,.bar{display:flex;align-items:center}
+header{gap:24px;margin-bottom:clamp(16px,2.5vh,32px)}
+.title{gap:20px;white-space:nowrap}
+h1,h2,p{margin:0}
+h1{font:600 clamp(25px,2.15vw,40px)/1.35 var(--serif);letter-spacing:.12em}
+.en{font:normal clamp(12px,1vw,19px) Georgia,serif;letter-spacing:.23em;color:var(--gold)}
+.line{height:1px;background:var(--rule);flex:auto;position:relative}
+.line::before,.line::after{content:"";position:absolute;background:var(--gold);width:5px;height:5px;top:-2px;transform:rotate(45deg)}
+.line::after{right:0}
+.switch{gap:20px;white-space:nowrap}
+.switch button,.bar a,.bar button{font-size:14px;letter-spacing:.05em;color:var(--dim);padding:8px 0}
+.switch button[aria-pressed=true]{color:var(--ink);box-shadow:0 1px var(--gold)}
+button:hover,.bar a:hover,.bar button:hover{color:var(--ink)}
+.board{display:grid;gap:var(--gap);--w:calc((100% - var(--gap) * 2 - (var(--gap) + var(--cap)) * .707579) / 3.075653);grid-template-columns:var(--w) var(--w) 1fr}
+.tile{display:block;text-align:left;min-width:0;color:inherit;cursor:zoom-in;position:relative}
+.tile img{display:block;width:100%;height:auto;outline:1px solid #fff1c520;outline-offset:-1px}
+.tall{grid-column:3;grid-row:1/3;align-self:start}
+.tile:hover img{outline-color:#ecd4a8}
+.cap{height:var(--cap);gap:12px;white-space:nowrap}
+.cap b{font:600 clamp(17px,1.3vw,24px)/1.4 var(--serif);letter-spacing:.1em}
+.num{font:italic clamp(15px,1.05vw,21px) Georgia,serif;color:var(--gold)}
+.cap small{font:italic clamp(13px,1.07vw,19px)/1.2 Georgia,serif;letter-spacing:.025em;color:var(--dim);margin-left:auto}
+footer{border-top:1px solid var(--rule);margin-top:14px;justify-content:space-between;padding-top:12px;font-size:12px;letter-spacing:.06em;color:var(--dim);gap:8px}
+footer a:hover{color:var(--ink)}
+.native .board{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:28px 20px;min-height:min(600px,75svh);padding:30px 0}
+.native main{width:min(94%,1440px)}
+.native .tile{width:250px;align-self:center}
+.native .tile img{width:250px;height:190px;object-fit:cover}
+.native .tall img{height:351px}
+.native .cap b{font-size:16px}
+.native .cap small,.native .num{font-size:13px}
+.printed main{width:94%;max-width:2600px;min-width:0;padding:2vw 0 1vw}
+.printed footer,.printed .switch,.edition{display:none}
+.printed .edition{display:block;font:500 1.15vw var(--serif);letter-spacing:.23em;color:#deceb1}
+dialog{border:0;background:#090e0d;color:var(--ink);width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;overscroll-behavior:contain}
+dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
+body:has(dialog[open]){overflow:hidden}
+.stage{position:relative;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:center;min-height:0;min-width:0;padding:22px 4vw 12px;cursor:zoom-out}
+.stage img{display:block;max-width:100%;max-height:100%;object-fit:contain;user-select:none;min-width:0;min-height:0}
+.bar{gap:30px;justify-content:space-between;margin:auto;width:min(92%,1420px);padding:12px 0 24px;border-top:1px solid var(--rule)}
+.info{gap:16px}
+h2{font:600 22px var(--serif);letter-spacing:.08em}
+.arrows{gap:24px;white-space:nowrap}
+.bar .close{font-size:22px;line-height:1}
+.bar .swap{color:var(--gold)}
+@media(max-width:960px){
+ main{width:94%;min-width:0}.cap{gap:7px}.cap b{font-size:16px}.cap small{font-size:12px}.en{letter-spacing:.14em}.switch{gap:14px}
+}
+@media(max-width:740px){
+ main{width:92%}header{flex-wrap:wrap;gap:10px;justify-content:space-between}.title{gap:12px}
+ .switch{width:100%;justify-content:flex-start;gap:24px}.line{display:none}
+ .board{grid-template-columns:1fr 1fr}.tall{grid-column:1/3;grid-row:auto;width:min(100%,440px);margin:auto}
+ .cap small{display:none}.native .cap small{display:inline}
+ .stage{padding:12px 0}
+ .bar{gap:6px;display:grid;justify-content:stretch;padding-bottom:14px}.info{justify-content:center}.arrows{gap:10px;justify-content:space-between}
+ footer{flex-wrap:wrap;line-height:1.6}h2{font-size:18px}
+}
+@media(max-width:544px){
+ .board{grid-template-columns:1fr}.tall{grid-column:auto;width:100%}.cap small{display:inline}.cap b{font-size:18px}.cap{gap:12px}
+}
+</style>
+<main>
+<header>
+<div class="title"><h1>静默猎手</h1><span class="en" lang="en">THE SILENT</span></div>
+<span class="line" aria-hidden="true"></span>
+<div class="switch" role="group" aria-label="预览尺寸">
+<button id="spread" aria-pressed="true">画册</button>
+<button id="scale" aria-pressed="false">卡图尺寸</button>
+</div>
+<span class="edition">卡面试绘</span>
+</header>
+<section class="board" aria-label="五张试绘">
+<button class="tile" aria-label="放大中和">
+<img src="cards/neutralize.png" alt="警铃将落，猎人的刀尖从两截断绳间掠过。" width="1438" height="1093">
+<span class="cap"><span class="num">01</span><b>中和</b><small lang="en">Neutralize</small></span>
+</button>
+<button class="tile" aria-label="放大致命毒药">
+<img src="cards/deadly_poison.png" alt="猎人垂眼看着毒液，瓶边倒着一只白蛾。" width="1438" height="1093">
+<span class="cap"><span class="num">02</span><b>致命毒药</b><small lang="en">Deadly Poison</small></span>
+</button>
+<button class="tile" aria-label="放大生存者">
+<img src="cards/survivor.png" alt="箭把破斗篷钉在木头上。猎人藏在桥墩后，望着远处巡逻的火光。" width="1438" height="1093">
+<span class="cap"><span class="num">03</span><b>生存者</b><small lang="en">Survivor</small></span>
+</button>
+<button class="tile" aria-label="放大刀刃之舞">
+<img src="cards/blade_dance.png" alt="猎人压低重心，火炉旁的三柄飞刀已经脱手。" width="1438" height="1093">
+<span class="cap"><span class="num">04</span><b>刀刃之舞</b><small lang="en">Blade Dance</small></span>
+</button>
+<button class="tile tall" data-wide="../幽魂形态-近景.png" aria-label="放大幽魂形态">
+<img src="../../ancient/wraith_form.png" alt="白发横飞，猎人的身影撕裂成黑色荆棘。" width="1055" height="1491">
+<span class="cap"><span class="num">05</span><b>幽魂形态</b><small lang="en">Wraith Form</small></span>
+</button>
+</section>
+<footer><span id="hint">点画面放大　·　左右键翻页　·　Esc 返回</span><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3815873270" target="_blank" rel="noopener noreferrer">造型参考　猎宝皮肤美化（三阶段） ↗</a></footer>
+</main>
+<dialog aria-labelledby="name">
+<div class="stage" title="返回画册"><img id="large" alt=""></div>
+<div class="bar">
+<div class="info" aria-live="polite"><span class="num" id="position"></span><h2 id="name"></h2><button class="swap" id="swap" hidden>持刀近景</button></div>
+<div class="arrows">
+<button id="prev" aria-label="上一张" title="方向键 ←">← 上一张</button>
+<button id="next" aria-label="下一张" title="方向键 →">下一张 →</button>
+<a href="#" target="_blank" rel="noopener" id="file">打开原图 ↗</a>
+<button id="close" class="close" aria-label="关闭" title="Esc">×</button>
+</div>
+</div>
+</dialog>
+<script>
+const pick = selector => document.querySelector(selector)
+const cards = [...document.querySelectorAll('.tile')]
+const dial = pick('dialog'), large = pick('#large'), swap = pick('#swap')
+let selected = 0
+if (location.hash === '#print') document.body.classList.add('printed')
+function scale(enabled){
+  document.body.classList.toggle('native',enabled)
+  pick('#spread').setAttribute('aria-pressed',!enabled)
+  pick('#scale').setAttribute('aria-pressed',enabled)
+  pick('#hint').textContent = enabled ? '横画 250 × 190　·　先古竖画 250 × 351　·　点图查看完整画幅' : '点画面放大　·　左右键翻页　·　Esc 返回'
+}
+pick('#spread').onclick = () => scale(false)
+pick('#scale').onclick = () => scale(true)
+function display(index, wide = false){
+  selected = (index + cards.length) % cards.length
+  const card = cards[selected], img = card.querySelector('img')
+  large.src = wide ? card.dataset.wide : img.src
+  large.alt = wide ? '白骨面具下露出一道绿光，幽魂握刀向前压。' : img.alt
+  pick('#file').href = large.src
+  pick('#name').textContent = card.querySelector('b').textContent
+  pick('#position').textContent = card.querySelector('.num').textContent + ' / 05'
+  if (!card.dataset.wide && document.activeElement === swap) pick('#next').focus({preventScroll:true})
+  swap.hidden = !card.dataset.wide
+  swap.textContent = wide ? '全身化影' : '持刀近景'
+  swap.onclick = () => display(selected,!wide)
+  if (!dial.open) dial.showModal()
+}
+cards.forEach((card,i) => card.onclick = () => display(i))
+pick('#close').onclick = pick('.stage').onclick = () => dial.close()
+pick('#prev').onclick = () => display(selected - 1)
+pick('#next').onclick = () => display(selected + 1)
+document.addEventListener('keydown',event => {
+  if (!dial.open || event.altKey || event.ctrlKey || event.metaKey) return
+  if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+    event.preventDefault()
+    display(selected + (event.key === 'ArrowLeft' ? -1 : 1))
+  }
+})
+let touch
+const stage = pick('.stage')
+stage.addEventListener('touchstart',e => { touch = e.touches.length === 1 ? e.touches[0] : null },{passive:true})
+stage.addEventListener('touchend',e => {
+  if(!touch || e.touches.length) return
+  const dx = e.changedTouches[0].clientX - touch.clientX
+  const dy = e.changedTouches[0].clientY - touch.clientY
+  if(Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)*1.4){
+    e.preventDefault()
+    display(selected + (dx < 0 ? 1 : -1))
+  }
+  touch = null
+},{passive:false})
+</script>
+</html>

@@ -1,0 +1,11 @@
+{
+  "id": "M05",
+  "prompt": "Revise the FIRST artwork, a user-provided original illustration of the white dragon lady Liubai for her card deck. One finished landscape full-bleed painting, exactly the first image’s wide 25:19 aspect, no border, text, symbols, logos, marks, or split views. Preserve its handmade oil painting language and visual simplicity. Broad confident directional bristle strokes and solid planes of broken color, soft lavender-violet shadows, pearl-white and buttery warm light, strong silhouette at tiny card size. Only a few crisp edges at focus. No glossy digital polish, noise filter, busy sparkles or hard black outlines. Preserve the strong close-up of a ceremonial purple and gold relay baton gripped on the left by Liubai's pearl white tapered dragon tail. Preserve her lovely violet eye, loose hair and soft profile, the parapet and sky. Repaint only the right side. Replace the whole faceless yellow hooded figure with Wan Yin as seen in the second reference, an adult woman with auburn hair, orange blossom clip and navy bow. Show a beautiful close crop of her left-facing profile with warm amber eye looking back at Liubai, confident knowing smile. Her hand in a dark navy fitted satin glove closes naturally and believably around the RIGHT END of the baton from above, her glove cuff trimmed with a single gold band and a trace of ivory sleeve at the right frame edge. Fingers wrap DOWN around the cylinder as four natural folded knuckles in sequence, thumb hidden behind. Leave the exposed middle of the baton between her hand and the dragon tail. Clear contact gesture of passing a baton. No other hands, no floating parts, no yellow raincoat. Only the faces of these two friends. Keep image 1's impressionist brushwork and violet and warm palette. Additional images are ONLY reference for the identity, costume or brushwork as specified. Do not copy their scene or layout.",
+  "paths": [
+    "../../GPT-mod/art/cards/M05.png",
+    "../../../../../Claude-mod/art/cards/D01.png",
+    "../../GPT-mod/art/cards/D01.png"
+  ],
+  "label": "M05",
+  "source": "exec-cac65c14-1f30-454c-96d4-05fc301cec67.png"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "PIERCING_WAIL",
+  "name": "尖啸",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "让头骨眼窝移到眉眼上方，喙尖略抬，保留白发、张口的剪影和左飞的三只金鸟。",
+  "alt": "猎人戴着低压的骨面，白发向右飘起，尖啸在墨绿色暗处化作三只金鸟。",
+  "refs": [
+    "art/review/v04/studies/piercing_wail_mask.png"
+  ],
+  "prompt": "Refine exactly this illustration. Make a very small registration correction to the ivory skull mask the hunter wears. Keep the exact 1438 x 1094 canvas, all objects, crop, paint strokes, all three gold birds at left, the antlers, rightward flying white hair, green cowl, tan face, open mouth, neck, and all background in their current positions. No new strokes outside the small area of the bone mask. \nIn the pale bone mask the single black EYE SOCKET is too far back, over the ear. Move that oval hole in the bone about ONE SOCKET WIDTH LEFT, toward the root of the long beak (CENTER near x=858, y=501 of 1438×1094 painting). The front of the slanting dark opening should now be DIRECTLY ABOVE where the NOSE meets the bottom of the mask. A single tiny yellow-green dash shines inside the black hole. Keep the socket small and angular, very dark, without drawing a literal eye. Replace the former socket over her ear with broken off-white planes of solid bone lost in the shadow of the hood. Just ONE opening, no duplicates. In this same small area, tip her mask up a few degrees, until the end of the beak clears the gold streak by about a thumb's width of dark green air, without touching the gold. Let the tiny pointed nose, wide black mouth and angular chin remain completely unchanged. The mask still covers her whole upper face. Do not move her head, reveal her human eye or change her expression. Preserve the entire rest of the image and the beautifully angular expressive oil brushwork. No labels, symbols, numerals, guide marks, text or borders.",
+  "prior_prompts": [
+    "New drawing within our illustrated series, flat stylized shapes designed for a tiny game card, finished in thick broken oil paint. A single full-bleed HORIZONTAL 25:19 image (1439 x 1093). No text or marks, border, signature, logos or UI. Sharp, expressive, non-realist shape design. Simple strong silhouettes, dark negative space, little incident. Only broad directional masses of brushwork, bitten edges of dry bristle and a very few crisp impasto strokes; big almost-black shadow planes. No lifelike rendering, CGI, soft realism, naturalistic modeling, weightless decorative particles, glow filters or glossy anime linework.\nDraw PIERCING WAIL. Ref 1 ONLY guides how to draw a stylized anime profile with almost no nose, small chin, a single stroke for the closed eye and NO modeled facial features. Take NO design, expression or colors from it. Refs 2 and 3 give the actual huntress: ragged strokes, antlered bone mask, chalk-white hair, dark green hood. \nA striking dark little painting. From the RIGHT, a hooded adult huntress in true side view suddenly pitches her face up and bellows into the vast black pine-green space to her LEFT. Her scream tears into THREE pale butter-gold swifts. One large jagged golden triangle of paint starting AT HER OPEN MOUTH, thrusted upper left, turning into the first bird on the wing at its broad end, two smaller arrow-like birds thrown out above it. Stark silent ground. This is about the shape of a sound. Her near-black shoulders, high emerald cowl and ragged green cloak crop out at the bottom and right. Long white bangs lashed by the force to the right, big chunks only. Head should fit in the right half, a little more distance than ref 1, leave breathing room for the wings.\nAn antique pointed ivory bird skull tilts LOW across her face, its long sharp beak cutting out over her open mouth. It has a deep black eye socket and two slender forked antlers, from under a green hood. The skull OVERLAPS her forehead, eyes and nose completely. Below it a LITTLE cutout of honey-wheat skin, just two flat blocks of tan and ochre, narrow angular anime jaw, tiny chin. A simple dark triangular mouth wide open in profile without articulated lips, teeth, or nostrils. One fierce tense gesture, zero smile, no coyness. A hand-painted graphic profile, NEVER a realistic face. A tiny glint of sharp chartreuse in the hollow of the bone. Keep the human part secondary and VERY small. Like an angry paper cutout sealed in oil paint. No dragon features, elf ears, flowers, lavender, white dress, candles, knives or other motifs from the references."
+  ],
+  "prior_refs": [
+    "../../GPT-mod/art/cards/U27.png",
+    "art/ancient/wraith_form.png",
+    "art/cards/blade_dance.png"
+  ],
+  "saved": "art/cards/piercing_wail.png",
+  "px": [
+    1438,
+    1094
+  ]
+}

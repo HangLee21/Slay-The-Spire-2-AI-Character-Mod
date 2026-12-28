@@ -1,0 +1,11 @@
+{
+  "id": "R07",
+  "prompt": "Revise the FIRST artwork, a user-provided original illustration of the white dragon lady Liubai for her card deck. One finished landscape full-bleed painting, exactly the first image’s wide 25:19 aspect, no border, text, symbols, logos, marks, or split views. Preserve its handmade oil painting language and visual simplicity. Broad confident directional bristle strokes and solid planes of broken color, soft lavender-violet shadows, pearl-white and buttery warm light, strong silhouette at tiny card size. Only a few crisp edges at focus. No glossy digital polish, noise filter, busy sparkles or hard black outlines. Keep the snow glare, original heroine's proportions and pearl dress. A clever visual joke: she has put on chic little near-black plum oval SUNGLASSES with thin pale gold rims, two distinct dark reflective lenses with small simple glints of the snow ridge across both, slender temples sliding toward her long pointed ears. Remove the shielding hand and forearm entirely, lower both arms out of the shot. A very slight tilt of her head and a subtly smug relaxed closed-mouth smile, shoulders loose; assured and effortlessly cool. Face structure and ivory horns of refs 1 and 2, keep the silk knot on her own left temple and pale lavender wing. Broad warm sunlight and snow bounce, dark glasses the only black accent; no modern props beyond glasses. Additional images are ONLY reference for the identity, costume or brushwork as specified. Do not copy their scene or layout.",
+  "paths": [
+    "../../GPT-mod/art/cards/R07.png",
+    "../../GPT-mod/art/cards/U17.png",
+    "../../GPT-mod/reference/gpt.png"
+  ],
+  "label": "R07",
+  "source": "exec-1375dcb3-2156-4a93-9d96-3feaaf6556e7.png"
+}

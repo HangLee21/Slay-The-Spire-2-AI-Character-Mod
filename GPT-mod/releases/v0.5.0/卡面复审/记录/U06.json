@@ -1,0 +1,12 @@
+{
+  "id": "U06",
+  "prompt": "Revise the FIRST artwork, a user-provided original illustration of the white dragon lady Liubai for her card deck. One finished landscape full-bleed painting, exactly the first image’s wide 25:19 aspect, no border, text, symbols, logos, marks, or split views. Preserve its handmade oil painting language and visual simplicity. Broad confident directional bristle strokes and solid planes of broken color, soft lavender-violet shadows, pearl-white and buttery warm light, strong silhouette at tiny card size. Only a few crisp edges at focus. No glossy digital polish, noise filter, busy sparkles or hard black outlines. Keep the gently bending field of wheat, sunset golden wind pressure across the grass and a single distant tower at the far right from the first painting. Preserve the strong near lavender wing pressed down like a sail over the wheat. Improve her face by rotating her into a clean right-facing three-quarter REAR profile; show only one eye, eyelid lowered looking down towards the blowing grass, serene determined expression. A small nose with a soft jawline, point of ear clearly separate from the swept back bangs, silver flower knot. Horns and hair streaming backwards, two wings rooted at the shoulder blades with near one spreading to the RIGHT across the picture. Nothing bends backwards. Preserve good shoulder and neck anatomy and the ivory dress at bottom left. Keep most composition exactly as in original image. Face and horn design in refs 2-3, anatomy ref 4. Additional images are ONLY reference for the identity, costume or brushwork as specified. Do not copy their scene or layout.",
+  "paths": [
+    "../../GPT-mod/art/cards/U06.png",
+    "../../GPT-mod/art/cards/C17.png",
+    "../../GPT-mod/art/cards/D01.png",
+    "../../GPT-mod/reference/gpt.png"
+  ],
+  "label": "U06",
+  "source": "exec-adb7d73c-137e-4907-9c38-66311173eb2b.png"
+}

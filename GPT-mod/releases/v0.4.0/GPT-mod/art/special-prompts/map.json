@@ -1,0 +1,9 @@
+{
+  "id": "map",
+  "refs": [
+    "art/powers/R25.png",
+    "art/items/L01.png"
+  ],
+  "prompt": "One original MAP PIN cutout sprite with a very cute miniature silver-white mascot dragon's HEAD (animal dragon, not human). Isolated in true transparent alpha. Squarish vertical canvas, aspect ratio 49:64 or 3:4. No border lines or backdrop decoration. Image 1 is only the cute white CREATURE from the crack in the rock: remove the rocks, all scenery and other content. Draw just a full tiny white baby dragon head, two very short ivory horns, violet eyes with tiny catchlights, two pointy ears, round nose, happy little cat-like mouth, one tiny protruding fang. Facing exactly straight at us, round and symmetrical. Very simple front-facing, fills the TOP 70% of the canvas. Below the chin is a single deep-purple braided knot terminating in a short bright gold downward-pointing triangular tassel, like a map pin. The knot is bold and has the simple shape in image 2, but wisteria-violet instead of white. The composition must read as ONE combined hanging charm, no separation of pieces. The very lowermost tip is centered at x50%, y94%. Keep the whole silhouette and tips well inside the four edges. Outline the edges in thick deep grape-purple painted into the shadows. Elegant and incredibly clear at just 30 pixels, with large fields of thick luminous ivory paint. Sumptuous real OIL PAINTING brushwork style, chunky pastel wisteria violet strokes follow the form, pearly off-white scales given by 2-3 strokes, a few butter impasto highlights. No busy details, no airbrush, vector outlines or photorealism, no text or UI, no cast shadows, no body, arms, legs, clothing, wings or hands. Eyes open.",
+  "saved": "art/special/map.png"
+}

@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#101522">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Cpath fill=%27%23f4d6a2%27 d=%27M2 22Q8 20 10 12Q12 4 23 2Q20 4 20 9Q15 10 14 15Q9 14 8 19Z%27/%3E%3C/svg%3E">
+<title>照影 · 留白动作对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 24% 0,#232839 0,transparent 52%),#0e1320;color:#edf2f6;min-height:100vh;font:15px/1.5 system-ui,"Microsoft YaHei",sans-serif;--ink:#edf2f6;--soft:#b8c5d7;--gold:#f4d6a2;--ice:#b8e3e5;--line:#384054}
+main{width:min(94%,1160px);margin:auto;padding:24px 0 25px}header,.row,.group,.focus,.speed,.actions{display:flex;align-items:center}header,.row,.focus{justify-content:space-between}header{gap:12px;margin-bottom:17px}header svg{width:53px;flex-shrink:0;color:var(--gold)}header>div{display:flex;align-items:center;gap:14px}h1{font:600 30px/1.2 "STKaiti","KaiTi","Yu Mincho",serif;letter-spacing:.11em;margin:0;white-space:nowrap}small{color:var(--soft);font:13px/1.45 system-ui,"Microsoft YaHei",sans-serif;letter-spacing:.06em}.kicker{padding:4px 0 4px 14px;border-left:1px solid var(--line)}
+button,input,select{font:inherit;cursor:pointer;color:inherit}button,select{background:transparent;border:1px solid transparent;border-radius:8px;min-height:38px;padding:7px 14px;transition:background-color .14s,color .14s}button:hover{color:var(--ink);background:#2a354b}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--ice);outline-offset:4px}button:disabled{opacity:.45}button svg{display:block;height:18px;margin:auto;fill:currentColor}.group{border:1px solid var(--line);padding:3px;gap:2px;border-radius:12px;background:#131b2a}.group button{font-size:14px;min-height:34px;color:var(--soft)}.group [aria-pressed=true]{background:#354059;color:var(--ink)}
+#stage{display:grid;gap:14px;grid-template-columns:minmax(0,1fr);max-width:min(100%,max(725px,calc((100svh - 278px)*1.778)));margin:auto}figure{margin:0;overflow:hidden;position:relative;border-radius:13px;background:#151e31;box-shadow:0 14px 36px #060a1459,0 0 0 1px #ffffff23}video{width:100%;display:block;aspect-ratio:16/9;cursor:pointer}.now #then,.old #now{display:none}main.pair{width:min(96%,1710px)}.pair #stage{max-width:none;grid-template-columns:repeat(2,minmax(0,1fr))}figcaption{display:none;position:absolute;left:12px;top:12px;padding:4px 12px;border:1px solid #d9e8ff30;border-radius:7px;color:#d7e0f0;font-size:13px;background:#0b1324d9;pointer-events:none}.pair figcaption{display:block}.pair #now figcaption{color:var(--gold)}#then{order:-1}
+.stage-nav{margin:15px auto 0;max-width:1140px}.row{gap:16px}.actions{gap:4px}#toggle{color:#101622;background:var(--gold);width:88px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:9px;padding:7px 8px}#toggle:hover{background:#ffe7c4}#toggle svg{margin:0;width:16px}#back,#next{padding:4px 9px;color:#d3dbea;border:1px solid var(--line)}.time,output{font-variant-numeric:tabular-nums;white-space:nowrap}output{font-size:14px;color:var(--soft);min-width:67px;text-align:center}.time{font-size:14px;letter-spacing:.012em;color:#abb6c9}.time b{color:var(--ink);font-weight:500}
+input{appearance:none;background:linear-gradient(90deg,var(--ice) var(--seen,12%),#39465e var(--seen,12%)) center/100% 4px no-repeat;height:30px;flex:1;min-width:30px;margin:0}input::-webkit-slider-thumb{appearance:none;width:14px;height:14px;border-radius:50%;background:#deefee;box-shadow:0 0 0 4px #94c7ce29}input::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#deefee;border:none}select{font-size:14px;border-color:var(--line);background:#182032;min-width:80px;padding:5px 8px}
+.chapters{margin:17px 0 9px;display:grid;grid-template-columns:repeat(5,1fr);gap:5px}.chapters button{padding:10px 2px 9px;border-top:2px solid var(--line);border-radius:0;background:none;color:var(--soft);display:flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap}.chapters i{font:italic 14px Georgia,serif;opacity:.66}.chapters [aria-pressed=true]{color:var(--gold);border-top-color:var(--gold);background:linear-gradient(#f2d09114,transparent)}.chapters button:hover{color:var(--ink);border-top-color:var(--soft)}.focus{color:var(--ice);min-height:46px;gap:18px}#note{margin:0}.focus small{text-align:right;white-space:nowrap}footer{border-top:1px solid var(--line);padding:13px 0 0;margin-top:9px;color:#a7b5cb;font-size:13px}
+@media(max-width:850px){.pair #stage{grid-template-columns:1fr;max-width:min(100%,calc(74svh * .89))}main,main.pair{width:94%;padding-top:17px}.chapters{grid-template-columns:repeat(3,1fr);gap:4px;margin-top:13px}.chapters button{min-height:40px;padding:6px 3px}.row{flex-wrap:wrap;gap:7px}.row input{flex-basis:100%;order:-1}.stage-nav{margin-top:5px}.focus small{display:none}#stage{gap:8px}.pair figcaption{font-size:11px;left:6px;top:6px;padding:2px 7px}.kicker{font-size:12px}}
+@media(max-width:570px){.kicker{display:none}header>div{gap:6px}header{margin-bottom:13px}header svg{width:34px}h1{font-size:24px}.group button{font-size:13px;padding:5px 10px}.chapters button{gap:5px;font-size:14px}.chapters i{font-size:12px}#toggle{width:67px;gap:5px;font-size:14px}#back,#next{padding:3px 6px}.time{font-size:12px}select{min-width:66px;padding:5px;font-size:13px}output{min-width:53px;font-size:12px}.focus{font-size:14px}.actions{gap:3px}figure{border-radius:8px}}
+@media(max-width:420px){.time span{display:none}.group button{padding:4px 7px}.chapters i{display:none}header svg{width:28px}}
+@media(max-width:580px){.chapters i{display:none}.chapters{grid-template-columns:repeat(5,minmax(0,1fr));gap:1px}.chapters button{font-size:clamp(11px,3.3vw,14px)}.stage-nav .row{row-gap:4px}header .group button{padding-left:7px;padding-right:7px}#stage{border-radius:8px}.focus p{min-height:3em}}@media(max-width:355px){.group button{font-size:12px;padding:4px 5px}header svg{display:none}.row .time{display:none}}
+#loop{background:#182032;border-color:var(--line);font-size:14px;color:var(--soft);display:flex;align-items:center;gap:6px;white-space:nowrap;padding:5px 10px}
+#loop svg{width:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#loop[aria-pressed=true]{color:#ffdc9e;border-color:#ffe0a350;background:#423747}
+#loop:hover{color:var(--ink)}
+@media(max-width:850px){#loop{order:1;margin-left:auto}.actions{order:0}.time{order:0}select{order:2}.row>input{order:5;flex:1 1 100%}}
+@media(max-width:590px){#loop{padding:5px 9px;min-width:36px}#loop span{display:none}.row{column-gap:5px}.row select{min-width:61px;padding:4px}#loop svg{height:17px}}
+@media(max-width:401px){.time{display:none}.actions{gap:1px}.row{gap:3px}.row select{font-size:13px}#loop{padding:4px 7px}#back,#next{padding:4px 6px}output{min-width:57px;font-size:13px}}
+header svg{width:52px}.chapters{grid-template-columns:repeat(9,minmax(0,1fr))}
+.chapters button{flex-flow:column;gap:2px;line-height:1.5;padding:6px 1px 8px;letter-spacing:.015em;font-size:15px}
+.chapters i{font-size:13px}footer a{float:right;padding-left:1em;color:var(--gold);text-decoration:none}footer a:hover{text-decoration:underline}
+#stage{max-width:min(100%,max(680px,calc((100svh - 320px)*1.778)))}
+#frame{min-width:87px;text-align:center}
+@media(max-width:935px){.chapters{grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;margin-top:11px}.chapters button{flex-flow:row;gap:8px;font-size:14px}}
+@media(max-width:650px){footer a{display:block;float:none;padding:0 0 8px}.chapters button{padding:4px 0;min-height:36px;font-size:13px}.kicker{display:none}header svg{width:36px}#frame{min-width:60px}}
+@media(max-width:362px){header svg{display:none}.chapters button{font-size:12px}}
+footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:9px 15px}.links{display:flex;gap:17px;order:2}.links a{padding:0;white-space:nowrap}@media(max-width:650px){.links{order:0}}
+</style>
+<main class="now">
+<header>
+<div><svg aria-hidden="true" viewBox="0 0 58 46" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.55"><path d="M14 25A16 16 0 0 1 44 12L14 25ZM45 18A16 16 0 0 1 16 31L45 18Z" fill="#efd09421"/><path d="M3 36C16 25 31 19 55 9M4 41Q10 39 17 39M34 6L37 2M9 16L6 14"/><path d="M49 29L50 34L54 35L50 36L49 41L48 36L44 35L48 34Z" fill="currentColor" stroke="none"/></svg><h1>照影</h1><small class="kicker">留白　战斗演出<br>25 秒　·　60 帧 / 秒</small></div>
+<nav class="group" aria-label="版本对照"><button data-view="now" aria-pressed="true">照影</button><button data-view="old" aria-pressed="false">月落</button><button data-view="pair" aria-pressed="false">同屏对照</button></nav>
+</header>
+<section id="stage" aria-label="相同的出牌与命中时刻">
+<figure id="then"><video muted playsinline preload="auto" aria-label="月落，零点三点八" src="___OLD___"></video><figcaption>月落 · 0.3.8</figcaption></figure>
+<figure id="now"><video muted playsinline preload="auto" aria-label="照影，零点三点九" src="___NEW___"></video><figcaption>照影 · 0.3.9</figcaption></figure>
+</section>
+<section class="stage-nav" aria-label="回放控制">
+<div class="row">
+<div class="actions">
+<button id="toggle"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2L18 10L4 18Z"/></svg><span>播放</span></button>
+<button id="back" title="上一帧（←）" aria-label="上一帧"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3V17H3V3ZM17 3V17L6 10Z"/></svg></button>
+<output id="frame" aria-live="off">第 1 帧</output>
+<button id="next" title="下一帧（→）" aria-label="下一帧"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M15 3V17H17V3ZM3 3V17L14 10Z"/></svg></button>
+</div>
+<input aria-label="定位到指定帧" type="range" min="0" max="1499" step="1" value="0">
+<div class="time"><b>0.00</b><span> / 25 秒</span></div>
+<button id="loop" aria-label="循环本幕" aria-pressed="false" title="从这张牌的起手开始循环"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 9V7a3 3 0 0 1 3-3h10M13 1l3 3-3 3M17 11v2a3 3 0 0 1-3 3H4m3 3-3-3 3-3"/></svg><span>循环本幕</span></button>
+<select aria-label="播放速度"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option></select>
+</div>
+<nav class="chapters" aria-label="跳到动作关键帧"></nav>
+<div class="focus"><p id="note">正在准备两段演示…</p><small>空格播放或暂停　·　← → 逐帧</small></div>
+<footer><div class="links"><a href="同帧对照.html">拖动比较同一帧 ↗</a><a href="能力图鉴.html">能力图鉴 ↗</a></div><span>两版用同一组出牌与命中时刻离线录制。木桩和字幕只在试演中出现。</span></footer>
+</section>
+</main>
+<script>
+"use strict";
+const $=s=>document.querySelector(s), all=s=>Array.from(document.querySelectorAll(s));
+const demo=$("main"), films=all("video"), [old,now]=films, slider=$("input"), button=$("#toggle"), speed=$("select");
+const cues=[
+ [
+  0,
+  56,
+  "白虹三击",
+  "挑开云，沿银光折返。第三笔从掌心穿过日轮，裂口沿着笔锋张开。"
+ ],
+ [
+  135,
+  218,
+  "白虹七击",
+  "四层易伤多出四击。两侧碎光交替落向木桩，手腕和翼尖跟着收势。"
+ ],
+ [
+  294,
+  480,
+  "白龙形态",
+  "水面退去后，白龙留在左肩后。留意龙角、鬃毛与尾梢各自的节奏。"
+ ],
+ [
+  516,
+  541,
+  "解结",
+  "续写时金线从龙吻送出。转意时青线从翼侧收回，龙瞳也会换色。"
+ ],
+ [
+  684,
+  847,
+  "长夜将尽",
+  "晨光淡去以后，门里还看得到远山和日出。铜灯吊在门侧。"
+ ],
+ [
+  888,
+  989,
+  "龙骨长城",
+  "鳞墙依次升起。留白向前时，城墙会留在她原来站的地方。"
+ ],
+ [
+  1056,
+  1112,
+  "未完之书",
+  "书页沿书脊翻动，封面和书签留在原位。"
+ ],
+ [
+  1158,
+  1241,
+  "一字千钧",
+  "悬笔落到翻开的书上。龙身、晨门和两座小塔一起退到后景。"
+ ],
+ [
+  1296,
+  1430,
+  "五景合开",
+  "最后一次白虹遮住庭院，常驻景物随之隐去。白虹散尽，五景重新显现。"
+ ]
+];
+const steps=cues.map(([_,index,label])=>{
+ const key=document.createElement("button");
+ key.innerHTML="<i aria-hidden='true'>"+(index/60).toFixed(2)+"</i>"+label;
+ key.setAttribute("aria-label",label);
+ key.title="定位至 "+(index/60).toFixed(2)+" 秒";
+ key.onclick=()=>{if(repeat){seek(bounds(index)[0]);play()}else seek(index)};
+ $(".chapters").append(key);return key;
+});
+let cover=true,frame=56, live=false, ready=false, mode="now", token=0, handle=0;
+let repeat=false, interval=[0,1500];
+const bounds=f=>{
+ const which=cues.reduce((last,c,i)=>f>=c[0]?i:last,0);
+ return [cues[which][0],cues[which+1]?.[0]??1500];
+};
+const active=()=>mode==="pair"?films:[mode==="now"?now:old];
+const leader=()=>mode==="old"?old:now;
+const clamp=f=>Math.max(0,Math.min(1499,f));
+const sample=()=>clamp(Math.floor(leader().currentTime*60+1e-5));
+const time=f=>(f+.35)/60;
+function show(f){
+ frame=clamp(f);
+ slider.value=frame;slider.style.setProperty("--seen",100*frame/1499+"%");
+ $("#frame").value="第 "+(frame+1)+" 帧";
+ $(".time b").textContent=(frame/60).toFixed(2);
+ const which=cues.reduce((last,c,i)=>frame>=c[0]?i:last,0);
+ steps.forEach((b,i)=>b.setAttribute("aria-pressed",i===which));
+ $("#note").textContent=cues[which][3];
+}
+function mark(play){
+ live=play;
+ $("#toggle span").textContent=play?"暂停":"播放";
+ $("#toggle path").setAttribute("d",play?"M4 2H8V18H4ZM12 2H16V18H12Z":"M4 2L18 10L4 18Z");
+}
+function freeze(){
+ ++token;
+ cancelAnimationFrame(handle);
+ films.forEach(v=>v.pause());mark(false);
+}
+function seek(f,initial=false){
+ if(!initial)cover=false;
+ freeze();show(f);
+ if(ready)for(const v of active())v.currentTime=time(frame);
+}
+function tick(){
+ if(!live)return;
+ const a=leader();
+ if(repeat&&(a.ended||a.currentTime*60>=interval[1]-.07)){seek(interval[0]);play();return}
+ if(a.ended){seek(1499);return}
+ show(sample());
+ if(mode==="pair"&&!old.seeking&&!a.seeking&&Math.abs(old.currentTime-a.currentTime)>.045)old.currentTime=a.currentTime;
+ handle=requestAnimationFrame(tick);
+}
+async function play(){
+ if(!ready)return;
+ if(repeat)interval=bounds(frame);
+ if(cover||frame===1499)seek(repeat?interval[0]:0);
+ const own=++token;
+ mark(true);
+ try{
+  await Promise.all(active().map(v=>v.play()));
+  if(own===token)tick();
+ }catch(e){
+  if(own===token){freeze();$("#note").textContent="此浏览器暂时无法播放，请打开随附的 MP4。"}
+ }
+}
+$("#loop").onclick=()=>{repeat=!repeat;$("#loop").setAttribute("aria-pressed",String(repeat));if(repeat){seek(bounds(frame)[0]);play()}};
+function toggle(){if(live)seek(sample());else play()}
+for(const b of all("[data-view]"))b.onclick=()=>{
+ if(mode===b.dataset.view)return;
+ const continuing=live;
+ const f=live?sample():frame;
+ freeze();mode=demo.className=b.dataset.view;
+ all("[data-view]").forEach(key=>key.setAttribute("aria-pressed",key===b));
+ seek(f);if(continuing)play();
+};
+for(const v of films){v.muted=true;v.onclick=toggle}
+speed.onchange=()=>films.forEach(v=>v.playbackRate=Number(speed.value));
+function step(n){seek((live?sample():frame)+n)}
+$("#back").onclick=()=>step(-1);$("#next").onclick=()=>step(1);button.onclick=toggle;
+slider.oninput=()=>seek(Number(slider.value));
+window.addEventListener("keydown",e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey||e.target.matches("select"))return;
+ if(e.code==="Space"&&!e.target.matches("button")){e.preventDefault();if(!e.repeat)toggle()}
+ else if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();step(e.key==="ArrowRight"?1:-1)}
+});
+document.addEventListener("visibilitychange",()=>{if(document.hidden&&live)seek(sample())});
+button.disabled=true;
+Promise.all(films.map(v=>new Promise((ok,bad)=>{
+ if(v.error)return bad();
+ if(v.readyState>=1)return ok();
+ v.addEventListener("loadedmetadata",ok,{once:true});v.addEventListener("error",bad,{once:true});
+}))).then(()=>{ready=true;button.disabled=false;seek(frame,true)}).catch(()=>{$("#note").textContent="无法解码 H.264，请直接打开同文件夹中的 MP4。"});
+</script>
+</html>

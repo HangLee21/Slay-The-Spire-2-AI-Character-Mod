@@ -1,0 +1,9 @@
+{
+  "id": "R10-step",
+  "method": "image_gen",
+  "refs": [
+    "art/review/v032/R10.png"
+  ],
+  "prompt": "Use case: stylized-concept. A surgical anatomy correction to our original painting, same canvas. Horizontal 25:19 full bleed oil painting. Everything ABOVE the hip flower knot, including the adult dragon lady's elegant face, white hair, expressive gaze, horns, wings, her long pale sleeves concealing hands and upper body, the wisteria-purple sky, the pale tail sweeping BACK LEFT from the rear waist and the far tower, must stay unchanged. Below the waist, anatomically correct her stride up the cloud stairs. The trailing leg in the original is impossibly long. REDRAW THE LEGS and correct the cloud spacing. Raise the rearmost cloud step on the LEFT and move it IN to the RIGHT. The rear knee must BEND as she pushes off with her rear heel raised and toes still touching that closer step. Move the forward knee slightly higher, forward a bit and lower its planted shoe a bit. Both thighs of equal anatomical length, two equal shins, slim adult proportions. The two identical white shoes point RIGHT. A natural graceful running step uphill, COMPACT SHORT STRIDE. About 1.7 shoe lengths horizontally between her feet, and only one shoe height vertically. The rear ankle should be beneath the rear edge of her near wing, no leg extending out to the left edge. Lift only the draping hem enough around the ankles for the pose. Preserve the broad expressive oil-on-wood palette strokes and the iconic rising diagonal of three discrete bright golden clouds, including the destination step on the far right. No frame no letters. Aspect 25:19.",
+  "saved": "art/review/v032/R10-step.png"
+}

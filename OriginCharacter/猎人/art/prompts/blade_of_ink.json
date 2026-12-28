@@ -1,0 +1,18 @@
+{
+  "id": "BLADE_OF_INK",
+  "name": "墨之刃",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "让一笔湿墨在收锋处分出两把飞刀，把墨影小刀生成的过程画出来。",
+  "alt": "杏色底上，紫黑墨迹自左下回旋，化成两把飞向右上的环首弯刀，近处刀刃下悬着两滴墨。",
+  "refs": [
+    "art/cards/neutralize.png",
+    "art/cards/deadly_poison.png"
+  ],
+  "prompt": "Single original static landscape artwork, 25:19 aspect ratio, 1438 x 1093 pixels. Full bleed oil painting, all four edges painted. Reference 1 gives the compact curved ring-pommel throwing knife vocabulary, and the bold metal impasto. Reference 2 is for its powerful swoop of direct paint. Use only this handling of paint and shape, create an entirely new design.\nThe image is about a single stroke of liquid BLACK INK splitting into two razor sharp throwing knives. A great sweep of oily black starts at the lower left, loops like a calligrapher's gesture and flicks apart into TWO distinct short dark curved knives in flight pointing up and right. The leading shiv dominates the center, with one smaller, simpler shadow shiv diverging behind it. Both are in the act of becoming solid. Their backs still bleed thick purple-black India ink, a few long spatters and two rounded suspended drops. Keep the ring-ended handles barely solid in the ink. The large front blade has a weighty, gently recurved cutting edge, defined by one broken stroke of pale lavender steel catching the light, its interior almost pitch black and oily with a few decisive violet reflections. The black liquid trail behind is the same shape and material as the daggers themselves. A compact, explosive composition, strong negative space separating the two blade tips.\nThe entire backdrop is light warm unbleached linen and pale apricot laid on in broad rough opaque strokes over glimpses of burnt orange underpaint. Make a very striking dark-on-light image with the tactile oils of both references. Daring simplicity. Hard bristle sweeps, ridges of paint laid with a palette knife, broken dry scuffs, very little detail. No writing or actual calligraphy, no seals, no symbols, no brush, no figures, no fingers, no scenery, no stars, glow, sparkles, magic effects or digital smoothness. No outline, border, type or signature. Never a monochrome line drawing, this is a bold painting with palpable sculpted pigment.",
+  "saved": "art/cards/blade_of_ink.png",
+  "px": [
+    1439,
+    1093
+  ]
+}

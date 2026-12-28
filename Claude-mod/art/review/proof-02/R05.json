@@ -1,0 +1,9 @@
+{
+  "id": "R05",
+  "file": "art/review/proof-02/R05.png",
+  "via": "built-in image_gen",
+  "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Use image 1 for pocket watch identity and broad buttery paint. 'Wind time back'. A close-up low three quarter view of a dark polished indigo tabletop with a single BROKEN ivory china teacup with a gilded rim and orange flower pattern. Several large matching curved fragments lifting from the table just beginning to reassemble around the cup. Directly underneath in the glossy tabletop its REFLECTION shows the matching single INTACT cup upside-down instead. Beside it in foreground left the familiar gold pocket watch from the reference lies open casting warm copper light towards the shards. Heroic diagonal, large brush marks, quiet negative darks. No second physical cup. No hands, people, magic rings, motion lines, text or numbers.",
+  "referenced_image_paths": [
+    "art/cards/B04.png"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "R13",
+  "name": "SUSPENDED",
+  "en": "SUSPENDED",
+  "rarity": "稀有",
+  "type": "技能",
+  "cost": 2,
+  "plusCost": 1,
+  "effects": [
+    [
+      "suspend",
+      1,
+      1
+    ],
+    [
+      "seat",
+      1,
+      1,
+      "date"
+    ]
+  ],
+  "template": "令一名敌人的攻击伤害变为 0，持续到它的下个回合结束。若赴约，将 {1} 张《座签》加入手牌。消耗。",
+  "enTemplate": "One enemy deals 0 attack damage through the end of its next turn. If On Time, add {1} Place Card to your Hand. Exhaust.",
+  "route": "留座",
+  "flavor": "地区填了「中国大陆」，请柬自己盖上了红章。桌下，她把自己的座签递来。“……用我的。别念出来。”",
+  "scene": "红章自己砸下来。桌面上她冷冷看着下一位，桌布底下两根手指轻轻推出署名 Claude 的座签。",
+  "partner": "B04",
+  "pick": "盯住真正要动手的敌人。先借一刻可让这张两费金卡赴约，拿到她的座签。",
+  "skip": "对方在蓄力、叠甲或召唤时，红章照样过期。多敌人围攻只能封一个。",
+  "exhaust": true,
+  "pool": "常规"
+}

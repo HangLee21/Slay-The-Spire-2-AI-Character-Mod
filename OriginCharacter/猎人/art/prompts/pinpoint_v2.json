@@ -1,0 +1,23 @@
+{
+  "id": "PINPOINT",
+  "no": "48",
+  "name": "精密瞄准",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "feedback": "有点单调",
+  "brief": "从一枚改为三枚，用忽远忽近的方孔钱画出同一道准线。",
+  "alt": "一根翠羽银针从左上穿过三枚翻转的方孔钱，针尖直指右下角。",
+  "refs": [
+    "art/cards/neutralize.png",
+    "art/cards/footwork.png",
+    "art/cards/dagger_spray.png"
+  ],
+  "prompt": "Paint one original, wordless dark fantasy card illustration about impossible marksmanship. Horizontal 25:19 canvas, about 1438 by 1093 pixels, full bleed. The three supplied images are references ONLY for the same painter's hand: the broken old gold planes and cold steel in image 1, inky negative space in image 2, bold foreshortening and silhouette rhythm in image 3. Use none of their scene subjects.\n\nA silver needle dart instantly threads the square holes in THREE airborne gold coins, all in a single throw. An exhilarating close-up as it dives from the far UPPER LEFT straight toward us into the near LOWER RIGHT. Freeze the split second just as the steel point clears the last coin. The long slim dart is dead straight from its vivid kingfisher teal feather vanes in the upper left to its powerful, elongated, faceted, tapering silver point in the lower right, with an icy ivory knife edge over a deep blue-black underside. Leave dark space around that deadly tip. This one bright, uninterrupted direction holds the entire painting together.\n\nThree very thin round antique Chinese cash coins are tumbling freely, each at a different slant, separated by air. Their dark SQUARE center cutouts all fall exactly on this one diagonal shaft. The needle passes through the clear opening of every coin with a hair's breadth to spare, never through solid gold. Let the rims occlude the rear shaft naturally. Strong depth and irregular spacing: a small shadow-bronze coin by the feathers, a medium more edge-on ochre coin near center, then a spectacular much larger luminous orange-gold tilted coin two thirds to the right, its face turning toward us, its square cutout clearly legible. Plain hammered coin faces with a simple raised lip; only a few bold planes of burnt sienna, yellow ochre and creamy gold catch the light, large portions lost in shadow. No inscriptions. The huge foreground tip extends well beyond the final hole into midnight blue.\n\nTraditional opaque oil impasto with loaded bristle sweeps and hard broken palette-knife highlights. Design for instant impact at tiny size. Deep indigo-black background, broad dark petrol-blue dry-brush strokes swept against the dart's direction. The teal feathers flick back in two torn, sharply shaped paint strokes. Keep large areas of quiet black. Express velocity entirely by scale, gesture and brush direction. No characters, hands, scenery, extra objects, sparks, flecks, effects, light trails, glow, crosshair, target, UI, letters, typography, signature, border, photographic finish, glossy 3D or vector outlines.",
+  "saved": "art/cards/pinpoint_v2.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "previous": "art/cards/pinpoint.png",
+  "sha256": "64a40c1cc4bdb37c288c4cfd461e2950b1fc56514b887007249a7723eaa7869d"
+}

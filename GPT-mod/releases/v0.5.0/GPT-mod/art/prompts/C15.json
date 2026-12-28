@@ -1,0 +1,9 @@
+{
+  "id": "C15",
+  "method": "image_gen",
+  "refs": [
+    "art/review/v032/C15-step.png"
+  ],
+  "prompt": "A very precise local edit of this finished oil painting of a white dragon woman in flight. Preserve the complete picture and framing at 1438 by 1093 (25:19). ONLY the fine ivory scaled tail trailing horizontally to the right along the top of her skirt needs to be broader, tapering gracefully from a base around the same width as her thigh. At the moment it is as thin as a string. Retain its exact origin at the back of the hip underneath the belt, keep its gentle undulating shape and fine tip in the same location, just give it a bit more weight and visible overlapping white scales with pearly pink-purple shadows so it picks up the light and reads as a dragon tail even when small. It remains slimmer than her hips and does not cross her wings or hair. Keep BOTH original legs, stance, shoes, skirt shape, angle of the torso, head and expression, both horns and WINGS and pages EXACTLY as drawn. Thick confident oil paint textures with the same lighting and colours, no new objects, no text, no border.",
+  "saved": "art/cards/C15.png"
+}

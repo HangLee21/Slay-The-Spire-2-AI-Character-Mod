@@ -1,0 +1,9 @@
+{
+  "id": "FranticEscape",
+  "method": "image_gen",
+  "refs": [
+    "art/ailments/FranticEscape.png"
+  ],
+  "prompt": "Surgical single-detail edit to my original finished oil painting of an adult silver-haired woman with two ivory horns and elf ears. Keep her identically on model. This artwork is approved, and the only edit is this anatomical correction. Make a very small ear adjustment to the single visible ear on the viewer's left of her head. Her head angles up while flying so this ear should remain a little below eye level. Raise the complete small pink pointed ear by HALF its own thickness (only 23–28 pixels) so that the upper edge reaches the height of the lower eyelid. Raise its tip just a little along with the rest. Keep its original size and attach the ear to the side of her skull underneath the windswept pale hair, with the lower ear ending ABOVE her lip line. Maintain the exact wind-blown hair, expression, forehead, sweat drop and open mouth. Keep the light on her face, outraged eyes in focus looking up right, flaming debris, flared wings, horns, arms, billowing skirt, tower and sky. Avoid adjusting any other feature.\nKeep the original framing EXACTLY, the pose, rest of face and gaze unless specifically mentioned, smile, eyebrows, clothes and silver hair, accessories, light, palette, background shapes. No general reinterpretation or changes anywhere else. Match original scumbled edges, crisp impasto highlights, large opaque angular paint planes, and hand-painted textures with no additional detail. No digital smoothing. Restore the surrounding brushwork in the tiny area affected. No text, watermark, graphic overlay, border, comparison, close-up or inset. Return ONE complete horizontal image with the original 25:19 aspect, about 1438 by 1093 pixels.",
+  "source": "exec-f61cc91f-6e12-473a-85b6-faedb46127e7.png"
+}

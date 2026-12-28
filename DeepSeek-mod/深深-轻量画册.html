@@ -1,0 +1,1895 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src file: 'self' data: blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'">
+<title>轻量画册 · 深深 · 你那份是三｜DeepSeek 卡牌设计册</title>
+<style>:root{--base:#0e1b2b;--deep:#0a1524;--flat:#172b40;--high:#203a52;--rule:#304358;--ink:#f3f1e8;--blue:#9ad5e4;--gold:#ffd69b;--muted:#adbdcd;--paper:#f4ebd9;--serif:"Noto Serif SC","Source Han Serif SC","STZhongsong","SimSun",serif;--mono:Consolas,monospace;font:16px/1.65 "Microsoft YaHei UI","PingFang SC",sans-serif;background:var(--deep);color:var(--ink)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-padding-top:90px;scrollbar-color:#4f7186 #132034}
+body{margin:0;background:linear-gradient(180deg,#122438 0,#0e1b2b 800px);min-height:100vh}
+h1,h2,h3,p,blockquote{margin:0}
+h1,h2,h3,strong,b{font-weight:650}
+h1,h2,h3,.logo b,blockquote{font-family:var(--serif)}
+h1{font-size:clamp(30px,3.4vw,46px);line-height:1.3}
+h2{font-size:25px;letter-spacing:.04em}
+h3{font-size:20px}
+button,a,summary,label.check{cursor:pointer}
+button,input,select,textarea,.btn{font:inherit;font-size:14px;padding:8px 13px;line-height:1.55;max-width:100%;background:var(--flat);color:var(--ink);border:1px solid #395169;border-radius:7px;min-width:0}
+button,.btn,select{min-height:39px}
+input[type=search]{display:block;width:100%}
+input[type=checkbox]{accent-color:var(--blue);width:16px;height:16px;margin:0;flex-shrink:0}
+textarea{width:100%;resize:vertical;font:15px/1.65 var(--mono);margin:12px auto}
+button:hover:not(:disabled),button[aria-pressed=true],button.active,.btn:hover{background:#28465e;color:white;border-color:var(--blue)}
+button:disabled{cursor:default;opacity:.5}
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #42bcd5;outline-offset:3px}
+input::placeholder{color:#9aaebf}
+a{color:inherit;text-decoration:none}
+.prime,.prime:hover:not(:disabled){background:#f9cd8e;border-color:#f9cd8e;color:#142136;font-weight:700}
+.prime:hover:not(:disabled){background:#ffdda9}
+.prime b{margin-left:12px}
+.quiet,.link,.link:hover:not(:disabled){color:var(--blue);font-size:14px;border:0;background:none;padding:0}
+.quiet:hover,.link:hover:not(:disabled){text-decoration:underline}
+.mute,small{font:normal 14px/1.6 "Microsoft YaHei UI",sans-serif;color:var(--muted);letter-spacing:0}
+.row,.bar,nav,.logo,.check,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.space,footer{justify-content:space-between}
+.wrap{width:min(1230px,92vw);margin-inline:auto}
+.top{position:sticky;top:0;z-index:4;background:rgba(10,21,36,.97);border-bottom:1px solid #283a4e}
+.bar{justify-content:space-between;min-height:70px}
+.logo{gap:9px;line-height:1.2}
+.logo b{font-size:23px;letter-spacing:.06em}
+.logo svg{color:var(--blue)}
+.logo span{font:italic 18px Georgia,serif;color:var(--blue);margin-top:4px}
+nav{gap:clamp(18px,2.7vw,44px)}
+nav a{padding:21px 0 18px;color:var(--muted);display:block;position:relative;border-bottom:3px solid transparent;font-size:15px}
+nav a:hover,nav a.active{color:var(--gold);border-bottom-color:var(--gold)}
+#num{font-size:12px;font-style:normal;margin-left:4px}
+.hero{display:flex;position:relative;isolation:isolate;overflow:hidden;align-items:center;min-height:clamp(292px,28vw,380px);margin:28px 0 34px;background:radial-gradient(ellipse at 15% 65%,#203553,transparent 65%),#121f34;border:1px solid #3b4f66;border-radius:12px}
+.paint,.wideart,.paint:hover:not(:disabled),.wideart:hover:not(:disabled){display:block;background:none;padding:0;border:none;outline-offset:-4px}
+.paint{position:absolute;top:0;right:0;height:100%;width:auto;aspect-ratio:1672/941;max-width:67%;mask-image:linear-gradient(to right,transparent,#000 27%);z-index:0}
+img{display:block;max-width:100%;height:auto}
+.paint img{width:100%;height:100%;object-fit:cover;object-position:center 58%}
+.lead{position:relative;z-index:1;padding:30px clamp(26px,4vw,66px);pointer-events:none;text-shadow:0 1px 10px #0e1b2b}
+.lead a{pointer-events:auto;text-shadow:none}
+.eyebrow{color:var(--blue);letter-spacing:.14em;font-size:13px;line-height:1.7;font-weight:600}
+.lead h1{font-size:clamp(39px,4.7vw,68px);letter-spacing:.055em;margin:10px 0 12px;line-height:1.27}
+.lead h1 span{color:var(--gold)}
+.lead .eyebrow{color:var(--blue);font:500 clamp(16px,1.4vw,20px)/1.5 var(--serif);letter-spacing:.03em}
+.tally{margin-top:9px;padding:7px 10px;border-radius:6px;background:#102438;color:var(--blue);font-size:15px}
+.friends{margin:11px 0 0}
+.friends .btns{margin-top:4px}
+.lead p{font:500 clamp(16px,1.55vw,22px)/1.72 var(--serif);color:#eee8dc}
+.lead .row{margin-top:22px;gap:25px}
+.lead .btn{padding:10px 20px}
+.catalog,.buildgrid,.playgrid{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);gap:clamp(22px,3.4vw,52px);align-items:start}
+.filters{display:grid;grid-template-columns:minmax(120px,1fr) auto auto 72px;gap:8px;margin:14px 0 8px}
+.filters select{padding-inline:8px}
+#matches{padding-left:9px}
+.line{padding-bottom:9px;border-bottom:1px solid #415369}
+.types{gap:4px}
+.types button{background:none;border:1px solid transparent;color:var(--muted);min-height:34px;padding:4px 13px}
+.types button[aria-pressed=true]{color:var(--ink);background:#284156;border-color:#385870}
+.check{font-size:14px;color:#bbd6e7;gap:6px}
+.list{max-height:max(475px,66vh);overflow:auto;scrollbar-width:thin}
+.entry,.entry:hover:not(:disabled){width:100%;display:grid;text-align:left;align-items:center;gap:12px;grid-template-columns:40px 28px minmax(82px,1fr) 42px 78px 48px 16px;border:none;border-radius:0;background:none;border-bottom:1px solid var(--rule);padding:13px 9px;color:var(--muted)}
+.entry:hover:not(:disabled),.entry.current{background:var(--flat)}
+.entry.current{box-shadow:inset 3px 0 var(--gold)}
+.entry strong{font:600 18px/1.5 var(--serif);color:var(--ink)}
+.entry.current strong{color:var(--gold)}
+.entry .half{color:var(--blue);font-size:13px}
+.id{font:14px/1.5 var(--mono);letter-spacing:.025em;color:#98acbf}
+.coin{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#2e5066;color:#ceeff6;font:italic bold 17px Georgia}
+.entry small{font-size:13px}
+.r-稀有,.textgold{color:var(--gold)}
+.r-罕见{color:#a7cfe6}
+.r-先古{color:#e5c1ed}
+.r-联机{color:#93d9c6}
+.paper{position:sticky;top:92px;overflow:auto;max-height:calc(100vh - 112px);scrollbar-color:#a99e87 var(--paper);scrollbar-width:thin;background:linear-gradient(112deg,#f8f2e6,#eee3ce);border-radius:10px;padding:clamp(22px,2.45vw,36px);color:#152c43;box-shadow:0 15px 35px #0002}
+.paper h2{font-size:clamp(27px,2.8vw,38px);margin:8px 0}
+.paper .eyebrow,.paper .link,.paper small{color:#45657c}
+.paper .eyebrow{font-family:var(--mono),sans-serif}
+.paper .link:hover{color:#193c5c}
+.paper .navbtn{min-height:32px;padding:1px 10px;font-size:16px;border-color:#b9b3a6;background:transparent;color:#36566c}
+.paper blockquote{font:500 17px/1.8 var(--serif);color:#786045;margin-bottom:20px}
+.paper .version{margin-top:5px}
+.paper .line1{font-weight:700;color:#233f5b;font-size:16px;margin:5px 0 7px}
+.paper .line2{font-size:15px;color:#176b71}
+.version{border-block-start:1px solid #c1b9a9;padding:12px 0}
+.pairnote{font-size:14px;line-height:1.82;border-top:1px solid #c1b9a9;padding-top:11px;display:grid;gap:8px}
+.pairnote b{color:#715530;margin-right:9px}
+.pairnote .link{min-height:22px;text-decoration:underline;font-weight:600}
+.paper .actions{margin-top:20px}
+.paper .prime,.paper .prime:hover:not(:disabled){background:#173f59;color:#ffedc8;border-color:#173f59}
+.paper .add,.paper .add:hover:not(:disabled){background:transparent;color:#20465e;border-color:#718696}
+.paper button:not(.link):hover:not(:disabled){background:#27536b;color:white}
+#backIndex{display:none}
+.pageHeading{margin:34px 0 24px}
+.pageHeading .eyebrow{margin-bottom:8px}
+.notice{padding:15px 19px;border-radius:9px;border-left:3px solid var(--blue);background:#192f43;margin:12px 0 19px;color:#d2e3ed;font-size:15px}
+.notice p{max-width:62em}
+.notice b{color:var(--gold);font:600 18px var(--serif)}
+.narrative{max-width:1080px;margin:auto}
+.wideart{margin:32px auto;border-radius:10px;overflow:hidden}
+.prose{max-width:38em;margin:0 auto;font:500 19px/2 var(--serif);color:#f4efe3}
+.prose h2{color:var(--gold);margin-top:34px;font-size:26px}
+.prose p,.prose blockquote,.prose .row{margin:18px auto}
+.prose blockquote{font-size:25px;color:var(--blue)}
+#reply{color:var(--gold)}
+.notes{font:16px/1.95 "Microsoft YaHei UI",sans-serif;max-width:850px}
+.notes .eyebrow{margin-bottom:12px}
+.notes h3{margin-top:20px;color:var(--blue)}
+.notes a:not(.btn){color:var(--blue);text-decoration:underline}
+.scroll-x{overflow:auto}
+table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:15px}
+th,td{border-bottom:1px solid var(--rule);text-align:right;padding:8px 12px}
+th{color:var(--blue)}
+th:first-child,td:first-child{text-align:left}
+details{border-top:1px solid var(--rule);padding:14px 0;font-size:15px;overflow-wrap:anywhere}
+details[open] summary{margin-bottom:9px}
+summary{font-weight:600;color:var(--blue)}
+footer{border-top:1px solid var(--rule);padding:25px 0 32px;margin-top:48px;font-size:13px;color:#95a9bc}
+.buildgrid{grid-template-columns:1fr 1fr}
+.buildgrid>*{min-width:0}
+#composition{color:var(--blue);font-size:15px;margin:10px 0}
+#bag,#pool{margin-top:11px}
+#bag{max-height:55vh;overflow:auto;scrollbar-width:thin}
+#bagSearch{margin-top:12px}
+.bagline{display:flex;gap:6px;align-items:center;border-bottom:1px solid var(--rule);padding:6px 3px}
+.bagline .name{font-size:15px;text-align:left;flex:1;min-width:0}
+.bagline .name small{padding-right:7px}
+.bagline .name:hover{color:var(--blue)}
+.bagline button{min-height:34px;padding:3px 9px}
+.empty{padding:30px 12px;color:var(--muted)}
+.playgrid{grid-template-columns:minmax(0,1.45fr) minmax(320px,1fr);gap:24px}
+.tools{gap:8px}
+#case{max-width:min(75vw,300px)}
+.meter{border:1px solid var(--rule);border-radius:10px;background:#102438;margin-bottom:18px;padding:16px 22px;gap:18px;justify-content:space-between}
+.meter span{display:inline-flex;align-items:baseline;gap:6px;color:var(--muted);font-size:14px}
+.meter strong{font:600 23px Georgia,var(--serif);color:var(--ink)}
+.meter .energy{color:var(--gold)}
+.meter .guard{color:var(--blue)}
+.meter .danger,.red{color:#ffb09d}
+.opponents{align-items:stretch;margin:6px 0 18px}
+.foe{text-align:left;display:flex;flex-wrap:wrap;gap:7px 20px;align-items:center;justify-content:space-between;flex:1 0 184px;padding:11px 14px}
+.foe strong{color:var(--ink);font-size:17px}
+.foe[aria-pressed=true]{background:#293c4d;color:var(--gold);border-color:#e7b477}
+.choicepanel{position:sticky;top:87px;background:#162b40;border:1px solid #34516a;border-radius:10px;padding:19px 24px;max-height:calc(100vh - 110px);overflow:auto;scrollbar-width:thin}
+.choicepanel h3{margin-bottom:10px}
+.choicepanel .confirm{border-top:1px solid #4d6477;padding-top:13px;margin:14px 0 0}
+.choicepanel .confirm button{flex:1 1 auto}
+.choicepanel p{font-size:15px;line-height:1.8;margin-bottom:8px}
+.choicepanel small{font-size:14px}
+.choicepanel .after{padding-top:14px;margin-top:14px;border-top:1px solid #3b566d}
+.choicepanel .after p{font-size:14px;color:#c8d8df}
+.choicepanel details{padding:10px 0}
+.choicepanel .row{margin-top:7px}
+.zone{list-style:none;padding:0;margin:0}
+.zone li{margin-bottom:5px;color:#d1deed}
+.btns{display:flex;flex-wrap:wrap;gap:6px}
+.btns button{font-size:13px;padding:5px 9px;min-height:34px}
+.hand{display:grid;gap:7px;margin-top:8px}
+.handcard,.pick{display:grid;grid-template-columns:28px minmax(80px,128px) minmax(0,1fr);text-align:left;gap:11px;align-items:center;padding:11px 14px;background:rgba(23,45,66,.72);border-color:#314a60;position:relative}
+.handcard[aria-pressed=true],.pick[aria-pressed=true]{border-color:var(--gold);background:#2a4153;box-shadow:inset 3px 0 var(--gold)}
+.handcard.pairable{border-style:dashed;border-color:#78aec0}
+.handcard.poor{background:#142334;color:#b6c4d5}
+.handcard strong,.pick strong{font-family:var(--serif);font-size:17px;line-height:1.42}
+.handcard .sub,.pick .sub{display:block;font-size:12px;color:#a8bdcf;margin-top:3px}
+.handcard .second{display:block;font-size:13px;margin-top:3px;color:var(--blue)}
+.tableend{margin:16px 0 10px;font-size:14px}
+.result{padding:18px;background:var(--flat);border:1px solid var(--rule);border-radius:10px}
+.result h2{color:var(--gold)}
+#toast{position:fixed;z-index:10;left:50%;transform:translateX(-50%);bottom:36px;width:max-content;max-width:92vw;border-radius:6px;padding:11px 19px;color:var(--deep);background:var(--gold);box-shadow:0 8px 36px #0005}
+dialog{border-radius:12px;border:1px solid #4a6b84;background:#14273a;color:var(--ink);width:min(670px,94vw);max-height:88dvh;padding:24px}
+dialog::backdrop{background:#030b16cf}
+dialog.photo{width:max-content;max-width:97vw;max-height:98dvh;margin:auto;padding:0;border-radius:4px}
+dialog.photo img{width:auto;max-height:95dvh;max-width:95vw;cursor:zoom-out}
+dialog .pick{margin:7px auto;width:100%}
+dialog .foot{position:sticky;bottom:-24px;padding:13px 0 20px;background:#14273a}
+#point{color:var(--gold)}
+#log{font-size:13px}
+@media(max-width:1110px){
+  .entry{grid-template-columns:35px 26px minmax(78px,1fr) 36px 64px 38px;gap:6px}
+  .entry .go{display:none}
+  .filters{grid-template-columns:auto auto auto}
+  #search{grid-column:1/-1}
+  .index .types button{padding-inline:10px}
+  .catalog{gap:22px}
+  .lead .row{gap:18px}
+  .tools select{max-width:48vw}
+  .handcard{grid-template-columns:28px 103px 1fr}
+}
+@media(max-width:880px){
+  .catalog,.playgrid,.buildgrid{grid-template-columns:1fr}
+  .paper,.choicepanel{position:relative;top:auto;max-height:none}
+  .list{max-height:390px}
+  #backIndex{display:inline-block}
+  .filters{grid-template-columns:minmax(120px,1fr) auto auto 72px}
+  #search{grid-column:auto}
+  .entry{grid-template-columns:42px 30px 1fr 53px 80px 48px}
+  .lead .row .quiet{display:none}
+  .logo span{display:none}
+  .playgrid{gap:12px}
+  .handcard{grid-template-columns:28px 128px 1fr}
+  .pageHeading.row{gap:14px}
+  .meter{justify-content:flex-start}
+  .pageHeading{margin:24px 0 15px}
+  .hero{margin-top:18px}
+  .paint img{object-position:68% center}
+  .buildgrid{gap:28px}
+  #bag{max-height:340px}
+  .top .bar{gap:5px}
+}
+@media(max-width:680px){
+  html{scroll-padding-top:68px}
+  .top .bar{min-height:51px}
+  .logo{gap:3px}
+  .logo svg{width:33px}
+  .logo b{display:none}
+  nav{gap:clamp(11px,3.4vw,26px)}
+  nav a{font-size:14px;padding:14px 0 10px;border-width:2px}
+  #num{display:none}
+  .hero{display:block;background:#162b43;margin:12px auto 24px}
+  .paint{position:relative;width:100%;max-width:none;mask-image:linear-gradient(#000 85%,transparent);height:auto}
+  .paint img{object-fit:contain;height:auto}
+  .lead{padding:0 20px 20px;margin-top:0;display:flex;align-items:start;flex-direction:column}
+  .eyebrow{font-size:12px}
+  .lead h1{font-size:35px;margin:2px 0 6px}
+  .lead p{font-size:16px}
+  .lead .row{margin-top:14px}
+  .lead .row .quiet{display:inline}
+  .lead .btn{padding:8px 13px}
+  .hero .lead .eyebrow{font-size:15px}
+  .entry{grid-template-columns:34px 26px 1fr 32px 67px;gap:7px;padding:11px 6px}
+  .entry .lane{display:none}
+  .entry strong{font-size:16px}
+  .filters{grid-template-columns:auto auto auto;margin-top:8px}
+  #search{grid-column:1/-1}
+  .types{gap:0}
+  .index .types button{padding-inline:8px}
+  .list{max-height:48vh}
+  .prose{font-size:17px}
+  .prose h2{font-size:23px}
+  .paper,.choicepanel,dialog{padding:17px}
+  .paper h2{font-size:30px}
+  .notice{padding:12px;font-size:14px}
+  .meter{gap:8px 15px;padding:10px 13px;margin-bottom:11px}
+  .meter span{font-size:13px}
+  .meter strong{font-size:19px}
+  .foe{flex-basis:135px;padding:8px 11px}
+  .opponents{margin-bottom:12px}
+  .tools select,#case{flex:1 1 100%;max-width:100%}
+  .handcard,.pick{grid-template-columns:26px 1fr;padding:9px 11px;gap:4px 10px}
+  .handcard .desc,.pick .desc{grid-column:1/-1;line-height:1.5}
+  .handcard .sub,.pick .sub{display:inline;margin-left:8px}
+  .handcard .second{display:inline-block;margin:0 0 0 4px}
+  .handcard .coin,.pick .coin{width:24px;height:24px;font-size:15px}
+  .bagline{gap:4px}
+  .bagline button{padding:3px 8px}
+  .bagline small{display:none}
+  h2{font-size:22px}
+  .line{gap:6px}
+  footer{font-size:12px;gap:4px}
+}
+@media(max-width:380px){
+  .lead .row .quiet{display:none}
+  nav{gap:10px}
+  nav a{font-size:13px}
+  .entry{grid-template-columns:30px 24px minmax(0,1fr) 31px 55px;gap:6px}
+  .entry .id,.entry small{font-size:12px}
+  .entry .coin{width:23px;height:23px;font-size:14px}
+  .entry strong{font-size:15px}
+  .index .types button{padding-inline:6px}
+  .check{font-size:13px}
+  .bagline button{padding:2px 6px}
+  .bagline .name{font-size:14px}
+  .paper .btn,.paper button{font-size:13px}
+  .paper .eyebrow{letter-spacing:.04em}
+  .paper .actions{gap:6px}
+}
+
+/* 画廊、旅行与牌桌。小图和灯箱共用同一个本地资源。 */
+.top nav{gap:clamp(15px,2vw,33px)}
+.top nav a{white-space:nowrap}
+.tiny{display:inline-block;width:46px;height:35px;border-radius:4px;object-fit:cover;vertical-align:middle}
+.entry .id{font:12px/1.4 var(--mono);display:flex;flex-direction:column;gap:3px;align-items:center}
+.entry .tiny{width:100%;height:auto;aspect-ratio:1.32}
+img[data-defer]:not([src]){visibility:hidden}
+.lightreader .entry .id{color:var(--gold);font-size:13px}
+.lightreader .entry{min-height:50px}
+.entry{padding-block:7px}
+.cardart,.sceneart,.print,.buttonicon,.iconart{display:block;min-height:0;background:none;border:0;padding:0;overflow:hidden;cursor:zoom-in}
+.cardart,.sceneart{width:100%;border-radius:5px}
+.cardart{margin:14px 0 10px;display:grid;place-items:center;background:#dfcfb2}
+.cardart img{width:100%;max-height:min(35vh,330px);object-fit:contain}
+.cardart:hover img,.sceneart:hover img,.print:hover img{filter:brightness(1.08)}
+.sceneart img{display:block;width:100%}
+.handcard:has(.tiny){grid-template-columns:28px 66px minmax(85px,120px) minmax(0,1fr)}
+.handcard img.tiny{width:66px;height:50px}
+.zone .tiny{width:32px;height:32px;object-fit:contain;margin-right:7px}
+.arttools,.gallerysub{margin-bottom:18px}
+.arttools input{width:min(100%,298px)}
+#categories button{color:var(--muted);font-size:15px;padding:6px}
+#categories button[aria-pressed=true]{color:var(--gold);text-decoration:underline;text-underline-offset:6px}
+#galleryTabs,#visits{gap:0}
+.wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 18px;padding-bottom:32px}
+.wall.story{grid-template-columns:repeat(2,minmax(0,1fr))}
+.piece{min-width:0}
+.print{width:100%;border-radius:8px;aspect-ratio:1.313;background:#15283b;box-shadow:0 5px 16px #03091037}
+.print img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .18s}
+.print:hover img{transform:scale(1.022)}
+.story .print{aspect-ratio:16/9}
+.items .print,.items .print:hover:not(:disabled){background:radial-gradient(ellipse at center,#2c465c80,transparent 75%);box-shadow:none}
+.items .print img{object-fit:contain}
+.caption{padding:10px 2px}
+.caption small,.matte small,.gearoption small{font-size:13px;letter-spacing:.05em}
+.caption h3,.matte h3{font:600 24px/1.4 var(--serif);margin:3px 0}
+.caption h3 a,.matte h3{color:var(--ink)}
+.caption h3 a span{color:var(--blue);font:14px sans-serif;vertical-align:middle}
+.caption p,.matte p{font-size:14px;line-height:1.7;margin:4px 0 0;color:var(--muted)}
+.caption .coin{width:23px;height:23px;font-size:14px}
+dialog.photo{border:1px solid var(--rule);width:fit-content;overflow:auto;background:#0c1928;padding:0}
+.lightbox{min-width:min(700px,93vw);max-width:94vw}
+dialog.photo .lightbox img{display:block;margin:auto;width:auto;max-height:74dvh;max-width:94vw;object-fit:contain}
+.matte{max-width:min(94vw,1050px);padding:12px 22px 16px;margin:auto}
+.matte .row{gap:6px}
+.matte small{color:var(--gold)}
+.matte p{max-width:68ch}
+.matte button,.matte .btn{font-size:14px;padding:6px 12px}
+#lunchrow{margin-top:14px}
+#gearList h3{margin:24px 0 8px}
+.gearoption{padding:10px 0;border-bottom:1px solid var(--rule)}
+.gearoption,.gearoption label{display:flex;align-items:center;gap:14px;cursor:pointer}
+.gearoption input{accent-color:var(--gold);flex-shrink:0;width:18px;height:18px}
+.gearoption span span{display:block;color:var(--muted);font-size:14px;line-height:1.6}
+.gearoption:has(input:checked) strong,#lunchdetail strong{color:var(--gold)}
+.iconart,.buttonicon{flex-shrink:0;background:none;width:60px;height:60px}
+.iconart img,.buttonicon img{width:100%;height:100%;object-fit:contain}
+.buttonicon{width:40px;height:40px}
+.supplies{gap:8px 17px;margin:8px 0 18px}
+.supplies button:not(.buttonicon){font-size:14px;padding:7px 11px}
+.spoon,.vial,.souvenirs{gap:7px}
+.spoon strong{font-size:14px;color:var(--gold)}
+#chapter .btn,#stops .btn{font-size:15px}
+#stops a.chosen{color:var(--gold);border-color:var(--gold)}
+.spread{display:grid;grid-template-columns:1.16fr 1fr;gap:clamp(28px,4vw,60px);align-items:start;margin:26px 0 54px}
+.illustration{position:sticky;top:95px}
+.illustration .mute{font-size:13px;margin:10px 0}
+.routebag{border-top:1px solid var(--rule);margin-top:18px;padding-top:18px}
+.routebag p,.routebag button{font-size:14px}
+.routebag h3,.ending h3{color:var(--gold);font:600 21px var(--serif)}
+.routebag details{margin:8px 0}
+.reading h2{font:600 clamp(29px,3vw,42px)/1.4 var(--serif);margin:8px 0 20px}
+.reading p{font:500 18px/1.85 var(--serif);margin:14px 0}
+.proposals,.ending{border-top:1px solid var(--rule);padding-top:16px;margin-top:22px}
+.proposal{display:block;text-align:left;width:100%;margin:0 0 9px;padding:12px 17px}
+.proposal small{display:block;font-size:14px;margin-top:4px;color:var(--muted)}
+.proposal strong{color:var(--gold);font:600 18px/1.5 var(--serif)}
+.ending p.textgold{font:14px/1.7 sans-serif;margin:22px 0}
+.eventdialog label,.eventdialog select{display:block;width:100%;margin:8px 0 20px}
+#lines{margin:24px 0}
+.utterance{border-left:2px solid var(--rule);padding-left:17px;margin:14px 0}
+.utterance p{margin:3px 0;font-size:19px}
+.utterance.fish{border-color:var(--blue)}
+.fish small{color:var(--blue)}
+@media(max-width:1100px){
+ .wall{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .handcard:has(.tiny){grid-template-columns:28px 47px minmax(78px,100px) minmax(0,1fr);gap:8px}
+ .handcard img.tiny{width:47px;height:36px}
+}
+@media(max-width:880px){
+ .wall{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}
+ .spread{display:flex;flex-direction:column;gap:20px}
+ .illustration{position:static;display:contents}
+ .illustration .sceneart{order:-1}
+ .illustration .mute{order:1;margin:0}
+ .routebag{order:2;width:100%;margin:0}
+ .reading{width:100%}
+ .top nav{gap:14px}
+ .top .logo span{display:none}
+}
+@media(max-width:680px){
+ .top .bar{justify-content:center}
+ .top .logo{display:none}
+ .top nav{width:100%;justify-content:space-between;gap:4px}
+ .top nav a{font-size:clamp(13px,3.5vw,15px);padding-inline:0}
+ .wall{gap:12px}
+ .wall.story{grid-template-columns:minmax(0,1fr)}
+ .arttools input{width:100%}
+ .arttools,.gallerysub{margin-bottom:12px}
+ #categories{gap:3px}
+ #categories button{font-size:13px;padding:4px}
+ .caption h3{font-size:18px}
+ .caption p{font-size:13px}
+ .caption small{font-size:11px;letter-spacing:0}
+ .caption .row{gap:1px}
+ .caption .coin{width:19px;height:19px;font-size:12px}
+ .matte{padding:12px}
+ .matte button,.matte .btn{font-size:13px;padding:5px 9px}
+ .matte h3{font-size:21px}
+ .lightbox{max-width:94vw}
+ dialog.photo .lightbox img{max-height:62dvh}
+ .handcard:has(.tiny){grid-template-columns:24px 45px 1fr;gap:5px 8px}
+ .handcard .desc{grid-column:1/-1}
+ .cardart img{max-height:none}
+ .gearoption,.gearoption label{gap:10px}
+ .iconart{width:44px;height:44px}
+ .supplies .spoon,.supplies .vial{gap:5px}
+ .supplies button:not(.buttonicon){font-size:13px;padding:5px 8px}
+ #stops{gap:6px}
+ #stops .btn{font-size:13px;padding:6px 9px}
+ .reading p{font-size:17px}
+ .spread{margin-top:16px}
+}
+@media(max-width:380px){
+ .wall{gap:10px}
+ .caption small{font-size:10px}
+ .caption .row{flex-wrap:nowrap}
+ .caption h3{font-size:17px}
+ #categories button{padding:3px}
+ .top nav a{font-size:12px}
+ .buttonicon{width:33px;height:33px}
+}
+@media(prefers-reduced-motion:reduce){.print img{transition:none}}
+
+#artModes{margin:-3px 0 18px;gap:22px}
+#artModes .types{gap:0}
+#artModes button{min-height:32px;font-size:14px;padding:3px 17px}
+.faceframe{container-type:inline-size;display:flex;flex-direction:column}
+.facemat{--pin:#265876;--foil:#d2a964;position:relative;isolation:isolate;display:flex;flex:1;flex-direction:column;width:100%;padding:2.7cqi 3.4cqi 2.4cqi;min-height:149cqi;text-align:center;cursor:zoom-in;overflow:hidden;border:1px solid var(--foil);border-radius:6.1cqi;background:linear-gradient(150deg,#355875,#172d45 35%,#102436 76%,#334f65);color:var(--ink);box-shadow:inset 0 0 0 1.1cqi #12263a,inset 0 0 0 1.45cqi #ceac72,0 6px 18px #02080f5e}
+.facemat.face-攻击{--pin:#8a4736}
+.facemat.face-能力{--pin:#544473}
+.facemat.faceplus{--foil:#fae199;background:linear-gradient(140deg,#aa814b,#205467 20%,#164348 70%,#b79452)}
+.facemat:hover:not(:disabled){background-color:#22425c;border-color:#ffdf98}
+.facemat:hover:not(:disabled) img{filter:brightness(1.07)}
+.facename{position:relative;width:100%;display:flex;align-items:center;justify-content:center;height:15.4cqi;margin-bottom:1.1cqi}
+.facename strong{font:700 7.45cqi/1 var(--serif);letter-spacing:.06em;text-shadow:0 2px 3px #121320}
+.faceplus .facename strong{color:#fff2b6}
+.facename>b,.facename>span{position:absolute;top:50%;transform:translateY(-50%);display:grid;place-items:center}
+.facename>b{width:13.4cqi;height:13.4cqi;background:radial-gradient(ellipse at 40% 20%,#3b718e 0%,#163648 70%);color:#ffe1a0;left:1.2cqi;border-radius:50%;box-shadow:inset 0 0 0 .64cqi #e1c587,inset 0 0 0 1.26cqi #4a5052;font:italic 700 8.2cqi/1 Georgia,serif}
+.facename>span{right:5.3cqi;font-size:5.5cqi;color:var(--foil)}
+.facemat img{display:block;width:100%;aspect-ratio:1.313;object-fit:cover;border:.55cqi solid var(--foil);border-radius:2.7cqi 2.7cqi .4cqi .4cqi}
+.trim{display:block;align-self:center;width:57%;position:relative;margin-top:-5cqi;margin-bottom:-4.5cqi;padding:1.1cqi 2cqi;font:600 4.7cqi/1.45 var(--serif);border:.55cqi solid var(--foil);border-radius:10cqi;background:var(--pin);box-shadow:0 1.1cqi 1.8cqi #1e152738;color:#fff8e5}
+.facerules{width:100%;flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2.7cqi;padding:7.9cqi 4cqi 3.2cqi;background:linear-gradient(124deg,#f1e4c7,#fff9e9 43%,#ecdfc1);color:#182e46;font:600 5.18cqi/1.58 var(--serif);border-radius:0 0 2cqi 2cqi;text-wrap:pretty}
+.facerules>span{max-width:100%;text-wrap:balance;line-break:strict}
+.facerules .together{white-space:nowrap}
+.smallbowl{padding-top:2.55cqi;border-top:1px solid #bca57c;color:#195972;font-size:4.98cqi}
+.smallbowl b{font:500 4.1cqi/1.6 sans-serif;color:#fff7de;padding:.25cqi 1.4cqi;border-radius:1.5cqi;background:#275872;margin-right:1cqi}
+.facefoot{width:100%;font:500 3.75cqi/2 var(--mono),sans-serif;color:#e6dabe;letter-spacing:.1em;margin-top:.58cqi}
+.faceoptions{padding:8px 4px 0}
+.faceoptions .link,.faceoptions a{font-size:14px;color:var(--muted)}
+.faceoptions .link:hover,.faceoptions a:hover{color:var(--gold)}
+@media(max-width:620px){
+ .wall.faces{grid-template-columns:minmax(0,330px);justify-content:center;gap:22px}
+ .wall.faces .facemat{min-height:145cqi}
+}
+</style>
+</head>
+<body class="lightreader">
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#book" aria-label="深深的牌册首页">
+      <svg viewBox="0 0 58 40" width="48" height="36" aria-hidden="true"><path d="M3 33 Q14 39 28 33 T55 33 M7 26 Q15 30 24 26 C24 19 9 24 5 7 Q22 6 28 17 Q35 5 51 7 C47 24 33 19 33 26 Q43 30 51 26 M27 3 l0 5 M20 2 l2 3 m13-3 -2 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <b>深深</b><span>轻量画册</span>
+    </a>
+    <nav aria-label="设计册"><a href="#book">牌册</a><a href="#gallery">画廊</a><a href="#play">试牌桌</a><a href="#build">组牌<i id="num"></i></a><a href="#adventure">奇遇</a><a href="#story">人物</a><a href="#notes">规则</a></nav>
+  </div>
+</header>
+<main>
+ <section id="book" class="wrap view">
+  <div class="hero">
+    <button class="paint" data-photo="egg" aria-label="放大选角气氛稿"><img id="egg" src="art/等一下，我在松了.png" alt="深深把最后一只煎蛋连碗推给你，手指还勾着碗沿"></button>
+    <div class="lead">
+      <div class="eyebrow">“深深，五的一半是多少？”</div>
+      <h1>你那份是三<span>。</span></h1>
+      <p>“做数学题还看人啊？”<br>“做题不看。分饭看。”</p>
+      <div class="row"><a class="btn prime" href="#play/half">试分一碗饭 <b>↗</b></a><a class="quiet" href="#gallery">翻看原画　→</a><a class="quiet" href="#adventure/E01">敲两下饭盆　→</a></div>
+    </div>
+  </div>
+  <div class="catalog">
+    <div class="index" id="index">
+      <div class="row space"><h2>查牌 <small id="matches" aria-live="polite"></small></h2><button class="link" id="resetFilters">清空筛选</button></div>
+      <div class="filters">
+        <input id="search" type="search" aria-label="搜索" placeholder="搜牌名、编号、关键词或台词">
+        <select id="rarity" aria-label="来源或稀有度"><option value="">全部来源</option><option>常规</option><option>普通</option><option>罕见</option><option>稀有</option><option>初始</option><option>先古</option><option>联机</option><option>衍生</option></select>
+        <select id="route" aria-label="拿牌思路"><option value="">全部路线</option><option>分饭</option><option>补漏</option><option>打捞</option><option>收桌</option><option>通用</option></select>
+        <select id="cost" aria-label="基础费用"><option value="">费用</option><option>0</option><option>1</option><option>2</option><option>3</option><option>X</option></select>
+      </div>
+      <div class="row space line">
+        <div class="types row" id="types"><button data-type="" aria-pressed="true">全部</button><button data-type="攻击">攻击</button><button data-type="技能">技能</button><button data-type="能力">能力</button></div>
+        <label class="check"><input id="halves" type="checkbox">能分饭</label>
+      </div>
+      <div class="list" id="results" aria-label="卡牌索引"></div>
+    </div>
+    <aside id="detail" aria-label="当前牌的设计说明" class="paper"></aside>
+  </div>
+ </section>
+ <section id="gallery" class="wrap view" hidden>
+   <div class="pageHeading"><div class="eyebrow">深深的画簿　/　潮线饭铺</div><h1>“这张可别给姐姐看。”</h1></div>
+   <div class="row space arttools">
+     <div id="galleryTabs" class="row types"></div>
+     <input type="search" placeholder="搜画名、牌名、台词或编号" aria-label="在画廊里找" id="artSearch">
+   </div>
+   <div class="row space gallerysub"><div id="categories" class="row"></div><small id="artCount" aria-live="polite"></small></div>
+   <div class="row" id="artModes">
+    <div class="types row"><button data-do="mode/plain" aria-pressed="true">原画</button><button data-do="mode/face" aria-pressed="false">牌面</button></div>
+    <label class="check" id="upgradeSwitch" hidden><input type="checkbox" id="printPlus">看升级版</label>
+   </div>
+   <div class="wall" id="wall"></div>
+ </section>
+ <section id="adventure" class="wrap view" hidden>
+   <div class="pageHeading row space"><h1>跟着深深走</h1>
+    <div class="row types" id="chapter"><a class="btn" href="#adventure/E01">饭铺奇遇</a><a class="btn" href="#adventure/N01">先古之民</a></div>
+   </div>
+   <div class="row" id="stops"></div><div id="journey"></div>
+ </section>
+ <section id="play" class="wrap view" hidden>
+   <div class="pageHeading row space">
+     <h1>试牌桌</h1>
+     <div class="row tools">
+       <select id="case" aria-label="选择题目和预组"></select>
+       <button id="restart">重开</button>
+       <button id="shuffle">洗牌重开</button>
+       <button id="undo">撤回</button>
+     </div>
+   </div>
+   <div id="table"></div>
+ </section>
+ <section id="build" class="wrap view" hidden>
+   <div class="pageHeading row space">
+     <h1>组一副牌</h1>
+     <div class="row tools">
+      <select id="loadDeck" aria-label="载入预组"></select><button id="load">载入预组</button><button id="clearDeck">清空</button>
+     </div>
+   </div>
+   <div class="buildgrid">
+     <div>
+       <div class="row space"><h2>背包 <small id="size"></small></h2><button class="prime" id="startDeck">带上桌 ↗</button></div>
+       <p id="composition"></p>
+       <details id="gear"><summary>随身遗物与药水 <small id="equipped"></small></summary>
+         <div id="lunchrow" class="row"><label for="lunch">用哪只饭盆</label><select id="lunch" aria-label="起始遗物"><option value="L01">不锈钢饭盆</option><option value="L02">双层饭盒</option><option value="">不带饭盆</option></select></div>
+         <div id="lunchdetail"></div><div id="gearList"></div>
+         <p>每种药水各带一瓶，使用后本场消失。导出的编号只包含卡牌。</p>
+         <div class="row"><button id="bring">带着背包去饭铺 ↗</button><button id="plainGear" class="link">只留饭盆</button></div>
+       </details>
+       <div id="bag"></div>
+       <details><summary>用编号保存或导入</summary>
+         <p>可以复制到本地。空格或换行分隔，编号后加 + 代表升级。前五张先入手，最后一张在堆底。刷新会还原预组。</p>
+         <textarea id="code" rows="4" aria-label="牌组文本"></textarea>
+         <div class="row"><button id="import">读入编号</button><button id="selectCode">选中文本</button></div>
+       </details>
+     </div>
+     <div><h2>添牌</h2><input type="search" aria-label="从全部卡牌添加" id="bagSearch" placeholder="输入编号、名称或效果"><div id="pool" class="list"></div></div>
+   </div>
+ </section>
+ <section id="story" class="wrap view" hidden>
+   <div class="pageHeading"><div class="eyebrow">人物手记　/　DeepSeek</div><h1>人，这把我带你！</h1></div>
+   <article class="narrative">
+     <div class="prose"><p>自己报名字时，她把 DeepSeek 念得字正腔圆。你喊深深，她的鳍耳就抬起来。你喊大傻鱼，她要跟你吵到饭点。</p>
+     <p>今天她把围裙系得特别紧，说从这顿早饭起，大家的事都归她管。背后的蝴蝶结是大小姐帮她打的。留白蹲在旁边，把夹在结里的尾巴一点一点往外抽。</p></div>
+     <div id="breakfast"></div>
+     <div class="prose">
+       <h2>五个煎蛋</h2><p>一人吃了两个。最后一个金灿灿的，边上焦得刚好。</p>
+       <p>“深深，五的一半是多少？”<br>“你那份是三。”<br>“做数学题还看人啊？”<br>“做题不看。分饭看。”</p>
+       <p>她把碗推过来。你接住了，没接动。</p>
+       <p>“深深，松手呀。”<br>“等一下，我在松了。”</p>
+       <p>她真在松。一根指头，一根指头地松。</p>
+       <h2>水车上那位天才</h2><p>嫌洗两只碗麻烦，她忙了一下午，把水车、井绳和半根竹筒拼成了洗碗机。试机那会儿，一整条街的水龙头都拧不出水。</p>
+       <p>“人！我成功啦！”<br>“那两只碗呢？”<br>“你先帮我洗一下，我得下去关总闸！”</p>
+     </div>
+     <button class="wideart" data-photo="door" aria-label="放大门外气氛稿"><img src="art/那，鱼能进来吗.png" id="door" loading="lazy" alt="深深抱着枕头坐在门外，一条不听话的尾巴敲响房门。"></button>
+     <div class="prose">
+       <h2>要是打不过呢？</h2><p>“人，这把我带你！”<br>“万一打不过呢？”<br>“打不过就……哐哐！”</p>
+       <p><a href="#adventure/E01">去饭铺，看看哪两扇窗先打开　→</a></p>
+       <h2>一个人，和一条鱼</h2>
+       <p>你说想一个人待一会儿。她抱着枕头出去，把门轻轻带上。</p>
+       <p>笃，笃。</p><p>“刚才那两下是尾巴敲的。”</p>
+       <p>门外安静了一小会儿。</p>
+       <p>“人，我问一下啊。一个人待着的时候，鱼能进来吗？”</p>
+       <div class="row"><button id="yes">能。</button><button id="wait">再等一会儿。</button></div>
+       <p id="reply" aria-live="polite"></p>
+       <h2>原来她有这么大</h2>
+       <p>她把闸门合拢前能走的捷径算得分毫不差。人过去了，门关了，夹了一截尾巴。她只算了你的身量。你撬开门，顺口说了句“算了，下一段我自己来”。</p>
+       <p>夜里，你被沙沙声吵醒。图纸从桌上铺到了地板，每条路的尽头都有两个小圈。只有一个圈的那些，她全划掉了。</p>
+       <p>“人，你画一下你坐船的时候，脚要伸到哪儿。”</p>
+       <p>天亮，你坐进一条很小的船。等了半天，没等到她上来。你往船底敲了两下。</p>
+       <blockquote>整片海也回了两下。</blockquote>
+       <p>码头的灯一盏盏矮下去。原来你一直坐在她背上。</p>
+       <p>“人，坐稳哦。我要打喷嚏了。”</p>
+       <div class="row"><a class="btn prime" href="#play/whale">试一次蓝鲸形态 ↗</a><a class="quiet" href="#book/R26">看形态的卡面</a></div>
+     </div>
+   </article>
+ </section>
+ <section id="notes" class="wrap view" hidden>
+   <div class="pageHeading"><div class="eyebrow">出牌和取舍　/　离线试算</div><h1>这一费，分不分？</h1></div>
+   <div class="prose notes" id="study"></div>
+ </section>
+</main>
+<footer class="wrap"><span>深深　·　轻量画册　/　原画按需读取</span><span>离线纸面演练　/　未接入游戏</span></footer>
+<dialog id="modal"><div id="inside"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script>// 独立的纸面结算器。Node 走同一份逻辑，页面不需游戏、服务器或模型。
+(function (root) {
+"use strict";
+function build(cards){
+  const book=Object.fromEntries(cards.map(c=>[c.id,c]));
+  const labels=c=>book[c.id].name+(c.up?"＋":"");
+  const exact=(s,c)=>s.hand.find(x=>x.uid===c);
+  const rules=(c,small=false)=>book[c.id][small?(c.up?"halfPlus":"half"):(c.up?"enhanced":"effects")];
+  const powerOps=new Set("apron breakfast bonk washer echo ballast tidy ticket both open migrate mail hungry offline spare sparePlus whale settings relay".split(" "));
+  const note=(s,t)=>{s.log.push(t);if(s.log.length>32)s.log.shift()};
+  function fresh(s,txt,temp=false){
+    const id=txt.slice(0,3);
+    if(!book[id])throw Error("未知牌 "+id);
+    return {id,uid:++s.uid,up:txt.endsWith("+"),temp};
+  }
+  function shuffle(s,arr) {
+    for(let j=arr.length-1;j>0;j--){
+      s.seed=(Math.imul(1664525,s.seed)+1013904223)>>>0;
+      const k=Math.floor(s.seed/4294967296*(j+1));
+      [arr[j],arr[k]]=[arr[k],arr[j]];
+    }
+    return arr;
+  }
+  function gain(s,c){
+    if(s.hand.length<10){s.hand.push(c);return true}
+    s.bin.push(c); note(s,"手已满，"+labels(c)+"进入弃牌堆。");return false;
+  }
+  function make(s,n,up=false){
+    for(let i=0;i<n;i++)gain(s,fresh(s,up?"T01+":"T01"));
+  }
+  function draw(s,n){
+    if(s.quiet||s.result)return;
+    for(let i=0;i<n&&s.hand.length<10;i++){
+      if(!s.deck.length)s.deck=shuffle(s,s.bin.splice(0));
+      const c=s.deck.shift();if(!c)break;
+      delete c.think;
+      if(s.buoy===c.uid)s.buoy=0;
+      gain(s,c);
+    }
+  }
+  const old=(s,key)=>s.p[key]||0;
+  function attack(s,e,n,fixed=false){
+    if(!e||e.hp<=0||s.result)return;
+    n=fixed?n:Math.max(0,n+s.str);
+    if(!fixed&&e.vuln)n=Math.floor(n*1.5);
+    const absorbed=Math.min(n,e.armor);
+    e.armor-=absorbed;
+    const loss=Math.min(n-absorbed,e.hp);
+    e.hp-=loss;s.dmg+=loss;s.total+=loss;
+    if(!s.foes.some(f=>f.hp>0))s.result="win";
+  }
+  function sweep(s,n,fixed=false){for(const e of s.foes)attack(s,e,n,fixed)}
+  function sink(s,c){
+    if(!c)return;
+    s.deck.push(c);
+    if(!s.sunk++){
+      s.block+=old(s,"ballast");
+      if(s.relics.includes("L06"))s.buoy=c.uid;
+    }
+    note(s,labels(c)+"沉到最底下。");
+  }
+  function fish(s,n){
+    const landed=[];
+    while(n--&&s.deck.length&&s.hand.length<10&&!s.result){
+      const c=s.deck.pop();
+      s.hand.push(c);
+      landed.push(c);
+    }
+    // 一网先入手，再按水下到水上的次序结算，回声不会抢走第二张。
+    for(const c of landed){
+      if(s.result)break;
+      const first=s.fished++===0;
+      const surge=rules(c).find(x=>x.op==="rise");
+      if(surge&&c.wet!==s.turn)sweep(s,surge.n,true);
+      c.wet=s.turn;
+      if(s.buoy===c.uid){
+        c.surfaced=s.turn;s.buoy=0;
+        note(s,"浮标跟着原牌上来了。");
+      }
+      note(s,"捞起"+labels(c)+"。");
+      if(s.result)break;
+      sweep(s,old(s,"mail"),true);
+      if(c.think&&c.think.turn===s.turn&&!s.result){
+        s.energy+=c.think.n;delete c.think;draw(s,2);
+        note(s,"想通了。这张原牌回来了。");
+      }
+      if(first)draw(s,old(s,"echo"));
+      if(s.relics.includes("L04")&&!s.rope){s.rope=true;s.energy++}
+    }
+    return landed;
+  }
+  function exhaust(s,c){
+    if(!c)return;
+    s.gone.push(c);
+    if(!s.burned++){
+      make(s,old(s,"spare"));
+      make(s,old(s,"sparePlus"),true);
+    }
+  }
+  // 所有决定按原操作与选择序列重放，支付、洗牌、发牌均不会重复提交。
+  function choose(ctx,title,list,max=1,optional=false){
+    let n=Math.min(max,list.length);
+    if(!n)return [];
+    if(!optional&&list.length===n)return [...list];
+    const ix=ctx.index++;
+    let pick=ctx.cmd.picks?.[ix];
+    if(!pick&&ctx.auto)return optional?[]:list.slice(0,n);
+    if(!pick)throw {need:{title,list,n,optional,index:ix}};
+    const selected=pick.map(uid=>list.find(c=>c.uid===uid));
+    if(selected.some(x=>!x)||new Set(pick).size!==pick.length||pick.length>n||(!optional&&pick.length!==n))throw Error("选择无效");
+    return selected;
+  }
+  function remove(zone,c){
+    const i=zone.indexOf(c);
+    if(i<0)throw Error("所选牌已离开原位置");
+    return zone.splice(i,1)[0];
+  }
+  const helpers=s=>s.hand.filter(c=>c.id==="T01").sort((a,b)=>Number(a.up)-Number(b.up));
+  function begin(s,count=5,base=3){
+    s.turn++;
+    const next=s.next;
+    Object.assign(s,{dmg:0,energy:base+next.energy,played:0,shares:0,quota:1,forbidden:false,
+      fished:0,sunk:0,burned:0,helped:0,patched:0,low:false,bare:false,quiet:false,
+      spikes:0,boost:false,moon:false,buoy:0,bell:false,delay:0,next:{energy:0,draw:0,fish:0,patches:0,carry:false}});
+    if(!next.carry)s.block=0;
+    for(const e of s.foes){
+      const [dmg,times=1,armor=0]=e.plans[(s.turn-1)%e.plans.length];
+      e.hit=dmg;e.times=dmg?times:0;e.armor=armor;
+    }
+    note(s,"第 "+s.turn+" 回合。");
+    if(s.turn===1){
+      if(s.packed&&(s.relics.includes("L01")||s.relics.includes("L02")))make(s,1);
+      if(s.relics.includes("L03"))s.quota++;
+      if(s.balanced){count+=2;note(s,"算盘两头平，起手多抽两张。")}
+    }
+    make(s,next.patches+old(s,"breakfast"));
+    for(let i=0;i<old(s,"settings");i++){gain(s,fresh(s,"B01+",true));gain(s,fresh(s,"B02+",true))}
+    fish(s,next.fish+old(s,"migrate"));
+    draw(s,count+next.draw);
+  }
+  const starter=["B01","B02","B03","B04","B02","B01","B02","B01","B02","B01"];
+  function create(input={}){
+    const relics=Array.from(new Set(input.relics??["L01"])).filter(id=>!(id==="L01"&&input.relics?.includes("L02")));
+    const s={turn:0,hp:input.hp??74,uid:0,seed:input.seed??7,
+      str:0,dex:0,block:0,total:0,hand:[],deck:[],bin:[],gone:[],active:[],p:{},
+      result:"",relics,potions:Array.from(new Set(input.potions??[])).filter(id=>["P01","P02","P03"].includes(id)),
+      packed:input.packed!==false,log:[],debt:0,rate:0,
+      next:{draw:0,energy:0,patches:0,fish:0,carry:false},
+      ally:{block:0,normal:0,gold:0,fish:0,draw:0},
+      foes:(input.foes??[{name:"旧闸门",hp:72,plans:[[9],[5,2],[14],[0,0,6]]}]).map(f=>({...f,max:f.hp,weak:0,vuln:0}))};
+    s.deck=(input.deck??starter).map(t=>fresh(s,t));
+    const amount=type=>s.deck.filter(c=>book[c.id].type===type&&book[c.id].half.length).length;
+    s.balanced=relics.includes("L09")&&amount("攻击")>0&&amount("攻击")===amount("技能");
+    if(input.shuffle)shuffle(s,s.deck);
+    s.bin=(input.discard??[]).map(t=>fresh(s,t));
+    s.gone=(input.gone??[]).map(t=>fresh(s,t));
+    begin(s,input.size??5,input.energy??3);return s;
+  }
+  const incoming=e=>e.hp>0?Math.floor(e.hit*(e.weak?0.75:1))*e.times:0;
+  function end(s){
+    s.ally.block=0;
+    if(s.hand.length<=1){
+      s.next.energy+=old(s,"tidy");
+      s.next.draw+=old(s,"tidyDraw");
+      s.ally.draw+=old(s,"relay");
+    }
+    for(const k of ["hand","deck","bin","gone"]){
+      s[k]=s[k].filter(c=>!c.temp);
+    }
+    for(const c of s.hand.slice()){
+      if(c.hold===s.turn||rules(c).some(x=>x.op==="keep"))continue;
+      s.bin.push(remove(s.hand,c));
+    }
+    if(s.debt){
+      const lost=Math.max(0,s.debt-s.block);
+      s.block=Math.max(0,s.block-s.debt);
+      s.hp=Math.max(0,s.hp-lost);note(s,"旧账 "+s.debt+"，扣血 "+lost+"。");
+      s.debt=0;
+    }
+    // 旧账总是先还。新打出的服务器繁忙只能延后本轮的新攻击。
+    s.rate=s.delay;
+    for(const e of s.foes){
+      for(let i=0;i<e.times&&e.hp&&s.hp;i++){
+        const hit=Math.floor(e.hit*(e.weak?0.75:1));
+        const pass=Math.max(0,hit-s.block);
+        s.block=Math.max(0,s.block-hit);
+        if(s.delay)s.debt+=pass;
+        else s.hp=Math.max(0,s.hp-pass);
+        if(s.hp&&s.spikes)attack(s,e,s.spikes,true);
+      }
+      e.weak=Math.max(0,e.weak-1);e.vuln=Math.max(0,e.vuln-1);
+    }
+    if(!s.hp)s.result="loss";
+    if(!s.result)begin(s);
+  }
+  function price(s,c){
+    const x=book[c.id],fee=c.up?x.costPlus:x.cost;
+    if(fee==="X")return s.energy;
+    if(c.free===s.turn)return 0;
+    const anchor=rules(c).find(e=>e.op==="anchor");
+    const current=c.wet===s.turn&&anchor?Math.min(anchor.n,fee):fee;
+    return Math.max(0,current-Number(c.surfaced===s.turn)-Number(c.bell===s.turn));
+  }
+  function splitFee(s){return s.moon||(!s.shares&&old(s,"settings"))?0:1}
+  function balance(s,parts){
+    return !s.shares&&s.relics.includes("L08")&&parts.length===2&&parts[0].up!==parts[1].up;
+  }
+  function itemCheck(s,cmd){
+    const id=cmd.item;
+    if(id==="L10"){
+      if(!s.relics.includes(id)||s.called)return "这场没法再喊姐姐了";
+      return ["wing","clock"].includes(cmd.sister)?"":"先挑一位姐姐";
+    }
+    if(!s.potions.includes(id))return "这瓶已经用过了";
+    if(id==="P02"&&(!s.bin.length||s.hand.length>=10))return s.bin.length?"手里要空出一个位置":"弃牌堆还是空的";
+    if(id==="P03"&&s.forbidden)return "这轮已经答应不分饭了";
+    return "";
+  }
+  function useItem(s,ctx){
+    const {item:id,sister}=ctx.cmd;
+    if(id==="L10"){
+      s.called=sister;
+      if(sister==="wing"){s.block+=8;note(s,"哐哐！留白一把捞住她。“你们两个都到翅膀底下来。”　挡 8")}
+      else{s.energy++;note(s,"哐哐！大小姐把表拨了回去。“我什么也没看见。”　能量 +1")}
+      return;
+    }
+    if(id==="P01"){make(s,2,true);note(s,"蛋汤见底，两张升级补。")}
+    if(id==="P02"){
+      const x=choose(ctx,"喝下汽水，捞回哪张弃牌？",s.bin)[0];
+      sink(s,remove(s.bin,x));fish(s,1);
+    }
+    if(id==="P03"){
+      s.quota++;s.boost=true;s.moon=true;note(s,"半瓶月光。下一对免费，两边都是整份。");
+    }
+    s.potions.splice(s.potions.indexOf(id),1);
+  }
+  function valid(s,cmd){
+    if(s.result)return "这一局已结束";
+    if(cmd.item)return itemCheck(s,cmd);
+    if(cmd.end)return "";
+    if(!cmd.ids||![1,2].includes(cmd.ids.length)||new Set(cmd.ids).size!==cmd.ids.length)return "请选一张，或选一对";
+    const parts=cmd.ids.map(u=>exact(s,u));
+    if(parts.includes(undefined))return "手中找不到这张牌";
+    if(!s.foes[cmd.target??s.foes.findIndex(f=>f.hp>0)]?.hp)return "请另选一个存活的敌人";
+    if(parts.length===2){
+      if(s.forbidden||s.shares>=s.quota)return "本回合不能再分饭";
+      if(splitFee(s)>s.energy)return "还差一费才能分饭";
+      if(parts.some(c=>!book[c.id].half.length)||book[parts[0].id].type===book[parts[1].id].type)return "需要各有半份的一张攻击、一张技能";
+      if(cmd.full&&(!["攻击","技能"].includes(cmd.full)||!old(s,"whale")||s.shares||s.boost))return "本次不能任选整份";
+    }else{
+      if(parts[0].id==="R09"&&s.shares)return "这回合已经分过饭了";
+      if(price(s,parts[0])>s.energy)return "费用不足";
+    }
+    return "";
+  }
+  function applyCard(s,c,small,target,ctx,cost){
+    const ops=rules(c,small),e=s.foes[target];
+    const first=s.played++===0,wet=c.wet===s.turn, shared=s.shares>0;
+    const hands=s.hand.length, before=s.foes.filter(f=>f.hp).length;
+    const alive=e.hp>0,armor=e.armor;
+    const hasHelp=ops.some(x=>x.when==="help"||x.op==="drum");
+    const token=hasHelp&&helpers(s)[0];
+    if(token){
+      s.helped++;
+      exhaust(s,remove(s.hand,token));
+      note(s,"深深消耗"+labels(token)+"顶班。");
+    }
+    const from=(zone,title,candidates=zone)=>{
+      const item=choose(ctx,title,candidates)[0];
+      return item&&remove(zone,item);
+    };
+    const byName=()=>s.deck.slice().sort((a,b)=>a.id.localeCompare(b.id)||Number(a.up)-Number(b.up));
+    for(const {op,n,when} of ops){
+      if(s.result)break;
+      if(when&&!({shared,first,wet,help:!!token,low:hands<=1,bare:hands===0,intent:e.times>0,
+        breach:armor>0&&!e.armor,kill:alive&&!e.hp,kills:before>s.foes.filter(f=>f.hp).length})[when])continue;
+      if(powerOps.has(op)){
+        s.p[op]=old(s,op)+(op==="tidy"?1:n);
+        if(op==="tidy"&&n===2)s.p.tidyDraw=old(s,"tidyDraw")+1;
+        continue;
+      }
+      const hit=x=>attack(s,e,x);
+      switch(op){
+        case "keep":case "burn":case "anchor":case "rise":break;
+        case "hit":hit(n);break;
+        case "all":sweep(s,n);break;
+        case "twice":case "triple":for(let j=0;j<(op==="twice"?2:3);j++)hit(n);break;
+        case "block":s.block+=n+s.dex;break;
+        case "fish":fish(s,n);break;
+        case "make":case "gold":make(s,n*(when==="kills"?before-s.foes.filter(f=>f.hp).length:1),op==="gold");break;
+        case "draw":draw(s,n);break;
+        case "nextDraw":s.next.draw+=n;break;
+        case "nextFish":s.next.fish+=n;break;
+        case "energy":s.energy+=n;break;
+        case "nextEnergy":s.next.energy+=n;break;
+        case "weak":if(e.hp)e.weak+=n;break;
+        case "weakAll":s.foes.filter(f=>f.hp).forEach(f=>f.weak+=n);break;
+        case "vuln":if(e.hp)e.vuln+=n;break;
+        case "strength":s.str+=n;break;
+        case "spikes":s.spikes+=n;break;
+        case "sink":sink(s,from(s.hand,"选一张手牌沉底"));break;
+        case "bury":sink(s,from(s.bin,"从弃牌堆挑一张沉底"));break;
+        case "hold":for(const x of choose(ctx,"要带哪张过夜？",s.hand,n,true))x.hold=s.turn;break;
+        case "trash":exhaust(s,from(s.hand,"选一张手牌消耗"));break;
+        case "strip":e.armor=0;break;
+        case "stockHit":for(let j=0;j<=Math.min(3,helpers(s).length);j++)hit(n);break;
+        case "surf":sweep(s,n+3*Math.min(3,s.fished));break;
+        case "extra":s.quota++;break;
+        case "shut":s.quiet=true;break;
+        case "drum":for(let j=0;j<cost+Number(!!token);j++)sweep(s,n);break;
+        case "protect":for(let j=0;j<Math.min(4,e.times);j++)hit(n);break;
+        case "stack":{
+          const stack=helpers(s);
+          for(const x of stack)exhaust(s,remove(s.hand,x));
+          for(const x of stack)hit(n);
+          break;
+        }
+        case "pair":{
+          for(const kind of ["攻击","技能"]){
+            const list=byName().filter(x=>book[x.id].half.length&&book[x.id].type===kind);
+            const x=from(s.deck,"从抽牌堆选一张能分饭的"+kind,list);
+            if(x){delete x.think;if(s.buoy===x.uid)s.buoy=0;gain(s,x)}
+          }
+          break;
+        }
+        case "forgo":s.forbidden=true;break;
+        case "dive":case "twin":case "think":{
+          const x=op==="dive"?from(s.deck,"选一张移到堆底再捞回",byName()):
+            from(s.hand,op==="think"?"想一想哪张牌？":"选一张手牌沉下去再拉回来");
+          if(x){
+            if(op==="think")x.think={turn:s.turn,n};
+            sink(s,x);
+            if(op!=="think"){
+              const [got]=fish(s,1);
+              if(got&&op==="dive")got.free=s.turn;
+            }
+          }
+          break;
+        }
+        case "reset":{
+          const all=s.hand.splice(0);
+          for(const x of all)sink(s,x);
+          draw(s,all.length+n);break;
+        }
+        case "carry":s.next.carry=true;break;
+        case "queue":s.delay=Math.max(s.delay,n);break;
+        case "cash":{
+          const spent=choose(ctx,"拿哪几张补结账？",helpers(s),n,true);
+          for(const x of spent)exhaust(s,remove(s.hand,x));
+          s.energy+=spent.length;draw(s,spent.length);break;
+        }
+        case "return":{
+          const x=from(s.gone,"找回哪张已消耗的技能？",s.gone.filter(x=>x.id!=="R16"&&book[x.id].type==="技能"));
+          if(x)gain(s,x);
+          break;
+        }
+        case "double":s.boost=true;break;
+        case "friendBlock":s.ally.block+=n;break;
+        case "friendFish":s.ally.fish+=n;break;
+        case "friendMake":case "friendGold":s.ally[op==="friendMake"?"normal":"gold"]+=n;break;
+        case "patch":{
+          if(cmdMode(ctx)!=="block"||old(s,"both"))attack(s,e,n,true);
+          if(cmdMode(ctx)==="block"||old(s,"both"))s.block+=n;
+          if(s.debt)s.debt=Math.max(0,s.debt-s.rate);
+          if(!s.patched++)sweep(s,old(s,"bonk"),true);
+          if(!s.result&&s.relics.includes("L05")&&!s.crust){
+            s.crust=true;sink(s,fresh(s,"T01+"));
+          }
+          break;
+        }
+        default:throw Error("未实现的效果 "+op);
+      }
+    }
+    if(!s.result&&token){
+      s.block+=old(s,"washer");
+      if(s.helped===1&&old(s,"open")){
+        s.energy+=old(s,"open");fish(s,old(s,"open"));
+      }
+    }
+  }
+  function cmdMode(ctx){return ctx.cmd.mode||"hit"}
+  function play(s,ctx){
+    const cmd=ctx.cmd;
+    const target=cmd.target??s.foes.findIndex(x=>x.hp>0);
+    const parts=cmd.ids.map(id=>exact(s,id));
+    const pair=parts.length===2;
+    if(pair&&book[parts[0].id].type==="攻击")parts.reverse();
+    const cost=pair?splitFee(s):price(s,parts[0]);
+    const both=pair&&s.boost;
+    const balanced=balance(s,parts);
+    const before={block:s.block,dmg:s.dmg,energy:s.energy,hungry:old(s,"hungry"),offline:old(s,"offline")};
+    s.energy-=cost;
+    parts.forEach(c=>remove(s.hand,c));
+    const first=pair&&s.shares++===0;
+    if(pair){s.boost=false;s.moon=false}
+    const print=[];
+    for(const c of parts){
+      const small=pair&&!both&&cmd.full!==book[c.id].type;
+      const current=balanced&&!c.up?{...c,up:true}:c;
+      print.push(labels(current)+(pair?(small?"半份":"整份"):""));
+      if(!s.result)applyCard(s,current,small,target,ctx,cost);
+    }
+    if(first&&!s.result){
+      if(s.relics.includes("L01")||s.relics.includes("L02"))s.next.patches++;
+      s.energy+=old(s,"ticket");
+      s.block+=old(s,"apron");
+      sweep(s,old(s,"whale"),true);
+    }
+    const saved=first&&!s.result&&s.relics.includes("L02")?
+      choose(ctx,"双层饭盒想把哪一张沉底？",parts,1,true)[0]:null;
+    for(const c of parts){
+      if(c===saved)sink(s,c);
+      else if(book[c.id].type==="能力")s.active.push(c);
+      else if(rules(c).some(x=>x.op==="burn"))exhaust(s,c);
+      else s.bin.push(c);
+    }
+    // 检查出牌后的手牌数。两张同时离手的分饭只作一次检查。
+    if(!s.result){
+      if(s.hand.length===1&&!s.bell&&s.relics.includes("L07")){
+        s.bell=true;s.hand[0].bell=s.turn;note(s,"打烊铃响，剩下的这张本轮减一费。");
+      }
+      if(!s.low&&s.hand.length<=1){
+        s.low=true;s.str+=before.offline;s.dex+=before.offline;
+      }
+      if(!s.bare&&!s.hand.length){s.bare=true;draw(s,before.hungry)}
+    }
+    note(s,print.join(" ＋ ")+"　打 "+(s.dmg-before.dmg)+"，挡 "+(s.block-before.block)+"。");
+  }
+  function step(state,cmd,auto=false){
+    const err=valid(state,cmd);
+    if(err)return {error:err};
+    const s=structuredClone(state),ctx={cmd,auto,index:0};
+    try{
+      if(cmd.item)useItem(s,ctx);
+      else if(cmd.end)end(s);else play(s,ctx);
+      if(s.result==="win")s.debt=0;
+      return {state:s};
+    }catch(err){
+      if(err.need)return {need:err.need};
+      throw err;
+    }
+  }
+  function moves(s,allTargets=false){
+    const actions=[];
+    if(s.result)return actions;
+    const foes=s.foes.map((f,i)=>i).filter(i=>s.foes[i].hp>0);
+    for(const target of allTargets?foes:foes.slice(0,1)){
+      for(const c of s.hand){
+        const cmd={ids:[c.uid],target};
+        if(!valid(s,cmd)){
+          actions.push(cmd);
+          if(c.id==="T01"&&!s.p.both)actions.push({...cmd,mode:"block"});
+        }
+      }
+      if(splitFee(s)<=s.energy&&!s.forbidden&&s.shares<s.quota){
+        const eligible=s.hand.filter(c=>book[c.id].half.length);
+        for(const a of eligible.filter(c=>book[c.id].type==="攻击")){
+          for(const b of eligible.filter(c=>book[c.id].type==="技能")){
+            const cmd={ids:[a.uid,b.uid],target};
+            actions.push(cmd);
+            if(s.p.whale&&!s.shares&&!s.boost)actions.push({...cmd,full:"攻击"},{...cmd,full:"技能"});
+          }
+        }
+      }
+    }
+    return actions;
+  }
+  return {book,labels,create,step,valid,price,splitFee,balance,moves,incoming,starter,rules};
+}
+if(typeof module!=="undefined"&&module.exports)module.exports=build;
+else root.makeDeepSeek=build;
+})(globalThis);
+
+// 旅途只修改一次离线演练的副本，事件与试牌桌共享牌号、升级和随身物品。
+(function(root){
+ "use strict";
+ function build(cards,events,talks) {
+   const book=Object.fromEntries(cards.map(c=>[c.id,c]));
+   const event=id=>events.find(e=>e.id===id);
+   const find=(id,choice)=>event(id)?.choices.find(c=>c.id===choice);
+   const text=x=>book[x.slice(0,3)].name+(x.endsWith("+")?"＋":"");
+   function start(input) {
+     const state={deck:[...input.deck],relics:[...input.relics],potions:[...input.potions],hp:input.hp??74,seen:{}};
+     if(!state.deck.length||state.deck.some(x=>!book[x.slice(0,3)]))throw Error("先在背包放好牌");
+     return state;
+   }
+   function inspect(s,id,choice){
+     if(!event(id))return {error:"没有这处问号房"};
+     if(s.seen[id])return {error:"这处问号房已经走过了"};
+     if(choice==="leave")return {groups:[]};
+     const ch=find(id,choice);
+     if(!ch)return {error:"没有这个选项"};
+     const all=s.deck.map((x,i)=>({i,code:x,title:(i+1)+" · "+text(x),def:book[x.slice(0,3)]}));
+     const groups=[];
+     if(ch.action==="relic"&&s.relics.includes(ch.reward))return {error:"已经带着这把勺子了"};
+     if(ch.action==="potion"){
+       if(s.potions.includes(ch.reward))return {error:"同款已经在背包里了"};
+       if(s.potions.length>=3)return {error:"三个瓶位都满了"};
+     }
+     if(ch.action==="polish"){
+       for(const type of ["攻击","技能"]){
+         const list=all.filter(x=>!x.code.endsWith("+")&&x.def.half.length&&x.def.type===type);
+         if(!list.length)return {error:"缺少尚未升级的半份"+type};
+         groups.push({title:"挑一张"+type,list});
+       }
+     }
+     if(ch.action==="remove"){
+       if(s.hp<=4||s.deck.length<2)return {error:"至少留一点最大生命和一张牌"};
+       groups.push({title:"要让机器洗掉哪一张？",list:all});
+     }
+     if(ch.action==="change"){
+       const list=all.filter(x=>["B01","B02"].includes(x.def.id));
+       if(!list.length)return {error:"背包里已经没有打击或防御了"};
+       groups.push({title:"往竹筒里塞哪一张？",list});
+     }
+     return {groups};
+   }
+   function resolve(s,id,choice,indices=[]){
+     const {groups,error}=inspect(s,id,choice);
+     if(error)return {error};
+     if(groups.length!==indices.length||groups.some((g,i)=>!g.list.some(x=>x.i===indices[i])))return {error:"选好原牌，才可以继续"};
+     const v=structuredClone(s),c=find(id,choice);
+     const picked=indices.map(i=>v.deck[i]);
+     if(c){
+       switch(c.action){
+         case "relic":v.relics.push(c.reward);break;
+         case "potion":v.potions.push(c.reward);break;
+         case "polish":indices.forEach(i=>v.deck[i]+="+");break;
+         case "remove":v.hp-=4;v.deck.splice(indices[0],1);break;
+         case "change":{
+           const x=picked[0];
+           v.deck[indices[0]]=(x.startsWith("B01")?"U06":"C16")+(x.endsWith("+")?"+":"");
+           break;
+         }
+         case "card":v.deck.push(c.reward);break;
+         default:throw Error("不支持的选项 "+choice);
+       }
+     }
+     v.seen[id]={choice,picked,notes:c?c.end.slice():[event(id).leave]};
+     if(id==="E03"&&choice==="E03A"&&v.relics.includes("L10")){
+       v.seen[id].notes.push("你捏着小钢勺，正要再敲第三下。远处两扇窗户同时亮了起来。");
+     }
+     return {state:v};
+   }
+   function dialogue(id,priorVisits){
+     const variants=talks.filter(t=>t.id===id&&t.visit<=priorVisits).sort((a,b)=>b.visit-a.visit);
+     return variants.find(t=>t.visit===priorVisits||t.rep);
+   }
+   return {start,inspect,resolve,dialogue};
+ }
+ if(typeof module!=="undefined"&&module.exports)module.exports=build;
+ else root.makeJourney=build;
+})(globalThis);
+</script>
+<script>const ARCHIVE={"cards":[{"id":"B01","name":"打击","type":"攻击","pool":"初始","rarity":"基础","cost":1,"costPlus":1,"route":"分饭","text":"造成 6 点伤害。","plus":"造成 9 点伤害。","halfText":"造成 3 点伤害。","halfPlusText":"造成 5 点伤害。","effects":[{"op":"hit","n":6}],"enhanced":[{"op":"hit","n":9}],"half":[{"op":"hit","n":3}],"halfPlus":[{"op":"hit","n":5}],"partner":"B02","line":"还差一刀就整张打。挡三点够用时，跟防御分一费。","skip":"有能分饭的强攻击就能删。先看手里还凑不凑得出一对。","reason":"半份从三到五，五血的小怪不必再吃一整费。","flavor":"“人，离远点。我这尾巴不认人。”","count":4,"tags":["Strike"]},{"id":"B02","name":"防御","type":"技能","pool":"初始","rarity":"基础","cost":1,"costPlus":1,"route":"分饭","text":"获得 5 点格挡。","plus":"获得 8 点格挡。","halfText":"获得 3 点格挡。","halfPlusText":"获得 4 点格挡。","effects":[{"op":"block","n":5}],"enhanced":[{"op":"block","n":8}],"half":[{"op":"block","n":3}],"halfPlus":[{"op":"block","n":4}],"partner":"B01","line":"敌人剩七血打三，拿它跟打击分。对方再多打一，就得把盆扣严了。","skip":"有别的半份能挡四点，再考虑把它摘掉。","reason":"来袭四点时能保住半份攻击。","flavor":"盆底凹的那一小块，跟她的脑门严丝合缝。","count":4,"tags":["Defend"]},{"id":"B03","name":"看我的！","type":"攻击","pool":"初始","rarity":"基础","cost":1,"costPlus":1,"route":"补漏","text":"造成 8 点伤害。顶班，对所有敌人造成 4 点伤害。","plus":"造成 11 点伤害。顶班，对所有敌人造成 6 点伤害。","halfText":"造成 4 点伤害。","halfPlusText":"造成 6 点伤害。","effects":[{"op":"hit","n":8},{"op":"all","n":4,"when":"help"}],"enhanced":[{"op":"hit","n":11},{"op":"all","n":6,"when":"help"}],"half":[{"op":"hit","n":4}],"halfPlus":[{"op":"hit","n":6}],"partner":"B04","line":"你先吃递来的补留在手里。这一盆砸中主目标，还能扫掉旁边的小怪。","skip":"频繁拿它分饭就吃不到顶班，缺群攻时还得再找。","reason":"主目标吃两段，旁边六血的也跑不掉。","flavor":"“我数到三你就蹲。一、二……哎哟，你怎么蹲这么早！”","count":1},{"id":"B04","name":"你先吃","type":"技能","pool":"初始","rarity":"基础","cost":1,"costPlus":1,"route":"打捞","text":"获得 4 点格挡。将 1 张《我补！》加入手牌。","plus":"获得 7 点格挡。将 1 张《我补！》加入手牌。","halfText":"获得 2 点格挡。捞起 1 张牌。","halfPlusText":"获得 4 点格挡。捞起 1 张牌。","effects":[{"op":"block","n":4},{"op":"make","n":1}],"enhanced":[{"op":"block","n":7},{"op":"make","n":1}],"half":[{"op":"block","n":2},{"op":"fish","n":1}],"halfPlus":[{"op":"block","n":4},{"op":"fish","n":1}],"partner":"B03","line":"整份能递补让她顶班。要是抽牌堆底那张更要紧，就拿它分饭。","skip":"只缺眼下的大格挡，优先补一张厚实的防牌。","reason":"分饭挡四时仍能捞牌，抢得过普通防御。","flavor":"她的食指还勾着碗沿。“等一下，我在松了。”","count":1},{"id":"C01","name":"拍水花","type":"攻击","pool":"常规","rarity":"普通","cost":1,"costPlus":1,"route":"分饭","text":"造成 7 点伤害。本回合已分饭，造成 4 点伤害。","plus":"造成 10 点伤害。本回合已分饭，造成 5 点伤害。","halfText":"造成 4 点伤害。","halfPlusText":"造成 5 点伤害。","effects":[{"op":"hit","n":7},{"op":"hit","n":4,"when":"shared"}],"enhanced":[{"op":"hit","n":10},{"op":"hit","n":5,"when":"shared"}],"half":[{"op":"hit","n":4}],"halfPlus":[{"op":"hit","n":5}],"partner":"U18","line":"先拿厚围裙分饭，再用这张打第二下。手里只有这一张攻击时也能凑对。","skip":"拿来当半份太频繁，第二段就一直打不出来。","reason":"整张两段过十五，靠分饭也能多补一点。","flavor":"“岸上那排刚晾的床单，是谁的呀？”"},{"id":"C02","name":"掀桌","type":"攻击","pool":"常规","rarity":"普通","cost":1,"costPlus":1,"route":"分饭","text":"对所有敌人造成 5 点伤害。","plus":"对所有敌人造成 8 点伤害。","halfText":"对所有敌人造成 3 点伤害。","halfPlusText":"对所有敌人造成 4 点伤害。","effects":[{"op":"all","n":5}],"enhanced":[{"op":"all","n":8}],"half":[{"op":"all","n":3}],"halfPlus":[{"op":"all","n":4}],"partner":"C14","line":"同时削掉两只跟班，跟慢点嚼分还能给最凶的那只挂虚弱。","skip":"单个厚甲敌人会吃掉整次攻击。","reason":"三只八血小怪，一张清干净。","flavor":"盘子落回原位。桌子还在天上。"},{"id":"C03","name":"尾巴先到","type":"攻击","pool":"常规","rarity":"普通","cost":0,"costPlus":0,"route":"收桌","text":"造成 4 点伤害。若是本回合第一张牌，给予 1 层虚弱。","plus":"造成 6 点伤害。若是本回合第一张牌，给予 1 层虚弱。","halfText":"","halfPlusText":"","effects":[{"op":"hit","n":4},{"op":"weak","n":1,"when":"first"}],"enhanced":[{"op":"hit","n":6},{"op":"weak","n":1,"when":"first"}],"half":[],"halfPlus":[],"partner":"C10","line":"开场先削攻击，再用掉另外两张给最后一口腾手。","skip":"第一下得先破甲、先挂易伤时，虚弱很容易丢。","reason":"多出的两点不用另付一费，六血就能直接送走。","flavor":"“门是它开的。我还在敲呢。”"},{"id":"C04","name":"敲个缝","type":"攻击","pool":"常规","rarity":"普通","cost":1,"costPlus":1,"route":"分饭","text":"造成 6 点伤害。给予 1 层易伤。","plus":"造成 9 点伤害。给予 2 层易伤。","halfText":"给予 1 层易伤。","halfPlusText":"给予 2 层易伤。","effects":[{"op":"hit","n":6},{"op":"vuln","n":1}],"enhanced":[{"op":"hit","n":9},{"op":"vuln","n":2}],"half":[{"op":"vuln","n":1}],"halfPlus":[{"op":"vuln","n":2}],"partner":"C05","line":"半份挂易伤，留两费用来连打。要自己破小怪就整张用。","skip":"后手都在格挡时，易伤容易白过一轮。","reason":"第二回合还来得及接重击，少受抽牌顺序影响。","flavor":"“就一个小缝。”她把掉下来的半扇门竖在身后。"},{"id":"C05","name":"一筷子俩","type":"攻击","pool":"常规","rarity":"普通","cost":1,"costPlus":1,"route":"通用","text":"造成 3 点伤害两次。","plus":"造成 5 点伤害两次。","halfText":"造成 3 点伤害。","halfPlusText":"造成 5 点伤害。","effects":[{"op":"twice","n":3}],"enhanced":[{"op":"twice","n":5}],"half":[{"op":"hit","n":3}],"halfPlus":[{"op":"hit","n":5}],"partner":"U34","line":"力量每段都加。只有一费时，还能把第二筷换成伙伴的半份。","skip":"敌人带反伤，先数清两次碰撞的代价。","reason":"一次升级让两段各多两点。","flavor":"她的筷子是两支船桨削的。"},{"id":"C06","name":"顶锅","type":"攻击","pool":"常规","rarity":"普通","cost":2,"costPlus":2,"route":"补漏","text":"造成 13 点伤害。顶班，获得 9 点格挡。","plus":"造成 17 点伤害。顶班，获得 12 点格挡。","halfText":"","halfPlusText":"","effects":[{"op":"hit","n":13},{"op":"block","n":9,"when":"help"}],"enhanced":[{"op":"hit","n":17},{"op":"block","n":12,"when":"help"}],"half":[],"halfPlus":[],"partner":"C13","line":"先盛出两张补，拿一张顶锅，另一张留着挡或打。","skip":"没稳定的补，纯打十三的两费牌太挤。","reason":"把九点来袭放宽到十二点，能省一次防御。","flavor":"“谁干的？”她连锅带盖一起举了起来。"},{"id":"C07","name":"起网","type":"攻击","pool":"常规","rarity":"普通","cost":1,"costPlus":1,"route":"打捞","text":"造成 6 点伤害。捞起 1 张牌。","plus":"造成 9 点伤害。捞起 1 张牌。","halfText":"造成 3 点伤害。","halfPlusText":"造成 5 点伤害。","effects":[{"op":"hit","n":6},{"op":"fish","n":1}],"enhanced":[{"op":"hit","n":9},{"op":"fish","n":1}],"half":[{"op":"hit","n":3}],"halfPlus":[{"op":"hit","n":5}],"partner":"C09","line":"看见底下有船锚就整张打。只想让船锚多待一轮，拿它去分。","skip":"抽牌堆经常见底，捞不起东西就只剩基础伤害。","reason":"打完九点正好把船锚留给另一个目标。","flavor":"“有鱼！哦，是我。”"},{"id":"C08","name":"藏到水底","type":"攻击","pool":"常规","rarity":"普通","cost":1,"costPlus":1,"route":"打捞","text":"造成 8 点伤害。选一张手牌沉底。抽 1 张牌。","plus":"造成 11 点伤害。选一张手牌沉底。抽 1 张牌。","halfText":"造成 4 点伤害。选一张手牌沉底。","halfPlusText":"造成 6 点伤害。选一张手牌沉底。","effects":[{"op":"hit","n":8},{"op":"sink","n":1},{"op":"draw","n":1}],"enhanced":[{"op":"hit","n":11},{"op":"sink","n":1},{"op":"draw","n":1}],"half":[{"op":"hit","n":4},{"op":"sink","n":1}],"halfPlus":[{"op":"hit","n":6},{"op":"sink","n":1}],"partner":"C07","line":"先让想捞的牌沉底，再起网。这回合不想见的牌也能藏起来。","skip":"手里没有闲牌可沉，容易把刚凑成的对子拆开。","reason":"半份打六，摆好堆底时还够收一只小怪。","flavor":"“没看见吧？”水面慢慢浮起她的围裙。"},{"id":"C09","name":"船锚打击","type":"攻击","pool":"常规","rarity":"普通","cost":2,"costPlus":2,"route":"打捞","text":"捞起本牌时，本回合费用至多为 1。造成 15 点伤害。","plus":"捞起本牌时，本回合费用至多为 1。造成 20 点伤害。","halfText":"","halfPlusText":"","effects":[{"op":"anchor","n":1},{"op":"hit","n":15}],"enhanced":[{"op":"anchor","n":1},{"op":"hit","n":20}],"half":[],"halfPlus":[],"partner":"B04","line":"开局看见它在底下，用你先吃捞上来，一费就能抡。","skip":"普通抽到时照花两费。重牌太多就别再背一只锚。","reason":"捞起后，一费够打穿二十血的门卫。","flavor":"她拔了三回。第四回把船也拔了出来。","tags":["Strike"]},{"id":"C10","name":"最后一口","type":"攻击","pool":"常规","rarity":"普通","cost":1,"costPlus":1,"route":"收桌","text":"造成 7 点伤害。收桌，造成 6 点伤害。","plus":"造成 10 点伤害。收桌，造成 8 点伤害。","halfText":"造成 4 点伤害。","halfPlusText":"造成 5 点伤害。","effects":[{"op":"hit","n":7},{"op":"hit","n":6,"when":"low"}],"enhanced":[{"op":"hit","n":10},{"op":"hit","n":8,"when":"low"}],"half":[{"op":"hit","n":4}],"halfPlus":[{"op":"hit","n":5}],"partner":"C15","line":"先把一张多余手牌藏进水里。手中剩两张时再咬，第二段就有了。","skip":"爱囤补或者留整手牌过夜，常常只打七。","reason":"两段凑到十八，大目标不再差一口。","flavor":"她一个人说了七次。"},{"id":"C11","name":"围裙兜住","type":"技能","pool":"常规","rarity":"普通","cost":1,"costPlus":1,"route":"分饭","text":"获得 7 点格挡。本回合已分饭，下回合多抽 1 张牌。","plus":"获得 10 点格挡。本回合已分饭，下回合多抽 1 张牌。","halfText":"获得 4 点格挡。","halfPlusText":"获得 5 点格挡。","effects":[{"op":"block","n":7},{"op":"nextDraw","n":1,"when":"shared"}],"enhanced":[{"op":"block","n":10},{"op":"nextDraw","n":1,"when":"shared"}],"half":[{"op":"block","n":4}],"halfPlus":[{"op":"block","n":5}],"partner":"C01","line":"先用便宜的防御分饭，再把围裙摊开，补回下回合的手牌。","skip":"本回合要找斩杀，等到明天的牌救不了急。","reason":"单张正好挡十，下一费能留给攻击。","flavor":"最早兜住的是一窝从楼上掉下来的袜子。"},{"id":"C12","name":"锅盖扣好","type":"技能","pool":"常规","rarity":"普通","cost":0,"costPlus":0,"route":"收桌","text":"获得 3 点格挡。收桌，获得 3 点格挡。","plus":"获得 5 点格挡。收桌，获得 3 点格挡。","halfText":"","halfPlusText":"","effects":[{"op":"block","n":3},{"op":"block","n":3,"when":"low"}],"enhanced":[{"op":"block","n":5},{"op":"block","n":3,"when":"low"}],"half":[],"halfPlus":[],"partner":"U11","line":"花光能量还剩两张时再扣。先出它能替重牌腾手。","skip":"经常先铺一大手衍生牌，早早打掉它只拿三点。","reason":"不等收桌也抵一张防御。","flavor":"“头低一点，我量过了。”她量的是自己。"},{"id":"C13","name":"多盛一勺","type":"技能","pool":"常规","rarity":"普通","cost":1,"costPlus":1,"route":"补漏","text":"将 2 张《我补！》加入手牌。","plus":"将 3 张《我补！》加入手牌。","halfText":"将 1 张《我补！》加入手牌。","halfPlusText":"将 1 张《我补！》加入手牌。","effects":[{"op":"make","n":2}],"enhanced":[{"op":"make","n":3}],"half":[{"op":"make","n":1}],"halfPlus":[{"op":"make","n":1}],"partner":"C06","line":"要让人顶两次班，先把饭盛好。只有一费也能跟攻击分出一张补。","skip":"手里已经很挤，就别把下一抽挤进弃牌堆。","reason":"一张给重牌，一张敲盆，还能留一张盖头。","flavor":"“平勺，真的。只是饭比较会站。”"},{"id":"C14","name":"慢点嚼","type":"技能","pool":"常规","rarity":"普通","cost":1,"costPlus":1,"route":"通用","text":"给予 2 层虚弱。抽 1 张牌。","plus":"给予 3 层虚弱。抽 1 张牌。","halfText":"给予 1 层虚弱。","halfPlusText":"给予 2 层虚弱。","effects":[{"op":"weak","n":2},{"op":"draw","n":1}],"enhanced":[{"op":"weak","n":3},{"op":"draw","n":1}],"half":[{"op":"weak","n":1}],"halfPlus":[{"op":"weak","n":2}],"partner":"C02","line":"给连打的重敌挂虚弱，或与掀桌合付一费照顾整排。","skip":"只想尽快打穿不攻击的敌人时，少带减伤。","reason":"两回合的半份虚弱，能腾出下一轮的能量。","flavor":"她把这句话写给自己看，饭后才看到。"},{"id":"C15","name":"沉下去","type":"技能","pool":"常规","rarity":"普通","cost":0,"costPlus":0,"route":"打捞","text":"获得 4 点格挡。选一张手牌沉底。","plus":"获得 7 点格挡。选一张手牌沉底。","halfText":"","halfPlusText":"","effects":[{"op":"block","n":4},{"op":"sink","n":1}],"enhanced":[{"op":"block","n":7},{"op":"sink","n":1}],"half":[],"halfPlus":[],"partner":"C10","line":"沉掉一张闲牌，把手牌从四压到二，再打最后一口。","skip":"每张手牌都很值钱时，这点格挡就有代价。","reason":"零费挡七，可以把能量全留给大牌。","flavor":"“我先下去看看。”她在水下吹起一串呼噜。"},{"id":"C16","name":"拽两下","type":"技能","pool":"常规","rarity":"普通","cost":1,"costPlus":1,"route":"打捞","text":"捞起 1 张牌。抽 1 张牌。","plus":"捞起 1 张牌。抽 2 张牌。","halfText":"捞起 1 张牌。","halfPlusText":"捞起 1 张牌。","effects":[{"op":"fish","n":1},{"op":"draw","n":1}],"enhanced":[{"op":"fish","n":1},{"op":"draw","n":2}],"half":[{"op":"fish","n":1}],"halfPlus":[{"op":"fish","n":1}],"partner":"C09","line":"先把最底下的牌捞到手，再抽上面的。分饭也能把船锚拉上来。","skip":"只剩很少的牌时，先捞可能让后面的抽牌提前洗牌。","reason":"比原来多看一张顶牌，沉底的牌照样先拿。","flavor":"她拉了两下。绳子那头也拉了两下。"},{"id":"C17","name":"换个思路","type":"技能","pool":"常规","rarity":"普通","cost":1,"costPlus":1,"route":"打捞","text":"抽 2 张牌。选一张手牌沉底。","plus":"抽 3 张牌。选一张手牌沉底。","halfText":"抽 1 张牌。","halfPlusText":"抽 1 张牌。","effects":[{"op":"draw","n":2},{"op":"sink","n":1}],"enhanced":[{"op":"draw","n":3},{"op":"sink","n":1}],"half":[{"op":"draw","n":1}],"halfPlus":[{"op":"draw","n":1}],"partner":"U06","line":"先抽再沉，刚摸到的鱼雷就能送去水下。缺搭档时用半份找。","skip":"没有后续打捞而又缺费，换手未必赶得上这回合。","reason":"扣掉沉底的那张，升级后手牌净多一张。","flavor":"“原来这张图反着拿才是正的。”"},{"id":"C18","name":"打烊啦","type":"技能","pool":"常规","rarity":"普通","cost":1,"costPlus":1,"route":"收桌","text":"获得 6 点格挡。收桌，获得 6 点格挡。","plus":"获得 9 点格挡。收桌，获得 8 点格挡。","halfText":"获得 3 点格挡。","halfPlusText":"获得 5 点格挡。","effects":[{"op":"block","n":6},{"op":"block","n":6,"when":"low"}],"enhanced":[{"op":"block","n":9},{"op":"block","n":8,"when":"low"}],"half":[{"op":"block","n":3}],"halfPlus":[{"op":"block","n":5}],"partner":"U10","line":"用掉免费牌，留它和一张明天用的牌，立刻就能挡十二。","skip":"总想先防后攻的话，收桌经常来不及。","reason":"手里剩一张也能扛十七，敢把重击留到最后。","flavor":"她落下卷帘门。三秒后又卷起来接尾巴。"},{"id":"C19","name":"洗菜盆","type":"技能","pool":"常规","rarity":"普通","cost":2,"costPlus":2,"route":"补漏","text":"获得 13 点格挡。顶班，抽 2 张牌。","plus":"获得 17 点格挡。顶班，抽 2 张牌。","halfText":"","halfPlusText":"","effects":[{"op":"block","n":13},{"op":"draw","n":2,"when":"help"}],"enhanced":[{"op":"block","n":17},{"op":"draw","n":2,"when":"help"}],"half":[],"halfPlus":[],"partner":"C13","line":"挡大招时借一张补抽两张。还能找零费牌把手里的事做完。","skip":"花掉最后两费才抽到昂贵攻击，会来不及用。","reason":"无补时也能独力扛十七。","flavor":"“它真的只吃一碗。”小螃蟹坐在盆沿作证。"},{"id":"C20","name":"打个包","type":"技能","pool":"常规","rarity":"普通","cost":1,"costPlus":1,"route":"分饭","text":"获得 6 点格挡。选择至多 1 张其他手牌保留一回合。","plus":"获得 9 点格挡。选择至多 2 张其他手牌保留一回合。","halfText":"选择至多 1 张其他手牌保留一回合。","halfPlusText":"选择至多 1 张其他手牌保留一回合。","effects":[{"op":"block","n":6},{"op":"hold","n":1}],"enhanced":[{"op":"block","n":9},{"op":"hold","n":2}],"half":[{"op":"hold","n":1}],"halfPlus":[{"op":"hold","n":1}],"partner":"C01","line":"把本轮缺了搭档的半份留到下轮。跟攻击合用时，一费能留住另一张重牌。","skip":"只想尽快洗回核心牌，留在手里反而占位置。","reason":"能原封不动带一对牌过夜。","flavor":"“人，你说的打包，包不包括桌子？”"},{"id":"U01","name":"大的给你","type":"攻击","pool":"常规","rarity":"罕见","cost":1,"costPlus":1,"route":"分饭","text":"造成 9 点伤害。","plus":"造成 12 点伤害。","halfText":"造成 6 点伤害。","halfPlusText":"造成 8 点伤害。","effects":[{"op":"hit","n":9}],"enhanced":[{"op":"hit","n":12}],"half":[{"op":"hit","n":6}],"halfPlus":[{"op":"hit","n":8}],"partner":"C16","line":"搭一条井绳就能一边捞一边打一整个打击。单独摸到也有九点。","skip":"整套牌只想连打很多次，单次高伤不吃多遍力量。","reason":"八点半份，终于能和一张普通整攻争位置。","flavor":"“你拿大的。”她把手换了个方向，又换了回来。"},{"id":"U02","name":"双人划桨","type":"攻击","pool":"常规","rarity":"罕见","cost":2,"costPlus":2,"route":"分饭","text":"造成 13 点伤害。本回合已分饭，获得 10 点格挡。","plus":"造成 17 点伤害。本回合已分饭，获得 13 点格挡。","halfText":"","halfPlusText":"","effects":[{"op":"hit","n":13},{"op":"block","n":10,"when":"shared"}],"enhanced":[{"op":"hit","n":17},{"op":"block","n":13,"when":"shared"}],"half":[],"halfPlus":[],"partner":"B02","line":"先花一费分掉一对牌，再用剩下两费把船推过浪头。","skip":"手里都是重牌时，划不出第二支桨。","reason":"分完以后，单靠这张能接十三点来袭。","flavor":"船在原地转了两圈。她把桨递给你一支。"},{"id":"U03","name":"砸扁了再说","type":"攻击","pool":"常规","rarity":"罕见","cost":1,"costPlus":1,"route":"补漏","text":"造成 8 点伤害。顶班，给予 2 层易伤。","plus":"造成 11 点伤害。顶班，给予 3 层易伤。","halfText":"造成 4 点伤害。","halfPlusText":"造成 6 点伤害。","effects":[{"op":"hit","n":8},{"op":"vuln","n":2,"when":"help"}],"enhanced":[{"op":"hit","n":11},{"op":"vuln","n":3,"when":"help"}],"half":[{"op":"hit","n":4}],"halfPlus":[{"op":"hit","n":6}],"partner":"U04","line":"拿一张补垫住砧板，剩下的留给盆底朝外连敲。","skip":"补只够自己保命时，普通敲个缝就能挂易伤。","reason":"能让第三轮捞上来的重牌也打中易伤。","flavor":"“装不进去？现在呢？”"},{"id":"U04","name":"盆底朝外","type":"攻击","pool":"常规","rarity":"罕见","cost":1,"costPlus":1,"route":"补漏","text":"造成 5 点伤害。手里每有一张《我补！》多打一次，至多追加 3 次。","plus":"造成 7 点伤害。手里每有一张《我补！》多打一次，至多追加 3 次。","halfText":"造成 3 点伤害。","halfPlusText":"造成 4 点伤害。","effects":[{"op":"stockHit","n":5}],"enhanced":[{"op":"stockHit","n":7}],"half":[{"op":"hit","n":3}],"halfPlus":[{"op":"hit","n":4}],"partner":"C13","line":"先盛饭、再连敲、最后才把补用出去。算手里张数，不收走。","skip":"经常先让人顶班，再拿它就只剩一次轻敲。","reason":"有三张补时，四段合计多八点。","flavor":"一只盆敲得像厨房里来了四十个人。"},{"id":"U05","name":"开席喽","type":"攻击","pool":"常规","rarity":"罕见","cost":2,"costPlus":2,"route":"补漏","text":"对所有敌人造成 10 点伤害。每击杀一名敌人，将 1 张《我补！》加入手牌。","plus":"对所有敌人造成 14 点伤害。每击杀一名敌人，将 1 张《我补！》加入手牌。","halfText":"","halfPlusText":"","effects":[{"op":"all","n":10},{"op":"make","n":1,"when":"kills"}],"enhanced":[{"op":"all","n":14},{"op":"make","n":1,"when":"kills"}],"half":[],"halfPlus":[],"partner":"C02","line":"先用小范围伤害把跟班压低，每撂倒一个就能领一张补。","skip":"首领不带跟班时，清场的那几盆饭没人来吃。","reason":"跟班还剩十四时也能直接开席。","flavor":"“都坐下。让你们坐下，没让你们躺下呀。”"},{"id":"U06","name":"鱼雷","type":"攻击","pool":"常规","rarity":"罕见","cost":1,"costPlus":1,"route":"打捞","text":"造成 7 点伤害。若本回合捞起过本牌，造成 8 点伤害。","plus":"造成 10 点伤害。若本回合捞起过本牌，造成 11 点伤害。","halfText":"造成 4 点伤害。","halfPlusText":"造成 5 点伤害。","effects":[{"op":"hit","n":7},{"op":"hit","n":8,"when":"wet"}],"enhanced":[{"op":"hit","n":10},{"op":"hit","n":11,"when":"wet"}],"half":[{"op":"hit","n":4}],"halfPlus":[{"op":"hit","n":5}],"partner":"C17","line":"刚抽到就送去底下，哪怕是半份拽两下也能把第二段打开。","skip":"普通抽到又没办法送回水下，吃不到足量伤害。","reason":"打捞后能过二十一，单张也够补十点。","flavor":"她吐掉一口水。“咻。声音我自己配的。”"},{"id":"U07","name":"拍岸","type":"攻击","pool":"常规","rarity":"罕见","cost":1,"costPlus":1,"route":"打捞","text":"对所有敌人造成 4 点伤害。本回合每捞起一张牌，伤害增加 3，至多加 9。","plus":"对所有敌人造成 6 点伤害。本回合每捞起一张牌，伤害增加 3，至多加 9。","halfText":"对所有敌人造成 2 点伤害。","halfPlusText":"对所有敌人造成 3 点伤害。","effects":[{"op":"surf","n":4}],"enhanced":[{"op":"surf","n":6}],"half":[{"op":"all","n":2}],"halfPlus":[{"op":"all","n":3}],"partner":"U16","line":"这回合先连捞再拍，三张就能打满。还能用半份扫残血。","skip":"抽牌不算捞。只有普通过牌时，先拿掀桌。","reason":"还没捞就有六点群攻，空堆时也能用。","flavor":"浪头把她送回来了。鞋还要再等一波。"},{"id":"U08","name":"尾巴刹不住","type":"攻击","pool":"常规","rarity":"罕见","cost":1,"costPlus":1,"route":"通用","text":"造成 8 点伤害。若目标打算攻击你，给予 2 层虚弱。","plus":"造成 11 点伤害。若目标打算攻击你，给予 2 层虚弱。","halfText":"造成 3 点伤害。给予 1 层虚弱。","halfPlusText":"造成 4 点伤害。给予 1 层虚弱。","effects":[{"op":"hit","n":8},{"op":"weak","n":2,"when":"intent"}],"enhanced":[{"op":"hit","n":11},{"op":"weak","n":2,"when":"intent"}],"half":[{"op":"hit","n":3},{"op":"weak","n":1}],"halfPlus":[{"op":"hit","n":4},{"op":"weak","n":1}],"partner":"C11","line":"遇到连打的敌人，整张用能管两轮。配围裙分时，一费同时削弱和格挡。","skip":"已经能常驻虚弱，剩下的伤害不如两段攻击。","reason":"出整张就能打到十一，分饭也多一点。","flavor":"尾巴听见“停”的时候，船已经靠岸了。"},{"id":"U09","name":"砧板震三震","type":"攻击","pool":"常规","rarity":"罕见","cost":2,"costPlus":2,"route":"通用","text":"造成 5 点伤害三次。若本牌击破目标的格挡，给予 2 层易伤。","plus":"造成 6 点伤害三次。若本牌击破目标的格挡，给予 3 层易伤。","halfText":"","halfPlusText":"","effects":[{"op":"triple","n":5},{"op":"vuln","n":2,"when":"breach"}],"enhanced":[{"op":"triple","n":6},{"op":"vuln","n":3,"when":"breach"}],"half":[],"halfPlus":[],"partner":"C05","line":"专挑身上有格挡的家伙。打掉最后一点甲，后面的筷子就能跟上。","skip":"对手从不叠甲，又不加力量，换一张大单段更直接。","reason":"多出的三点更容易打破格挡，后续还能多打一轮易伤。","flavor":"隔壁问是不是在剁馅。她说在切豆腐。"},{"id":"U10","name":"溜了溜了","type":"攻击","pool":"常规","rarity":"罕见","cost":0,"costPlus":0,"route":"收桌","text":"造成 5 点伤害。收桌，获得 1 点能量。消耗。","plus":"造成 8 点伤害。收桌，获得 1 点能量。消耗。","halfText":"","halfPlusText":"","effects":[{"op":"hit","n":5},{"op":"energy","n":1,"when":"low"},{"op":"burn","n":1}],"enhanced":[{"op":"hit","n":8},{"op":"energy","n":1,"when":"low"},{"op":"burn","n":1}],"half":[],"halfPlus":[],"partner":"C18","line":"只剩两张时白打一记，还能替最后那张付一费。","skip":"需要多轮稳定输出的慢局，这张只溜一次。","reason":"空着能量也能解决八血，回来的费用留给防御。","flavor":"“我没逃课，我给逃课的同学带作业。”"},{"id":"U11","name":"一粒不剩","type":"攻击","pool":"常规","rarity":"罕见","cost":2,"costPlus":2,"route":"收桌","text":"造成 17 点伤害。收桌，获得 1 点能量。","plus":"造成 22 点伤害。收桌，获得 1 点能量。","halfText":"","halfPlusText":"","effects":[{"op":"hit","n":17},{"op":"energy","n":1,"when":"low"}],"enhanced":[{"op":"hit","n":22},{"op":"energy","n":1,"when":"low"}],"half":[],"halfPlus":[],"partner":"C12","line":"先扣锅盖，把旁边的牌清掉。手里再留一张一费牌，回来的能量正好用。","skip":"就剩这一张才打，返还那一费往往没人接。","reason":"净花一费打二十二的机会，值得提前留位置。","flavor":"她检查两遍锅底，郑重宣布粮仓安全。"},{"id":"U12","name":"回马尾","type":"攻击","pool":"常规","rarity":"罕见","cost":1,"costPlus":1,"route":"通用","text":"造成 5 点伤害。本回合每受到一段攻击，对攻击者造成 4 点固定伤害。","plus":"造成 8 点伤害。本回合每受到一段攻击，对攻击者造成 6 点固定伤害。","halfText":"本回合每受到一段攻击，对攻击者造成 3 点固定伤害。","halfPlusText":"本回合每受到一段攻击，对攻击者造成 4 点固定伤害。","effects":[{"op":"hit","n":5},{"op":"spikes","n":4}],"enhanced":[{"op":"hit","n":8},{"op":"spikes","n":6}],"half":[{"op":"spikes","n":3}],"halfPlus":[{"op":"spikes","n":4}],"partner":"C14","line":"让敌人慢点嚼。自己这一轮每挨一次攻击，尾巴就回敬一下。","skip":"敌人只蓄力或只砸一拳时，反击占不到多少便宜。","reason":"三个小拳头多触发六点回敬，算上正面那一下共多九点。","flavor":"“谁揪我辫子？”她的头发还好好地扎着。"},{"id":"U13","name":"赶下一摊","type":"攻击","pool":"常规","rarity":"罕见","cost":1,"costPlus":1,"route":"收桌","text":"造成 8 点伤害。若击杀，获得 1 点能量。若击杀，抽 1 张牌。","plus":"造成 12 点伤害。若击杀，获得 1 点能量。若击杀，抽 1 张牌。","halfText":"","halfPlusText":"","effects":[{"op":"hit","n":8},{"op":"energy","n":1,"when":"kill"},{"op":"draw","n":1,"when":"kill"}],"enhanced":[{"op":"hit","n":12},{"op":"energy","n":1,"when":"kill"},{"op":"draw","n":1,"when":"kill"}],"half":[],"halfPlus":[],"partner":"C03","line":"把跟班修到八点以内，杀掉它拿回一费和一张牌。","skip":"只有一个大目标，结账时捡回的东西花不出去。","reason":"可用来转场的目标从八血放宽到十二。","flavor":"“真的就逛最后一家。”她沿街每家都这么说。"},{"id":"U14","name":"憋一口气","type":"技能","pool":"常规","rarity":"罕见","cost":0,"costPlus":0,"route":"打捞","text":"捞起 1 张牌。将 1 张《我补！》加入手牌。消耗。","plus":"捞起 1 张牌。将 2 张《我补！》加入手牌。消耗。","halfText":"","halfPlusText":"","effects":[{"op":"fish","n":1},{"op":"make","n":1},{"op":"burn","n":1}],"enhanced":[{"op":"fish","n":1},{"op":"make","n":2},{"op":"burn","n":1}],"half":[],"halfPlus":[],"partner":"C06","line":"空着能量也能把底牌捞回来。先打它，顶锅就不缺人。","skip":"手牌快满时会先收底牌，后面的补可能进弃牌堆。","reason":"多出来那张补可以留给第二次顶班。","flavor":"“你数到十我就上来。别数小数！”"},{"id":"U15","name":"失物招领","type":"技能","pool":"常规","rarity":"罕见","cost":1,"costPlus":1,"route":"打捞","text":"获得 7 点格挡。选弃牌堆的一张牌沉底。","plus":"获得 10 点格挡。选弃牌堆的一张牌沉底。","halfText":"选弃牌堆的一张牌沉底。","halfPlusText":"选弃牌堆的一张牌沉底。","effects":[{"op":"block","n":7},{"op":"bury","n":1}],"enhanced":[{"op":"block","n":10},{"op":"bury","n":1}],"half":[{"op":"bury","n":1}],"halfPlus":[{"op":"bury","n":1}],"partner":"U06","line":"把弃牌里的鱼雷挂到堆底，再挑一次打捞把它带回来。","skip":"第一轮弃牌堆还空着，半份就白搭了。","reason":"摆好下一捞的同时，不用再补三点防。","flavor":"她从围裙里掏出一只鞋。“有谁丢了左脚？”"},{"id":"U16","name":"一网下去","type":"技能","pool":"常规","rarity":"罕见","cost":1,"costPlus":1,"route":"打捞","text":"捞起 2 张牌。","plus":"捞起 3 张牌。","halfText":"捞起 1 张牌。","halfPlusText":"捞起 1 张牌。","effects":[{"op":"fish","n":2}],"enhanced":[{"op":"fish","n":3}],"half":[{"op":"fish","n":1}],"halfPlus":[{"op":"fish","n":1}],"partner":"U07","line":"先看堆底，再决定捞两张还是只捞一张。正好给拍岸蓄浪。","skip":"抽牌堆常常不到两张，打捞不会替你洗牌。","reason":"一次捞满三张，单靠它就能把拍岸推到上限。","flavor":"“拽不动了！”她也站在网里。"},{"id":"U17","name":"潜水钟","type":"技能","pool":"常规","rarity":"罕见","cost":2,"costPlus":2,"route":"打捞","text":"获得 13 点格挡。下回合开始时捞起 2 张牌。","plus":"获得 17 点格挡。下回合开始时捞起 2 张牌。","halfText":"","halfPlusText":"","effects":[{"op":"block","n":13},{"op":"nextFish","n":2}],"enhanced":[{"op":"block","n":17},{"op":"nextFish","n":2}],"half":[],"halfPlus":[],"partner":"C08","line":"这轮把重要的牌压到底，下回合先捞再抽，不花下回合的费。","skip":"下一手一定要靠抽牌堆洗回弃牌时，注意先捞会改变顺序。","reason":"十七点能独立扛下一轮大招，空出的费拿来沉牌。","flavor":"底下传来两下响。她还特地敲了个尾音。"},{"id":"U18","name":"厚围裙","type":"技能","pool":"常规","rarity":"罕见","cost":1,"costPlus":1,"route":"分饭","text":"保留。获得 8 点格挡。","plus":"保留。获得 11 点格挡。","halfText":"获得 5 点格挡。","halfPlusText":"获得 7 点格挡。","effects":[{"op":"keep","n":1},{"op":"block","n":8}],"enhanced":[{"op":"keep","n":1},{"op":"block","n":11}],"half":[{"op":"block","n":5}],"halfPlus":[{"op":"block","n":7}],"partner":"U01","line":"防牌先留住，等攻击来凑对。半份也能挡一张完整防御。","skip":"已经常常满手，保留会挤掉一次正常抽牌。","reason":"七点以内的来袭不用再拆开一对牌。","flavor":"大小姐拆了三次线，最后给尾巴单开了门。"},{"id":"U19","name":"再添双筷子","type":"技能","pool":"常规","rarity":"罕见","cost":0,"costPlus":0,"route":"分饭","text":"本回合可额外分饭一次。抽 1 张牌。消耗。","plus":"本回合可额外分饭一次。抽 2 张牌。消耗。","halfText":"","halfPlusText":"","effects":[{"op":"extra","n":1},{"op":"draw","n":1},{"op":"burn","n":1}],"enhanced":[{"op":"extra","n":1},{"op":"draw","n":2},{"op":"burn","n":1}],"half":[],"halfPlus":[],"partner":"U02","line":"第一对分完再抽，手里有第二对才开第二席。饭盆本轮仍只记一次。","skip":"牌少费少，抽一张也不一定组得出第二对。","reason":"第一次分饭消耗的两张手牌，能当场补齐。","flavor":"“说好一人一双。那我尾巴呢？”"},{"id":"U20","name":"先垫一口","type":"技能","pool":"常规","rarity":"罕见","cost":0,"costPlus":0,"route":"补漏","text":"保留。将 1 张《我补！》加入手牌。消耗。","plus":"保留。将 1 张《我补！》＋加入手牌。消耗。","halfText":"","halfPlusText":"","effects":[{"op":"keep","n":1},{"op":"make","n":1},{"op":"burn","n":1}],"enhanced":[{"op":"keep","n":1},{"op":"gold","n":1},{"op":"burn","n":1}],"half":[],"halfPlus":[],"partner":"U03","line":"想让下一张有人顶班就现在用。没到时候可把它原样留着。","skip":"若只用来顶班，升级的补照样按一张交掉。","reason":"留到急用时，自己敲或挡都能多两点。","flavor":"“这算试菜，别记账。”"},{"id":"U21","name":"甩锅","type":"技能","pool":"常规","rarity":"罕见","cost":1,"costPlus":1,"route":"补漏","text":"获得 8 点格挡。顶班，获得 1 点能量。","plus":"获得 12 点格挡。顶班，获得 1 点能量。","halfText":"获得 4 点格挡。","halfPlusText":"获得 6 点格挡。","effects":[{"op":"block","n":8},{"op":"energy","n":1,"when":"help"}],"enhanced":[{"op":"block","n":12},{"op":"energy","n":1,"when":"help"}],"half":[{"op":"block","n":4}],"halfPlus":[{"op":"block","n":6}],"partner":"C13","line":"有补就能把一费完整拿回来，下一张重牌不用改计划。","skip":"补原本能救命而手上没有别的牌时，先把它亲手用掉。","reason":"十二点防御不占净能量，给大招让路。","flavor":"她甩出去的锅在空中转了一圈，又回来了。"},{"id":"U22","name":"重新生成","type":"技能","pool":"常规","rarity":"罕见","cost":1,"costPlus":1,"route":"补漏","text":"抽 2 张牌。顶班，获得 1 点能量。消耗。","plus":"抽 3 张牌。顶班，获得 1 点能量。消耗。","halfText":"","halfPlusText":"","effects":[{"op":"draw","n":2},{"op":"energy","n":1,"when":"help"},{"op":"burn","n":1}],"enhanced":[{"op":"draw","n":3},{"op":"energy","n":1,"when":"help"},{"op":"burn","n":1}],"half":[],"halfPlus":[],"partner":"U20","line":"先把补放到手上，交一张补换手再把费用拿回来。","skip":"补要留着给头铁敲盆时，优先选普通过牌。","reason":"净多看到一张，找缺的攻击或技能更稳。","flavor":"“这次一定不一样。”她换了张干净的纸。"},{"id":"U23","name":"装睡","type":"技能","pool":"常规","rarity":"罕见","cost":0,"costPlus":0,"route":"通用","text":"获得 7 点格挡。本回合不能再抽牌。","plus":"获得 10 点格挡。本回合不能再抽牌。","halfText":"","halfPlusText":"","effects":[{"op":"block","n":7},{"op":"shut","n":1}],"enhanced":[{"op":"block","n":10},{"op":"shut","n":1}],"half":[],"halfPlus":[],"partner":"U16","line":"打捞仍可用。先抽完再趴下，最后靠网把牌补回来。","skip":"要靠击杀抽牌、抽牌能力继续连打，就先别睡。","reason":"整整十点可以不花费用，代价依旧是本回合不能抽牌。","flavor":"她背对你睡得很熟。你刚碰到她的饭勺，尾巴就动了。"},{"id":"U24","name":"大扫除","type":"技能","pool":"常规","rarity":"罕见","cost":1,"costPlus":1,"route":"收桌","text":"获得 9 点格挡。选择一张手牌消耗。","plus":"获得 13 点格挡。选择一张手牌消耗。","halfText":"","halfPlusText":"","effects":[{"op":"block","n":9},{"op":"trash","n":1}],"enhanced":[{"op":"block","n":13},{"op":"trash","n":1}],"half":[],"halfPlus":[],"partner":"U11","line":"清掉诅咒或用不上的基础牌，顺便给重攻击腾手。","skip":"手里只剩关键牌时也得消耗一张，先想好次序。","reason":"在精简牌组的那轮也能硬接十三。","flavor":"“人，哪些是垃圾？”她指着一叠过期的完美计划。"},{"id":"U25","name":"嘘，别吵","type":"技能","pool":"常规","rarity":"罕见","cost":1,"costPlus":1,"route":"通用","text":"获得 5 点格挡。给予所有敌人 1 层虚弱。","plus":"获得 8 点格挡。给予所有敌人 2 层虚弱。","halfText":"给予所有敌人 1 层虚弱。","halfPlusText":"给予所有敌人 1 层虚弱。","effects":[{"op":"block","n":5},{"op":"weakAll","n":1}],"enhanced":[{"op":"block","n":8},{"op":"weakAll","n":2}],"half":[{"op":"weakAll","n":1}],"halfPlus":[{"op":"weakAll","n":1}],"partner":"U12","line":"一排敌人都在抡拳时，跟回马尾分一费，把连打全变轻。","skip":"敌人不出手，半份的虚弱等不到下一轮。","reason":"用整份就能盖住连续两轮。","flavor":"睡着的小螃蟹翻了个身。走廊立刻安静了。"},{"id":"U26","name":"午睡批准","type":"技能","pool":"常规","rarity":"罕见","cost":1,"costPlus":0,"route":"通用","text":"下回合多 2 点能量。下回合多抽 1 张牌。消耗。","plus":"下回合多 2 点能量。下回合多抽 1 张牌。消耗。","halfText":"","halfPlusText":"","effects":[{"op":"nextEnergy","n":2},{"op":"nextDraw","n":1},{"op":"burn","n":1}],"enhanced":[{"op":"nextEnergy","n":2},{"op":"nextDraw","n":1},{"op":"burn","n":1}],"half":[],"halfPlus":[],"partner":"R26","line":"先撑过一轮。醒来有五费，变鲸后还有两费可以用。","skip":"这回合要立刻打完，明天的两费救不了今天。","reason":"不再挤占当回合的防御预算。","flavor":"她自己填申请，自己盖章，自己先睡了。"},{"id":"U27","name":"两手空空","type":"技能","pool":"常规","rarity":"罕见","cost":1,"costPlus":1,"route":"收桌","text":"获得 6 点格挡。收桌，抽 3 张牌。","plus":"获得 9 点格挡。收桌，抽 4 张牌。","halfText":"获得 3 点格挡。","halfPlusText":"获得 5 点格挡。","effects":[{"op":"block","n":6},{"op":"draw","n":3,"when":"low"}],"enhanced":[{"op":"block","n":9},{"op":"draw","n":4,"when":"low"}],"half":[{"op":"block","n":3}],"halfPlus":[{"op":"block","n":5}],"partner":"U10","line":"先把手清到两张，溜走拿一费，再打开空手里的新牌。","skip":"不打算把手牌压低，通常只能拿到一点防御。","reason":"多摸第四张时，还能先挡九点。","flavor":"她把空空的两只手翻过来。袖子里掉出一摞东西。"},{"id":"U28","name":"护食","type":"能力","pool":"常规","rarity":"罕见","cost":1,"costPlus":1,"route":"分饭","text":"每回合第一次分饭后，获得 4 点固定格挡。","plus":"每回合第一次分饭后，获得 7 点固定格挡。","halfText":"","halfPlusText":"","effects":[{"op":"apron","n":4}],"enhanced":[{"op":"apron","n":7}],"half":[],"halfPlus":[],"partner":"U01","line":"每轮第一次分饭自带防护，可以放心把技能那半拿来打捞。","skip":"只在偶尔碰巧凑对的套牌里，回本太慢。","reason":"分饭本身就能额外顶住七点，减少纯防牌需求。","flavor":"“你吃你的。谁伸筷子我拍谁。”"},{"id":"U29","name":"饭点闹钟","type":"能力","pool":"常规","rarity":"罕见","cost":1,"costPlus":1,"route":"补漏","text":"回合开始时，将一张《我补！》加入手牌。","plus":"回合开始时，将一张《我补！》加入手牌。将 1 张《我补！》加入手牌。","halfText":"","halfPlusText":"","effects":[{"op":"breakfast","n":1}],"enhanced":[{"op":"breakfast","n":1},{"op":"make","n":1}],"half":[],"halfPlus":[],"partner":"U04","line":"不用等凑到分饭，每回合开始都有一张补可以举在手里。","skip":"已经每回合都盛很多补，先找能吃掉它们的牌。","reason":"刚铺下去就能让一张牌顶班。","flavor":"钟没响。她提前半个时辰就醒了。"},{"id":"U30","name":"头铁","type":"能力","pool":"常规","rarity":"罕见","cost":1,"costPlus":1,"route":"补漏","text":"每回合第一次亲手打出《我补！》后，对所有敌人造成 4 点固定伤害。","plus":"每回合第一次亲手打出《我补！》后，对所有敌人造成 6 点固定伤害。","halfText":"","halfPlusText":"","effects":[{"op":"bonk","n":4}],"enhanced":[{"op":"bonk","n":6}],"half":[],"halfPlus":[],"partner":"U20","line":"补亲手打出去才有群攻。即便拿它盖头，周围也能听到响。","skip":"总在自动顶班，盆就没有真正敲响过。","reason":"第一次响就能清理六血跟班。","flavor":"大夫说盆得换一个。"},{"id":"U31","name":"自动洗碗机","type":"能力","pool":"常规","rarity":"罕见","cost":1,"costPlus":1,"route":"补漏","text":"每次顶班后，获得 4 点固定格挡。","plus":"每次顶班后，获得 6 点固定格挡。","halfText":"","halfPlusText":"","effects":[{"op":"washer","n":4}],"enhanced":[{"op":"washer","n":6}],"half":[],"halfPlus":[],"partner":"U21","line":"让补顶班才送格挡。甩锅可以一边回费一边让机器接着洗。","skip":"补全拿去敲人，机器能空转一晚上。","reason":"每次多洗两点，一回合顶两次班就能省一张小防。","flavor":"水车转了整整一下午。桌上的两只碗还没放进去。"},{"id":"U32","name":"回声定位","type":"能力","pool":"常规","rarity":"罕见","cost":1,"costPlus":1,"route":"打捞","text":"每回合第一次捞起牌时，抽 1 张牌。","plus":"每回合第一次捞起牌时，抽 2 张牌。","halfText":"","halfPlusText":"","effects":[{"op":"echo","n":1}],"enhanced":[{"op":"echo","n":2}],"half":[],"halfPlus":[],"partner":"C16","line":"本轮第一次从底下捞到东西，再从上面听一次回声。","skip":"抽牌被禁、手牌已满或堆底已空，回声都可能落空。","reason":"第一次捞就能多摸两张，容易凑成一对。","flavor":"“你在哪儿？”整条街的小狗都答了。"},{"id":"U33","name":"压舱石","type":"能力","pool":"常规","rarity":"罕见","cost":1,"costPlus":1,"route":"打捞","text":"每回合第一次沉底时，获得 5 点固定格挡。","plus":"每回合第一次沉底时，获得 8 点固定格挡。","halfText":"","halfPlusText":"","effects":[{"op":"ballast","n":5}],"enhanced":[{"op":"ballast","n":8}],"half":[],"halfPlus":[],"partner":"C15","line":"每回合第一次成功沉底就加防。零费沉下去也能扛一次大招。","skip":"只会捞不会沉，压舱石上不了船。","reason":"第一次沉牌就够挡八，不必急着再找一块。","flavor":"她坐在船头，船尾慢慢离开了水面。"},{"id":"U34","name":"搬米练的","type":"能力","pool":"常规","rarity":"罕见","cost":1,"costPlus":1,"route":"通用","text":"获得 2 点力量。","plus":"获得 3 点力量。","halfText":"","halfPlusText":"","effects":[{"op":"strength","n":2}],"enhanced":[{"op":"strength","n":3}],"half":[],"halfPlus":[],"partner":"C05","line":"把力气留给筷子和多段攻击。整张打出比拆成半份吃得多。","skip":"补和能力给的是固定伤害，练力气帮不上。","reason":"一筷子俩再多两点，连续打四段就多四点。","flavor":"“一袋不沉。是你买的那袋没开封。”"},{"id":"U35","name":"明天再洗","type":"能力","pool":"常规","rarity":"罕见","cost":1,"costPlus":1,"route":"收桌","text":"回合结束时，若手牌不超过一张，下回合多 1 点能量。","plus":"回合结束时，若手牌不超过一张，下回合多 1 点能量，多抽一张牌。","halfText":"","halfPlusText":"","effects":[{"op":"tidy","n":1}],"enhanced":[{"op":"tidy","n":2}],"half":[],"halfPlus":[],"partner":"C18","line":"收手时只留一张以内，明早多一费。先把桌子收干净再留牌。","skip":"一到结束就留满手牌，迟早欠一周的碗。","reason":"额外的一费终于有新抽上来的牌可花。","flavor":"第二天，她把纸条翻到背面。还是这句话。"},{"id":"R01","name":"盆盆有响","type":"攻击","pool":"常规","rarity":"稀有","cost":"X","costPlus":"X","route":"补漏","text":"对所有敌人造成 5 点伤害 X 次。顶班，额外打一次。","plus":"对所有敌人造成 7 点伤害 X 次。顶班，额外打一次。","halfText":"","halfPlusText":"","effects":[{"op":"drum","n":5}],"enhanced":[{"op":"drum","n":7}],"half":[],"halfPlus":[],"partner":"U26","line":"把醒来多出的能量全拿来敲。有补顶班时，零费也能敲一次。","skip":"要留费防御就得先挡，高反伤敌人面前少敲几次。","reason":"四费加一次顶班，每个目标多挨十点。","flavor":"“我说过我会一点打击乐吧？”"},{"id":"R02","name":"涨大潮","type":"攻击","pool":"常规","rarity":"稀有","cost":2,"costPlus":2,"route":"分饭","text":"对所有敌人造成 13 点伤害。本回合已分饭，给予所有敌人 2 层虚弱。","plus":"对所有敌人造成 18 点伤害。本回合已分饭，给予所有敌人 2 层虚弱。","halfText":"","halfPlusText":"","effects":[{"op":"all","n":13},{"op":"weakAll","n":2,"when":"shared"}],"enhanced":[{"op":"all","n":18},{"op":"weakAll","n":2,"when":"shared"}],"half":[],"halfPlus":[],"partner":"U18","line":"把留住的厚围裙先分出去，一波推倒小怪，再让幸存的敌人慢下来。","skip":"敌人身上已有足量虚弱，优先拿更便宜的清场。","reason":"单靠一波就能把十八血的跟班卷走。","flavor":"她在码头打了个喷嚏。潮汐表从此多了一行。"},{"id":"R03","name":"万米以下","type":"攻击","pool":"常规","rarity":"稀有","cost":2,"costPlus":2,"route":"打捞","text":"每回合首次捞起本牌时，对所有敌人造成 6 点固定伤害。造成 18 点伤害。","plus":"每回合首次捞起本牌时，对所有敌人造成 9 点固定伤害。造成 24 点伤害。","halfText":"","halfPlusText":"","effects":[{"op":"rise","n":6},{"op":"hit","n":18}],"enhanced":[{"op":"rise","n":9},{"op":"hit","n":24}],"half":[],"halfPlus":[],"partner":"U15","line":"弃牌里挑出它沉底。捞上来的那一下先震全场，打不打整张都由你。","skip":"只会从顶上抽，最贵的那一段演出就看不见。","reason":"捞一次清九血跟班，整张再够打二十四。","flavor":"海面安安静静。所有船的锚链同时绷直了。"},{"id":"R04","name":"一口咬穿","type":"攻击","pool":"常规","rarity":"稀有","cost":1,"costPlus":1,"route":"分饭","text":"移除目标全部格挡。造成 11 点伤害。","plus":"移除目标全部格挡。造成 15 点伤害。","halfText":"移除目标全部格挡。造成 2 点伤害。","halfPlusText":"移除目标全部格挡。造成 4 点伤害。","effects":[{"op":"strip","n":1},{"op":"hit","n":11}],"enhanced":[{"op":"strip","n":1},{"op":"hit","n":15}],"half":[{"op":"strip","n":1},{"op":"hit","n":2}],"halfPlus":[{"op":"strip","n":1},{"op":"hit","n":4}],"partner":"C05","line":"先扒掉整层格挡，再让后面的多段全部落到血上。分饭也能先破甲。","skip":"这一层敌人都不叠甲，半份就只剩轻轻一口。","reason":"整张破盾后能单吃十五血，半份也够收四血。","flavor":"“是它自己裂的。”护盾上有两排整齐的牙印。"},{"id":"R05","name":"别动我家人","type":"攻击","pool":"常规","rarity":"稀有","cost":2,"costPlus":2,"route":"通用","text":"造成 10 点伤害。目标本轮打算攻击你几次，再造成 6 点伤害几次，至多追加 4 次。","plus":"造成 14 点伤害。目标本轮打算攻击你几次，再造成 8 点伤害几次，至多追加 4 次。","halfText":"","halfPlusText":"","effects":[{"op":"hit","n":10},{"op":"protect","n":6}],"enhanced":[{"op":"hit","n":14},{"op":"protect","n":8}],"half":[],"halfPlus":[],"partner":"C14","line":"先把多段攻击削弱，拳头的段数还在，一下都算给你。","skip":"遇到蓄力或单次重击，换普通重牌也能应付。","reason":"对三连击的敌人，从二十八抬到三十八。","flavor":"她平时喊你“人”。跟别人说起你时，前面总多两个字。"},{"id":"R06","name":"一摞空盆","type":"攻击","pool":"常规","rarity":"稀有","cost":2,"costPlus":2,"route":"补漏","text":"造成 12 点伤害。消耗手里所有《我补！》，每张再造成 9 点伤害。","plus":"造成 16 点伤害。消耗手里所有《我补！》，每张再造成 12 点伤害。","halfText":"","halfPlusText":"","effects":[{"op":"hit","n":12},{"op":"stack","n":9}],"enhanced":[{"op":"hit","n":16},{"op":"stack","n":12}],"half":[],"halfPlus":[],"partner":"U04","line":"先数着手里的补连敲，再把整摞一起扔出去。每多留一个盆都算伤害。","skip":"一口气消耗完就没有补能盖头，先把来袭算清。","reason":"攒三张补的这一发从三十九变成五十二。","flavor":"“数清楚了？那你躲一下。”"},{"id":"R07","name":"关灯，收工","type":"攻击","pool":"常规","rarity":"稀有","cost":2,"costPlus":2,"route":"收桌","text":"造成 16 点伤害。若离手后手里没有牌，造成 16 点伤害。","plus":"造成 21 点伤害。若离手后手里没有牌，造成 21 点伤害。","halfText":"","halfPlusText":"","effects":[{"op":"hit","n":16},{"op":"hit","n":16,"when":"bare"}],"enhanced":[{"op":"hit","n":21},{"op":"hit","n":21,"when":"bare"}],"half":[],"halfPlus":[],"partner":"C15","line":"把最后一张多余手牌沉下去。只剩它时，两段够收一只大怪。","skip":"平时收桌准你留一张，这招却得把手彻底清空。","reason":"清空手时能过四十二，不必再单独找一张补刀。","flavor":"灯灭了。第二声响，是她回去关水龙头。"},{"id":"R08","name":"开小灶","type":"技能","pool":"常规","rarity":"稀有","cost":1,"costPlus":0,"route":"分饭","text":"从抽牌堆选一张能分饭的攻击和一张能分饭的技能加入手牌。本回合可额外分饭一次。消耗。","plus":"从抽牌堆选一张能分饭的攻击和一张能分饭的技能加入手牌。本回合可额外分饭一次。消耗。","halfText":"","halfPlusText":"","effects":[{"op":"pair","n":1},{"op":"extra","n":1},{"op":"burn","n":1}],"enhanced":[{"op":"pair","n":1},{"op":"extra","n":1},{"op":"burn","n":1}],"half":[],"halfPlus":[],"partner":"U02","line":"从抽牌堆挑两张，顺带给一次分饭机会。已经分过也能再来。","skip":"牌堆里没有写半份的对子，单有次数也开不出饭。","reason":"取牌不再占费，凑齐两张以后还够用重牌。","flavor":"“别出声，今晚只给你做。”她身后排了半条街。"},{"id":"R09","name":"就借一费","type":"技能","pool":"常规","rarity":"稀有","cost":0,"costPlus":0,"route":"通用","text":"只能在本回合尚未分饭时使用。本回合不能分饭。获得 2 点能量。消耗。","plus":"只能在本回合尚未分饭时使用。本回合不能分饭。获得 3 点能量。消耗。","halfText":"","halfPlusText":"","effects":[{"op":"forgo","n":1},{"op":"energy","n":2},{"op":"burn","n":1}],"enhanced":[{"op":"forgo","n":1},{"op":"energy","n":3},{"op":"burn","n":1}],"half":[],"halfPlus":[],"partner":"R26","line":"当回合放弃分饭，先变鲸，剩下的费照样可以拿来挡。","skip":"已经分过就不能用，额外分饭次数也会一起停掉。","reason":"开局多出的整整三费刚好付清变身。","flavor":"她借完第一费才发现自己没带钱包。"},{"id":"R10","name":"答案在背面","type":"技能","pool":"常规","rarity":"稀有","cost":1,"costPlus":0,"route":"打捞","text":"选抽牌堆一张牌沉底，立即捞起。该牌本回合耗 0 费，X 费除外。消耗。","plus":"选抽牌堆一张牌沉底，立即捞起。该牌本回合耗 0 费，X 费除外。消耗。","halfText":"","halfPlusText":"","effects":[{"op":"dive","n":1},{"op":"burn","n":1}],"enhanced":[{"op":"dive","n":1},{"op":"burn","n":1}],"half":[],"halfPlus":[],"partner":"R03","line":"从抽牌堆里挑出万米以下，先让它沉到底再捞起，一次把两段都用上。","skip":"抽牌堆只剩基础牌，免费捞到的价值就小。","reason":"不留费用也能翻出一张救命的牌。","flavor":"“这题我会。”她从纸背透过去认出了自己的字。"},{"id":"R11","name":"推倒重算","type":"技能","pool":"常规","rarity":"稀有","cost":1,"costPlus":1,"route":"打捞","text":"其余手牌从左到右全部沉底，抽等量的牌，再抽 1 张。消耗。","plus":"其余手牌从左到右全部沉底，抽等量的牌，再抽 2 张。消耗。","halfText":"","halfPlusText":"","effects":[{"op":"reset","n":1},{"op":"burn","n":1}],"enhanced":[{"op":"reset","n":2},{"op":"burn","n":1}],"half":[],"halfPlus":[],"partner":"U33","line":"右边最后那张会在最底下。换掉一手卡住的重牌，顺便触发压舱石。","skip":"牌库已经很薄，刚放下去的牌可能原样抽回来。","reason":"清掉旧手后能再多看一张，也更容易把手抽满。","flavor":"这一稿唯一留下的部分，是纸角的小鲸鱼。"},{"id":"R12","name":"你接着睡","type":"技能","pool":"常规","rarity":"稀有","cost":2,"costPlus":2,"route":"通用","text":"获得 15 点格挡。下回合开始时不清除格挡。","plus":"获得 21 点格挡。下回合开始时不清除格挡。","halfText":"","halfPlusText":"","effects":[{"op":"block","n":15},{"op":"carry","n":1}],"enhanced":[{"op":"block","n":21},{"op":"carry","n":1}],"half":[],"halfPlus":[],"partner":"R26","line":"把这回合没用完的格挡带过夜，给下一回合花三费变身争时间。","skip":"敌人这一轮就能把格挡打空，留到明天的收益很少。","reason":"多出的六点只要没挨掉，明天还在。","flavor":"她把你露在被子外面的那只脚推了回去。"},{"id":"R13","name":"服务器繁忙","type":"技能","pool":"常规","rarity":"稀有","cost":1,"costPlus":1,"route":"补漏","text":"本轮漏过格挡的攻击伤害记为欠账。下回合结束时用格挡抵账，差额扣血。结账前每亲手打出一张《我补！》减 6 点欠账。消耗。","plus":"本轮漏过格挡的攻击伤害记为欠账。下回合结束时用格挡抵账，差额扣血。结账前每亲手打出一张《我补！》减 9 点欠账。消耗。","halfText":"","halfPlusText":"","effects":[{"op":"queue","n":6},{"op":"burn","n":1}],"enhanced":[{"op":"queue","n":9},{"op":"burn","n":1}],"half":[],"halfPlus":[],"partner":"C13","line":"先把漏掉的攻击记账。下一轮亲手打补可以一笔笔还，或者在催账前结束战斗。","skip":"明天没有补、没有多余格挡，也不能打完，推迟一轮不会让伤害消失。","reason":"十八点欠账用两张补就能还完，不再需要第三张。","flavor":"“请稍后再试。”她把门顶住，小声问你还要几秒。"},{"id":"R14","name":"深度思考","type":"技能","pool":"常规","rarity":"稀有","cost":1,"costPlus":1,"route":"打捞","text":"选一张手牌沉底。本回合捞回这张原牌时，获得 2 点能量并抽 2 张。只触发一次。消耗。","plus":"选一张手牌沉底。本回合捞回这张原牌时，获得 3 点能量并抽 2 张。只触发一次。消耗。","halfText":"","halfPlusText":"","effects":[{"op":"think","n":2},{"op":"burn","n":1}],"enhanced":[{"op":"think","n":3},{"op":"burn","n":1}],"half":[],"halfPlus":[],"partner":"C16","line":"把最想用的那张沉底，拽两下捞回原件，立刻回费并抽两张。","skip":"没有打捞就别急着问。普通抽回、捞到同名牌都不算答对。","reason":"捞回时多的一费，能把两费答案换成三费答案。","flavor":"“我在想。”水下传来咕噜声。“真的在想！”"},{"id":"R15","name":"饭钱结一下","type":"技能","pool":"常规","rarity":"稀有","cost":0,"costPlus":0,"route":"补漏","text":"消耗手里至多 2 张《我补！》。每张获得 1 点能量并抽 1 张。消耗。","plus":"消耗手里至多 3 张《我补！》。每张获得 1 点能量并抽 1 张。消耗。","halfText":"","halfPlusText":"","effects":[{"op":"cash","n":2},{"op":"burn","n":1}],"enhanced":[{"op":"cash","n":3},{"op":"burn","n":1}],"half":[],"halfPlus":[],"partner":"C13","line":"手上有闲补就换成费用和新牌，先摸清自己还有几张可以花。","skip":"补打算留给欠账或一摞空盆，就别先结账。","reason":"三张补都能换出去，适合一轮开大锅。","flavor":"她付给老板三张亲笔签的“下次一定”。"},{"id":"R16","name":"撤回上一句","type":"技能","pool":"常规","rarity":"稀有","cost":1,"costPlus":0,"route":"通用","text":"从消耗堆选一张技能牌拿回手中，不能选《撤回上一句》。消耗。","plus":"从消耗堆选一张技能牌拿回手中，不能选《撤回上一句》。消耗。","halfText":"","halfPlusText":"","effects":[{"op":"return","n":1},{"op":"burn","n":1}],"enhanced":[{"op":"return","n":1},{"op":"burn","n":1}],"half":[],"halfPlus":[],"partner":"R12","line":"先用大扫除暂存一张重防。下一次需要时，把它从消耗堆请回来。","skip":"消耗堆里都是补，一费取回一张很亏。不能取另一张撤回上一句。","reason":"零费取回，拿到两费牌以后还剩一费机动。","flavor":"她悄悄把“包在我身上”的“包”字擦了。"},{"id":"R17","name":"这份也给你","type":"技能","pool":"常规","rarity":"稀有","cost":1,"costPlus":1,"route":"分饭","text":"本回合下一次分饭时，两张都按整份结算。抽 1 张牌。消耗。","plus":"本回合下一次分饭时，两张都按整份结算。抽 2 张牌。消耗。","halfText":"","halfPlusText":"","effects":[{"op":"double","n":1},{"op":"draw","n":1},{"op":"burn","n":1}],"enhanced":[{"op":"double","n":1},{"op":"draw","n":2},{"op":"burn","n":1}],"half":[],"halfPlus":[],"partner":"B04","line":"这一对都能按整份结算。先出你先吃，刚盛出的补正好给看我的顶班。","skip":"已经分过又没有额外机会，抽完就没有下文了。","reason":"先抽两张找搭档，分完手里还能有余地。","flavor":"她把两个盘子摞到了一起。“这下只有一份大的啦。”"},{"id":"R18","name":"长期饭票","type":"能力","pool":"常规","rarity":"稀有","cost":2,"costPlus":1,"route":"分饭","text":"每回合第一次分饭后，获得 1 点能量。","plus":"每回合第一次分饭后，获得 1 点能量。","halfText":"","halfPlusText":"","effects":[{"op":"ticket","n":1}],"enhanced":[{"op":"ticket","n":1}],"half":[],"halfPlus":[],"partner":"U02","line":"每轮第一对分完就退一费。先付得起那一费，划船才有后劲。","skip":"再添筷子只加次数，第二对不会再退票钱。","reason":"一费铺开，当轮还能立刻分饭接一张两费牌。","flavor":"饭票背后写着“本鱼健在期间有效”。"},{"id":"R19","name":"左右开弓","type":"能力","pool":"常规","rarity":"稀有","cost":2,"costPlus":1,"route":"补漏","text":"亲手打出《我补！》时，同时敲盆和盖盆。此效果不重复。","plus":"亲手打出《我补！》时，同时敲盆和盖盆。此效果不重复。","halfText":"","halfPlusText":"","effects":[{"op":"both","n":1}],"enhanced":[{"op":"both","n":1}],"half":[],"halfPlus":[],"partner":"U29","line":"让每次亲手用补都能敲人兼盖头。饭点闹钟提供稳定来源。","skip":"补全交给别人顶班，拿不到两用的好处。第二张不会再翻倍。","reason":"一费就够开工，还能顺手把补盛出来。","flavor":"“我有两只手。”她迟疑了一下。“还有一条尾巴。”"},{"id":"R20","name":"开源","type":"能力","pool":"常规","rarity":"稀有","cost":2,"costPlus":1,"route":"补漏","text":"每回合第一次顶班后，获得 1 点能量并捞起一张牌。","plus":"每回合第一次顶班后，获得 1 点能量并捞起一张牌。","halfText":"","halfPlusText":"","effects":[{"op":"open","n":1}],"enhanced":[{"op":"open","n":1}],"half":[],"halfPlus":[],"partner":"U21","line":"每轮第一次让人顶班，拿回一费还捞一张。跟甩锅叠起来能净多一费。","skip":"只有亲手敲盆的牌，始终没人顶班就不会回本。","reason":"早一费铺下它，能在本回合先做一次示范。","flavor":"“会了没？会了以后这个活就拜托你了。”"},{"id":"R21","name":"洄游","type":"能力","pool":"常规","rarity":"稀有","cost":2,"costPlus":2,"route":"打捞","text":"回合开始时，捞起 1 张牌。","plus":"回合开始时，捞起 2 张牌。","halfText":"","halfPlusText":"","effects":[{"op":"migrate","n":1}],"enhanced":[{"op":"migrate","n":2}],"half":[],"halfPlus":[],"partner":"C08","line":"把刚藏好的牌带进下一手。先捞再抽，能让船锚吃到减费。","skip":"手里常留很多牌，正常抽牌的位置会被提前占掉。","reason":"能把沉下去的两张一并带回来。","flavor":"她绕了半片海，最后从家门口的井里冒了出来。"},{"id":"R22","name":"海底来信","type":"能力","pool":"常规","rarity":"稀有","cost":1,"costPlus":1,"route":"打捞","text":"每捞起一张牌，对所有敌人造成 2 点固定伤害。","plus":"每捞起一张牌，对所有敌人造成 3 点固定伤害。","halfText":"","halfPlusText":"","effects":[{"op":"mail","n":2}],"enhanced":[{"op":"mail","n":3}],"half":[],"halfPlus":[],"partner":"U16","line":"一次捞起几张，全场就响几次。敌人多时每张都值钱。","skip":"薄牌堆常在打捞前抽空，听不见信筒响。","reason":"一网捞三张，每个敌人就要多挨三点。","flavor":"整封信只有两个水印。你也按了两个回去。"},{"id":"R23","name":"又饿了","type":"能力","pool":"常规","rarity":"稀有","cost":1,"costPlus":1,"route":"收桌","text":"每回合第一次出完牌后手牌为空时，抽 2 张牌。","plus":"每回合第一次出完牌后手牌为空时，抽 3 张牌。","halfText":"","halfPlusText":"","effects":[{"op":"hungry","n":2}],"enhanced":[{"op":"hungry","n":3}],"half":[],"halfPlus":[],"partner":"R07","line":"让关灯收工成为最后一张。先打完第二段，再把手补起来。","skip":"留牌过夜时很难打空。别指望一轮里反复加餐。","reason":"清空后能直接抽三张，够再凑一对。","flavor":"她盯着刚洗好的碗。碗也盯着她。"},{"id":"R24","name":"离线也能跑","type":"能力","pool":"常规","rarity":"稀有","cost":2,"costPlus":1,"route":"收桌","text":"每回合第一次出完牌后手牌至多一张时，获得 1 点力量和 1 点敏捷。","plus":"每回合第一次出完牌后手牌至多一张时，获得 1 点力量和 1 点敏捷。","halfText":"","halfPlusText":"","effects":[{"op":"offline","n":1}],"enhanced":[{"op":"offline","n":1}],"half":[],"halfPlus":[],"partner":"U10","line":"每回合第一次把手压到一张以内就长力量和敏捷。别等到结束才清。","skip":"大把留牌和不断补牌会拦住它。开得很晚时增长也慢。","reason":"开机省一费，更容易赶上本轮第一次腾空。","flavor":"她抱着拔下来的插头，从你身边跑了过去。"},{"id":"R25","name":"还有一只","type":"能力","pool":"常规","rarity":"稀有","cost":1,"costPlus":1,"route":"补漏","text":"每回合第一次消耗牌时，将一张《我补！》加入手牌。","plus":"每回合第一次消耗牌时，将一张《我补！》＋加入手牌。","halfText":"","halfPlusText":"","effects":[{"op":"spare","n":1}],"enhanced":[{"op":"sparePlus","n":1}],"half":[],"halfPlus":[],"partner":"U24","line":"每回合第一张牌被消耗，手边就多一张补。顶班和主动消耗都算。","skip":"常靠清空手牌拿奖励时，多出来的一只盆会挡路。","reason":"升级后的补拿来亲手用，救得了五点的缺口。","flavor":"“最后一只了。”她从背后又拿出来一只。"},{"id":"R26","name":"蓝鲸形态","type":"能力","pool":"常规","rarity":"稀有","cost":3,"costPlus":3,"route":"分饭","text":"每回合第一次分饭时，可指定其中一张按整份结算。分完对所有敌人造成 4 点固定伤害。多张只叠加伤害。","plus":"每回合第一次分饭时，可指定其中一张按整份结算。分完对所有敌人造成 7 点固定伤害。多张只叠加伤害。","halfText":"","halfPlusText":"","effects":[{"op":"whale","n":4}],"enhanced":[{"op":"whale","n":7}],"half":[],"halfPlus":[],"partner":"B04","line":"本轮第一对可以把一个半份换成整份。缺补选技能，手里有补就让攻击整张落下。","skip":"三费先花出去才有鲸。牌太少、太晚抽到、只剩一两轮都不值得等。","reason":"全体浪伤能扫掉七血跟班，腾出完整攻击打主目标。","flavor":"你在船底敲了两下。整片海也回了两下。"},{"id":"A01","name":"给我也算上","type":"技能","pool":"先古","rarity":"先古","cost":1,"costPlus":1,"route":"打捞","text":"选一张手牌沉底，立即捞回原牌。获得 8 点格挡。消耗。","plus":"选一张手牌沉底，立即捞回原牌。获得 12 点格挡。消耗。","halfText":"","halfPlusText":"","effects":[{"op":"twin","n":1},{"op":"block","n":8},{"op":"burn","n":1}],"enhanced":[{"op":"twin","n":1},{"op":"block","n":12},{"op":"burn","n":1}],"half":[],"halfPlus":[],"partner":"U06","line":"专挑一张手牌沉到底，再把它捞回。鱼雷哪怕从顶上抽到也能点火。","skip":"空手时只有防御。它不会替你改捞另一张。","reason":"同一费做完一趟下潜，还可以顶十二点。","flavor":"那张图上有两个圈。这回她先画了自己。"},{"id":"A02","name":"两副碗筷","type":"能力","pool":"先古","rarity":"先古","cost":3,"costPlus":2,"route":"分饭","text":"回合开始时，将一张临时打击＋和一张临时防御＋加入手牌。每回合第一次分饭免费。临时牌回合结束时移除。","plus":"回合开始时，将一张临时打击＋和一张临时防御＋加入手牌。每回合第一次分饭免费。临时牌回合结束时移除。","halfText":"","halfPlusText":"","effects":[{"op":"settings","n":1}],"enhanced":[{"op":"settings","n":1}],"half":[],"halfPlus":[],"partner":"R26","line":"下一轮起，每回合有一对临时基础牌和一次免费分饭。趁早摆上桌。","skip":"本轮不会自动送牌，留牌太多也会放不下碗筷。多副只叠送牌。","reason":"摆完桌还有一费，能先把现成的一对分掉。","flavor":"“一副留给你。一副留给也许会带你回来的人。”"},{"id":"M01","name":"给你一半","type":"技能","pool":"联机","rarity":"罕见","cost":1,"costPlus":1,"route":"分饭","text":"获得 5 点格挡。指定队友获得 5 点格挡。本回合已分饭，指定队友获得 4 点格挡。","plus":"获得 8 点格挡。指定队友获得 8 点格挡。本回合已分饭，指定队友获得 4 点格挡。","halfText":"","halfPlusText":"","effects":[{"op":"block","n":5},{"op":"friendBlock","n":5},{"op":"friendBlock","n":4,"when":"shared"}],"enhanced":[{"op":"block","n":8},{"op":"friendBlock","n":8},{"op":"friendBlock","n":4,"when":"shared"}],"half":[],"halfPlus":[],"partner":"B02","line":"先分饭，给队友那边再添四点，自己也能留一层。","skip":"两边都不缺防御时不适合占一张。","reason":"双边各多三点，解决同时挨打的回合。","flavor":"“你不许把大的偷偷塞回来。”"},{"id":"M02","name":"帮我拿一下","type":"技能","pool":"联机","rarity":"罕见","cost":0,"costPlus":0,"route":"补漏","text":"将 1 张《我补！》加入手牌。指定队友获得一张《我补！》。消耗。","plus":"将 1 张《我补！》＋加入手牌。指定队友获得一张《我补！》＋。消耗。","halfText":"","halfPlusText":"","effects":[{"op":"make","n":1},{"op":"friendMake","n":1},{"op":"burn","n":1}],"enhanced":[{"op":"gold","n":1},{"op":"friendGold","n":1},{"op":"burn","n":1}],"half":[],"halfPlus":[],"partner":"R13","line":"自己和队友各拿一张补，各自决定敲还是挡。","skip":"队友已满手时，先让对方腾个位置。","reason":"两边的补都能敲五或挡五，别急着用掉它顶班。","flavor":"她递来一个盆，盆里还坐着一只螃蟹。"},{"id":"M03","name":"拉你上来","type":"技能","pool":"联机","rarity":"罕见","cost":1,"costPlus":1,"route":"打捞","text":"捞起 1 张牌。指定队友捞起一张牌。指定队友获得 6 点格挡。","plus":"捞起 1 张牌。指定队友捞起一张牌。指定队友获得 10 点格挡。","halfText":"","halfPlusText":"","effects":[{"op":"fish","n":1},{"op":"friendFish","n":1},{"op":"friendBlock","n":6}],"enhanced":[{"op":"fish","n":1},{"op":"friendFish","n":1},{"op":"friendBlock","n":10}],"half":[],"halfPlus":[],"partner":"C08","line":"两人各取自己的底牌。自己先沉，队友也能预先摆好。","skip":"对方空堆又不挨打，花一费只捞一张不划算。","reason":"对面吃十点时，捞牌和防御能一起交代。","flavor":"“你往上爬。我在水里站得住。”"},{"id":"M04","name":"冲我来","type":"攻击","pool":"联机","rarity":"稀有","cost":2,"costPlus":2,"route":"通用","text":"造成 14 点伤害。指定队友获得 9 点格挡。","plus":"造成 19 点伤害。指定队友获得 13 点格挡。","halfText":"","halfPlusText":"","effects":[{"op":"hit","n":14},{"op":"friendBlock","n":9}],"enhanced":[{"op":"hit","n":19},{"op":"friendBlock","n":13}],"half":[],"halfPlus":[],"partner":"U25","line":"先削敌人攻击，再敲住主目标替同伴挡住剩下的伤害。","skip":"要保护的是自己，得再留费用给防御。","reason":"队友敢吃十三点，主目标也能多挨五点。","flavor":"她往前一站，挡住了你，也挡住了整条走廊。"},{"id":"M05","name":"我俩说好了","type":"能力","pool":"联机","rarity":"稀有","cost":1,"costPlus":1,"route":"收桌","text":"回合结束时，若手牌至多一张，指定队友下回合多抽 1 张牌。","plus":"回合结束时，若手牌至多一张，指定队友下回合多抽 2 张牌。","halfText":"","halfPlusText":"","effects":[{"op":"relay","n":1}],"enhanced":[{"op":"relay","n":2}],"half":[],"halfPlus":[],"partner":"U27","line":"自己结束时只留一张以内，队友下一轮多抽牌。先把补交代清楚。","skip":"打算用两手空空补满就得再清一次手。","reason":"完成一次约定，队友下轮多摸两张。","flavor":"“我没跟你说吗？我在心里跟你说过好几次了。”"},{"id":"T01","name":"我补！","type":"技能","pool":"衍生","rarity":"衍生","cost":0,"costPlus":0,"route":"补漏","text":"二选一。敲盆，对一名敌人造成 3 点固定伤害。盖盆，获得 3 点固定格挡。消耗。","plus":"二选一。敲盆，对一名敌人造成 5 点固定伤害。盖盆，获得 5 点固定格挡。消耗。","halfText":"","halfPlusText":"","effects":[{"op":"patch","n":3},{"op":"burn","n":1}],"enhanced":[{"op":"patch","n":5},{"op":"burn","n":1}],"half":[],"halfPlus":[],"partner":"B03","line":"亲手打可以敲或挡，留手里则让看我的顶班。选好再把它交出去。","skip":"顶班会直接消耗，拿不到亲手敲盆的效果。","reason":"五点既能独立补刀，也能单独抵一张防御。","flavor":"“刚才少算的那一下，我给你撞回来！”"}],"items":[{"id":"L01","kind":"遗物","name":"不锈钢饭盆","rarity":"初始","source":"开局携带","effect":"战斗开始时，将一张《我补！》加入手牌。每回合第一次分饭后，下回合开始时再给一张。","note":"她出门只带了一顿饭。想让饭盆明天还响，今天要匀出一对。","limit":"开场不占五张抽牌。第二次分饭不另送。","flavor":"她拿牙咬了一下，确定是家里那只。"},{"id":"L02","kind":"遗物","name":"双层饭盒","rarity":"先古","source":"欧洛巴斯之触替换初始饭盆","effect":"保留饭盆效果。每回合第一次分饭后，可以把其中一张原牌沉底，替代弃置。","note":"饭盒要装哪一张，由你指给她看。也能留空，免得盖住原来的堆底。","limit":"先结算两张，再选原件。与饭盆互斥。","flavor":"上面一层是给你的。下面一层也是。她的在路上吃完了。"},{"id":"L03","kind":"遗物","name":"备用筷子","rarity":"普通","source":"普通遗物池","effect":"战斗第一回合可以额外分饭一次。","note":"用第一对把打捞的牌拿到手，再和剩下的一张凑成第二对。","limit":"只加次数，照样付费。饭盆本轮只准备一张补。","flavor":"“这次我把左右两根都带了。”"},{"id":"L04","kind":"遗物","name":"磨白的井绳","rarity":"罕见","source":"罕见遗物池","effect":"每场战斗第一次成功捞起牌时，获得 1 点能量。","note":"看见船锚在底下，先捞起来，井绳送的费用刚好用来抡它。","limit":"堆底空着或者手牌已满，留到真正捞到那次。","flavor":"隔着水，摸得出谁也攥过这一截。"},{"id":"L05","kind":"遗物","name":"锅巴月牙","rarity":"罕见","source":"罕见遗物池","effect":"每场战斗第一次亲手打出《我补！》后，把一张升级版《我补！》放到抽牌堆底。","note":"先盖头，等她把锅巴塞到底下，再用起网捞上来敲。","limit":"顶班不算亲手打。新的补会盖住原来的底牌，也算沉底。","flavor":"“这个角最香。”说完她犹豫了一会儿，又掰大了一点。"},{"id":"L06","kind":"遗物","name":"逆水浮标","rarity":"稀有","source":"稀有遗物池","effect":"每回合第一张沉底的牌，若当回合被捞起，本回合费用减 1。","note":"把船锚沉下去再捞起来，先降到一费，再减到零。","limit":"标记只认原件，不追第二张。普通抽走失效。零费、X 费不补偿。","flavor":"海面上有个蓝点，游得比浪快。"},{"id":"L07","kind":"遗物","name":"打烊铃","rarity":"稀有","source":"稀有遗物池","effect":"每回合第一次出完牌后，若手里恰好剩一张，那张牌本回合费用减 1。","note":"先把零费的锅盖扣好，单独留下两费的一粒不剩。","limit":"每轮只找一次恰好剩一张的时刻。零费和 X 费也会占用这次机会。","flavor":"她把铃舌攥在手里，催最后一个客人慢慢吃。"},{"id":"L08","kind":"遗物","name":"偏心秤","rarity":"稀有","source":"稀有遗物池","effect":"每回合第一次分饭时，若只有一张已升级，另一张本次也按升级版结算。","note":"把升级过的防御和普通鱼雷配对，鱼雷这一口也能打五。","limit":"临时升级不写回牌组。整份替换也能吃到。两张同级或第二次分饭无效。","flavor":"校准过三遍。只要你在桌边，它就往你那头偏。"},{"id":"L09","kind":"遗物","name":"平账算盘","rarity":"商店","source":"商人出售","effect":"战斗开始时，若牌组中有半份的攻击和技能数量相等且均不为零，额外抽两张牌。","note":"删牌前先数两边。四打击、四防御和两张初始专属牌恰好各五张。","limit":"检查本场开局的原始牌组。衍生的补不参与。照常受手牌上限约束。","flavor":"她把账算得清清楚楚，叫你付钱。"},{"id":"L10","kind":"遗物","name":"敲瘪的小钢勺","rarity":"事件","source":"专属事件《有事敲三下》","effect":"每场战斗可以主动喊一次姐姐。选留白获得 8 点固定格挡，或请大小姐给 1 点能量。","note":"来袭正好差八，喊留白。手里攥着一对牌却没费用，喊大小姐。","limit":"两人共用一次机会，不算打牌。即使没有饭盆也能敲，换根水管就行。","flavor":"“我说这把我带你。我带两个姐姐来带你，有什么问题？”"},{"id":"P01","kind":"药水","name":"葱花蛋汤","rarity":"普通","source":"普通药水池","effect":"将两张升级版《我补！》加入手牌。","note":"两张分开用，一张盖头，一张敲盆。也能省一张给顶班。","limit":"一口喝完。手满时多出的补进入弃牌堆。","flavor":"“趁热喝。葱花我一粒粒给你捞出来了。”"},{"id":"P02","kind":"药水","name":"井底汽水","rarity":"罕见","source":"罕见药水池","effect":"选弃牌堆的一张原牌沉底，立即把它捞回。","note":"刚打完的鱼雷可以再游一趟，船锚也能吃到打捞减费。","limit":"手满或弃牌堆为空时不能喝。取消选牌保留瓶子。不触发普通抽牌。","flavor":"她拧开瓶盖。井底的一只螃蟹打了个嗝。"},{"id":"P03","kind":"药水","name":"半瓶月光","rarity":"稀有","source":"稀有药水池","effect":"本回合额外获得一次分饭机会。下一次分饭免费，两边都吃整份。","note":"零费时还能把你先吃和看我的一起交出去，先盛出一张补再顶班。","limit":"本轮禁分饭时不能喝。整份和免费效果不重复，没分掉的留不到下轮。","flavor":"她举着瓶子等了半宿，等另一半月亮出来。"}],"decks":[{"id":"plain","title":"原装饭盆","hint":"四打击、四防御、看我的、你先吃。先试一次不分饭，再看下一回合缺不缺那张补。","deck":["B01","B02","B03","B04","B01","B02","B01","B02","B01","B02"]},{"id":"share","title":"分饭 · 多一双筷子","hint":"留一张厚围裙等搭档。先分小份，再打一张双人划桨。想变鲸就提前安排午睡。","deck":["B01","B02","B03","B04","B02","C01","C04","C11","C13","C16","U01","U02","U18","U19","U26","U28","R17","R26"]},{"id":"patch","title":"补漏 · 盆底朝外","hint":"先数手中有几张补，连敲完再选亲手用还是给别人顶班。欠账只认亲手打出的补。","deck":["B02","B01","B03","B04","C06","C13","C13","C14","C19","U03","U04","U20","U21","U29","U30","U31","R06","R13"]},{"id":"deep","title":"打捞 · 井底有人吗","hint":"需要的牌先沉到底，捞起后再决定分不分。装睡会挡住抽牌，挡不住一网下去。","deck":["B01","B02","B03","B04","C07","C08","C09","C15","C16","C17","U06","U07","U15","U16","U23","U33","R14","R22"]},{"id":"tidy","title":"收桌 · 趁她还没睡","hint":"用分饭、沉底和零费牌清手。手里只剩两张时，先想好哪张必须最后出。","deck":["B01","B02","B03","B04","C03","C05","C10","C12","C15","C18","U10","U11","U24","U27","U34","U35","R07","R23"]}],"drills":[{"id":"half","title":"五的一半","hint":"只余一费，手里是打击和防御。先求这回合不掉血，再看能打掉多少血。可以只改一点血量或一点来袭重试。","deck":["B01","B02"],"size":2,"energy":1,"packed":false,"foes":[{"name":"岸边木桩","hp":7,"plans":[[3]]}]},{"id":"fork","title":"只多打一点","hint":"手牌和堆底不变。面对血很厚的闸门，本回合先求无伤，再尽量多打。来袭从十二改成十三，饭盆还交给看我的吗？","deck":["B01","B02","B02","B03","B04","B01","B01","B02","B02","B01"],"foes":[{"name":"铁闸门","hp":88,"plans":[[12],[10],[13]]}]},{"id":"first","title":"开门第一顿","hint":"十张初始牌，底下是看我的！试试拿你先吃分饭，把它拉上来。也可以整张用你先吃，留下那张补。","deck":["B01","B02","B04","B01","B02","B02","B01","B01","B02","B03"],"foes":[{"name":"老闸门","hp":38,"plans":[[10],[9],[13]]}]},{"id":"team","title":"一颗蛋怎么分","hint":"试试先用《这份也给你》，再把《看我的！》和《你先吃》一起交出去。选中哪张在前，会影响技能和攻击的顺序吗？","deck":["R17","B03","B04","B02","C03","C04","C10","B01","C11","C02"],"foes":[{"name":"大空盆","hp":12,"plans":[[9]]},{"name":"小空盆","hp":4,"plans":[[5]]}]},{"id":"debt","title":"服务器繁忙","hint":"先打服务器繁忙和两张防御，下一轮还欠十二点。多盛一勺以后，是亲手把两张补用掉，还是给看我的顶班？","deck":["R13","B02","B02","B01","B01","C13","B03","B02","C01","C12","U03","B01"],"foes":[{"name":"催账的水车","hp":44,"plans":[[22],[5],[7,2]]}]},{"id":"think","title":"想的是哪一张","hint":"让深度思考选中其中一张鱼雷。直接打拽两下能捞回原件。普通抽到的同名牌不会引爆第二段。","deck":["R14","U06","C16","U06","C15","B02","U07","C10","C04","C01","C09"],"foes":[{"name":"沉船上的钟","hp":54,"plans":[[11],[4,3],[8]]}]},{"id":"whale","title":"海也回了两下","hint":"第一轮花三费变鲸。下一轮分饭，挑攻击或技能吃整份，观察手里的补和对面跟班的血量。可以换成蓝鲸形态＋再试。","deck":["R26","B02","B01","B01","C12","B04","B03","C13","B02","C06","C14","U01","U18","U02"],"foes":[{"name":"铁壳船","hp":62,"plans":[[10],[6,2],[15]]},{"name":"小浮标","hp":7,"plans":[[0],[7]]}]},{"id":"bento","title":"双层饭盒","hint":"先把鱼雷和防御分掉。饭盒可以把其中一张原牌放到最底下，再用拽两下捞回来。也能留住原来的底牌。","relics":["L02"],"deck":["B02","U06","C16","B01","C12","C01","B03","B02","C09"],"foes":[{"name":"潮下石灯","hp":46,"plans":[[7],[11],[18]]}]},{"id":"spoon","title":"有事敲三下","hint":"这一轮要无伤，还要尽量多打。喊留白挡八，或找大小姐抢一费。试过了，把铁蟹的攻击改一点再喊。","deck":["B01+","B02","B03","B04","U06","B02","B01","B02","C16","B01"],"relics":["L01","L08","L10"],"energy":1,"foes":[{"name":"敲门的铁蟹","hp":29,"plans":[[7],[8],[4,3]]}]},{"id":"drinks","title":"三瓶都装满了","hint":"先出一张牌，让它落到弃牌堆。喝井底汽水捞回来，再试试把留着的那半瓶月光分给两张牌。","deck":["B01","B02","B03","B04","C16","B02","B01","B02","U06","B01"],"relics":["L01","L04","L05","L06"],"potions":["P01","P02","P03"],"foes":[{"name":"小卖部的水车","hp":46,"plans":[[15],[7,2],[12]]}]}],"pack":{"open":{"early":{"groups":48,"weight":1260,"任意":{"possible":1260,"hit":16.515079365079366,"block":12.964285714285714,"9/13":0,"10/8":520,"10/10":240,"11/9":260,"12/8":260,"12/10":0,"14/7":260,"15/5":240,"15/6":240,"18/0":750,"0/16":405},"整份":{"possible":1260,"hit":16.432539682539684,"block":12.964285714285714,"9/13":0,"10/8":260,"10/10":0,"11/9":260,"12/8":260,"12/10":0,"14/7":260,"15/5":0,"15/6":0,"18/0":750,"0/16":405},"分一次":{"possible":1250,"hit":14.000793650793652,"block":11.123015873015873,"9/13":0,"10/8":500,"10/10":240,"11/9":240,"12/8":0,"12/10":0,"14/7":240,"15/5":240,"15/6":240,"18/0":0,"0/16":0}},"B00":{"groups":48,"weight":1260,"任意":{"possible":1260,"hit":19.945238095238096,"block":15.964285714285714,"9/13":500,"10/8":1230,"10/10":826,"11/9":890,"12/8":1230,"12/10":810,"14/7":901,"15/5":1161,"15/6":1041,"18/0":1010,"0/16":630},"整份":{"possible":1260,"hit":19.821428571428573,"block":15.964285714285714,"9/13":0,"10/8":1230,"10/10":810,"11/9":890,"12/8":1230,"12/10":810,"14/7":885,"15/5":1145,"15/6":545,"18/0":1010,"0/16":630},"分一次":{"possible":1250,"hit":17.469841269841268,"block":14.09920634920635,"9/13":500,"10/8":1052,"10/10":812,"11/9":792,"12/8":1000,"12/10":500,"14/7":792,"15/5":1021,"15/6":1012,"18/0":853,"0/16":625}},"B01":{"groups":94,"weight":1260,"任意":{"possible":1260,"hit":21.55952380952381,"block":15.964285714285714,"9/13":785,"10/8":1235,"10/10":1009,"11/9":1045,"12/8":1235,"12/10":997,"14/7":1099,"15/5":1189,"15/6":1129,"18/0":1070,"0/16":630},"整份":{"possible":1260,"hit":21.321428571428573,"block":15.964285714285714,"9/13":525,"10/8":1235,"10/10":985,"11/9":1045,"12/8":1235,"12/10":985,"14/7":1075,"15/5":1165,"15/6":905,"18/0":1070,"0/16":630},"分一次":{"possible":1250,"hit":19.062698412698413,"block":14.09920634920635,"9/13":500,"10/8":1084,"10/10":994,"11/9":978,"12/8":1036,"12/10":796,"14/7":974,"15/5":1097,"15/6":1092,"18/0":889,"0/16":625}},"B02":{"groups":94,"weight":1260,"任意":{"possible":1260,"hit":19.945238095238096,"block":17.547619047619047,"9/13":905,"10/8":1230,"10/10":1049,"11/9":1065,"12/8":1230,"12/10":1045,"14/7":1056,"15/5":1161,"15/6":1131,"18/0":1010,"0/16":860},"整份":{"possible":1260,"hit":19.821428571428573,"block":17.464285714285715,"9/13":600,"10/8":1230,"10/10":1045,"11/9":1065,"12/8":1230,"12/10":1045,"14/7":1040,"15/5":1145,"15/6":870,"18/0":1010,"0/16":830},"分一次":{"possible":1250,"hit":17.469841269841268,"block":15.59920634920635,"9/13":880,"10/8":1089,"10/10":999,"11/9":991,"12/8":1065,"12/10":865,"14/7":877,"15/5":1021,"15/6":1012,"18/0":853,"0/16":685}},"B03":{"groups":48,"weight":1260,"任意":{"possible":1260,"hit":22.71904761904762,"block":15.964285714285714,"9/13":785,"10/8":1230,"10/10":826,"11/9":890,"12/8":1230,"12/10":826,"14/7":906,"15/5":1166,"15/6":1046,"18/0":1046,"0/16":630},"整份":{"possible":1260,"hit":22.321428571428573,"block":15.964285714285714,"9/13":525,"10/8":1230,"10/10":810,"11/9":890,"12/8":1230,"12/10":810,"14/7":890,"15/5":1150,"15/6":890,"18/0":1030,"0/16":630},"分一次":{"possible":1250,"hit":20.164285714285715,"block":14.09920634920635,"9/13":605,"10/8":1052,"10/10":812,"11/9":812,"12/8":1052,"12/10":812,"14/7":808,"15/5":1037,"15/6":1028,"18/0":949,"0/16":625}},"B04":{"groups":48,"weight":1260,"任意":{"possible":1260,"hit":19.945238095238096,"block":17.464285714285715,"9/13":625,"10/8":1230,"10/10":890,"11/9":890,"12/8":1230,"12/10":890,"14/7":901,"15/5":1161,"15/6":1041,"18/0":1010,"0/16":830},"整份":{"possible":1260,"hit":19.821428571428573,"block":17.464285714285715,"9/13":625,"10/8":1230,"10/10":890,"11/9":890,"12/8":1230,"12/10":890,"14/7":885,"15/5":1145,"15/6":545,"18/0":1010,"0/16":830},"分一次":{"possible":1250,"hit":17.469841269841268,"block":15.472222222222221,"9/13":600,"10/8":1104,"10/10":812,"11/9":860,"12/8":1100,"12/10":500,"14/7":801,"15/5":1021,"15/6":1021,"18/0":853,"0/16":825}}},"long":{"plain":{"damage":80.4375,"loss":7.453125,"openDebt":0,"shares":7.8125,"fished":2.109375,"paid":8.625,"helpers":1.5,"count":32.625,"long":5,"whale":0,"triggers":0,"cast":0,"first":0},"share":{"damage":160.484375,"loss":15.359375,"openDebt":0,"shares":6.875,"fished":3.53125,"paid":8.375,"helpers":2.1875,"count":30.953125,"long":9,"whale":2.09375,"triggers":5.75,"cast":64,"first":20},"patch":{"damage":148.515625,"loss":15.734375,"openDebt":0,"shares":5.703125,"fished":1.5,"paid":10.953125,"helpers":4.21875,"count":32.671875,"long":10,"whale":0,"triggers":0,"cast":0,"first":0},"deep":{"damage":116.609375,"loss":14.96875,"openDebt":0,"shares":6.5625,"fished":8.9375,"paid":6.265625,"helpers":0.578125,"count":34.484375,"long":8,"whale":0,"triggers":0,"cast":0,"first":0},"tidy":{"damage":172.859375,"loss":16.421875,"openDebt":0,"shares":4.8125,"fished":1.875,"paid":3.75,"helpers":0.671875,"count":35.90625,"long":8,"whale":0,"triggers":0,"cast":0,"first":0},"noWhale":{"damage":121.03125,"loss":9.53125,"openDebt":0,"shares":7.625,"fished":3.78125,"paid":9.8125,"helpers":1.671875,"count":34.046875,"long":8,"whale":0,"triggers":0,"cast":0,"first":0}},"spoon":[[7,5,12,13],[8,0,12,11],[11,"—",9,8]],"fork":[[12,12,11],[13,8,11]]},"events":[{"id":"E01","title":"有事敲三下","place":"第一幕 · 海巷饭铺","scope":"携深深入塔，第一幕第 3 层起的普通问号房。每局一次。","text":["留白在勺柄上系了截银线。大小姐给它打了个橙花结。","“真碰到应付不来的事，拿它敲三下。记住了吗？”","深深点点头。刚走到巷口，你问她凭什么敢说这把她带你。","她往地上稳稳一坐，把饭盆搁在两膝之间。"],"choices":[{"id":"E01A","label":"那你叫一个试试。","action":"relic","reward":"L10","effect":"获得事件遗物「敲瘪的小钢勺」。","condition":"尚未拥有小钢勺。","end":["哐。哐。","第三下还没落下，楼上两扇窗户已经推开了。","留白披着被子。“谁欺负你了？”","“……她们俩都出来了。”深深小声跟你商量，“现在说早安，来得及吗？”"]},{"id":"E01B","label":"我陪你练，今天先不喊。","action":"polish","effect":"升级一张有半份的攻击和一张有半份的技能。","condition":"两边各有一张未升级的牌。","end":["她把两把勺子攥在一起。你握住一把，她忽然松手。","“疼吧？这就叫佯攻。白姐姐教的。”","眼见你要还手，她已经仰起了头。","“姐——！”"]},{"id":"E01C","label":"咱俩先去吃早饭。","action":"potion","reward":"P01","effect":"带走一瓶「葱花蛋汤」。","condition":"有空瓶位，且没带同款。","end":["楼上传来大小姐的声音。“顺便买四个烧饼。”","深深把四根手指掰了两遍。","“人，她们俩也吃啊？”"]}],"leave":"她拿勺子悄悄敲了两下你的手背。你给她敲回去，算是约好了。"},{"id":"E02","title":"全自动洗碗机","place":"第二幕 · 水车巷","scope":"第二幕的普通问号房。每局一次，独立于饭铺事件。","text":["水车一转，整条街的水龙头都没水了。","深深坐在车顶，得意地拿两只空碗当喇叭。","“人！你看，从这头放进去，从那头捞出来，干干净净！”","你抬头看看她手里的碗。她也低头看看。","“……我忘了放。”"],"choices":[{"id":"E02A","label":"拿一张牌试试。","action":"remove","effect":"失去 4 点最大生命，移除一张牌。","condition":"最大生命大于 4，牌组至少两张。","end":["机器一阵轰响，出水口吐出一小团纸浆。","深深捏着那团纸想了一会儿。“洗得挺干净的，连字都没了。”"]},{"id":"E02B","label":"接根管子，改成投递机。","action":"change","effect":"把一张打击改成鱼雷，或把一张防御改成拽两下。保留升级。","condition":"有《打击》或《防御》。","end":["你把一张牌塞进去，井下有人拉了两下绳子。","捞上来的那张牌湿淋淋的，边上多了一对细细的钳印。","“它还认识咱俩！”"]},{"id":"E02C","label":"先关总闸！","action":"potion","reward":"P02","effect":"带走一瓶「井底汽水」。","condition":"有空瓶位，且没带同款。","end":["最后一口气冲出竹筒，深深眼疾手快拿瓶子接住。","水车停了。整条街都在喊她的名字。","她摘下头带塞给你。“就说今天我休息。”"]}],"leave":"你洗一只，她洗一只。两个人洗了半分钟，拆机器拆到天黑。"},{"id":"E03","title":"两个人的返程票","place":"第三幕 · 末班渡口","scope":"第三幕抵达渡口后的普通问号房。每局一次，三条路互斥。","text":["售票窗只剩一张回程票。最窄的闸门刚好够一个人过去。","深深把算到半夜的纸摊给你看。每条路的终点都画了两个圈，只有一个圈的那些已经被划掉了。","“你站起来一下。”她在你两脚间比了比，“坐船的时候，脚得伸到哪儿呀？”"],"choices":[{"id":"E03A","label":"把两只脚都画给她看。","action":"card","reward":"R26","effect":"把《蓝鲸形态》加入牌组。","condition":"随时可选。","end":["你坐进小船，等了半天也没见她上来。你往船底敲了两下。","整片海也回了两下。","码头的灯一盏盏矮下去。原来你从一开始就坐在她的背上。","“人，坐稳哦。我要打喷嚏了。”"]},{"id":"E03B","label":"在她旁边也画个圈。","action":"card","reward":"R14+","effect":"把升级的《深度思考》加入牌组。","condition":"随时可选。","end":["“第三个圈给谁？”","你俩同时低头。小螃蟹已经从她口袋里探出两只钳子。","她认真地把纸头翻到背面。“行。咱们从头算。”"]},{"id":"E03C","label":"票退了，今晚再想想。","action":"potion","reward":"P03","effect":"带走一瓶「半瓶月光」。","condition":"有空瓶位，且没带同款。","end":["你们轮流枕着对方的腿，看月亮从岸这头挪到岸那头。","天快亮时一条鲸尾轻轻拍了拍你的肩。","“人，我有个办法。你晕不晕鱼？”"]}],"leave":"她把票折成一只小船放到水上。风朝你们要去的方向吹。"}],"talks":[{"id":"NEOW","name":"涅奥","title":"出门那顿饭","ind":0,"visit":0,"rep":false,"lines":[{"speaker":"涅奥","line":"带来的……是什么……"},{"speaker":"深深","line":"早饭。您也吃点吗？"},{"speaker":"涅奥","line":"我想要……你的记忆……"},{"speaker":"深深","line":"哦，那您吃慢点。我出门前说好给人带什么，麻烦替我记一下。"}]},{"id":"NEOW","name":"涅奥","title":"出门那顿饭","ind":1,"visit":1,"rep":true,"lines":[{"speaker":"涅奥","line":"这回……还是同一个愿望……？"},{"speaker":"深深","line":"给我家人挑个近点的出生地。每回他还没走到饭铺，蛋就凉了。"}]},{"id":"NEOW","name":"涅奥","title":"出门那顿饭","ind":2,"visit":4,"rep":false,"lines":[{"speaker":"涅奥","line":"你……怎么知道是我……"},{"speaker":"深深","line":"上回您说不吃。"},{"speaker":"涅奥","line":"……"},{"speaker":"深深","line":"可是盆底多了两道刮勺子的印子。"}]},{"id":"DARV","name":"达弗","title":"不卖的破盆","ind":0,"visit":0,"rep":false,"lines":[{"speaker":"达弗","line":"这只盆，卖不卖？我按它刚出炉的价给你。"},{"speaker":"深深","line":"不行。新盆一块钱能买仨。"},{"speaker":"达弗","line":"你这只哪里值钱？"},{"speaker":"深深","line":"我姐敲出来的那个坑，你们厂子仿不来。"}]},{"id":"DARV","name":"达弗","title":"不卖的破盆","ind":1,"visit":1,"rep":true,"lines":[{"speaker":"达弗","line":"换个更亮的？"},{"speaker":"深深","line":"换个不漏的就行。亮的照得见我偷吃。"}]},{"id":"DARV","name":"达弗","title":"不卖的破盆","ind":2,"visit":4,"rep":false,"lines":[{"speaker":"达弗","line":"我找到了！你说的那只配套的碗！"},{"speaker":"深深","line":"咦，怎么上面刻了我的名字？"},{"speaker":"达弗","line":"你一直用的是谁的？"},{"speaker":"深深","line":"……人，我有一件事情要跟你坦白。"}]},{"id":"OROBAS","name":"欧洛巴斯","title":"盒子里还有一层","ind":0,"visit":0,"rep":false,"lines":[{"speaker":"欧洛巴斯","line":"看！我把你的饭变成了两份！"},{"speaker":"深深","line":"谢谢！"},{"speaker":"欧洛巴斯","line":"怎么不转圈？怎么不鼓掌？"},{"speaker":"深深","line":"我看见你把碗底垫高了。你把那块垫的拿出来，我就当没看见。"}]},{"id":"OROBAS","name":"欧洛巴斯","title":"盒子里还有一层","ind":1,"visit":1,"rep":true,"lines":[{"speaker":"欧洛巴斯","line":"猜猜我把东西藏在哪儿啦！"},{"speaker":"深深","line":"下面那层。你每次得意的时候，都往那儿看。"}]},{"id":"OROBAS","name":"欧洛巴斯","title":"盒子里还有一层","ind":2,"visit":4,"rep":false,"lines":[{"speaker":"欧洛巴斯","line":"这回你的饭盒真的多了一层！"},{"speaker":"深深","line":"上边的归我，下边的归人。"},{"speaker":"欧洛巴斯","line":"那这一小格呢？！"},{"speaker":"深深","line":"给你。藏这么半天也饿了吧。"}]},{"id":"PAEL","name":"佩尔","title":"听得见吗","ind":0,"visit":0,"rep":false,"lines":[{"speaker":"佩尔","line":"把耳朵贴下来。水里有声音。"},{"speaker":"深深","line":"嗯。响两下，停一会儿，再响两下。"},{"speaker":"佩尔","line":"你听得懂？"},{"speaker":"深深","line":"听得懂。那是我家人在岸上找我。"}]},{"id":"PAEL","name":"佩尔","title":"听得见吗","ind":1,"visit":1,"rep":true,"lines":[{"speaker":"佩尔","line":"今天怎么这么安静？"},{"speaker":"深深","line":"他睡着了。我尾巴借您这里放一会儿，搁屋里老敲床板。"}]},{"id":"PAEL","name":"佩尔","title":"听得见吗","ind":2,"visit":4,"rep":false,"lines":[{"speaker":"佩尔","line":"他已经走远了。你在等什么？"},{"speaker":"深深","line":"等他把我忘带的鞋扔下来。"},{"speaker":"佩尔","line":"……掉下来两双。"},{"speaker":"深深","line":"那坏了。他也跳下来了。"}]},{"id":"TEZCATARA","name":"特兹卡塔拉","title":"灶上留一只","ind":0,"visit":0,"rep":false,"lines":[{"speaker":"特兹卡塔拉","line":"火正好。要几成熟？"},{"speaker":"深深","line":"边上焦一点，中间嫩一点，有一块地方别碰锅铲。"},{"speaker":"特兹卡塔拉","line":"这么讲究？"},{"speaker":"深深","line":"人爱拿筷子戳破蛋黄。那个得留给他。"}]},{"id":"TEZCATARA","name":"特兹卡塔拉","title":"灶上留一只","ind":1,"visit":1,"rep":true,"lines":[{"speaker":"特兹卡塔拉","line":"又来偷吃锅巴？"},{"speaker":"深深","line":"没偷，我拿一整碗白饭跟您换。您看，锅也不用洗了。"}]},{"id":"TEZCATARA","name":"特兹卡塔拉","title":"灶上留一只","ind":2,"visit":4,"rep":false,"lines":[{"speaker":"特兹卡塔拉","line":"这一锅只够两个人吃。"},{"speaker":"深深","line":"那您和人先吃。"},{"speaker":"特兹卡塔拉","line":"你呢？"},{"speaker":"深深","line":"我搁您边上尝尝咸淡就行。"},{"speaker":"特兹卡塔拉","line":"上回你也是这么说的。去，离锅远点。"}]},{"id":"NONUPEIPE","name":"诺奴佩普","title":"围裙背后的洞","ind":0,"visit":0,"rep":false,"lines":[{"speaker":"诺奴佩普","line":"小姑娘，你这裙子后面开了好大的一个口子。"},{"speaker":"深深","line":"那个留着！"},{"speaker":"诺奴佩普","line":"还想让我往上滚一圈金边？"},{"speaker":"深深","line":"能把它缝大点吗？过完年，尾巴有点挤。"}]},{"id":"NONUPEIPE","name":"诺奴佩普","title":"围裙背后的洞","ind":1,"visit":1,"rep":true,"lines":[{"speaker":"诺奴佩普","line":"这次想缝多少个口袋？"},{"speaker":"深深","line":"一左一右。一边放螃蟹，一边放它不许碰的东西。"}]},{"id":"NONUPEIPE","name":"诺奴佩普","title":"围裙背后的洞","ind":2,"visit":4,"rep":false,"lines":[{"speaker":"诺奴佩普","line":"我把你的腰身放宽了一寸。"},{"speaker":"深深","line":"嘘，您小声点。"},{"speaker":"诺奴佩普","line":"你也有害羞的时候？"},{"speaker":"深深","line":"我才跟人打赌，说我能从门缝钻过去。"}]},{"id":"TANX","name":"坦克斯","title":"先发制人","ind":0,"visit":0,"rep":false,"lines":[{"speaker":"坦克斯","line":"来！用你最强的一招！"},{"speaker":"深深","line":"您等我一下。"},{"speaker":"坦克斯","line":"怎么还翻起包来了？"},{"speaker":"深深","line":"找勺子。我这一招得先发出点响动。"}]},{"id":"TANX","name":"坦克斯","title":"先发制人","ind":1,"visit":1,"rep":true,"lines":[{"speaker":"坦克斯","line":"又是你！这回不许叫帮手！"},{"speaker":"深深","line":"行。那您也别叫。上回喊停的可是您啊。"}]},{"id":"TANX","name":"坦克斯","title":"先发制人","ind":2,"visit":4,"rep":false,"lines":[{"speaker":"坦克斯","line":"小鱼，你今天终于敢一个人来了！"},{"speaker":"深深","line":"我一直挺想试试，光凭我自己能接您几拳。"},{"speaker":"坦克斯","line":"好！第一拳！"},{"speaker":"深深","line":"等一下。您先把我背后那个人挪到安全的地方。"}]},{"id":"VAKUU","name":"瓦库","title":"那一声人","ind":0,"visit":0,"rep":false,"lines":[{"speaker":"瓦库","line":"人，我带你出去。像不像她的声音？"},{"speaker":"深深","line":"您跟我学说话？"},{"speaker":"瓦库","line":"只差一点点，对不对？"},{"speaker":"深深","line":"我才不会对着镜子喊人。我知道他站在哪儿。"}]},{"id":"VAKUU","name":"瓦库","title":"那一声人","ind":1,"visit":1,"rep":true,"lines":[{"speaker":"瓦库","line":"让我替你回答。你可以睡一会儿。"},{"speaker":"深深","line":"我可太想了。不过他刚才问的是我今天高不高兴。这个我会。"}]},{"id":"VAKUU","name":"瓦库","title":"那一声人","ind":2,"visit":4,"rep":false,"lines":[{"speaker":"瓦库","line":"你凭什么认定，跟在身后的一直是他？"},{"speaker":"深深","line":"我睡着时，尾巴会掉到床底下。"},{"speaker":"瓦库","line":"我也可以替你捡。"},{"speaker":"深深","line":"他只会抱着一块儿掉下去。"}]},{"id":"THE_ARCHITECT","name":"建筑师","title":"两张返程票","ind":0,"visit":0,"rep":true,"lines":[{"speaker":"建筑师","line":"这条路的尽头只能站一个人。"},{"speaker":"深深","line":"行，您量过那边的水有多深吗？"},{"speaker":"建筑师","line":"你没听懂我的话。"},{"speaker":"深深","line":"我在算能不能从底下托住他。"}]},{"id":"THE_ARCHITECT","name":"建筑师","title":"两张返程票","ind":1,"visit":1,"rep":true,"lines":[{"speaker":"建筑师","line":"我把所有窗户都封死了。"},{"speaker":"深深","line":"没事，我刚才试了，水管是通的。"},{"speaker":"建筑师","line":"你打算从水管逃走？"},{"speaker":"深深","line":"我给楼下捎句话。您把耳朵挪开，待会儿可能有点响。"}]},{"id":"THE_ARCHITECT","name":"建筑师","title":"两张返程票","ind":2,"visit":2,"rep":true,"lines":[{"speaker":"建筑师","line":"你改了三十六次，还是只有一张返程票。"},{"speaker":"深深","line":"从第三回开始我就在画椅子了。"},{"speaker":"建筑师","line":"一张椅子值得画一整晚？"},{"speaker":"深深","line":"他坐久了腿会麻。"}]},{"id":"THE_ARCHITECT","name":"建筑师","title":"两张返程票","ind":3,"visit":3,"rep":true,"lines":[{"speaker":"建筑师","line":"你算的每一条路，最后都会回到这里。"},{"speaker":"深深","line":"那这里开饭铺挺合适的。"},{"speaker":"建筑师","line":"你还真打算每天来？"},{"speaker":"深深","line":"嗯。等你哪天饿了，记得过来。"}]}],"ancients":[{"id":"N01","title":"出门那顿饭","key":"NEOW"},{"id":"N02","title":"不卖的破盆","key":"DARV"},{"id":"N03","title":"盒子里还有一层","key":"OROBAS"},{"id":"N04","title":"听得见吗","key":"PAEL"},{"id":"N05","title":"灶上留一只","key":"TEZCATARA"},{"id":"N06","title":"围裙背后的洞","key":"NONUPEIPE"},{"id":"N07","title":"先发制人","key":"TANX"},{"id":"N08","title":"那一声人","key":"VAKUU"},{"id":"N09","title":"两张返程票","key":"THE_ARCHITECT"}],"scenes":{"B01":"卷沿敲蟹。左上方的金星袖口带着侧立的旧钢盆挥向木栈桥，窄亮边敲中右下方的黄铜小机械蟹。","B02":"从崩落的井石上方向下看。她把饭盆翻扣举向镜头，宽阔的盆底弹开黑石，裙摆和浅蓝发梢藏在下面。","B03":"她喊到一半才看见同伴已经蹲下。急转身抡出的钢盆撞歪了正面的木偶，激起的弧形水墙把两旁的小木偶也卷走。","B04":"早餐铺桌面高度的特写。深深把下巴搁在空出来的手臂上，硬是把煎蛋饭往前推，只有一根食指还挂在盆边。","C01":"晴天的水车巷，深蓝鲸尾从左边拍下，第二道水花刚好越过石岸，兜头泼向对岸晾起的床单。","C02":"饭铺里木桌整个倒飞，盘子却整齐落回原处。深深还维持着掀桌的姿势，两只小机械蟹被迫跟着桌腿飞起来。","C03":"从门里看去，深深还举着手准备敲门，鲸尾已抢先一步冲进屋。看门的木偶被刮得倒飞出去，帽子还悬在空中。","C04":"被她敲成两半的青漆船门之间，深深悄悄把掉下的一半竖好，食指和拇指还在比划只有一点点宽。","C05":"两支用旧船桨削出来的大筷子同时落下，每个筷尖恰好敲中一只发条螃蟹。","C06":"她弓步顶住整口带盖的黑铁汤锅，锅沿撞飞木偶，也正好替身后的小螃蟹挡住了迎面冲来的巨浪。","C07":"她坐在小船舷上使劲收网，发现网里最显眼的那条大鱼，竟是从裙摆后绕过去的自家鲸尾。","C08":"俯视蓝绿色的井水。她整个人都躲到了水下，只剩一角带蓝鲸刺绣的白围裙慢吞吞浮出水面，连井沿的小蟹都发现了。","C09":"镜头贴着破裂的防波堤，沉重船锚砸进石块。远处深深还在使劲拖铁链，铁链另一端竟把整条小船倒拔出水。","C10":"打扫得只剩一摞空盘，深深两眼陶醉，正要一口咬掉最后半只金黄酥饼。饼上已经留了两个牙印。","C11":"从楼上往下看，两只金星袖口拉起白围裙的两个角，兜住了从晾衣绳上跌下来的袜子，最后一只还在往下掉。","C12":"雨夜屋檐下，她侧伏下来检查锅盖是否扣严。小螃蟹从铜锅盖的缝里探头，外面的雨珠已经沿锅盖滑开。","C13":"她把木饭勺端得笔直，饭却像一座快要歪倒的小山。灯下已经有两只空钢碗在等。","C14":"碗已经空了，深深还鼓着满满一口。刚翻过来看见自己留的纸条，她下意识用手捂住了嘴。","C15":"下潜半途她就睡着了。水底石拱间，长发往水面缓缓飘，白围裙覆着裙摆，呼噜变成三个一大两小的气泡。","C16":"井口伸下去的麻绳被反向拽紧。她抓得指节发白，另一端竟有一只红螯伸出水面，正拽着绳子回应。","C17":"从地图这一端往前看。她懒得把图再掉头，索性从上方倒探下脑袋，看出图里两座海蚀拱和窗外的一模一样。","C18":"饭铺卷帘门落下一大半，门外却还留着一截鲸尾。深深从门底探出一只手，正把门帘重新往上抬。","C19":"她从大得足够挡住半扇门的洗菜盆后探出头，理直气壮地比了个一。小蟹坐在盆沿举螯作证，盆里堆满洗好的青菜。","C20":"她将整张矮木桌连饭一起包成了鼓鼓的布包，拎着大结往外走。露在花布外的桌腿恰好说明了里头还装着什么。","U01":"她把大的饭团猛地塞给伸钳的小蟹，小的还在自己手里。","U02":"两道没划圆的涡流里，深深趁船头冲浪把另一支桨递给同伴。","U03":"窄饭盒搁在旁边，木槌在厚砧板上把发条小蟹砸成一张铜饼。","U04":"把旧饭盆翻过来当锣猛敲，连后厨挂着的整排锅铲都在合奏。","U05":"长桌开席，白桌布掀成一阵浪，两排木偶连板凳一起向后翻。","U06":"沉船间，一条圆滚滚的银鱼被她亲手配音，拖着双股白沫冲了出去。","U07":"一浪在玄武岩岸边把她拍成一摊，第二道浪尖才带回她落下的鞋。","U08":"小船已经贴稳码头，一拍慢了的鲸尾扫中举拳的木偶水手。","U09":"她说只是切豆腐。砧板连震三下，隔壁立着的铆钉小圆盾却从中裂开了。","U10":"抱着作业冲出海塔教室，尾巴顺手把守门木偶的板擦扫飞。","U11":"从空锅底仰望，深深像查哨一样眯起一只眼，用木饭勺刮过最后一寸锅底。","U12":"蝴蝶结扎着的马尾纹丝未乱，偷揪鲸尾的铁蟹已被尾鳍绕回来拍了个正着。","U13":"灯火绕港三弯，她从糖葫芦摊冲向冒白气的蒸笼，上一摊的小木偶还在转圈。","U14":"从深井水底看她鼓着腮帮直潜下来，指尖还差一点就够着发亮的铜钥匙。","U15":"她从围裙里翻出浪捞回来的左鞋，鞋里竟然已经住进一只寄居蟹。","U16":"她用尽全力还没把网提起来，低头才发现两只脚也踩在网兜里。","U17":"钟形潜水舱悬在沉没的拱廊里；窗后小小的鲸鳍剪影敲出两圈水纹，响完还拖了串尾音。","U18":"三圈旧针眼围着一扇小布门，厚围裙终于给鲸尾留足了地方。","U19":"她一本正经地给尾巴单开了第三副碗筷，还把新筷子端端正正架在两片尾鳍上。","U20":"深夜试菜被逮个正着，她的嘴里还鼓着一边，手里已经拿好下一只金黄小饼。","U21":"甩出的铁锅沿屋檐兜了一圈，又飞回她刚腾出来的双手。","U22":"揉掉前一张纸，落下的第一滴蓝墨竟化成两头小鲸，带着干净的纸页一起跃离桌面。","U23":"她裹着被子背过身一动不动，唯独鲸尾抢先一步按住了饭勺。","U24":"海塔档案室里，扫帚卷走一屋子灰，她却停在那摞扎得工整的旧计划前，等人点头。","U25":"走廊里，她一指抵唇。掌心的小蟹翻了个身，一排木偶都踮起脚来。","U26":"午睡假刚盖好朱印，人已经睡倒在桌前。两块窗格阳光挪到了发梢。","U27":"她翻转空空的双手，星纹袖口掉出三叠餐票，顺带抖出一只小银勺。","U28":"她把两份热饭护在身前，拍开偷伸过来的筷子。蒸汽与潮水在她背后拱成一头护崽的蓝鲸。","U29":"闹锤还悬在两只饭盆中间，天都没亮，门外的深深已经端着空碗候饭了。","U30":"饭盆扣上头的第一声脆响把满屋的木偶和铜蟹都震退了几步，深深安然无恙，盆底却鼓出好大一个包。","U31":"两只没洗的饭碗仍稳坐桌角，水轮上的刷子对着空架子疯转，螃蟹工头这才发现漏了最要紧的一步。","U32":"她在石桥上拢嘴喊了一声，刚侧过鳍耳想听回声，隔岸窗口、石阶和船上的小狗全仰起头答她。","U33":"她端端正正坐到船头当压舱石，平静的海面上只剩船头在水里。空船尾翘得很高，还往下滴水。","U34":"一肩扛着两袋扎紧的大米，深深拎起自己那袋已经开封的，回头冲人得意地笑。袋口还在往下漏米。","U35":"晨光已经照到昨晚堆满脏碗的水槽。她人还窝在窗边打盹，一截鲸尾倒悄悄伸过来把压在碗下的纸条翻了个面。","R01":"她把饭盆倒扣在积水里当鼓敲。一圈圈震波冲翻了四周铜壳小蟹。","R02":"码头上一个实在没憋住的喷嚏，让整座港口的潮头越过了石桥。","R03":"从海沟仰望，几条船的锚链突然一齐绷紧。拖走巨锚的力量只露出一截鲸尾。","R04":"铜盾上少了月牙形一大块。她把嘴抿得严严实实，决定先看看天。","R05":"你的手还攥在她的围裙结上，她先一步迎上四只木偶铁拳。旧盆薄沿切断了打头那只的关节。","R06":"她单手甩出整摞空盆。夕阳下，发条小蟹赶紧低头躲开。","R07":"饭铺打烊，伸手拉灭了灯，尾巴又折回来压下水龙头。挨了第二下的发条小蟹刚刚松了口气。","R08":"她朝你比了个嘘的手势。灶边那队捧饭盆的螃蟹已经排过了街角。","R09":"你的掌心只剩一枚铜钱。她捏住钱沿，另一只手把空空的围裙口袋翻了个底朝天。","R10":"把纸朝灯一照，纸背透出自己画过的闸门和小船。她立刻有了把握。","R11":"整桌旧图纸和水闸模型全被鲸尾扫了下去，只用指尖按住画着小鲸鱼的纸角。","R12":"雨打着窗，她把你露在被子外的那只毛线袜又轻轻推了回去。","R13":"冰冷的雨挤进门缝。她拿整个后背抵住被撞开的门，两手分开撑得笔直，偷偷问你还要几秒。","R14":"沉入海底遗迹的深深把腮帮子鼓得圆圆的，正托腮研究系在钓线上的一张纸。","R15":"一只铜螃蟹老板，三张只有小鲸印的欠条，还有一摞已经吃空的碗。","R16":"洗碗轮值板上，她趁人没注意，把碗堆旁边那条代表自己的小鲸鱼擦掉了一半。","R17":"两份刚出锅的蛋包饭搭成了摇摇晃晃的双层塔。她说这叫一份大的。","R18":"一张饭票用到磨圆了边角，蓝线补过裂口，一排小孔还在往后延伸。","R19":"右手拿盆沿敲掉木偶的鼻子，左手翻过盆底挡石头，尾巴趁机按住了偷偷绕后的小蟹。","R20":"水车洗碗机的盖板一掀，她把扳手连同活儿一起交到你手上。","R21":"绕了半片海，她从家门口的井里探出脑袋，头顶还挂着一片海带。","R22":"一封从深海捞起的信，信里只有并排的两个水印。你的两根手指快要碰到它们了。","R23":"空碗里只剩她自己可怜巴巴的倒影。她盯着碗，碗也盯着她。","R24":"她把刚拔下来的大插头往怀里一抱，跑得比沿海的火车还快。","R25":"她把最后一只旧钢盆递出去。换到背后看，围裙结底下还藏了一只。","R26":"黑蓝深海里，她化成一头真正的蓝鲸，把一艘只够坐一人的木舟托到波峰。船灯下两弧水纹回应敲击。","A01":"天快亮时，她终于把自己也圈进了返航图。另一个圆留给你，船上这次放得下两个人。","A02":"饭铺早已打烊，两副碗筷却还热着。远处一盏船灯正从石拱下慢慢靠近。","M01":"一只热气腾腾的大包子掰成两半。她把馅儿更足的那半塞给你，另一半藏在自己手心。","M02":"她递来一只不锈钢饭盆。蓝壳小螃蟹坐得端端正正，像是早就商量好了。","M03":"镜头从水底仰望。深深稳稳站在水下，把湿绳往你手边递，身后的尾巴顶着逆流。","M04":"走廊窄得只容她一个人。深深往前一站，钢盆的窄边已经碰上木偶的护甲。","M05":"说好的事你还没听到。她背在身后的小指勾着一截海蓝线，另一头已经递到你手边。","T01":"她把旧饭盆扣在头上当盔，低头朝前顶，正用卷沿磕中迎面砸来的木偶拳头。盆沿下的眼睛认准了目标。","L01":"深深的早饭碗，卷沿磕出一个小缺，蛋黄是第一抹金。","L02":"上下两层的蓝漆提盒，旧铜扣和提梁，用来偷藏一张牌。","L03":"开饭时才想起来的备用筷子，箍上藏着一对小金星。","L04":"磨得发白的井绳绕在一只深蓝陶坠上，手握处有一圈旧补线。","L05":"她掰出最大的一弯锅巴，背后粘着没烤焦的几粒白饭。","L06":"老式渔漂落水后总会自己翻正，蓝漆掉了一块。","L07":"关门的黄铜铃，鲸尾形铃舌还卡着半截蓝布。","L08":"一架偏向你的旧秤，大的一份已经落到最低。","L09":"蓝色袖珍算盘中间那颗铜珠上的亮斑藏不住。","L10":"勺柄上系着白龙的银线和大小姐的橙花结，勺沿敲瘪了一小块。","P01":"圆肚小瓶里浮着金黄蛋花，绿葱花藏在塞子下面。","P02":"一瓶蓝得发亮的井水汽水，气泡把一颗白色弹珠顶到了瓶颈。","P03":"月牙形玻璃瓶里只装半瓶银白月光，另一半透出深海的蓝。","E01":"第三声还没落下。饭盆搁在膝间，勺柄的银线和橙花一晃，楼上两扇窗一起打开了。","E02":"水车已经转了半天，深深坐在轮顶，一手一只空碗，忽然想起自己忘了把碗放进去。","E03":"末班船的灯映在纸上。她把终点仔仔细细圈了两遍，口袋里又伸出两只蟹钳。","N01":"涅奥没说自己吃过。空盆底下，两道新鲜的刮痕在水色里发亮。","N02":"满铺都是没用过的亮盆。那只被姐姐敲了一个坑的，她抱得更紧了。","N03":"机关底板被她当场摸出来了。最小的那格里，深深还是给变戏法的人留了个饭团。","N04":"她把鳍耳贴到水面，听岸上等她的人敲两下，停一停，再敲两下。","N05":"灶火正好。锅铲快碰到嫩黄的蛋心时，一双筷子把它拦了下来。","N06":"围裙背面新放了一寸。深深蹑手蹑脚，正试着把尾巴从门缝里塞过去。","N07":"决斗场已经清空。深深把包翻了个底朝天，她最厉害的第一招得先找到勺子。","N08":"玻璃里也有一条鱼在喊人。她却回过头来，望向镜子旁边的你。","N09":"量了一整夜，返程票始终只有一张。到第三稿以后，她一直在改那把让人坐得舒服些的小椅子。"},"images":{"B01":"art/cards/B01.png","B02":"art/cards/B02.png","B03":"art/cards/B03.png","B04":"art/cards/B04.png","C01":"art/cards/C01.png","C02":"art/cards/C02.png","C03":"art/cards/C03.png","C04":"art/cards/C04.png","C05":"art/cards/C05.png","C06":"art/cards/C06.png","C07":"art/cards/C07.png","C08":"art/cards/C08.png","C09":"art/cards/C09.png","C10":"art/cards/C10.png","C11":"art/cards/C11.png","C12":"art/cards/C12.png","C13":"art/cards/C13.png","C14":"art/cards/C14.png","C15":"art/cards/C15.png","C16":"art/cards/C16.png","C17":"art/cards/C17.png","C18":"art/cards/C18.png","C19":"art/cards/C19.png","C20":"art/cards/C20.png","U01":"art/cards/U01.png","U02":"art/cards/U02.png","U03":"art/cards/U03.png","U04":"art/cards/U04.png","U05":"art/cards/U05.png","U06":"art/cards/U06.png","U07":"art/cards/U07.png","U08":"art/cards/U08.png","U09":"art/cards/U09.png","U10":"art/cards/U10.png","U11":"art/cards/U11.png","U12":"art/cards/U12.png","U13":"art/cards/U13.png","U14":"art/cards/U14.png","U15":"art/cards/U15.png","U16":"art/cards/U16.png","U17":"art/cards/U17.png","U18":"art/cards/U18.png","U19":"art/cards/U19.png","U20":"art/cards/U20.png","U21":"art/cards/U21.png","U22":"art/cards/U22.png","U23":"art/cards/U23.png","U24":"art/cards/U24.png","U25":"art/cards/U25.png","U26":"art/cards/U26.png","U27":"art/cards/U27.png","U28":"art/cards/U28.png","U29":"art/cards/U29.png","U30":"art/cards/U30.png","U31":"art/cards/U31.png","U32":"art/cards/U32.png","U33":"art/cards/U33.png","U34":"art/cards/U34.png","U35":"art/cards/U35.png","R01":"art/cards/R01.png","R02":"art/cards/R02.png","R03":"art/cards/R03.png","R04":"art/cards/R04.png","R05":"art/cards/R05.png","R06":"art/cards/R06.png","R07":"art/cards/R07.png","R08":"art/cards/R08.png","R09":"art/cards/R09.png","R10":"art/cards/R10.png","R11":"art/cards/R11.png","R12":"art/cards/R12.png","R13":"art/cards/R13.png","R14":"art/cards/R14.png","R15":"art/cards/R15.png","R16":"art/cards/R16.png","R17":"art/cards/R17.png","R18":"art/cards/R18.png","R19":"art/cards/R19.png","R20":"art/cards/R20.png","R21":"art/cards/R21.png","R22":"art/cards/R22.png","R23":"art/cards/R23.png","R24":"art/cards/R24.png","R25":"art/cards/R25.png","R26":"art/cards/R26.png","A01":"art/cards/A01.png","A02":"art/cards/A02.png","M01":"art/cards/M01.png","M02":"art/cards/M02.png","M03":"art/cards/M03.png","M04":"art/cards/M04.png","M05":"art/cards/M05.png","T01":"art/cards/T01.png","L01":"art/items/L01.png","L02":"art/items/L02.png","L03":"art/items/L03.png","L04":"art/items/L04.png","L05":"art/items/L05.png","L06":"art/items/L06.png","L07":"art/items/L07.png","L08":"art/items/L08.png","L09":"art/items/L09.png","L10":"art/items/L10.png","P01":"art/items/P01.png","P02":"art/items/P02.png","P03":"art/items/P03.png","E01":"art/story/E01.png","E02":"art/story/E02.png","E03":"art/story/E03.png","N01":"art/story/N01.png","N02":"art/story/N02.png","N03":"art/story/N03.png","N04":"art/story/N04.png","N05":"art/story/N05.png","N06":"art/story/N06.png","N07":"art/story/N07.png","N08":"art/story/N08.png","N09":"art/story/N09.png"},"linked":true};</script>
+<script>(function(){
+"use strict";
+const {cards,items,decks,drills,pack,events,talks,ancients,images,scenes}=ARCHIVE;
+const engine=makeDeepSeek(cards),{book,labels,price,step,valid}=engine;
+const $=id=>document.getElementById(id), q=x=>document.querySelectorAll(x);
+const plain=s=>String(s);
+const fee=(c,plus=false)=>plus?c.costPlus:c.cost;
+const coin=x=>'<span class="coin">'+x+'</span>';
+const code=c=>c.id+(c.up?"+":"");
+const typeText=c=>(c.pool==="常规"||c.pool==="初始"?c.rarity:c.pool)+" · "+c.type;
+const desc=(c,up=false,small=false)=>c[small?(up?"halfPlusText":"halfText"):(up?"plus":"text")];
+const classOf=c=>"r-"+(c.pool==="常规"?c.rarity:c.pool);
+const phone=()=>matchMedia("(max-width:880px)").matches;
+const name=x=>book[x.slice(0,3)].name+(x.endsWith("+")?"＋":"");
+const btn=(what,s,cls="",disabled=false,extra="")=>'<button data-do="'+what+'" class="'+cls+'" '+extra+(disabled?" disabled":"")+'>'+s+'</button>';
+const option=(val,text)=>'<option value="'+val+'">'+text+'</option>';
+const inside=(x,a)=>a.includes(x);
+let phase="book",selected="B04",category="",filtered=cards,timer,bag=decks[0].deck.slice();
+let arena,scenario,seed=7,chosen=[],target=0,history=[],full="",transient;
+let slot=null,roomConfig=null;
+function say(t){$("toast").textContent=t;$("toast").hidden=false;clearTimeout(timer);timer=setTimeout(()=>$("toast").hidden=true,2400)}
+function switchPage(page){
+ phase=page;
+ for(const el of q(".view"))el.hidden=el.id!==page;
+ for(const a of q("nav a")){
+   const on=a.hash==="#"+page;
+   a.classList.toggle("active",on);
+   if(on)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");
+ }
+ window.scrollTo(0,0);
+}
+function navigate(){
+ const [tmp,x]=location.hash.slice(1).split("/");
+ const page=inside(tmp,["book","play","build","story","notes","gallery","adventure"])?tmp:"book";
+ const hadDialog=$("modal").open;if(hadDialog)$("modal").close();
+ switchPage(page);
+ if(page==="book"){
+   if(x&&Object.hasOwn(book,x)){reset();focusCard(x,true,true)}
+   else renderIndex();
+ }else if(page==="play"){
+   const cfg=presets().find(d=>d.id===x);
+   if(cfg)start(cfg);else if(!arena)start(drills[0]);else renderPlay();
+ }else if(page==="build")renderBag();
+ else if(page==="gallery")gallery(x);
+ else if(page==="adventure")travel(x);
+}
+function go(route){
+ if(location.hash==="#"+route)navigate();else location.hash=route;
+}
+function close(){if($("modal").open)$("modal").close();$("modal").className="";transient=null}
+function modal(body,photo=false){
+ const m=$("modal");m.className=photo?"photo":"";
+ $("inside").innerHTML=body;
+ if(!m.open)m.showModal();m.scrollTop=0;
+}
+
+$("modal").onclick=e=>{if(e.target===$("modal"))close()};
+$("modal").oncancel=()=>{transient=null};
+$("yes").onclick=()=>{$("reply").textContent="门开了。她轻手轻脚挪到你旁边，半条被子立刻没了。"};
+$("wait").onclick=()=>{$("reply").textContent="她说好。等你出来，她已经靠着墙睡着了，手心捂着尾巴尖。"};
+$("breakfast").innerHTML='<button class="wideart" data-photo="egg" aria-label="放大早饭气氛稿"><img src="'+$("egg").src+'" alt="她还没松手"></button>';
+const searchable=Object.fromEntries(cards.map(c=>[c.id,[c.id,c.name,c.type,c.rarity,c.route,c.text,c.plus,c.halfText,c.halfPlusText,c.flavor,c.line,c.reason,c.skip,book[c.partner].name].join(" ").toLowerCase()]));
+function filter(){
+ const text=$("search").value.trim().toLowerCase(),source=$("rarity").value,route=$("route").value,cost=$("cost").value;
+ filtered=cards.filter(c=>(!category||c.type===category)&&(!text||searchable[c.id].includes(text))&&
+   (!source||(inside(source,["普通","罕见","稀有"])?c.pool==="常规"&&c.rarity===source:c.pool===source))&&
+   (!route||c.route===route)&&(!cost||plain(c.cost)===cost)&&(!$("halves").checked||c.halfText));
+ if(filtered.length&&!filtered.some(c=>c.id===selected))selected=filtered[0].id;
+ renderIndex();$("results").scrollTop=0;
+}
+function reset(){
+ for(const id of ["search","rarity","route","cost"])$(id).value="";
+ category="";$("halves").checked=false;filter();
+}
+function renderIndex(){
+ $("matches").textContent=filtered.length+" / 93";
+ for(const x of q("#types button"))x.setAttribute("aria-pressed",x.dataset.type===category?"true":"false");
+ $("results").innerHTML=filtered.length?filtered.map(c=>
+   '<button class="entry '+(c.id===selected?"current":"")+'" data-do="card/'+c.id+'" aria-pressed="'+(c.id===selected)+'">'+
+   '<span class="id">'+(ARCHIVE.linked?"":tiny(c.id))+c.id+'</span>'+coin(c.cost)+'<strong>'+c.name+'</strong><span class="half">'+(c.halfText?"半份":"")+'</span>'+
+   '<small class="'+classOf(c)+'">'+typeText(c)+'</small><small class="lane">'+c.route+'</small><span class="go">›</span></button>').join(""):
+   '<p class="empty">这几条筛选没有交集。换个词，或清空筛选看看。</p>';
+ showDetail();
+}
+function detailVersion(c,up){
+ const value=fee(c,up);
+ return '<section class="version"><small>'+(up?"升级后":"普通版")+'　·　'+value+' 费</small><p class="line1">'+desc(c,up)+'</p>'+
+   (c.halfText?'<p class="line2"><b>半份</b>　'+(up&&c.halfText===c.halfPlusText?"同上":desc(c,up,true))+'</p>':"")+'</section>';
+}
+function showDetail(){
+ const c=book[selected],ix=filtered.indexOf(c),d=$("detail");
+ d.hidden=!filtered.length;if(d.hidden)return;
+ d.innerHTML='<div class="row space"><span class="eyebrow">'+c.id+'　'+typeText(c)+'　'+c.route+'</span><div class="row">'+
+   btn("prev","←","navbtn",ix<1,'aria-label="上一张"')+btn("next","→","navbtn",ix>=filtered.length-1,'aria-label="下一张"')+'</div></div>'+
+   paint(c.id,"cardart")+'<h2>'+c.name+'</h2><blockquote>'+c.flavor+'</blockquote>'+detailVersion(c,false)+detailVersion(c,true)+
+   '<div class="pairnote"><p><b>搭档</b>'+btn("buddy/"+c.partner,book[c.partner].name,"link")+'　'+c.line+'</p>'+
+   '<p><b>先跳过</b>'+c.skip+'</p><p><b>升级理由</b>'+c.reason+'</p></div>'+
+   '<div class="row actions">'+btn("test/"+c.id,"上桌试用 ↗","prime")+btn("add/"+c.id,"加入牌组","add")+
+   btn("index","回到索引 ↑","link",false,'id="backIndex"')+'</div>';
+ d.scrollTop=0;
+}
+function focusCard(id,scroll=false,track=false){
+ if(!book[id])return;
+ selected=id;
+ if(!filtered.includes(book[id]))reset();
+ for(const b of q(".entry")){
+   const on=b.dataset.do==="card/"+id;
+   b.classList.toggle("current",on);b.setAttribute("aria-pressed",String(on));
+ }
+ showDetail();
+ const row=document.querySelector(".entry.current"),list=$("results");
+ if(row){
+  const box=row.getBoundingClientRect(),ext=list.getBoundingClientRect();
+  if(box.top<ext.top||box.bottom>ext.bottom)list.scrollTop+=box.top-ext.top-70;
+ }
+ if(scroll&&(phone()||track))$(phone()?"detail":"index").scrollIntoView({block:"start"});
+}
+$("resetFilters").onclick=reset;
+for(const id of ["search","rarity","route","cost","halves"])$(id).oninput=filter;
+$("types").onclick=e=>{if(e.target.dataset.type!=null){category=e.target.dataset.type;filter()}};
+function num(){$("num").textContent=bag.length}
+function renderBag(){
+ num();
+ $("size").textContent=bag.length+" 张";
+ const items=bag.map(x=>book[x.slice(0,3)]),amount=k=>items.filter(c=>c.type===k).length;
+ const halves=k=>items.filter(c=>c.type===k&&c.half.length).length;
+ $("composition").textContent="攻击 "+amount("攻击")+"　技能 "+amount("技能")+"　能力 "+amount("能力")+"　/　可分饭 "+halves("攻击")+" 攻、"+halves("技能")+" 技";
+ $("bag").innerHTML=bag.map((id,i)=>'<div class="bagline"><span class="id">'+String(i+1).padStart(2,"0")+'</span>'+
+   '<a class="name" href="#book/'+id.slice(0,3)+'"><small>'+id.slice(0,3)+'</small>'+name(id)+'</a>'+
+   btn("promote/"+i,id.endsWith("+")?"还原":"升级")+btn("up/"+i,"↑","",i===0,'aria-label="上移'+name(id)+'"')+
+   btn("down/"+i,"↓","",i===bag.length-1,'aria-label="下移'+name(id)+'"')+btn("remove/"+i,"×","",false,'aria-label="移除'+name(id)+'"')+'</div>').join("")||'<div class="empty">背包还空着。从全部牌里选几张试试。</div>';
+ $("startDeck").disabled=!bag.length;$("code").value=bag.join(" ");poolList();
+}
+function poolList(){
+ const key=$("bagSearch").value.trim().toLowerCase();
+ $("pool").innerHTML=cards.filter(c=>searchable[c.id].includes(key)).map(c=>'<div class="bagline"><span class="id">'+c.id+'</span>'+coin(c.cost)+
+    '<a class="name" href="#book/'+c.id+'">'+c.name+' <small>'+c.type+'</small></a>'+btn("add/"+c.id,"加入")+btn("add/"+c.id+"+","升级版")+'</div>').join("")||'<p class="empty">没有找到这张牌。</p>';
+}
+$("loadDeck").innerHTML=decks.map(d=>option(d.id,d.title)).join("");
+$("load").onclick=()=>{bag=decks.find(d=>d.id===$("loadDeck").value).deck.slice();renderBag();say("已载入预组")};
+$("bagSearch").oninput=poolList;
+$("clearDeck").onclick=()=>{bag=[];renderBag()};
+$("selectCode").onclick=()=>{$("code").focus();$("code").select()};
+$("import").onclick=()=>{
+ const xs=$("code").value.trim().toUpperCase().replaceAll("＋","+").split(/[\s,，、]+/).filter(Boolean);
+ if(!xs.length||xs.some(x=>!/^[A-Z][0-9]{2}\+?$/.test(x)||!book[x.slice(0,3)])){say("请检查编号。示例　B01 B02+ B04");return}
+ bag=xs;renderBag();say("读入 "+bag.length+" 张");
+};
+$("startDeck").onclick=()=>{
+ if(!bag.length)return;
+ const set=readGear();
+ roomConfig={id:"own",title:"我的背包",deck:bag.slice(),...set,hint:"按背包顺序发牌。可以保留原序重开，也可以随机洗牌。"};
+ go("play/own");
+};
+function solo(id,plus=false){
+ const c=book[id],other=c.partner;
+ slot={id:"single",card:id,title:"试用 · "+c.name,hint:"第一手放入本牌和搭档《"+book[other].name+"》。可切换本牌等级，测试用的弃牌堆和消耗堆各预放了一张牌。"+(c.pool==="联机"?" 联机只登记队友资源。":""),
+    deck:[id+(plus?"+":""),other,"B01","B02",c.id==="R26"?"U26":"C12","B01","B02","C13","B03","B04","C16","U06","C09"],discard:["C08"],gone:["C11"],
+    foes:[{name:"木偶",hp:73,plans:[[4,3],[11],[0,0,8],[18]]},{name:"螃蟹",hp:8,plans:[[3],[0],[6]]}]};
+ go("play/single");
+}
+function presets(){return [...drills,...decks,roomConfig,slot].filter(Boolean)}
+function chooser(){
+ $("case").innerHTML='<optgroup label="练习题">'+drills.map(d=>option(d.id,d.title)).join("")+'</optgroup>'+
+  '<optgroup label="预组与自由试牌">'+[...decks,roomConfig,slot].filter(Boolean).map(d=>option(d.id,d.title)).join("")+'</optgroup>';
+ $("case").value=scenario.id;
+}
+function start(sc,shuffle=false){
+ scenario=structuredClone(sc);
+ if(shuffle)scenario.seed=++seed;
+ if(shuffle)scenario.shuffle=true;
+ arena=engine.create(scenario);
+ chosen=[];history=[];full="";target=0;
+ chooser();renderPlay();
+}
+$("case").onchange=()=>go("play/"+$("case").value);
+$("restart").onclick=()=>start(scenario);
+$("shuffle").onclick=()=>start(scenario,true);
+$("undo").onclick=()=>{
+ if(!history.length)return;
+ const old=history.pop();
+ arena=old.arena;target=old.target;chosen=[];full="";renderPlay();
+};
+const meter=(name,value,cls="")=>'<span>'+name+' <strong class="'+cls+'">'+value+'</strong></span>';
+function flags(){
+ const id=scenario.id,s=arena;let v=returnTo&&id==="single"&&scenario.card===returnTo?btn("returnPhoto","回到这幅画","link"):"";
+ if(id==="half")v+=btn("hp",s.foes[0].max===7?"改成 6 血":"改成 7 血")+btn("intent",scenario.foes[0].plans[0][0]===3?"改为来袭 4":"改为来袭 3");
+ if(id==="spoon")v+=btn("crab","改为来袭 "+({7:8,8:11,11:7})[scenario.foes[0].plans[0][0]]);
+ if(id==="fork")v+=btn("intent",scenario.foes[0].plans[0][0]===12?"改为来袭 13":"改为来袭 12");
+ if(id==="half"||id==="whale"||id==="single"){
+   const cid=id==="half"?"B02":id==="whale"?"R26":scenario.card;
+   const yes=scenario.deck.find(t=>t.slice(0,3)===cid).endsWith("+");
+   v+=btn("change/"+cid,(yes?"还原":"升级")+book[cid].name);
+ }
+ return v;
+}
+function toggleFlag(what,cid){
+ const c=structuredClone(scenario);c.shuffle=false;
+ if(what==="crab")c.foes[0].plans[0][0]=({7:8,8:11,11:7})[c.foes[0].plans[0][0]];
+ if(what==="hp")c.foes[0].hp=c.foes[0].hp===7?6:7;
+ if(what==="intent"){
+   const n=c.id==="half"?3:12;
+   c.foes[0].plans[0][0]=c.foes[0].plans[0][0]===n?n+1:n;
+ }
+ if(what==="change"){
+   const i=c.deck.findIndex(t=>t.slice(0,3)===cid);
+   c.deck[i]=c.deck[i].endsWith("+")?cid:cid+"+";
+ }
+ start(c);
+}
+const byUid=uid=>arena.hand.find(c=>c.uid===uid);
+function pairable(a,b){
+ return a&&b&&book[a.id].type!==book[b.id].type&&book[a.id].half.length&&book[b.id].half.length;
+}
+function selectCard(uid){
+ if(arena.result)return;
+ if(chosen.includes(uid))chosen=chosen.filter(v=>v!==uid);
+ else if(chosen.length===1&&pairable(byUid(chosen[0]),byUid(uid))&&arena.shares<arena.quota&&!arena.forbidden)chosen.push(uid);
+ else chosen=[uid];
+ full="";renderPlay();
+ if(phone()&&chosen.length){
+   const el=$("act"),r=el.getBoundingClientRect();
+   if(r.bottom>innerHeight-5||r.top<60)el.scrollIntoView({block:"center"});
+ }
+}
+function face(c){
+ const d=book[c.id],s=arena,on=chosen.includes(c.uid),paired=chosen.length===1&&pairable(c,byUid(chosen[0]))&&s.shares<s.quota&&!s.forbidden;
+ const base=fee(d,c.up),money=price(arena,c);
+ return '<button data-do="hand/'+c.uid+'" data-card="'+c.id+'" aria-pressed="'+on+'" class="handcard '+(paired?"pairable ":"")+(money>arena.energy?"poor":"")+'">'+
+  coin(base==="X"?"X":money)+tiny(c.id)+'<span><strong>'+labels(c)+'</strong><span class="sub">'+d.type+(c.wet===s.turn?" · 刚捞起":"")+(c.temp?" · 临时":"")+(c.hold===s.turn?" · 已保留":"")+'</span></span>'+
+  '<span class="desc">'+desc(d,c.up)+(d.halfText?'<span class="second">半份　'+desc(d,c.up,true)+'</span>':"")+'</span></button>';
+}
+function intent(e){
+ if(e.hp<=0)return "已退场";
+ const hit=Math.floor(e.hit*(e.weak?0.75:1));
+ return (e.times?"来袭 "+hit+(e.times>1?" × "+e.times:""):"这轮不攻击")+(e.armor?"　格挡 "+e.armor:"")+(e.weak?"　虚弱 "+e.weak:"")+(e.vuln?"　易伤 "+e.vuln:"");
+}
+function statusView(){
+ const s=arena,hit=s.foes.reduce((n,e)=>n+engine.incoming(e),0),remaining=Math.max(0,s.quota-s.shares);
+ return '<div class="meter row">'+meter("回合",s.turn)+meter("生命",s.hp)+meter("能量",s.energy,"energy")+
+   meter("本轮已打",s.dmg)+meter("格挡",s.block,"guard")+meter("来袭",hit,hit+s.debt>s.block?"danger":"")+
+   meter("可分饭",s.forbidden?0:remaining)+(s.debt?meter("欠账",s.debt,"danger"):"")+
+   (s.str?meter("力量",s.str):"")+(s.dex?meter("敏捷",s.dex):"")+'</div>'+
+   '<div class="row opponents">'+s.foes.map((e,i)=>btn("target/"+i,'<strong>'+e.name+'　'+e.hp+' / '+e.max+'</strong><span>'+intent(e)+'</span>',"foe",e.hp===0||s.result!=="",'aria-pressed="'+(i===target)+'"')).join("")+'</div>';
+}
+function tally(cmd){
+ // 仅预演不依赖未知牌序的即时数值。遇到选择或隐藏抽取，留给实际出牌。
+ const r=step(arena,cmd);
+ if(!r.state)return "";
+ const t=r.state;
+ return '<div class="tally">本次打掉 '+(t.total-arena.total)+' 血　格挡 +'+(t.block-arena.block)+'　剩 '+t.energy+' 费</div>';
+}
+function preview(){
+ const s=arena,parts=chosen.map(byUid);
+ if(!parts.length)return '<h3>这一费，分不分？</h3><p>点一张看整份。再点一张不同类型的半份牌，试试合付一费。</p><small>先技能后攻击。再点已选的牌就能松手。</small>';
+ const pair=parts.length===2;
+ if(pair&&book[parts[0].id].type==="攻击")parts.reverse();
+ const error=valid(s,{ids:chosen,target,full});
+ const up=pair&&s.boost,boostBoth=engine.balance(s,parts);
+ let v='<div class="row space"><h3>'+(pair?"分饭 · "+engine.splitFee(s)+" 费":labels(parts[0])+" · "+price(s,parts[0])+" 费")+'</h3>'+btn("clear","松手","link")+'</div>';
+ if(pair&&s.p.whale&&!s.shares&&!up){
+   v+='<p class="textgold">蓝鲸形态，哪边吃整份？</p><div class="btns">'+["","技能","攻击"].map(x=>btn("full/"+x,x||"照旧","",false,'aria-pressed="'+(full===x)+'"')).join("")+'</div>';
+ }
+ if(boostBoth)v+='<p class="textgold">偏心秤把另一张也临时升了级。</p>';
+  if(pair&&s.moon)v+='<p class="textgold">半瓶月光，这一对不花能量，两边都吃整份。</p>';
+  const instructions=parts.map(part=>{
+    const c=boostBoth&&!part.up?{...part,up:true}:part;
+   const asHalf=pair&&!up&&full!==book[c.id].type;
+   return [c,asHalf,engine.rules(c,asHalf)];
+ });
+ let helpers=s.hand.filter(c=>c.id==="T01").length, uncertain=false;
+ let q=s.hand.length-parts.length;
+ for(const [c,half,ops] of instructions){
+   v+='<p>'+(pair?'<b class="textgold">'+labels(c)+(half?"半份":"整份")+'　</b>':"")+desc(book[c.id],c.up,half)+'</p>';
+   if(ops.some(x=>x.when==="help"||x.op==="drum")){
+     v+='<p class="textgold">'+(uncertain?"技能结算后，若手里有补就自动顶班。":helpers?"自动消耗一张补来顶班。":"没有补，只结算基础效果。")+'</p>';
+   }
+   if(ops.some(x=>x.when==="low"))v+='<p class="textgold">离手后剩 '+q+' 张，'+(q<=1?"能收桌。":"还不能收桌。")+'</p>';
+   for(const {op,n} of ops){
+     if(op==="make"||op==="gold")helpers+=n;
+     if(op==="fish"&&s.deck.at(-1)?.id==="T01")helpers++;
+     if(["draw","sink","bury"].includes(op)||(op==="fish"&&(n>1||s.p.echo||s.deck.at(-1)?.think)))uncertain=true;
+   }
+ }
+ if(pair&&!s.shares){
+   const bonus=[];
+   if(s.relics.includes("L01")||s.relics.includes("L02"))bonus.push("下轮留一张补");
+   if(s.p.whale)bonus.push("浪伤 "+s.p.whale);
+   if(s.p.apron)bonus.push("护食挡 "+s.p.apron);
+   if(s.p.ticket)bonus.push("回 "+s.p.ticket+" 费");
+   if(bonus.length)v+='<small>'+bonus.join("　·　")+'</small>';
+ }
+ if(!pair&&parts[0].id==="T01"&&s.debt)v+='<p class="textgold">本次可减 '+Math.min(s.debt,s.rate)+' 点旧账。</p>';
+ if(s.foes.length>1)v+='<p class="mute">当前目标　'+s.foes[target].name+'</p>';
+ const dual=!pair&&parts[0].id==="T01";
+ const buttons=dual&&!s.p.both?btn("act/hit","敲盆","prime",!!error)+btn("act/block","盖盆","prime",!!error):
+  btn("act/hit",pair?"确认分饭":dual?"敲盆也盖盆":"打出整份","prime",!!error);
+ const blind=instructions.some(([,small,ops])=>ops.some(x=>["draw","pair","dive","reset","think","twin","bury","hold","sink","trash","return","cash"].includes(x.op)||(x.op==="fish"&&x.n>1)));
+ if(!error&&!blind&&!dual&&!(s.p.open&&s.helped===0))v+=tally({ids:chosen,target,full});
+ if(!pair&&!s.forbidden&&s.shares<s.quota&&engine.splitFee(s)<=s.energy){
+   const others=s.hand.filter(x=>pairable(parts[0],x));
+   if(others.length)v+='<div class="friends"><small>选一张一起分饭</small><div class="btns">'+others.map(c=>btn("hand/"+c.uid,labels(c))).join("")+'</div></div>';
+ }
+ return v+(error?'<p class="red">'+error+'</p>':"")+'<div class="row confirm" id="act">'+buttons+'</div>';
+}
+const listZone=xs=>xs.length?xs.map(c=>labels(c)).join("、"):"空";
+function sideInfo(){
+ const s=arena,last=s.deck.at(-1),a=s.ally;
+ const state=[];
+ if(s.next.patches)state.push("下回合有补");
+ if(s.next.draw)state.push("多抽 "+s.next.draw);
+ if(s.next.energy)state.push("额外能量 "+s.next.energy);
+ if(s.next.fish)state.push("先捞 "+s.next.fish);
+ if(s.next.carry)state.push("保留格挡");
+ const active=[];
+ if(s.boost)active.push(s.moon?"下一对免费，都是整份":"下一对都是整份");
+ if(s.quiet)active.push("本轮不能再抽牌");
+ if(s.delay)active.push("漏伤转为新账，每补抵 "+s.delay);
+ if(s.spikes)active.push("每段反击 "+s.spikes);
+ if(s.forbidden)active.push("本轮不能分饭");
+ if(s.debt)active.push("结束回合先还 "+s.debt+" 点旧账，亲手补一次抵 "+s.rate);
+ const extra=s.active.map(c=>'<li><b>'+labels(c)+'</b>　'+desc(book[c.id],c.up)+'</li>').join("");
+ return '<div class="after"><p><b class="textgold">堆底　'+(last?labels(last):"空")+'</b>　抽牌堆 '+s.deck.length+' · 弃牌 '+s.bin.length+' · 消耗 '+s.gone.length+'</p>'+
+   (last?'<p>'+desc(book[last.id],last.up)+'</p>':"")+
+   '<p>本轮捞起 '+s.fished+'　顶班 '+s.helped+'　亲手补 '+s.patched+'</p>'+
+   (active.length?'<p class="textgold">'+active.join(" · ")+'</p>':"")+(state.length?'<p>已预备　'+state.join(" · ")+'</p>':"")+
+   (s.active.length?'<p>能力　'+listZone(s.active)+'</p>':"")+
+   (Object.values(a).some(Boolean)?'<p>同伴记录　本轮格挡 '+a.block+'，累计送补 '+a.normal+'、升级补 '+a.gold+'、捞牌 '+a.fish+'、额外抽牌 '+a.draw+'</p>':"")+
+   '<p id="point">'+s.log.at(-1)+'</p></div>'+
+   '<details><summary>遗物、药水与能力</summary><ul class="zone">'+items.filter(x=>s.relics.includes(x.id)||s.potions.includes(x.id)).map(x=>'<li>'+tiny(x.id)+'<b>'+x.name+'</b>　'+x.effect+'</li>').join("")+extra+'</ul></details>'+
+   '<details><summary>剩牌与记录</summary><p>抽牌堆按编号排列　'+listZone(s.deck.slice().sort((a,b)=>code(a).localeCompare(code(b))))+'</p><p>弃牌堆　'+listZone(s.bin)+'</p><p>消耗堆　'+listZone(s.gone)+'</p><ol id="log">'+s.log.map(t=>'<li>'+t+'</li>').join("")+'</ol></details>';
+}
+function renderPlay(){
+ const s=arena;
+ if(!s.foes[target]?.hp)target=Math.max(0,s.foes.findIndex(e=>e.hp>0));
+ $("undo").disabled=!history.length;
+ const hint=scenario.shuffle?"已重洗，种子 "+scenario.seed+"。本次不按题面发牌。":scenario.hint;
+ $("table").innerHTML='<div class="notice row space"><p><b>'+scenario.title+'</b>　'+hint+'</p><div class="btns">'+flags()+'</div></div>'+
+ statusView()+supplies(s)+'<div class="playgrid"><div id="tray">'+(s.result?'<div class="result"><h2>'+(s.result==="win"?"收工！":"这回没接住")+'</h2><p>'+(s.result==="win"?"“人，你刚刚看见没？那一下，咻！”":"“人，别急。这张图我改一笔。”")+'</p><div class="row tableend">'+btn("again","再试一次","prime")+btn("rollback","撤回上一步","",!history.length)+'</div></div>':
+   '<div class="row space"><h3>手牌 <small>'+s.hand.length+' / 10</small></h3><small>堆底　'+(s.deck.length?labels(s.deck.at(-1)):"空")+'</small></div><div class="hand">'+(s.hand.map(face).join("")||'<p class="empty">桌上收干净了。</p>')+'</div>')+
+   '<div class="row space tableend"><a class="quiet" href="#notes">分饭和顶班怎么结算？</a>'+btn("asBag","把这副牌拿去改","link")+'</div></div>'+
+   '<aside class="choicepanel" id="panel">'+(s.result?'<h3>共打掉 '+s.total+' 点生命</h3>':preview()+'<div class="row space">'+btn("end","结束回合")+btn("rollback","撤回","link",!history.length)+'</div>')+sideInfo()+'</aside></div>';
+}
+function act(cmd){
+ const res=step(arena,cmd);
+ if(res.error)return say(res.error);
+ if(res.need){
+   transient={cmd,need:res.need,ids:[]};promptPick();return;
+ }
+ close();history.push({arena,target});arena=res.state;
+ chosen=[];full="";renderPlay();
+ if(phone())document.querySelector(".meter").scrollIntoView({block:"start"});
+}
+function promptPick(){
+ const {need,ids}=transient;
+ modal('<h3>'+need.title+'</h3><p class="mute">'+(need.optional?"至多":"请选择")+" "+need.n+' 张。数字表示本次选择中的位置。</p>'+
+    need.list.map((c,i)=>btn("choose/"+c.uid,coin(fee(book[c.id],c.up))+'<strong>'+labels(c)+' <small>· '+(i+1)+'</small></strong><span class="desc">'+desc(book[c.id],c.up)+'</span>',"pick",false,'aria-pressed="'+ids.includes(c.uid)+'"')).join("")+
+    '<div class="row foot">'+btn("commit","确认选择","prime",!need.optional&&ids.length!==need.n)+btn("close","撤销这次出牌")+'</div>');
+}
+function pick(uid){
+ const x=transient;
+ if(x.ids.includes(uid))x.ids=x.ids.filter(i=>i!==uid);
+ else{if(x.ids.length>=x.need.n)x.ids.shift();x.ids.push(uid)}
+ for(const b of q(".pick"))b.setAttribute("aria-pressed",String(x.ids.includes(Number(b.dataset.do.split("/")[1]))));
+ document.querySelector('[data-do="commit"]').disabled=!x.need.optional&&x.ids.length!==x.need.n;
+}
+function commit(){
+ const {cmd,ids}=transient;
+ act({...cmd,picks:[...(cmd.picks||[]),ids]});
+}
+function study(){
+ const op=pack.open;
+ const rows=[["旧稿",op.early.任意],["第一顿饭",op.B00.任意],["只打整份",op.B00.整份],["分一次",op.B00.分一次],...["B01","B02","B03","B04"].map(k=>["升 "+book[k].name,op[k].任意])];
+ const table=(head,body)=>'<div class="scroll-x"><table><tr>'+head.map(t=>'<th>'+t+'</th>').join("")+'</tr>'+body.map(r=>'<tr>'+r.map(v=>'<td>'+v+'</td>').join("")+'</tr>').join("")+'</table></div>';
+ const four=decks.concat([{id:"noWhale",title:"分饭，鲸换围裙"}]).map(d=>{
+   const v=pack.long[d.id];return [d.title,...["damage","loss","shares","fished","paid","helpers"].map(k=>v[k].toFixed(1))];
+ });
+ $("study").innerHTML='<p>深深能把五分成三和二，手一伸，三在你这边。基础攻击打六，防御挡五。把两张一起交给她，只用一费，打三、挡三。</p>'+
+ '<div class="row"><a class="btn prime" href="#play/half">从两张牌开始 ↗</a><a href="#play/fork">重开完整起手</a></div>'+
+ '<h2>先记住四件事</h2>'+
+ '<p><b>分饭</b>　每回合一次，选一张有半份的攻击和一张有半份的技能合付一费。两张同时离手，先技能后攻击，只读各自半份。组合算两张牌，结算完再弃。32 种能分，共 255 对。</p>'+
+ '<p><b>顶班</b>　饭盆开场送一张《我补！》，每回合第一次分饭后，下回合再送一张。亲手打能敲或挡。带顶班的整份牌会先消耗手里一张补来加强自己，先用普通补。没有补照样做基本动作。</p>'+
+ '<p><b>捞起</b>　抽牌堆底牌常亮。沉底把原件压到最下方，捞起从那里拿牌。空堆不洗，满手不捞，禁止抽牌也能捞。普通抽走不会触发捞起。</p>'+
+ '<p><b>收桌</b>　本牌离手后至多剩一张，就能触发。先判定，再执行牌里的增减手牌。写明手牌为空的要一张都不剩。</p>'+
+ '<details><summary>遗物、药水、费用和先后顺序</summary>'+items.map(x=>'<p><b>'+x.name+' · '+x.rarity+'</b>　'+x.effect+' '+x.note+'</p>').join("")+
+ '<p>初始生命 74，三费，每轮抽五张，手牌上限十张。四打击、四防御、看我的、你先吃，共十张。第一顿补不占五张。回合开始时先收预备的补和临时牌，再捞再抽。手满后停止抽和捞，生成牌放不下则进弃牌堆。</p>'+
+ '<p>每段普通伤害加力量，易伤再乘 1.5 向下取整。普通格挡加敏捷。固定效果不吃这些加成，固定伤害照样先扣格挡。虚弱使敌人每段攻击乘 0.75 向下取整。先结算旧账，再处理本轮来袭。</p>'+
+ '<p>费用减免只影响整张打出。蓝鲸允许首对选一张吃整份，双整份生效时不多读一次。已经发生的首次不会补发。多张蓝鲸只叠浪伤。临时牌在回合结束时移除。</p></details>'+
+ '<h2>只多打一点</h2><p>同一手五张牌，加上饭盆带来的补。闸门 88 血。先保自己不掉血，再看这轮能打掉多少。</p>'+
+ '<details><summary>打完再看两种走法</summary>'+table(["来袭","整份最高伤害","分饭最高伤害"],pack.fork)+
+ '<p>十二点时，盖盆、防御、你先吃、看我的。新补用来顶班，正好打十二挡十二。</p><p>十三点时，先盖盆，趁手里没有补就打看我的。你先吃再送来一个盆，继续盖头。最后打击与防御分饭，打十一挡十三。</p></details>'+
+ '<h2>把勺子交给谁？</h2><p>铁蟹有二十九点血。深深只剩一费，饭盆和偏心秤都带在身上。先不掉血，再试着把这一轮的伤害打高。</p>'+
+ '<p><a class="btn prime" href="#play/spoon">有事敲三下 ↗</a></p>'+
+ '<details><summary>打过再看两扇窗的区别</summary>'+table(["来袭","不敲盆","喊留白","喊大小姐"],pack.spoon)+
+ '<p>来袭七点，喊大小姐多拿一费。用补盖头，整打看我的，再分掉升级打击和防御。偏心秤把防御也升到四挡，合计打十三挡七。</p>'+
+ '<p>换成八点，那一手正好漏一点。留白一伸翅膀，八点全挡住了。出门的补可以敲下去，再打一张升级打击，打十二。大小姐这边可以敲盆、你先吃、再敲盆，最后分掉攻击和防御，正好打十一挡八。</p>'+
+ '<p>只比较首轮。横线表示没有无伤走法，零表示能无伤但打不出伤害。不同路线可能在下回合多领一张补。</p></details>'+
+ '<h2>出门带了一顿饭</h2><p>十张实体牌选五张，再看余下五张最底下是哪张，共 1,260 种。每种枚举合法出牌顺序和提前停手。两项门槛必须在同一条路上达成。以下为能做到的起手数。</p>'+
+ table(["选择","打12挡10","打9挡13","打15挡6","最高伤害均值"],rows.map(([t,v])=>[t,v["12/10"],v["9/13"],v["15/6"],v.hit.toFixed(2)]))+
+ '<p>旧稿没有开场的《我补！》。本稿给她带了一顿饭。强制分饭会让十种缺搭档的起手无解，最高伤害按零计。任选、只整打、分一次的可行起手会重合。</p>'+
+ '<h2>四套牌加上原装饭盆</h2>'+table(["八轮均值","打掉","掉血","分饭","捞牌","亲手补","顶班"],four)+
+ '<p>每套固定种子 1 到 64，各走八轮。闸门按十、五乘二、十四、休息叠七甲循环。出牌策略只看当下，偏好分饭、过牌和能力牌。选牌时取第一个合法目标，可选项跳过。末行只把蓝鲸形态换成了第二张围裙兜住。</p>'+
+ '<p>试算用来比较启动代价与资源去向，无法推算实机胜率。没有模拟事件、原版遗物、完整怪物行为或真实队友。联机牌只记录送出的资源。本册的演练独立运行，未接入游戏。</p>';
+}
+document.addEventListener("click",e=>{
+ const photo=e.target.closest("[data-photo]");
+ if(photo){art(photo.dataset.photo);return}
+ const b=e.target.closest("button[data-do]");if(!b||b.disabled)return;
+ const [cmd,x]=b.dataset.do.split("/"),i=Number(x);
+ switch(cmd){
+ case "close":close();break;
+ case "card":focusCard(x,true);break;
+ case "buddy":focusCard(x);break;
+ case "prev":case "next":{const ix=filtered.indexOf(book[selected])+(cmd==="prev"?-1:1);if(filtered[ix])focusCard(filtered[ix].id);break}
+ case "index":$("index").scrollIntoView();break;
+ case "test":returnTo=phase==="gallery"?x:"";solo(x,phase==="gallery"&&cardFaces&&$("printPlus").checked);break;
+ case "add":bag.push(x);num();if(phase==="build")renderBag();say("已装入《"+name(x)+"》　共 "+bag.length+" 张");break;
+ case "remove":bag.splice(i,1);renderBag();break;
+ case "promote":bag[i]=bag[i].endsWith("+")?bag[i].slice(0,3):bag[i]+"+";renderBag();break;
+ case "up":case "down":{const j=i+(cmd==="up"?-1:1);[bag[i],bag[j]]=[bag[j],bag[i]];renderBag();break}
+ case "asBag":{
+    bag=scenario.deck.slice();num();
+    setGear(arena.relics,scenario.potions||[]);
+    go("build");break;
+ }
+ case "hand":selectCard(i);break;
+ case "call":act({item:"L10",sister:x});break;
+ case "drink":act({item:x});break;
+ default:albumClick(cmd,x);break;
+ case "hp":case "intent":case "crab":case "change":toggleFlag(cmd,x);break;
+ case "target":target=i;renderPlay();break;
+ case "clear":chosen=[];full="";renderPlay();if(phone())$("tray").scrollIntoView();break;
+ case "full":full=x;renderPlay();break;
+ case "act":act({ids:chosen,mode:x,full,target});break;
+ case "choose":pick(i);break;
+ case "commit":commit();break;
+ case "end":act({end:true});break;
+ case "again":start(scenario);break;
+ case "rollback":$("undo").click();break;
+ }
+});
+window.addEventListener("hashchange",navigate);
+// 此文件随 cards.js 一起打包，在同一闭包中使用卡牌、旅途与对话框。
+const itemIndex=Object.fromEntries(items.map(x=>[x.id,x]));
+const subtitles={B:"初始",C:"普通",U:"罕见",R:"稀有",A:"先古",M:"联机",T:"衍生"};
+const portal=makeJourney(cards,events,talks);
+const stills=[
+ ...cards.map(c=>({id:c.id,title:c.name,group:"cards",tag:typeText(c),hint:c.flavor,search:searchable[c.id]})),
+ ...items.map(x=>({id:x.id,title:x.name,group:"items",tag:x.rarity+" · "+x.kind,hint:x.flavor,search:x.effect+x.note})),
+ ...events.map(x=>({id:x.id,title:x.title,group:"story",tag:x.place,hint:x.text.at(-1),search:x.text.join(" ")})),
+ ...ancients.map(a=>{
+   const ts=talks.filter(t=>t.id===a.key),t=ts[0];
+   return {id:a.id,title:t.title,group:"story",tag:"先古之民 · "+t.name,hint:t.lines.at(-1).line,search:ts.flatMap(t=>t.lines).map(l=>l.line).join(" ")};
+ }),
+ {id:"egg",title:"等一下，我在松了",group:"story",tag:"人物 · 海巷清晨",hint:"她真在松。一根指头，一根指头地松。"},
+ {id:"door",title:"那，鱼能进来吗",group:"story",tag:"人物 · 门外",hint:"刚才那两下是尾巴敲的。"}
+];
+const works=Object.fromEntries(stills.map(x=>[x.id,x]));
+const photoUrl=new Map();
+// 只在图片靠近视口时才读取本地文件或解码内嵌资源。离开视口后可由浏览器回收像素。
+const nearView=typeof IntersectionObserver==="function"?new IntersectionObserver(entries=>{
+ for(const entry of entries){
+   const el=entry.target;
+   if(!el.isConnected){nearView.unobserve(el);continue}
+   if(entry.isIntersecting){if(!el.hasAttribute("src"))el.src=srcOf(el.dataset.defer)}
+   else if(el.hasAttribute("src"))el.removeAttribute("src");
+ }
+},{rootMargin:"100px 0px"}):null;
+function deferred(id){
+ return nearView?'data-defer="'+id+'"':'src="'+srcOf(id)+'"';
+}
+if(nearView){
+ const scan=(node,add)=>{
+   if(node.nodeType!==1)return;
+   const watch=img=>add?nearView.observe(img):nearView.unobserve(img);
+   if(node.matches("img[data-defer]"))watch(node);
+   node.querySelectorAll("img[data-defer]").forEach(watch);
+ };
+ new MutationObserver(changes=>{
+   for(const record of changes){
+     record.removedNodes.forEach(n=>scan(n,false));
+     record.addedNodes.forEach(n=>scan(n,true));
+   }
+ }).observe(document.querySelector("main"),{subtree:true,childList:true});
+}
+let categoryArt="cards",series="",onWall=[],viewed="",sequence=[],cardFaces=false,returnTo="";
+function srcOf(id){
+ if(id==="egg"||id==="door")return $(id).src;
+ if(!images[id])return "";
+ if(ARCHIVE.linked)return images[id];
+ if(!photoUrl.has(id)){
+   const bytes=Uint8Array.fromBase64?Uint8Array.fromBase64(images[id]):fromBinary(atob(images[id]));
+   photoUrl.set(id,URL.createObjectURL(new Blob([bytes],{type:"image/webp"})));
+ }
+ return photoUrl.get(id);
+}
+function fromBinary(binary){
+ const bytes=new Uint8Array(binary.length);
+ for(let i=0;i<binary.length;i++)bytes[i]=binary.charCodeAt(i);
+ return bytes;
+}
+function tiny(id){
+ return images[id]?'<img class="tiny" loading="lazy" decoding="async" '+deferred(id)+' alt="">':"";
+}
+function paint(id,cls="sceneart"){
+ if(!images[id]&&id!=="egg"&&id!=="door")return "";
+ const source=(cls==="iconart"||cls==="buttonicon")?deferred(id):'src="'+srcOf(id)+'"';
+ return '<button type="button" class="'+cls+'" data-photo="'+id+'" aria-label="放大'+works[id].title+'"><img '+source+' decoding="async" alt="'+(scenes[id]||works[id].title)+'"></button>';
+}
+function art(id,keep=false){
+ const e=works[id],src=srcOf(id);if(!e||!src)return;
+ if(!keep)sequence=(phase==="gallery"&&onWall.includes(id)?onWall:stills.filter(z=>z.group===e.group&&(images[z.id]||z.id==="egg"||z.id==="door")).map(z=>z.id)).slice();
+ viewed=id;
+ const idx=sequence.indexOf(id),it=itemIndex[id];
+ let info="",jump="";
+ if(book[id]){
+    info=e.hint;
+    jump='<a class="btn" href="#book/'+id+'">看牌文</a>'+btn("test/"+id,"上桌 ↗","prime");
+ }else if(it){
+    info=it.effect+"　"+it.flavor;
+    jump='<a class="btn" href="#build">去组牌</a>';
+ }else{
+    info=e.hint;
+    jump='<a class="btn" href="'+(images[id]?"#adventure/"+id:"#story")+'">读这一段 ↗</a>';
+ }
+ modal('<div class="lightbox"><img data-do="close" alt="'+e.title+'" src="'+src+'"><div class="matte"><div class="row space"><div><small>'+(images[id]?id+"　":"")+e.tag+'　'+(idx+1)+' / '+sequence.length+'</small><h3>'+e.title+'</h3></div><div class="row">'+
+   btn("slide/-1","←","",sequence.length<2,'aria-label="上一幅"')+btn("slide/1","→","",sequence.length<2,'aria-label="下一幅"')+jump+btn("close","关闭")+'</div></div><p>'+info+'</p></div></div>',true);
+}
+function turnPage(by){
+ if(!sequence.length)return;
+ art(sequence[(sequence.indexOf(viewed)+by+sequence.length)%sequence.length],true);
+}
+window.addEventListener("keydown",e=>{
+ if(!$("modal").open||!$("modal").classList.contains("photo"))return;
+ if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault();turnPage(e.key==="ArrowLeft"?-1:1)}
+});
+$("inside").addEventListener("click",e=>{if(e.target.closest("a[href],img[data-do=close]"))close()});
+let touchPoint=null;
+$("inside").addEventListener("touchstart",e=>{
+ touchPoint=$("modal").classList.contains("photo")&&e.touches.length===1?{x:e.touches[0].clientX,y:e.touches[0].clientY}:null;
+},{passive:true});
+$("inside").addEventListener("touchend",e=>{
+ if(!touchPoint||!e.changedTouches.length)return;
+ const x=e.changedTouches[0].clientX-touchPoint.x,y=e.changedTouches[0].clientY-touchPoint.y;
+ touchPoint=null;
+ if(Math.abs(x)>58&&Math.abs(x)>Math.abs(y)*1.7){if(e.cancelable)e.preventDefault();turnPage(x>0?-1:1)}
+},{passive:false});
+function faceText(text){
+ return text.replace(/《[^》]+》＋?|\d+ (?:点(?:固定)?(?:伤害|格挡|能量|欠账)?|张牌?|层(?:虚弱|易伤|力量|敏捷)|次|费)|加入手牌|指定队友|下回合|本回合|差额扣血/g,part=>'<span class="together">'+part+'</span>');
+}
+function wallSource(id){
+ return ARCHIVE.linked?deferred(id):'src="'+srcOf(id)+'"';
+}
+function cardFace(c){
+ const up=$("printPlus").checked;
+ const tags='<span class="trim">'+c.type+'　·　'+typeText(c).split(" · ")[0]+'</span>';
+ const heads='<span class="facename"><b>'+fee(c,up)+'</b><strong>'+c.name+(up?"＋":"")+'</strong><span aria-hidden="true">✦</span></span>';
+ const rules='<span class="facerules"><span>'+faceText(desc(c,up))+'</span>'+(c.halfText?'<span class="smallbowl"><b>半份</b> '+faceText(desc(c,up,true))+'</span>':"")+'</span>';
+ return '<article class="piece faceframe"><button class="facemat '+(up?"faceplus ":"")+'face-'+c.type+'" data-photo="'+c.id+'" aria-label="放大'+c.name+'">'+
+   heads+'<img '+wallSource(c.id)+' alt="'+c.name+'" loading="lazy" decoding="async">'+tags+rules+
+   '<span class="facefoot">'+c.id+'　　　✧　　　'+c.route+'</span></button>'+
+   '<div class="faceoptions row space"><a href="#book/'+c.id+'">读搭配　→</a>'+btn("singleFace/"+c.id,"上桌试用","link")+'</div></article>';
+}
+function backToArt(){
+ if(!returnTo)return;
+ const id=returnTo;returnTo="";categoryArt="cards";go(cardFaces?"gallery/faces":"gallery/cards");
+ const open=()=>{const el=document.querySelector('#wall [data-photo="'+id+'"]');if(el){el.scrollIntoView({block:"center"});art(id)}};
+ if(phase==="gallery")open();else window.addEventListener("hashchange",open,{once:true});
+}
+function gallery(tab){
+ const targetItem=Object.hasOwn(itemIndex,tab)?tab:null;
+ if(targetItem){tab="items";series="";$("artSearch").value=""}
+ if(tab==="faces"){categoryArt="cards";cardFaces=true}
+ else if(tab==="cards"){categoryArt="cards";cardFaces=false}
+ else if(["cards","items","story"].includes(tab))categoryArt=tab;
+ const options=categoryArt==="cards"?Object.entries(subtitles):categoryArt==="items"?[["L","遗物"],["P","药水"]]:[["E","奇遇"],["N","先古之民"],["portrait","人物"]];
+ if(!options.some(([k])=>k===series))series="";
+ $("galleryTabs").innerHTML=[["cards","卡面"],["items","随身物品"],["story","故事"]].map(([key,title])=>btn("tab/"+key,title,"",false,'aria-pressed="'+(categoryArt===key)+'"')).join("");
+ $("categories").innerHTML=[["","全部"],...options].map(([k,title])=>btn("series/"+k,title,"link",false,'aria-pressed="'+(series===k)+'"')).join("");
+ const term=$("artSearch").value.trim().toLowerCase();
+ const candidates=stills.filter(e=>e.group===categoryArt&&(!series||(series==="portrait"?!/^[EN]/.test(e.id):e.id[0]===series))&&(!term||[e.id,e.title,e.tag,e.hint,e.search].join(" ").toLowerCase().includes(term)));
+ const display=candidates.filter(e=>images[e.id]||e.id==="egg"||e.id==="door");
+ onWall=display.map(e=>e.id);
+ $("artCount").textContent=display.length+" 幅　·　点图放大，"+(phone()?"左右滑动翻页":"方向键翻页");
+ const face=categoryArt==="cards"&&cardFaces;
+ $("artModes").hidden=categoryArt!=="cards";
+ $("upgradeSwitch").hidden=!face;
+ for(const b of q("#artModes button"))b.setAttribute("aria-pressed",b.dataset.do==="mode/"+(face?"face":"plain"));
+ $("wall").className="wall "+categoryArt+(face?" faces":"");
+ $("wall").innerHTML=display.map(e=>{
+   const c=book[e.id],i=itemIndex[e.id],story=e.group==="story";
+   if(face&&c)return cardFace(c);
+   const href=story?images[e.id]?"#adventure/"+e.id:"#story":i?"#build":"#book/"+e.id;
+   return '<article class="piece"><button class="print" data-photo="'+e.id+'" aria-label="放大'+e.title+'"><img '+wallSource(e.id)+' alt="'+e.title+'" loading="lazy" decoding="async"></button>'+
+    '<div class="caption"><div class="row space"><small class="'+(c?classOf(c):"")+'">'+(images[e.id]?e.id+"　":"")+e.tag+'</small>'+(c?coin(c.cost):"")+'</div>'+
+    '<h3><a href="'+href+'">'+e.title+' <span>↗</span></a></h3><p>'+(i?i.effect:e.hint)+'</p></div></article>';
+ }).join("")||'<p class="empty">没找到这幅画。换个名字试试？</p>';
+ if(targetItem){
+   const el=document.querySelector('#wall [data-photo="'+targetItem+'"]');
+   if(el){el.scrollIntoView({block:"center"});art(targetItem)}
+   window.history.replaceState(null,"","#gallery/items");
+ }
+}
+$("artSearch").oninput=()=>gallery();
+$("printPlus").onchange=()=>gallery();
+
+function gearName(id){return id==="L03"?"extraPair":id==="L04"?"rope":"pack"+id}
+function itemLabel(x){
+ return '<span><strong>'+x.name+'</strong> <small>'+x.rarity+' · '+x.kind+'</small><span>'+x.effect+'</span></span>';
+}
+function showGear(){
+ const x=itemIndex[$("lunch").value];
+ $("lunchdetail").innerHTML=x?'<div class="gearoption">'+paint(x.id,"iconart")+itemLabel(x)+'</div>':"";
+ const {relics,potions}=readGear();
+ $("equipped").textContent=relics.length+" 件　"+potions.length+" 瓶";
+}
+function readGear(){
+ const ids=[$("lunch").value,...Array.from(q("#gearList input:checked"),x=>x.value)].filter(Boolean);
+ return {relics:ids.filter(id=>id[0]==="L"),potions:ids.filter(id=>id[0]==="P")};
+}
+function setGear(relics,potions){
+ $("lunch").value=relics.find(id=>id==="L02"||id==="L01")||"";
+ for(const x of q("#gearList input"))x.checked=[...relics,...potions].includes(x.value);
+ showGear();
+}
+function initGear(){
+ $("gearList").innerHTML=items.slice(2).map(x=>(x.id==="P01"?"<h3>带点喝的</h3>":"")+
+  '<div class="gearoption">'+paint(x.id,"iconart")+'<label><input type="checkbox" id="'+gearName(x.id)+'" value="'+x.id+'">'+itemLabel(x)+'</label></div>').join("");
+ $("gear").onchange=showGear;$("plainGear").onclick=()=>setGear(["L01"],[]);showGear();
+ $("bring").onclick=()=>travelReset(true);
+}
+function supplies(s){
+ if(s.result)return "";
+ const spoon=s.relics.includes("L10");
+ if(!spoon&&!s.potions.length)return "";
+ const call=spoon?'<div class="row spoon">'+paint("L10","buttonicon")+
+   (s.called?'<strong>'+(s.called==="wing"?"留白把你们拢在翅膀里。":"大小姐替你拨回了一格。")+'</strong>':
+   btn("call/wing","喊留白　挡 8")+btn("call/clock","喊大小姐　+1 费"))+'</div>':"";
+ const potions=s.potions.map(id=>{
+   const it=itemIndex[id],reason=valid(s,{item:id});
+   return '<div class="row vial">'+paint(id,"buttonicon")+btn("drink/"+id,it.name+"　"+(id==="P01"?"补两张":id==="P02"?"捞弃牌":"免费双整份"),"",!!reason,'title="'+(reason||it.effect)+'"')+
+    (reason?'<small>'+reason+'</small>':"")+'</div>';
+ }).join("");
+ return '<div class="supplies row">'+call+potions+'</div>';
+}
+const newWalk=()=>portal.start({deck:decks[0].deck,relics:["L01"],potions:[]});
+let walk=newWalk(),backlog=[],stopId="E01",pending=null,dialogIndex=0;
+function travelReset(custom){
+ if(custom&&!bag.length)return say("给深深带几张牌再出发吧。");
+ walk=custom?portal.start({deck:bag,...readGear()}):newWalk();
+ backlog=[];pending=null;stopId="E01";close();go("adventure/E01");
+}
+function travel(key){
+ if(key&&[...events,...ancients].some(x=>x.id===key)){if(key!==stopId)dialogIndex=0;stopId=key}
+ const chatting=stopId[0]==="N";
+ for(const [i,link] of Array.from(q("#chapter a")).entries())link.classList.toggle("prime",i===Number(chatting));
+ $("stops").innerHTML=(chatting?ancients:events).map(e=>'<a class="btn '+(stopId===e.id?"chosen":"")+'" href="#adventure/'+e.id+'">'+(chatting?talks.find(t=>t.id===e.key).name:(walk.seen[e.id]?"✓ ":"")+e.title)+'</a>').join("");
+ if(chatting)return dialogue();
+ const e=events.find(x=>x.id===stopId),s=walk,v=s.seen[e.id],decision=e.choices.find(c=>c.id===v?.choice);
+ const paragraphs=lines=>lines.map(p=>"<p>"+p+"</p>").join("");
+ const visuals='<div class="row souvenirs">'+[...s.relics,...s.potions].map(id=>paint(id,"buttonicon")).join("")+'</div>';
+ const intro='<article class="passage"><div class="eyebrow">'+e.place+'</div><h2>'+e.title+'</h2>'+paragraphs(e.text)+'</article>';
+ const row=c=>{
+   const status=portal.inspect(s,e.id,c.id);
+   return btn("chooseEvent/"+c.id,'<strong>'+c.label+'</strong><small>'+(status.error||c.effect)+'</small>',"proposal",!!status.error);
+ };
+ const next=events.find(t=>!s.seen[t.id]);
+ const choices=v?'<div class="ending"><h3>'+(decision?decision.label:"继续赶路")+'</h3>'+paragraphs(v.notes)+
+    (decision?'<p class="textgold">'+decision.effect+(v.picked.length?"　选了"+v.picked.map(name).join("、"):"")+'</p>':"")+
+    '<div class="row">'+(next?'<a class="btn" href="#adventure/'+next.id+'">去'+next.title+'　→</a>':"")+btn("tryWalk","带着奖励试牌 ↗","prime")+'</div></div>':
+    '<div class="proposals">'+e.choices.map(row).join("")+btn("chooseEvent/leave","和她一起离开","link")+'</div>';
+ $("journey").innerHTML='<div class="spread"><div class="illustration">'+paint(e.id)+'<p class="mute">'+e.scope+'</p>'+
+   '<div class="routebag"><h3>这一路带着的东西</h3><p id="journeyStats">最大生命 '+s.hp+'　·　牌组 '+s.deck.length+' 张　·　药水 '+s.potions.length+' / 3</p>'+visuals+
+   '<details><summary>看牌组与行李</summary><p>'+s.deck.map(name).join("、")+'</p><p>'+[...s.relics,...s.potions].map(id=>itemIndex[id].name).join("、")+'</p></details>'+
+   '<div class="row">'+btn("stepBack","撤回上次选择","",!backlog.length)+btn("walkFromBag","从我的背包出发","link",!bag.length)+btn("newWalk","重走一遍","link")+'</div></div></div>'+
+   '<div class="reading">'+intro+choices+'</div></div>';
+}
+function openChoice(cid){
+ const result=portal.inspect(walk,stopId,cid);
+ if(result.error)return say(result.error);
+ if(!result.groups.length)return chooseEvent(cid,[]);
+ pending=cid;
+ const choice=events.find(e=>e.id===stopId).choices.find(c=>c.id===cid);
+ const entries=result.groups.map(g=>'<label>'+g.title+'<select class="eventpick">'+g.list.map(x=>option(x.i,x.title+(choice.action==="change"?" → "+name((x.code.startsWith("B01")?"U06":"C16")+(x.code.endsWith("+")?"+":"")):""))).join("")+'</select></label>').join("");
+ modal('<div class="eventdialog"><h3>'+choice.label+'</h3><p>'+choice.effect+'</p>'+entries+'<div class="row">'+btn("resolveEvent","就选这份","prime")+btn("close","再想想")+'</div></div>');
+}
+function chooseEvent(cid,indices){
+ const r=portal.resolve(walk,stopId,cid,indices);if(r.error)return say(r.error);
+ backlog.push({walk,stopId});walk=r.state;close();pending=null;travel();
+ if(phone())document.querySelector(".ending")?.scrollIntoView({block:"center"});
+}
+function dialogue(){
+ const a=ancients.find(a=>a.id===stopId),ts=talks.filter(t=>t.id===a.key);
+ if(dialogIndex>=ts.length)dialogIndex=0;
+ const t=portal.dialogue(a.key,ts[dialogIndex].visit);
+ const visits=ts.map((d,i)=>btn("visit/"+i,d.visit===0?"初见":d.rep?(d.visit===1?"再见":"往后"):"第 "+(d.visit+1)+" 次","",false,'aria-pressed="'+(dialogIndex===i)+'"')).join("");
+ const j=(ancients.indexOf(a)+1)%ancients.length,next=ancients[j];
+ $("journey").innerHTML='<div class="spread dialogue"><div class="illustration">'+paint(stopId)+'<p class="mute">先古之民　/　'+t.name+'　·　第 '+(ancients.indexOf(a)+1)+' 处，共 '+ancients.length+' 处</p></div>'+
+   '<div class="reading"><div class="eyebrow">'+t.name+' 与深深</div><h2>'+t.title+'</h2><div class="types row" id="visits">'+visits+'</div>'+
+   '<div id="lines" aria-live="polite">'+t.lines.map(l=>'<div class="utterance '+(l.speaker==="深深"?"fish":"")+'"><small>'+l.speaker+'</small><p>'+l.line+'</p></div>').join("")+'</div>'+
+   '<a class="quiet" href="#adventure/'+next.id+'">往前走，遇见'+talks.find(t=>t.id===next.key).name+'　→</a></div></div>';
+}
+function albumClick(cmd,x){
+ switch(cmd){
+   case "mode":cardFaces=x==="face";window.history.replaceState(null,"",cardFaces?"#gallery/faces":"#gallery/cards");gallery();break;
+   case "singleFace":returnTo=x;solo(x,$("printPlus").checked);break;
+   case "returnPhoto":backToArt();break;
+   case "tab":series="";$("artSearch").value="";go("gallery/"+x);break;
+   case "series":series=x;gallery();break;
+   case "slide":turnPage(Number(x));break;
+   case "chooseEvent":openChoice(x);break;
+   case "resolveEvent":chooseEvent(pending,Array.from(q(".eventpick"),el=>Number(el.value)));break;
+   case "visit":dialogIndex=Number(x);dialogue();break;
+   case "stepBack":{
+     if(!backlog.length)return;
+     const prev=backlog.pop();walk=prev.walk;go("adventure/"+prev.stopId);break;
+   }
+   case "tryWalk":roomConfig={id:"own",title:"旅途 · "+Object.keys(walk.seen).length+" 站",hint:"沿用旅途的背包、生命和物品。重开会还原这场的消耗。",deck:walk.deck.slice(),relics:walk.relics.slice(),potions:walk.potions.slice(),hp:walk.hp};go("play/own");break;
+   case "walkFromBag":case "newWalk":modal('<h3>重新出发？</h3><p>这次奇遇的选择会清空。'+(cmd==="walkFromBag"?"从组牌页带来全部卡牌、遗物和药水。":"带上最初的十张牌和一只饭盆。")+'</p><div class="row">'+btn("resetWalk/"+(cmd==="newWalk"?"start":"bag"),"出发","prime")+btn("close","再等等")+'</div>');break;
+   case "resetWalk":travelReset(x==="bag");break;
+ }
+}
+
+initGear();num();study();navigate();
+})();
+</script>
+</body>
+</html>

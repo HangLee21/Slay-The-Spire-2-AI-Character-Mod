@@ -1,0 +1,9 @@
+{
+  "id": "U05",
+  "file": "art/review/proof-03/U05.png",
+  "via": "built-in image_gen",
+  "prompt": "Use case: precise local paint correction to an existing fantasy oil illustration for a series. Image 1 is the exact painting to edit. Deliver the complete single full-bleed LANDSCAPE painting 1440x1094 pixels, 25:19 aspect. Preserve original hand-painted thick directional strokes, warm impasto, deep cool shadows, restrained anime facial rendering, proportions, clothing, color and existing details outside the edit. No text, lettering, borders, signatures, collage or UI. A precise tighter MACRO CROP of the existing image, so the handles of the antique stork scissors continue off the left edge, implying a grip OUT OF FRAME. Crop away almost all of the two large handle loops, ideally leaving only two metal shafts continuing out of the left edge. Enlarge the stork head and blades. The richly sculpted golden bird eye centers at x=32%, y=51%. Elegant long slightly open scissor blades form a slender beak around the single BLACK charred wick at x=69%,y=55%. Preserve the beautiful amber flame above, the ivory wax candle to the right and the dim little dog silhouette behind on dark teal. The whole idea is a beautiful and physically grounded pair of gilded stork scissors caught mid snip. No hands, no new ornaments, do not show the complete scissors, leave the handles outside. Simple painterly big value masses.",
+  "referenced_image_paths": [
+    "art/review/proof-02/U05.png"
+  ]
+}

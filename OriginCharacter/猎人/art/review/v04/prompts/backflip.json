@@ -1,0 +1,18 @@
+{
+  "id": "BACKFLIP",
+  "name": "后空翻",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "把原图的闪避弧线收成一次倒悬翻跃，用身下擦过的矛尖留出险险避开的一线空隙。",
+  "refs": [
+    "art/cards/blade_dance.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Paint a new single original horizontal oil painting, full bleed landscape 25:19, 1438 x 1093. Use the first image as the reference for the huntress's costume and the broad oil brushwork, the second solely for the force and material of the paint. A new silhouette and a very different palette.\n\nA backward somersault caught upside down in air, in crisp side view. One compact, athletic hooded huntress midway through a backflip, tightly curled overhead in a C shape, her dark rounded back uppermost, her two bent knees pulled toward the chest, her two dark soft boots coming over the top toward the right. Her upside-down head is low at the left, a short glimpse of ivory animal bone and two short prongs against the hood, a little loose white hair lifting off the hood. The face disappears in shadow. One linen-wrapped forearm visibly hugs a bent shin in the tuck, far arm occluded. Charcoal trousers, dark leather boots, touches of old linen at the shins. Her short olive cloak describes one great ragged curve over her back, following the turn. Below her, one long narrow pale iron spear tip from the left edge stabs HORIZONTALLY through empty space, just missing the underside of the tucked figure. A slim clear sliver of red air between them makes the dodge readable. Simple, powerful, physically plausible acrobatics, with all of the figure clearly within the frame. The entire backdrop is a single broad rotating sweep of hot opaque vermilion over deep oxblood, a little orange scraped on her outer contour. No ground or scenery.\n\nDesign for instant small-scale readability. Big linked masses of near-black, dark olive, bone white and blazing cinnabar. Give a sense of rotation with the direction of the broad flat hog-bristle strokes. Loaded palette knife, ridged thick oil highlights, rough ends of dry dragged paint. No light effects, no sparks or symbols, no radiating graphics, no extra figures or limbs, no text, no border, no watermark, no signature.",
+  "saved": "art/cards/backflip.png",
+  "alt": "猎人蜷身倒悬在朱红色的弧形笔触中，贴近骨面具下方的一枚细长矛尖正横穿而过。",
+  "px": [
+    1438,
+    1093
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "DAGGER_SPRAY",
+  "name": "匕首雨",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "从菌群脚下仰看一场扇形散落的匕首雨，让一大两小的菌盖剪影显出横扫范围。",
+  "alt": "三朵青黑色菌盖从下方围住金黄天空，五把明暗分明的匕首迎面落下，左边的菌盖被削去一角。",
+  "refs": [
+    "art/cards/piercing_wail.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Use case: stylized-concept. One completely new full-bleed LANDSCAPE painting at 25:19, about 1438 x 1094. Borrow from both uploaded paintings ONLY the untamed flat-bristle brushwork, slashes of piled paint and bold, radically simplified shapes. Completely different subject, no hunters or human figures, masks, birds, ghosts, antlers or costumes.\nRAIN OF DAGGERS. A worm's-eye view from underneath a cluster of wild mushrooms, looking almost straight up through a gap in their caps into a brilliant yellow ochre sky. A handful of distinct heavy black throwing knives rain INTO the picture toward us. Their hilts retreat toward one small region high in the sky and their pointed blades spread powerfully down and OUT across the full width in a broad, irregular fan. At least one strong oversized dark blade with an icy ivory cutting edge drops almost straight down into the middle gap. Four or five smaller knives staggered at different depths and angles complete the shower; some nearly abstract slashes. Each weapon is clearly a knife with short grip, tiny guard, one broad leaf-shaped steel point, a single streak of white on one bevel. Never arrows. Keep their forms separate enough to count, no ornamental fittings. Sky punched through with just a few wide torn strokes of saffron and cream suggesting violent downward speed.\nThe bottom corners look up into silhouettes of one big and two much smaller mushroom caps, dark petrol-green undersides with a few decisive turquoise gill strokes. Their stems disappear through the bottom. Let a single cap edge break away in a couple of coarse painted chunks. No faces or details. Dazzling flat golden sky against blue-black shapes. Intensely graphic scale contrast, very spare composition. Heavy raised impasto, dry edges with dark ground showing through, deliberate asymmetry. Readable at 250x190. No decorative frame, writing, digits, UI, panel, signature, glows, sparkles, rim lights, particles, smooth gradients, realistic texture or glossy digital polish.",
+  "saved": "art/cards/dagger_spray.png",
+  "px": [
+    1486,
+    1058
+  ]
+}

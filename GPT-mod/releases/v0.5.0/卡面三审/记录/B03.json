@@ -1,0 +1,11 @@
+{
+  "id": "B03",
+  "prompt": "One finished full-bleed landscape illustration for Liubai's original deck, same wide 25:19 format. Hand-painted anime oil illustration faithful to this deck, bold directional bristle marks, pearl whites, restrained lavender shadows and luminous honey highlights. Strong negative space and simple dramatic shapes that read when tiny. Absolutely no captions, border, frame, lettering, watermark, collage, glossy 3D render or noisy sparks. Design a fresh scene for \"Feint\". Images 1 and 2 are only Liubai identity and oil brushwork, no inherited layout. A visual trick in ONE striking close crop: on the right half, the real silver-haired white dragon girl peeks slyly from concealment behind a dark vertical pillar. Face in cool shadow, one violet eye narrow and focused to the left and a tiny knowing smile. Her small symmetric ivory horns, curled forelock, white knot at pointed ear. Her arms and lower body are concealed. On the left a SINGLE brilliant, unmistakably folded ivory origami decoy in the shape of a little winged dragon with angular wings, tiny horns and a folded paper tail flies forcefully into the open, hurtling towards lower left. A short honey-gold trailing swoosh marks its distracting dive away from her. Her gaze clearly follows the decoy. Contrast between alert stillness and movement, soft round heroine and sharp origami. Deep night plum archway with one diagonal shaft of golden sunlight catching the paper. Only these two focal shapes with dark space between, cheeky and elegant. No other figures or weapons, no training dummy, no extra paper.",
+  "paths": [
+    "../../卡面复审/改稿/C01.png",
+    "../../卡面复审/改稿/C02.png",
+    "../../GPT-mod/reference/gpt.png"
+  ],
+  "label": "B03",
+  "source": "exec-56fcc75f-806f-4369-a1fe-8280409568f3.png"
+}

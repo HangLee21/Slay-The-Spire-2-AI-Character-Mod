@@ -1,0 +1,75 @@
+[
+  {
+    "file": "art/review/first-table/B01-wide.png",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "prompt": "Use case: stylized-concept. Paint ONE original full-bleed illustration in the same series for a fantasy deckbuilding game. Landscape exactly 25:19 ratio, like the first reference (1438 by 1093). The whole canvas is the painting. No physical playing card, frame, corner designs, UI, writing, typography, watermark, or panels. Visible directional oil paint strokes, softly scumbled atmospheric ground, broad light and dark shapes, opaque broken gold highlights. Edges softly lost in shadow except at the contact. Read instantly at 130 pixels. Keep the action inside the central 80 percent; simplify the edges. Image 1 is the exact direction for composition, painterly style, object scale and economy of our revised BASIC STRIKE. Image 2 supplies only the ivory cuff and closed black folding fan design. Image 3 the brass bird, its beak and fan, object reference ONLY. Change the whole scene. \nLady Claude's STRIKE. In extreme close-up, a single elegant adult woman's bare hand with a fluted ivory wrist ruffle and brown criss-cross lacing down a fitted white cuff enters from the lower LEFT. A small definitive flick with her tightly CLOSED black lacquer fan raps a brass wind-up bird's beak on the right. One strong straight ascending diagonal. Grip near the hinge, natural foreshortened fingers curled around it, thumb against the shaft. Fan is a SHORT firm subtly tapered wedge of ebony pleats, a wider rounded gilt end cap and ONE small orange daisy inlay. The gold flat end makes solid contact with the beak at x=70%, y=42%. A pinprick warm spark exactly there and a single little white sugar cube popping into the air. At far right only part of a mechanical brass bird's head enters frame, pointed gold beak facing left, one wide glossy dark bead eye. Cropped just behind the eye, no bird body. Big calm expanse of soft inky petrol blue and muted teal brushwork behind, one subtle diagonal warm reflection. Honey light picks up satin and brass. No face or other body parts, no room, no tableware, no decorative flourishes, no drawn speed lines, no visual clutter, no text.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "../GPT-mod/experiments/energy/art/B01.png",
+          "../Claude-mod/art/lady.png",
+          "../Claude-mod/art/cards/B01.png"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "art/cards/B02-fan.png",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "prompt": "Use case: stylized-concept. Paint ONE original full-bleed illustration in the same series for a fantasy deckbuilding game. Landscape exactly 25:19 ratio, like the first reference (1438 by 1093). The whole canvas is the painting. No physical playing card, frame, corner designs, UI, writing, typography, watermark, or panels. Visible directional oil paint strokes, softly scumbled atmospheric ground, broad light and dark shapes, opaque broken gold highlights. Edges softly lost in shadow except at the contact. Read instantly at 130 pixels. Keep the action inside the central 80 percent; simplify the edges. Image 1 is our reference for the medium, simplicity and readable silhouette of the new BASIC DEFEND. Image 2 is the design of Lady Claude's black fan and the flying teaspoon only. Redesign the framing from scratch; remove all characters, hands, faces, wings and scenery.\nDEFEND. A black silk folding fan has just burst fully OPEN from the lower-left corner like a shield. One single unmistakable pleated semicircle on a diagonal. Every black and brass rib converges toward one pivot just below the lower left of the picture; very large planes of alternating night blue and soft charcoal, narrow glinting brass rim following a beautiful scalloped arc from upper left toward lower right. A bold, spare burnt-orange sunburst painted on the silk close to the pivot is cut off by the lower frame. At two thirds across, halfway up the picture, exactly ONE slender flying silver TEASPOON, bowl end first, strikes the gold arc from upper right and is stopped cold. At impact only a tiny cold-white sharp four-point glint and two suspended amber tea droplets. Leave the whole spoon silhouetted clearly in open space outside the arc. Show the spoon in 3/4 view so its concave bowl can be seen. Softly painted smoky petrol-blue and deep teal background catching a pale blue reflected beam behind the silhouette. Sharp separated values, broad buttery strokes in the light. No people, no arrow, no wrist, no table, no enamel filigree, no other detail.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "../GPT-mod/experiments/energy/art/B02.png",
+          "../Claude-mod/art/cards/B02.png"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "art/cards/B01-fan.png",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "prompt": "Use case: precise-object-edit. A single horizontal landscape painting 25:19, almost 4:3. Match the canvas proportions of the FIRST IMAGE (1438 pixels wide by 1093 high). Full bleed, no frame or border, no captions, no words, no lettering, no numbers or game interface, no signature. One clear gesture at thumbnail size. Image 1 sets the desired aspect ratio and painterly brushwork ONLY. Image 2 is the actual painting to delicately REFRAME. Preserve exactly this one ivory cross-laced cuff and natural hand curling its fingers around the folded ebony fan, orange flower, gold cap. Preserve the tactile oily brushwork and diagonal dark blue-green background. Shift the WHOLE strike to the left by about fifteen percent so there is more of the brass bird visible on the right and the contact spark is at x=66% instead of against the frame. Give that tiny brass bird's head room: show its full black eye well inside the image (at x=79%), round copper-red head, the gold seam above its neck and a small hint of blue enamel wing cropped by right edge. Only the bird's head and shoulder. Make sure gilded fan tip and brass beak touch, keep one flying white sugar cube over the point. No extra objects, no person beyond the same hand and cuff, no arrow, no wing from reference 1. Keep a bold simple basic card composition.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "../Claude-mod/art/cards/B02-fan.png",
+          "../Claude-mod/art/review/first-table/B01-wide.png"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "art/cards/B03.png",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "prompt": "Use case: stylized-concept. A single horizontal landscape painting 25:19, almost 4:3. Match the canvas proportions of the FIRST IMAGE (1438 pixels wide by 1093 high). Full bleed, no frame or border, no captions, no words, no lettering, no numbers or game interface, no signature. One clear gesture at thumbnail size. Image 1 is a reference only for how THIS SERIES of deckbuilder cards is painted; discard its characters, props and setting. Image 2 is the character and costume sheet. Image 3 is her face and brushwork reference. Only Lady Claude, the same original adult human woman as in image 2. Her poise is reserved, faintly shy. Heavy long copper-orange locks, parted tapered bangs, luminous amber almond eyes, ivory ruffled high neck under an ivory capelet with orange embroidery, neck brooch of an orange rosette over a black cravat. ONE orange multi-petalled flower with a black bow and ivory tassels at her OWN LEFT temple (on our right when she faces us). Human ears. Natural adult proportions. No horns, no pointed ears, no dragon features, no purple hair.  \nScene 'Invitation Returned'. A briskly returned VERMILION envelope with a thick triangular folded flap and a single round dark red wax seal stamped with a small sunburst flies away from her cheek towards the viewer and to our LOWER LEFT. A large, sharply foreshortened, crisply readable envelope hangs mid-flight in the foreground, nearly half the canvas width. A single arcing streak of painted warm light makes an elegant hairpin turn behind it. At right in medium close-up her raised chin and calm sideward glance follow the letter, a few windblown orange bangs grazing the paper, a cool unreadable expression, just a hint of pink in the ear. One small torn corner of cream paper bearing a simple hand-drawn orange daisy is resting snug in the ribbon of her black cravat: she has secretly kept that part. No hands in frame. Pale morning sunlight rakes across her eye and the wax. An out-of-focus stone archway in the distant blue-green shade. The eye and the envelope make a powerful diagonal. Hand-painted anime fantasy with the same luminous oils and shape language as the first painting. Carve out shapes with large, purposeful square-ended bristle strokes and soft scumbling in the background. A few crisp impasto edges in the light. Contrasting dark blue-green stone, honey orange light and cream. Keep the story inside the central 80% for small card crops. No clutter, no noise or particle soup. No birds, training dolls, fans, postal graphics or text.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "../GPT-mod/art/cards/B03.png",
+          "../Claude-mod/reference/claude.png",
+          "../Claude-mod/art/cards/B01.png"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "art/cards/B04.png",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "prompt": "Use case: stylized-concept. A single horizontal landscape painting 25:19, almost 4:3. Match the canvas proportions of the FIRST IMAGE (1438 pixels wide by 1093 high). Full bleed, no frame or border, no captions, no words, no lettering, no numbers or game interface, no signature. One clear gesture at thumbnail size. Image 1 guides the intimate scale, painterly surface, contrast, and dark palette only; remove the fan and spoon completely. Image 2 is the precise design for the precious watch. Image 3 is a reference for our hand-painting of skin and satin only. \n\"Borrow a Tick\". A very intimate macro still life. Lady Claude is furtively winding back an ornate round golden pocket watch. Oblique close angle. The gold watch with creamy face dominates the centre-left and lower half, tilted slightly clockwise so the crown points up-right. The only two visible digits, the delicate adult thumb and index fingertip from the right, gently pinch the knurled GOLD CROWN at the top of the watch to turn it. A natural pinch with the thumb pad and fingertip on opposite sides of the crown. No gloves, natural short nails. At their contact a tiny gold gleam. The face has only THREE simple orange petal markers, one at the top and the other two equally spaced (4 and 8 o'clock); one real black spade hand and a very pale short shadow just one beat ahead under the glass. Keep the tiny white orange blossom and two dark leaves at lower-left bezel. A narrow flash of the blue arched window reflected in glass. A few links of golden watch chain trailing across deep pine velvet. Intimate warm clandestine mood. Hand-painted anime fantasy with the same luminous oils and shape language as the first painting. Carve out shapes with large, purposeful square-ended bristle strokes and soft scumbling in the background. A few crisp impasto edges in the light. Contrasting dark blue-green stone, honey orange light and cream. Keep the story inside the central 80% for small card crops. No clutter, no noise or particle soup.  Absolutely no roman numerals, text, clocks in background, figures, watch strap, extra hands/fingers, icons, explosion.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "../Claude-mod/art/cards/B02-fan.png",
+          "../Claude-mod/art/icons/L01.png",
+          "../Claude-mod/art/review/first-table/B01-wide.png"
+        ]
+      }
+    ]
+  }
+]

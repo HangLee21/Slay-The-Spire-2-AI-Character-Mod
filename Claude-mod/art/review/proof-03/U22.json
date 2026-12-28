@@ -1,0 +1,9 @@
+{
+  "id": "U22",
+  "file": "art/review/proof-03/U22.png",
+  "via": "built-in image_gen",
+  "prompt": "Use case: precise local paint correction to an existing fantasy oil illustration for a series. Image 1 is the exact painting to edit. Deliver the complete single full-bleed LANDSCAPE painting 1440x1094 pixels, 25:19 aspect. Preserve original hand-painted thick directional strokes, warm impasto, deep cool shadows, restrained anime facial rendering, proportions, clothing, color and existing details outside the edit. No text, lettering, borders, signatures, collage or UI. Priority: repair ONLY the bare hand pressing the skirt in the LOWER LEFT of the painting, just below the laced cuff. She presses her own skirt down against the wind. Repaint an anatomically excellent relaxed adult hand seen dorsally from above. Continuous slim wrist aligned to the forearm; gently convex knuckles. The four slim fingers fan slightly toward lower left, naturally staggered lengths with separate silhouettes, the little finger shorter, distinct fingertips resting on top of cloth. A clearly readable, shorter rounded thumb on the image-right side of that hand lies OVER the cloth pointing down-right with a visible thumbnail. No wedge-shaped stump, no cloth cutting off the thumb, no fused fingers or extra digits. Show a small soft contact shadow along the fingertips and delicate radiating compression folds. Keep the other hand on the chair and exact shy face intact. Slightly zoom the whole view out and extend the blue sky above so her eyes are at 32% down from the top and the pressed hand still falls around 75% down. Keep both hands fully in picture.",
+  "referenced_image_paths": [
+    "art/cards/U22.png"
+  ]
+}

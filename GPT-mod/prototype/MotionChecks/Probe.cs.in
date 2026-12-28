@@ -1,0 +1,176 @@
+using System.Text.Json;
+using Godot;
+
+public partial class Probe : Node
+{
+    private static void Expect(bool test,string message)
+    {
+        if (!test) throw new InvalidOperationException(message);
+    }
+
+    public override async void _Ready()
+    {
+        try
+        {
+            await Exercise();
+            GetTree().Quit();
+        }
+        catch (Exception ex)
+        {
+            GD.PrintErr("BRIDGE_FAILED ",ex);
+            GetTree().Quit(1);
+        }
+    }
+
+    private async Task Exercise()
+    {
+        string[] args = OS.GetCmdlineUserArgs();
+        var headless = DisplayServer.GetName() == "headless";
+        Expect(ProjectSettings.LoadResourcePack(args[0], false),"PCK mount failed");
+        using var cards = JsonDocument.Parse(System.IO.File.ReadAllText(args[1]));
+        var player = new Player();
+        var dummy = new Creature();
+        var redirected = new Creature();
+        var room = new NCombatRoom { Position = new(43,29), Rotation = -.035f };
+        NCombatRoom.Instance = room;
+        var attacker = room.Add(player.Creature,new(346,510));
+        var target = room.Add(dummy,new(878,481));
+        var receiver = room.Add(redirected,new(1112,521));
+        room.CombatVfxContainer.Position = new(171,-15);
+        room.CombatVfxContainer.Scale = new(.73f,1.19f);
+        room.CombatVfxContainer.Rotation = .11f;
+
+        // Replace only the scene root to stand in for BaseLib's conversion.
+        var src = GD.Load<PackedScene>("res://Liubai/scenes/battle.tscn").Instantiate<Node2D>();
+        var body = attacker.Visuals;
+        static void ClearOwner(Node node)
+        {
+            foreach (Node child in node.GetChildren()) ClearOwner(child);
+            node.Owner = null;
+        }
+        ClearOwner(src);
+        foreach (Node item in src.GetChildren())
+        {
+            src.RemoveChild(item);
+            body.AddChild(item);
+        }
+        src.Free();
+        InkMotion.Attach(body);
+        room.AddChild(attacker);
+        room.AddChild(target);
+        room.AddChild(receiver);
+        room.AddChild(room.CombatVfxContainer);
+        AddChild(room);
+        await ToSignal(GetTree(),SceneTree.SignalName.ProcessFrame);
+        await ToSignal(GetTree(),SceneTree.SignalName.ProcessFrame);
+
+        var puppet = body.GetNode<Node2D>("Visuals/Puppet");
+        var fx = puppet.GetNode<Node2D>("Afterglow");
+        var clock = body.GetNode<AnimationPlayer>("AnimationPlayer");
+        var marks = room.CombatVfxContainer;
+        var start = puppet.Get("_name").AsString();
+        Expect(start == "Idle" && clock.CurrentAnimation=="Idle" && puppet.IsVisibleInTree(),"autoplay "+start);
+        Expect(clock.GetAnimationList().Length==12,"motion library");
+        Expect(!body.GetNode<Sprite2D>("Visuals/Ink").Visible,"fallback overlapped");
+        Expect(puppet.GetMethodArgumentCount("cue_card")==4 && puppet.GetMethodArgumentCount("cue_impact")==5,"arity");
+        var hooks = new InkHooks();
+        var ctx = new PlayerChoiceContext();
+        int count=0, attacks=0, powers=0, dragons=0, hits=0, skipped=0, guards=0;
+        float worst=0;
+        var kinds = new HashSet<int>();
+        foreach (var spec in cards.RootElement.EnumerateArray())
+        {
+            string code = spec.GetProperty("id").GetString()!;
+            string type = spec.GetProperty("type").GetString()!;
+            bool tail = code is "C02" or "C07" or "C09" or "U12" or "U13" or "M03" or "R04";
+            string act = type == "攻击" ? (tail ? "Tail" : "Attack") :
+                type == "能力" ? "PowerUp" : spec.GetProperty("gainsBlock").GetBoolean() ? "Guard" : "Cast";
+            var ms = act switch {
+                "Attack"=>InkMotion.PalmHitMs,"Tail"=>InkMotion.TailHitMs,"Guard"=>InkMotion.CoverMs,_=>InkMotion.BloomMs
+            };
+            bool plus = count % 2 != 0;
+            var card = new InkCard(code,player,plus);
+            var play = new CardPlay(player,card);
+            var beat = new Beat(type=="能力" ? 0 : 1,type=="攻击" ? 1 : type=="能力" ? 0 : 2);
+            InkHooks.Begin(play,beat);
+            count++;
+            Expect(puppet.Get("_code").AsString()==(headless ? "" : code),code+" C# card call");
+            clock.Stop();
+            clock.Play(act);
+            double tick = ms * .001;
+            clock.Advance(tick);
+            puppet.Call("_process",tick);
+            Expect(puppet.Get("_name").AsString()==act,code+" clip");
+            Expect(Math.Abs(puppet.Get("_elapsed").AsDouble()-ms)<.01,code+" time");
+            Expect(fx.Get("_code").AsString()==(headless ? "" : code),code+" brush");
+            if (type=="能力") powers++;
+            if (code=="R26")
+            {
+                dragons++;
+                Expect(act=="PowerUp" && ms==172 && beat.Open==0 && beat.Answer==0,
+                    "White Dragon Form needs the unknotted power cue");
+                Expect(marks.GetChildCount()==0 && fx.HasMethod("_white_dragon"),"missing local dragon");
+            }
+            if (!headless)
+            {
+                Expect(fx.Get("_upgraded").AsBool()==plus && fx.Get("_answer").AsInt32()==beat.Answer &&
+                       fx.Get("_opened").AsInt32()==beat.Open,code+" card flags");
+                // An identical dispatch must not plant a second card.
+                InkHooks.Begin(play,beat);
+                Expect(puppet.Get("_pending").AsDouble()<.001,code+" cue repeated");
+            }
+            if (type!="攻击") continue;
+            attacks++;
+            for (int i=0; i<3; i++)
+            {
+                bool blocked = i==1;
+                bool killed = i==2;
+                var recipient = i==0 ? dummy : redirected;
+                var site = i==0 ? target.VfxSpawnPosition : receiver.VfxSpawnPosition;
+                var result = new DamageResult(recipient,6,blocked ? 0 : 6,blocked,killed);
+                for (int n=0;n<2;n++)
+                {
+                    var task = hooks.AfterDamageGiven(ctx,player.Creature,result,ValueProp.Move,dummy,card);
+                    Expect(task.IsCompletedSuccessfully,"visual wait");
+                }
+                if (headless) {
+                    Expect(marks.GetChildCount()==0,"headless emitted a mark");
+                    skipped++;
+                    continue;
+                }
+                Expect(marks.GetChildCount()==1,code+" lost or duplicate mark");
+                var mark=marks.GetChild<Node2D>(0);
+                var err=mark.GlobalPosition.DistanceTo(site);
+                worst=Mathf.Max(worst,err);
+                Expect(err<.005f && mark.Get("code").AsString()==code,code+" position or id");
+                int kind = mark.Get("mark").AsInt32();
+                kinds.Add(kind);
+                Expect((kind==9)==blocked && mark.Get("fatal").AsBool()==killed,code+" hit flags");
+                Expect(mark.Get("_strong").AsBool()==plus && mark.Get("variant").AsInt32()==i,code+" mark order");
+                hits++;
+                if (blocked) guards++;
+                mark.Free();
+            }
+        }
+        Expect(count==93 && attacks==34 && powers==19 && dragons==1,"card count");
+        Expect(headless ? skipped==102 : hits==102 && guards==34 && kinds.Count==10,"coverage");
+        if (!headless)
+        {
+            // Allow real frame scheduling to draw, then retire a visible mark.
+            var card=new InkCard("R02",player,false);
+            InkHooks.Begin(new CardPlay(player,card),new Beat(0,0));
+            clock.Play("Attack");
+            await ToSignal(RenderingServer.Singleton,RenderingServer.SignalName.FramePostDraw);
+            await ToSignal(RenderingServer.Singleton,RenderingServer.SignalName.FramePostDraw);
+            Expect(fx.Get("_code").AsString()=="R02","automatic scheduling");
+            await hooks.AfterDamageGiven(ctx,player.Creature,new DamageResult(dummy,5,5,false,false),ValueProp.Move,dummy,card);
+            Expect(marks.GetChildCount()==1,"visible final mark");
+            await ToSignal(GetTree().CreateTimer(.8),SceneTreeTimer.SignalName.Timeout);
+            Expect(marks.GetChildCount()==0 && clock.CurrentAnimation=="Idle","mark retirement or end pose");
+        }
+        NCombatRoom.Instance = null;
+        room.QueueFree();
+        await ToSignal(GetTree(),SceneTree.SignalName.ProcessFrame);
+        GD.Print("BRIDGE_OK ",JsonSerializer.Serialize(new {headless,count,attacks,powers,dragons,hits,guards,skipped,families=kinds.Count,max_error=worst}));
+    }
+}

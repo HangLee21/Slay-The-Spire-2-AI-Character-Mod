@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'">
+<title>留白 · 新旧卡面对照</title>
+<style>
+:root{color-scheme:light;--ink:#322238;--faint:#705c71;--rule:#decfd4;--accent:#644269}
+*{box-sizing:border-box}body{margin:0;background:#f8f3ed;color:var(--ink);font:16px/1.65 'Microsoft YaHei',sans-serif}
+main{width:min(94%,1390px);margin:0 auto;padding:26px 0 44px}
+header,nav,footer, .lead,figcaption,.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header,footer,figcaption,.lead{justify-content:space-between}
+header{border-bottom:1px solid var(--rule);padding:0 2px 16px}
+h1,h2,p,figure{margin:0}
+h1,h2{font-family:'KaiTi','STKaiti','SimSun',serif;line-height:1.22}
+h1{font-size:clamp(24px,2.45vw,38px)}
+h1 span{font-weight:normal;color:var(--faint)}
+.meta,small{color:var(--faint);font-size:14px;letter-spacing:.06em}
+button, a{color:inherit;font:inherit;cursor:pointer}
+button{border:1px solid transparent;background:transparent;padding:.4em .8em;border-radius:5px}
+button:hover{background:#ede1e4} button:focus-visible{outline:3px solid #b1702d;outline-offset:3px}
+nav{margin-top:18px;gap:clamp(3px,.7vw,13px)}
+nav button{font-size:15px;padding:5px clamp(8px,1.2vw,18px)}
+nav button[aria-current=true],.tools button[aria-pressed=true]{color:#fff9f3;background:var(--accent)}
+nav button:last-child{margin-left:auto;border-color:#c9b3be}
+.lead{margin:24px 0 17px}.kicker{font-size:14px;color:#80562f;letter-spacing:.07em;padding:5px 0 0}
+h2{font-size:clamp(29px,3.3vw,48px)}
+h2 small{font:italic 17px Georgia;margin-left:16px}
+.lead p{margin:4px 0 0;max-width:54em}
+.tools{gap:6px}.tools button{border:1px solid #d4c4ce;font-size:14px}
+#plates{display:grid;gap:clamp(12px,1.6vw,26px);grid-template-columns:1fr 1fr}
+figure{min-width:0}
+.view{border:0;padding:0;display:block;width:100%;background:#32243a;cursor:zoom-in;position:relative;overflow:hidden;box-shadow:0 9px 19px #4b25331f}
+.view:hover{background:#32243a}
+.view img{width:100%;display:block;object-fit:contain;aspect-ratio:25/19}
+.view:hover img{filter:brightness(1.035)}
+figcaption{padding:10px 2px 2px;color:var(--faint);font-size:14px}
+figcaption strong{font-size:17px}figure+figure strong{color:var(--accent)}
+.icon .view{background:#261e30;padding-block:clamp(20px,4vh,58px)}.icon .view img{width:min(51%,295px);margin:auto;aspect-ratio:1}
+#plates.small{display:flex;justify-content:center;align-items:center;gap:32px;padding:60px 0;background:#2c2338;border-radius:6px}
+#plates.small figure{max-width:calc(50% - 20px);width:160px}#plates.small figcaption,#plates.small strong{color:#f6e1c7;justify-content:center}
+.small .view{padding:0;background:transparent;box-shadow:none}.small .view img{width:100%;max-width:160px}
+.small.icon .view img{width:38px}.small small{display:none}
+footer{border-top:1px solid var(--rule);margin-top:18px;padding-top:14px;font-size:14px;color:var(--faint)}
+footer button{border-color:#d3bec9;padding:5px 18px}footer span{margin:auto}
+dialog{width:min(100%,1460px);max-width:100vw;max-height:100dvh;background:#1e1828;color:#fbefdd;box-shadow:0 20px 70px #10081d50;border:0;padding:8px 16px;border-radius:6px}
+dialog::backdrop{background:#140d1ae0}
+dialog header{padding:8px 0 12px;border-color:#554457}
+dialog button{color:#f8e4cf;background:#503b59;padding:5px 12px;font-size:15px}
+dialog button:hover{background:#795980}
+#zoom{background:transparent;border:0;width:100%;height:calc(100dvh - 135px);padding:0;display:block;cursor:pointer}
+#zoom img{display:block;width:100%;height:100%;object-fit:contain}
+#bigTitle{font-size:17px}
+@media(max-width:760px){
+ main{padding:16px 0} header{gap:6px;padding-bottom:12px}nav{margin-top:12px;gap:4px}nav button{font-size:14px;padding:3px 8px}
+ nav button:last-child{margin:0}.lead{margin:17px 0 12px;gap:8px}.lead p{font-size:15px}
+ #plates{grid-template-columns:1fr;gap:16px}.view img{max-height:60vh}.icon .view img{max-width:190px}
+ figcaption{padding-top:5px}figcaption small{font-size:12px}footer{gap:5px;font-size:13px}footer span{display:none}
+ .meta{font-size:12px}.small .view img{max-width:36vw}#plates.small{gap:14px;padding:40px 0}
+ dialog{padding:4px 10px}dialog button{padding:3px 7px}#bigTitle{width:100%}#zoom{height:calc(100dvh - 120px)}
+}
+</style>
+<main>
+<header><h1>留白 <span>·</span> 新旧卡面对照</h1><div class="meta">银痕初醒　 /　九幅卡画与一枚挂饰</div></header>
+<nav aria-label="选择画稿" id="pages"></nav>
+<section class="lead">
+<div aria-live="polite"><h2 id="title"></h2><p id="note"></p></div>
+<div class="tools"><button id="full" aria-pressed="true">并排看</button><button id="mini" aria-pressed="false">缩小看</button></div>
+</section>
+<div id="plates">
+<figure><button class="view" aria-label="放大旧稿"><img id="old" alt=""></button><figcaption><strong>旧稿</strong><small>0.3.2</small></figcaption></figure>
+<figure><button class="view" aria-label="放大新稿"><img id="now" alt=""></button><figcaption><strong>新稿</strong><small>0.3.3</small></figcaption></figure>
+</div>
+<footer><button id="prior">← 上一幅</button><span>点画放大，再点切换新旧　 ·　 方向键翻页　 ·　 Esc 退出放大</span><span id="count"></span><button id="next">下一幅 →</button></footer>
+</main>
+<dialog aria-labelledby="bigTitle" id="viewer">
+<header><strong id="bigTitle"></strong><div class="tools"><button id="flip">换一版</button><button id="close">关闭 ×</button></div></header>
+<button id="zoom" aria-label="切换新旧稿"><img id="big" alt=""></button>
+</dialog>
+<script id="data" type="application/json">__EDITS__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),album=JSON.parse($('data').textContent);
+$('data').remove();
+let index=0,side=1;
+const viewer=$('viewer'), panels=Array.from(document.querySelectorAll('.view'));
+const tabs=album.map((entry,j)=>{
+ const b=document.createElement('button');
+ b.textContent=entry.name;b.onclick=()=>go(j);$('pages').append(b);return b;
+});
+function showOne(){
+ const item=album[index];
+ $('bigTitle').textContent=item.name+'　/　'+(side?'新稿　0.3.3':'旧稿　0.3.2');
+ $('flip').textContent=side?'切到旧稿':'切到新稿';
+ $('big').src=item.images[side];$('big').alt=$('bigTitle').textContent;
+}
+function paint(){
+ const item=album[index];
+ tabs.forEach((b,j)=>b.setAttribute('aria-current',String(j===index)));
+ $('title').textContent=item.name;
+ const mark=document.createElement('small');mark.textContent=item.id==='claw'?'挂饰':item.id;$('title').append(mark);
+ $('note').textContent=item.note;$('count').textContent=String(index+1).padStart(2,'0')+' / '+album.length;
+ $('plates').classList.toggle('icon',item.id==='claw');
+ for(let j=0;j<2;j++){const img=$(j?'now':'old');img.src=item.images[j];img.alt=item.name+(j?' 新稿':' 旧稿')}
+ if(viewer.open)showOne();
+}
+function fromHash(){index=Math.max(0,album.findIndex(item=>item.id===location.hash.slice(1)));paint()}
+function go(j){index=(j+album.length)%album.length;history.replaceState(null,'','#'+album[index].id);paint()}
+function scale(small){
+ $('full').setAttribute('aria-pressed',String(!small));$('mini').setAttribute('aria-pressed',String(small));$('plates').classList.toggle('small',small);
+}
+$('full').onclick=()=>scale(false);$('mini').onclick=()=>scale(true);
+$('next').onclick=()=>go(index+1);$('prior').onclick=()=>go(index-1);
+panels.forEach((b,j)=>b.onclick=()=>{side=j;showOne();viewer.showModal()});
+$('zoom').onclick=$('flip').onclick=()=>{side=1-side;showOne()};
+$('close').onclick=()=>viewer.close();
+viewer.onclose=()=>$('big').removeAttribute('src');
+addEventListener('keydown',e=>{
+ if(e.altKey||e.shiftKey||e.metaKey||e.ctrlKey)return;
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();go(index+(e.key==='ArrowRight'?1:-1))}
+});
+addEventListener('hashchange',fromHash);fromHash();
+</script>
+</html>

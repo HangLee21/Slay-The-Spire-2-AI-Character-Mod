@@ -1,0 +1,399 @@
+[
+  {
+    "id": "C03",
+    "file": "art/cards/C03.png",
+    "caption": "她挑起一角绣花裙边，针眼里的橙线还连着花枝。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/review/tea-03/C03-first.png",
+        "prompt": "Use case: stylized-concept. Create ONE new full-bleed landscape oil painting for the art window of an original fantasy deckbuilding card. Exact aspect of image 1, landscape 25:19, width 1438 pixels and height 1093 pixels. Image 1 sets proportions and luscious oil brushwork. Image 1 also models her bare hand, image 2 the original adult noblewoman's costume and image 3 the material of the skirt ONLY. New composition. A Pin in the Hem. Extreme close-up of a secret in the hem of her ballgown. From upper right just one graceful adult bare hand, thumb behind the cloth, forefinger on the front, other fingers curled back naturally. She lifts one small fold of the ivory overskirt. Its border of vivid orange sprigs and simple daisies arcs up from lower left to her fingertips at center right. From underneath that lifted fold ONE conspicuous long, bright SILVER SEWING NEEDLE, about one third of the whole picture width, is revealed diagonally against the inky midnight-blue shadow of the underlayer. One perfectly straight steel shaft with a tiny sharp glint on its tip pointing down-left, a clear oval eye at the other end, and a SINGLE fine orange silk thread running through the eye. Let this orange thread loop gracefully once against the dark ground, returning into the floral embroidery she sewed herself. Macro scale and clean contrast so the silver needle and thread tell the whole story. A bar of cool light strikes the needle, warm late afternoon on the knuckles and raised embroidery, velvet shadows in blue-black and aubergine. Fabric fills the entire picture. No body, hair, face, legs, other hand, gold watch, envelope, sewing tools, hat, pins, blood or punctured skin. Match the reference series’ luminous anime storybook oil painting. Carve out the volumes with deliberate broad, bristly, directional strokes and broken color. Group the shadows, keep the distance loose and save the thickest dabs of light for the focus. A single strong action legible even as a 140px thumbnail. Main gesture in central 80%. No writing, lettering, signature, watermark, symbols in the air, frame, interface, border, graphic effects, collage, photographic rendering, or 3D gloss. Paint all the way to every edge.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/cards/C18.png",
+          "reference/claude.png",
+          "art/cards/C01.png"
+        ]
+      },
+      {
+        "saved": "art/cards/C03.png",
+        "prompt": "Use case: precise-object-edit. One full-bleed oil painting. Output format LANDSCAPE 25:19, almost 4:3, 1438 px wide by 1093 px tall, matching image 1 canvas EXACTLY. Image 1 is for canvas size and oil texture ONLY, no objects from it. Image 2 (ivory hem with a single silver sewing needle) is the edit target. Repaint image 2 faithfully into the slightly taller format of image 1, extending the softly folding silk above and midnight velvet below. Preserve the glowing slanted seam embroidered with persimmon orange sprigs and cream daisies. Preserve exactly one graceful bare hand delicately lifting the hem from upper right, one straight silver sewing needle with its tip below left and bright oval eye at center right. The thin burnt-orange silk thread passes visibly through the eye of the needle, with a very short thread tail peeking out of the eye and the long orange loop as in the second reference. Keep proportions, pose, lighting and color of image 2. No other objects or hands, no watch or hair, no border, no text, no graphic design, no watermark or UI. Edge-to-edge painted canvas 25:19.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/cards/C18.png",
+          "art/review/tea-03/C03-first.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C10",
+    "file": "art/cards/C10.png",
+    "caption": "她把格纹披肩整个举过你头顶，流苏上还挂着一片雪。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/cards/C10.png",
+        "prompt": "Use case: stylized-concept. One NEW landscape full-bleed painting. Format 25:19 landscape, almost 4:3, match the proportions of input 1, 1438 px wide by 1093 px tall. Interior illustration of an original fantasy deckbuilding card. Image 1 sets proportions and luscious oil brushwork. Image 1 is also the likeness, image 2 the winter atmosphere, image 3 the outfit. Lady Claude is the same original adult human noblewoman. Amber almond eyes, pointed sweeping fringe, thick hip-length copper-orange hair, just one radial persimmon flower with a black bow and ivory tassels on HER OWN LEFT temple, normal human ears. Ivory ruffled high collar, central orange flower pinned to black cravat, ivory capelet embroidered with orange sprigs, full ivory sleeves with fitted crisscross-laced fluted cuffs, high black waist cincher with fine gold watch chain, layered ivory skirt edged in orange embroidery with black and persimmon insets. Adult proportions. Aloof, perceptive, quietly shy. No grin.  \nCashmere. A visitor's eye view on a snowy terrace at twilight, looking UP from the seat as she tenderly tosses a single plaid cashmere shawl over OUR head. This is a very specific POV, not a fashion portrait. Billowing low over the viewer like a canopy across the upper third and cascading diagonally down the LEFT foreground, a translucent amber and burnt-sienna PLAID wool shawl, with broad plum checks and fine cream cross-stripes, abbreviated soft fringe. Golden lantern light shines THROUGH the cloth. One distinct luminous crystalline snowflake is caught in the curled leading edge in extreme foreground. Below the arch of cloth the young adult lady leans toward us from slightly right of center in a waist-up foreshortened view. Arms spread, raised hands each gripping an opposite end of the same fabric above our heads, far grip may leave frame. A glimpse of her ruffled sleeves and fingers, clear sky between her head and the shawl. Large expressive but cool face, mouth gently set, amber eyes avoid our gaze to the left. Copper hair blows sideways in the crosswind. A few sparse snow flurries and a filigree railing dissolve into soft dusk periwinkle and deep Prussian shadows behind her. Her coat is the ivory capelet, the shawl is coming toward US. No other people, no umbrella, hats, broom, envelope, fan, floating decorations or daylight sun. Match the reference series’ luminous anime storybook oil painting. Carve out the volumes with deliberate broad, bristly, directional strokes and broken color. Group the shadows, keep the distance loose and save the thickest dabs of light for the focus. A single strong action legible even as a 140px thumbnail. Main gesture in central 80%. No writing, lettering, signature, watermark, symbols in the air, frame, interface, border, graphic effects, collage, photographic rendering, or 3D gloss. Paint all the way to every edge.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/cards/B03.png",
+          "art/cards/C17.png",
+          "art/cards/C01.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U08",
+    "file": "art/cards/U08.png",
+    "caption": "白靴悄悄往回缩，舞伴的黑皮鞋上留下了一弯白印。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/review/tea-03/U08-first.png",
+        "prompt": "Use case: stylized-concept. One NEW landscape full-bleed painting. Format 25:19 landscape, almost 4:3, match the proportions of input 1, 1438 px wide by 1093 px tall. Interior illustration of an original fantasy deckbuilding card. Image 1 sets proportions and luscious oil brushwork. Image 1 also gives the precise ivory lace-up boot design and petticoat, image 2 the embroidered gown fabric. Completely new shot. A Beat Behind. An awkward waltz on the polished walnut parquet at a candlelit ball. Tight detail looking STRAIGHT DOWN from overhead onto exactly TWO dancing feet, both large in frame. From upper LEFT the lady's one ivory ankle boot with bronze eyelets and tawny cross-laces, round toe still hovering as she hastily recoils under the swirling scallop of her orange-embroidered ivory, black and orange skirt. From lower RIGHT a partner's ONE highly polished formal black leather Oxford under an ink blue trouser cuff points the opposite way. The toes are close but no longer touching. The punchline is a single pale chalky forefoot SCUFF clearly visible across the black toe cap where she has just accidentally stepped. A small broken crescent of white dust, three fine parallel tread striations on the same scuff and a few powder motes falling from the white boot, no cartoon footprint. The two toes and the little mark are at the heart of the picture, a breath of space between. A soft slanting sweep of golden chandelier reflections breaks across alternating warm parquet blocks with cool indigo shadows. A delicate stopped motion and a hint of embarrassed humor. No full figures, faces, hands, other shoes, floor prints, bare ankles, hat, doors, snow, scenery or extraneous props. No profile view: a bird's eye view. Match the reference series’ luminous anime storybook oil painting. Carve out the volumes with deliberate broad, bristly, directional strokes and broken color. Group the shadows, keep the distance loose and save the thickest dabs of light for the focus. A single strong action legible even as a 140px thumbnail. Main gesture in central 80%. No writing, lettering, signature, watermark, symbols in the air, frame, interface, border, graphic effects, collage, photographic rendering, or 3D gloss. Paint all the way to every edge.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/cards/C14.png",
+          "art/cards/C01.png"
+        ]
+      },
+      {
+        "saved": "art/cards/U08.png",
+        "prompt": "Use case: precise-object-edit. One full-bleed oil painting. Output format LANDSCAPE 25:19, almost 4:3, 1438 px wide by 1093 px tall, matching image 1 canvas EXACTLY. Image 1 is for canvas size and oil texture ONLY. Image 2 is the edit target. Repaint image 2 faithfully into the slightly taller format of image 1. Extend the walnut parquet below right and ivory orange-embroidered skirt above left. Preserve exactly one ivory boot withdrawing in the upper left and one polished black Oxford with a chalky white crescent scuff on the toe cap in the lower right. Their toes are close, a few specks of dust falling between. Stay very close to the second composition, lighting, oil brushwork and color. Maintain overhead angle and the warm diagonal sweep of chandelier reflections. No other objects, no door, window or snow. No border, text, graphic design, watermark or UI. Edge-to-edge painted canvas 25:19.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/cards/C14.png",
+          "art/review/tea-03/U08-first.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U11",
+    "file": "art/cards/U11.png",
+    "caption": "她踮起脚尖转到第三圈，蓝白碎瓷也旋成了一道裙摆。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/cards/U11.png",
+        "prompt": "Use case: stylized-concept. One NEW landscape full-bleed painting. Output format LANDSCAPE 25:19, almost 4:3, 1438 px wide by 1093 px tall, matching image 1 canvas EXACTLY. Interior illustration for an original fantasy deckbuilding card. Image 1 sets canvas size and oil paint texture. Image 1 also gives her painterly likeness, image 2 the adult woman's costume, image 3 the inky blue ballroom setting ONLY. New dynamic composition. \nPorcelain Waltz. At the very instant of shattering, an entire skirt of suspended blue-and-white china fragments is dancing with her. Lady Claude is the same original adult human noblewoman. Amber almond eyes, pointed sweeping fringe, thick hip-length copper-orange hair, just one radial persimmon flower with a black bow and ivory tassels on HER OWN LEFT temple, normal human ears. Ivory ruffled high collar, central orange flower pinned to black cravat, ivory capelet embroidered with orange sprigs, full ivory sleeves with fitted crisscross-laced fluted cuffs, high black waist cincher with fine gold watch chain, layered ivory skirt edged in orange embroidery with black and persimmon insets. Adult proportions. Aloof, perceptive, quietly shy. No grin.  Full body near center in a single powerful spinning waltz turn, camera slightly below waist height. Her slender torso angled, chin lifted, eyes closed in solemn concentration in LEFT-facing profile, her near arm reaching low and out to the left, far arm softly bent at her chest in a dancer's position. Heavy copper locks stream out in a broad curve to the right. Ivory lace-up boot on its grounded toe at the base of the spin. Keep her head and boot in frame. Voluminous ivory gown swirls wide and high across the lower half of the painting. \nMost important: the radiant SECOND flared skirt of BROKEN PORCELAIN floating just beyond the hem. A coherent single tilted elliptical whorl of big curving fragments, glossy white with unmistakable hand-painted dark COBALT blue flowers and curling leaves. The matching leaf motifs nearly join across the cracks. A few narrow gaps show dark air between. The large pieces at the front overlap the fabric, a sharp foreshortened fragment passing the lower right edge of the canvas, the smaller ones whirl around behind her. One recognizable broken loop of porcelain cup handle. A few tiny suspended chips, otherwise clear dark air. The shards trace one high sweeping musical curve like the hem of a second ballgown, leaving her head and hands unobstructed. Very dark lapis ballroom with soft distant Gothic windows in moonlit teal, two flecks of candlelight, thin gold and copper rims, a muted reflection under her foot. Breathtaking stillness within the motion. No actual cup, no table or hat, no giant hand, no glitter storm, no lettering, no weapon, no fans, no torn skin, no other figures, no shattering of her body or dress. Edge-to-edge painted canvas 25:19. Match the reference series’ luminous anime storybook oil painting. Carve out the volumes with deliberate broad, bristly, directional strokes and broken color. Group the shadows, keep the distance loose and save the thickest dabs of light for the focus. A single strong action legible even as a 140px thumbnail. Main gesture in central 80%. No writing, lettering, signature, watermark, symbols in the air, frame, interface, border, graphic effects, collage, photographic rendering, or 3D gloss. Paint all the way to every edge.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/cards/C01.png",
+          "reference/claude.png",
+          "art/cards/R05.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U19",
+    "file": "art/cards/U19.png",
+    "caption": "门后只露出半幅裙摆，穿堂风把一排帽子全掀了起来。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/review/tea-03/U19-first.png",
+        "prompt": "Use case: stylized-concept. One NEW landscape full-bleed painting. Output format LANDSCAPE 25:19, almost 4:3, 1438 px wide by 1093 px tall, matching image 1 canvas EXACTLY. Interior illustration for an original fantasy deckbuilding card. Image 1 sets canvas size and oil paint texture. Image 1 also models the period hats and sunlight in the arcade, image 2 is a detail of the lady's skirt and door, image 3 is the snowy light outside. A wholly new composition. Silent Dismissal. A little more than half a door was enough. \nDramatic long perspective down an elegant shadowed cloakroom. A great heavy blue-green wooden entrance door has swung partway open at the back RIGHT to a brilliant pale winter morning. Only half of the hostess's ivory bell-shaped skirt peeks out behind the door, with warm orange floral embroidery, ruffled hem, black ribbon and persimmon satin lining catching the light. Everything above her waist is completely hidden. The star of this painting is a magnificent procession of HATS caught by a single gust of wind. A strong diagonal rushing out of the depth of this picture from the open door on the RIGHT to the upper LEFT foreground. Four DISTINCT empty hats, lifted clean off a receding row of empty brass coat hooks: a large undamaged black silk top hat with a wine red ribbon tumbling very near us on the left showing part of its dark opening, a smaller round ochre bowler in the center, a dark teal broad-brimmed lady's hat with a long orange feather behind it, a small brown trilby by the door. Leave clean air gaps so each silhouette reads. One loose windblown scarlet ribbon and a few bright snow specks describe the trajectory. In the lower background the plain empty brass hooks remain meekly in line. Rich Prussian blue shadows cut by dramatic raking apricot light and cold snowy air, amber glints on brass, a muted reflection on the stone floor. Comedic timing, broom-clean visual clarity. No visible head, face, hair, hands, upper body, people wearing hats, furniture clutter, broom, arrows, written signs, or stylized wind lines. Exact image 1 aspect 25:19. Match the reference series’ luminous anime storybook oil painting. Carve out the volumes with deliberate broad, bristly, directional strokes and broken color. Group the shadows, keep the distance loose and save the thickest dabs of light for the focus. A single strong action legible even as a 140px thumbnail. Main gesture in central 80%. No writing, lettering, signature, watermark, symbols in the air, frame, interface, border, graphic effects, collage, photographic rendering, or 3D gloss. Paint all the way to every edge.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/cards/C01.png",
+          "art/cards/C14.png",
+          "art/cards/C17.png"
+        ]
+      },
+      {
+        "saved": "art/cards/U19.png",
+        "prompt": "Use case: precise-object-edit. One full-bleed oil painting. Output format LANDSCAPE 25:19, almost 4:3, 1438 px wide by 1093 px tall, matching image 1 canvas EXACTLY. Image 1 is for canvas size and oil texture ONLY. Image 2 is the edit target. Repaint image 2 faithfully into the slightly taller format of image 1. Extend the inky blue arches above, with more breathing room around the black hat. Extend the light on the floor below. Preserve the entire second painting, including the FOUR varied airborne hats, the red ribbon and a row of brass hooks. The ivory skirt half hidden behind the door on the right still belongs in the painting. Match the motion, shadows, lively oil brushstrokes and color of the second image. No boot from image one and no other body parts. No border, text, graphic design, watermark or UI. Edge-to-edge painted canvas 25:19.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/cards/C14.png",
+          "art/review/tea-03/U19-first.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C06",
+    "file": "art/cards/C06.png",
+    "caption": "她在旋梯的最后一级停下，手扶着钟楼的门，回头望向楼下。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/cards/C06.png",
+        "prompt": "Use case: stylized-concept. One NEW landscape full-bleed painting. Output format LANDSCAPE 25:19, almost 4:3, 1438 px wide by 1093 px tall, matching image 1 canvas EXACTLY. Interior illustration for an original fantasy deckbuilding card. Image 1 sets canvas size and oil paint texture. Image 1 also shows the scale of figures in the storytelling landscapes, image 2 the original adult noblewoman, image 3 her face, brushwork and dress. NEW environment inside a great bell tower. \nBeat the Bell. Breathtaking bird's eye view from overhead INSIDE a narrow soaring stone clocktower. One simple, strongly readable nautilus spiral. An ancient winding staircase of wedge-shaped pale stone steps, dark curled iron banister with a line of worn brass glinting, fills the left two thirds of frame. We can see the spiral descending two turns into an open shaft of velvety dark ink-blue depth on the lower left. The staircase terminates on the uppermost landing on the RIGHT. At the very top step a woman has arrived one beat early and pretends she is just leaving. She has stopped with one boot on that last step and one foot on the flat landing. She keeps her near hand resting upon the edge of a thick, partly open vertical dark oak door on the right. She looks quietly back down the stairs, nose turned left, feigning composure. One clear full figure, about 50 percent of canvas height, her hair and descending curve of her skirt just settling after the climb. Lady Claude is the same original adult human noblewoman. Amber almond eyes, pointed sweeping fringe, thick hip-length copper-orange hair, just one radial persimmon flower with a black bow and ivory tassels on HER OWN LEFT temple, normal human ears. Ivory ruffled high collar, central orange flower pinned to black cravat, ivory capelet embroidered with orange sprigs, full ivory sleeves with fitted crisscross-laced fluted cuffs, high black waist cincher with fine gold watch chain, layered ivory skirt edged in orange embroidery with black and persimmon insets. Adult proportions. Aloof, perceptive, quietly shy. No grin.  \nA brilliant wedge of butter-yellow early morning sunlight enters through that open door and picks out her hair, hand and the very top steps, fading rapidly to blue-green and indigo as the steps descend. Beyond the door a small glimpse of the great bronze bell's curving lower lip against bright sky high on the right, no numerals. From our height the stairs form a boldly graphic coil sweeping the eye to the lady at their top. Keep stair geometry convincing. No guest, additional people, bowing pose, hat, snow, fan, broom or gears. No diagram. 25:19 full canvas. Match the reference series’ luminous anime storybook oil painting. Carve out the volumes with deliberate broad, bristly, directional strokes and broken color. Group the shadows, keep the distance loose and save the thickest dabs of light for the focus. A single strong action legible even as a 140px thumbnail. Main gesture in central 80%. No writing, lettering, signature, watermark, symbols in the air, frame, interface, border, graphic effects, collage, photographic rendering, or 3D gloss. Paint all the way to every edge.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/cards/C17.png",
+          "reference/claude.png",
+          "art/cards/C01.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C11",
+    "file": "art/cards/C11.png",
+    "caption": "连门环都还没松开，她就靠在门边，轻轻补了一句“明早见”。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/review/tea-03/C11-first.png",
+        "prompt": "Use case: stylized-concept. One NEW landscape full-bleed painting. Output format LANDSCAPE 25:19, almost 4:3, 1438 px wide by 1093 px tall, matching image 1 canvas EXACTLY. Interior illustration for an original fantasy deckbuilding card. Image 1 sets canvas size and oil paint texture. Image 1 gives her facial features, image 2 the precise character and outfit, image 3 the rear hair, color and atmosphere ONLY. New setting and pose. Until Morning. Intimate, unobserved moment at the quiet end of a party. We are INSIDE the dark foyer after the guest has left. Two very tall dark walnut doors with a matching pair of simple brass drop handles have just met. Only a hairline of cold light between the vertical leaves of wood and a little moonlight slipping under both. \nThe sole woman leans with her upper back and the back of her head pressed against the carved door jamb at the LEFT edge, as if letting go of a long held breath. In medium shot from the hips up filling the left half, her chin tilts up gently, eyelids closed in an almost wistful expression, lips just parted in the second quiet whisper of goodnight. Her one relaxed bare hand still rests at the nearest brass pull beneath her shoulder line. She is in strict RIGHT-facing profile, her nose towards the center seam of the door. Lady Claude is the same original adult human noblewoman. Amber almond eyes, pointed sweeping fringe, thick hip-length copper-orange hair, just one radial persimmon flower with a black bow and ivory tassels on HER OWN LEFT temple, normal human ears. Ivory ruffled high collar, central orange flower pinned to black cravat, ivory capelet embroidered with orange sprigs, full ivory sleeves with fitted crisscross-laced fluted cuffs, high black waist cincher with fine gold watch chain, layered ivory skirt edged in orange embroidery with black and persimmon insets. Adult proportions. Aloof, perceptive, quietly shy. No grin.  In THIS pose we see her RIGHT ear bare, no black bow, tassels or flower on this side of the head. Only a tiny hint of the far-side petals over her crown if visible at all. The orange brooch at her throat does remain. Hair falling very still. Her face and breath are private. Delicate taper light from a low offscreen candle on her chin, lips and falling hair, warm burgundy-brown wood at left blending to deeply shadowed blue-violet on the right. Brass handles and a narrow seam catch cool blue light. Convincing high door and small human softness. No fan, guests, hat, letter, snow, bubbles, gusts, tears, words, or visible candle. Use the exact aspect of image 1, 25:19. Match the reference series’ luminous anime storybook oil painting. Carve out the volumes with deliberate broad, bristly, directional strokes and broken color. Group the shadows, keep the distance loose and save the thickest dabs of light for the focus. A single strong action legible even as a 140px thumbnail. Main gesture in central 80%. No writing, lettering, signature, watermark, symbols in the air, frame, interface, border, graphic effects, collage, photographic rendering, or 3D gloss. Paint all the way to every edge.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/cards/B03.png",
+          "reference/claude.png",
+          "art/cards/C17.png"
+        ]
+      },
+      {
+        "saved": "art/review/tea-03/C11-second.png",
+        "prompt": "Use case: precise-object-edit. The uploaded image is the edit target. Please make one minimal architectural correction. The heavy double doors are full-height and the camera is looking at her waist and head. The bottom of the doors and the floor are far outside the picture, down at her feet. Continue the recessed panels of the dark wooden doors all the way down to the lower edge of the painting. In the bottom 6% of the canvas, REMOVE the bright HORIZONTAL light and the floor beneath it, replacing them with the same dark wooden door panels coming down from above. Keep just the existing thin VERTICAL line of cool light between the doors all the way down to the edge. Keep the illustration above that intact. Do not zoom or reframe. Preserve exactly the woman in right-facing profile, eyes closed, lips slightly parted, bare right temple with the small tips of far-side orange flower peeking over the crown, her relaxed hand, drop handles and all the lighting and brushwork. No text or borders. Maintain original canvas 25:19, 1438 × 1093 pixels, full bleed.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/review/tea-03/C11-first.png"
+        ]
+      },
+      {
+        "saved": "art/cards/C11.png",
+        "prompt": "Use case: precise-object-edit. One full-bleed oil painting. Output format LANDSCAPE 25:19, almost 4:3, 1438 px wide by 1093 px tall, matching image 1 canvas EXACTLY. Image 1 is for canvas size and oil texture ONLY. Image 2 is the edit target. Repaint image 2 faithfully into the slightly taller format of image 1. Image 2 is the architecturally corrected version. Preserve the waist-up view and the dark wood of the doors extending to the bottom edge. Retain only the narrow VERTICAL blue light along the hairline seam. No horizontal light or floor at bottom. Keep her identity exactly, leaning back with her lips parted, right-facing bare temple, hint of one far side flower peeking up from behind the crown. Her fingers rest gently on the brass drop handle. Preserve the deep shadows, delicate expression, warm undulating copper locks and visible directional strokes. Preserve image 2 contents, image 1 dimensions. No border, text, graphic design, watermark or UI. Edge-to-edge painted canvas 25:19.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/review/tea-03/C11-first.png",
+          "art/review/tea-03/C11-second.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C15",
+    "file": "art/cards/C15.png",
+    "caption": "金边黑扇横过石阶，雪地里歪歪扭扭的脚印就排成了一条直线。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/cards/C15.png",
+        "prompt": "Use case: stylized-concept. One NEW landscape full-bleed painting. Output format LANDSCAPE 25:19, almost 4:3, 1438 px wide by 1093 px tall, matching image 1 canvas EXACTLY. Interior illustration for an original fantasy deckbuilding card. Image 1 sets canvas size and oil paint texture. Image 1 gives the black lacquer folding fan with scalloped gold edge and a central burst of copper petals. Image 2 snowy stone terrace, image 3 hand and sleeve only. Wait Your Turn. Graphic bird's eye still life looking STRAIGHT DOWN. A lady's single graceful bare hand with an ivory pleated cuff enters the middle of the RIGHT edge, gripping the pivot of a large HALF-OPEN black folding fan which extends HORIZONTALLY LEFT across the line of footprints like a traffic barrier. We see its broad pleated face, handsome copper sunburst, slender brass rim and one glint on the rivet. The fan spans two thirds of the canvas, a single clear interrupted black shape against luminous icy pale blue snow. A slanted slim shadow falls from the fan onto the snow.\nBelow the fan a disorderly cluster of unmistakably human shoe impressions in the powder, a line of paired boot sole prints which veer out of line, then turn sharply back into a single perfectly straight orderly path heading directly away from us ABOVE the fan. The miniature joke is that the entire queue of footprints obeyed her. Use convincing shallow blue indentations in the freshly fallen snow, oval soles with a separate little heel impression and real ridges of snow around the edges. Keep prints roughly one-sixth fan length. Thin snow cover on a flight of broad blue-gray stone steps subtly visible underneath. Low winter sun touching fringes of the snow with soft peach, a confident strong simple rhythmic design in blue, black and gold. No other body parts, watch, faces, shoes, figures, spoon, lettering, arrows, logos, graphics, clutter or heavy snowfall. Image 1 canvas size is essential. Match the reference series’ luminous anime storybook oil painting. Carve out the volumes with deliberate broad, bristly, directional strokes and broken color. Group the shadows, keep the distance loose and save the thickest dabs of light for the focus. A single strong action legible even as a 140px thumbnail. Main gesture in central 80%. No writing, lettering, signature, watermark, symbols in the air, frame, interface, border, graphic effects, collage, photographic rendering, or 3D gloss. Paint all the way to every edge.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/cards/B02-fan.png",
+          "art/cards/C17.png",
+          "art/cards/C18.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C20",
+    "file": "art/cards/C20.png",
+    "caption": "门廊上，两个影子同时往左一让，又险些撞在一起。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/cards/C20.png",
+        "prompt": "Use case: stylized-concept. One NEW landscape full-bleed painting. Output format LANDSCAPE 25:19, almost 4:3, 1438 px wide by 1093 px tall, matching image 1 canvas EXACTLY. Interior illustration for an original fantasy deckbuilding card. Image 1 sets canvas size and oil paint texture. Image 1 and 3 guide the atmospheric stone arcade, image 2 the silhouette of the original adult hostess. A completely new warm setting. After You. This small piece of physical comedy is told ENTIRELY by TWO CAST SHADOWS ON A WALL. No actual people in frame. \nA plain honey-colored limestone wall along a porch in the last orange light of the day. Long sharp indigo VIOLET cast shadows of TWO approaching adults have met on the wall. They both lean awkwardly towards SCREEN LEFT in the exact same direction to let the other pass, a synchronized sidestep, and stop short. Show them as two vivid separate silhouettes, in profile FACING ONE ANOTHER. At LEFT a tall formal male guest's shadow with a high top hat, nose facing right, politely recoiling half a step LEFT, head distinctly to the left of his feet. At RIGHT the young lady's shadow recognizable by waves of long hair, single rosette with hanging tassels, narrow cinched waist with bow and bell shaped skirt. Her nose points LEFT. She is sidestepping LEFT as well, leaning towards him, head distinctly to the left of her feet. An awkward narrow gap between the noses. Parallel slants of the two bodies. Hands held close to themselves out of courtesy. No contact. \nThe natural dark monochrome shadows stretch from the foreground up the little strip of floor and base molding and onto the sunlit wall, softening around the hair and brim where they are farther from their source. They fill most of the canvas. Make the stone's warm mortar seams and brushwork subtly visible through the silhouettes, so they are clearly projected shadows. Thin band of desaturated blue floor along bottom, cool column shadow framing one edge, sparse leafy dapple high on the far right, otherwise quiet. Sun-warmed ochre, tangerine plaster, lapis, mulberry. No colored details or features inside shadows, no performers, no figures standing in front of wall, no full architecture, snow, broom or visual distractions. Canvas exactly 25:19. Match the reference series’ luminous anime storybook oil painting. Carve out the volumes with deliberate broad, bristly, directional strokes and broken color. Group the shadows, keep the distance loose and save the thickest dabs of light for the focus. A single strong action legible even as a 140px thumbnail. Main gesture in central 80%. No writing, lettering, signature, watermark, symbols in the air, frame, interface, border, graphic effects, collage, photographic rendering, or 3D gloss. Paint all the way to every edge.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/cards/C17.png",
+          "reference/claude.png",
+          "art/cards/C01.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U01",
+    "file": "art/cards/U01.png",
+    "caption": "雨点打着窗子。她垂下眼，蓝椅子的四条腿都陷进了地砖。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/cards/U01.png",
+        "prompt": "Use case: stylized-concept. One NEW landscape full-bleed painting. Output format LANDSCAPE 25:19, almost 4:3, 1438 px wide by 1093 px tall, matching image 1 canvas EXACTLY. Interior illustration for an original fantasy deckbuilding card. Image 1 sets canvas size and oil paint texture. Image 1 also gives the dark walnut chair with royal blue upholstery and gold sprig on its back, image 2 the original woman's design, image 3 her painted proportions and face, image 4 the wet blue light. Do Stay. A single subtle joke told from a very LOW viewpoint, inches above the floor in a grand tea parlor on a stormy rain-soaked evening.\nAt the LEFT foreground a large EMPTY velvet-blue dining chair, the one from the first picture. It has sunk a handspan INTO the pale marble floor. Its short remaining lengths of wooden legs disappear into four little impact craters in the tiles. At the near chair foot, pieces of split stone have buckled up around the wood, a few convincing dark radial cracks and two raised shards in strong silhouette. Important to see the wooden foot sinking into stone, with the whole chair slightly lower on that side. Frame the ENTIRE seat, back, sinking feet and broken floor in the picture. \nOn the right behind the chair the hostess stands very straight, her hands clasped demurely behind her back, eyes glancing DOWN with studied innocence at the little crater. A tiny hint of warm blush. Lady Claude is the same original adult human noblewoman. Amber almond eyes, pointed sweeping fringe, thick hip-length copper-orange hair, just one radial persimmon flower with a black bow and ivory tassels on HER OWN LEFT temple, normal human ears. Ivory ruffled high collar, central orange flower pinned to black cravat, ivory capelet embroidered with orange sprigs, full ivory sleeves with fitted crisscross-laced fluted cuffs, high black waist cincher with fine gold watch chain, layered ivory skirt edged in orange embroidery with black and persimmon insets. Adult proportions. Aloof, perceptive, quietly shy. No grin.  Her own small ivory boots are planted on intact level floor. The distance between her and that conspicuously empty chair is eloquent. A vast mullioned window across the back streaked with diagonal rain, soft cool pewter-sky blue, dim teal wainscot, a touch of warm reflected firelight on the gold stitching of the chair and her evasive face. Strong solid silhouettes, weight, an atmosphere of quiet rain. No other furniture, tables, place cards, hat, guest, cups, steps or tears. Fully painted 25:19. Match the reference series’ luminous anime storybook oil painting. Carve out the volumes with deliberate broad, bristly, directional strokes and broken color. Group the shadows, keep the distance loose and save the thickest dabs of light for the focus. A single strong action legible even as a 140px thumbnail. Main gesture in central 80%. No writing, lettering, signature, watermark, symbols in the air, frame, interface, border, graphic effects, collage, photographic rendering, or 3D gloss. Paint all the way to every edge.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/cards/T01.png",
+          "reference/claude.png",
+          "art/cards/C06.png",
+          "art/cards/U15.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U09",
+    "file": "art/cards/U09.png",
+    "caption": "银盘才刚端稳，黄铜小爪和红漆蟹钳就一齐伸向了奶油。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/review/tea-03/U09-first.png",
+        "prompt": "Use case: stylized-concept. One NEW landscape full-bleed painting. Output format LANDSCAPE 25:19, almost 4:3, 1438 px wide by 1093 px tall, matching image 1 canvas EXACTLY. Interior illustration for an original fantasy deckbuilding card. Image 1 sets canvas size and oil paint texture. Image 1 gives the original woman's face and trims, image 2 the craftsmanship of the little clockwork guests, image 3 her design. No helmet, bird head, sugar, armor or fan in this new picture. \nAs You Please. She asked, tea or coffee? Both guests went for the cream. Low, intimate view from across a small round polished silver serving tray held out towards us in the outstretched hands of the hostess. She is the only visible person, head and shoulders in the upper middle background, looking down over the plate with just the tiniest puzzled lift of her eyebrow. Lady Claude is the same original adult human noblewoman. Amber almond eyes, pointed sweeping fringe, thick hip-length copper-orange hair, just one radial persimmon flower with a black bow and ivory tassels on HER OWN LEFT temple, normal human ears. Ivory ruffled high collar, central orange flower pinned to black cravat, ivory capelet embroidered with orange sprigs, full ivory sleeves with fitted crisscross-laced fluted cuffs, high black waist cincher with fine gold watch chain, layered ivory skirt edged in orange embroidery with black and persimmon insets. Adult proportions. Aloof, perceptive, quietly shy. No grin. \nThe large gleaming tray is foreshortened to an oval occupying most of the bottom half of the composition, held steady from below with only the edges of her thumbs over the rim. In the exact center of it, a little crystal footed dessert bowl heaped high with one magnificent soft spiral of bright white whipped cream, very clearly readable against her dark cravat. TWO conspicuously different LITTLE MECHANICAL CLAWS approach it simultaneously from opposite sides in extreme foreground, their tips mere inches apart on either side of the bright peak of cream. From LEFT, an elegant spindly THREE-PRONG GOLD BRASS birdlike talon with articulated bronze joints on a slim wrist. From RIGHT, a short chunky scarlet enamel mechanical CRAB PINCER with TWO stout lobes, a round brass hinge rivet and a little exposed steel spring. Leave a sliver of air between claws and cream. No other parts of guests visible. Expressively grouped silhouettes legible small. Light from a garden window kisses her hair, cool silver, red enamel, old brass. Deep bottle-green stone salon dissolves in dark mossy shadow. The rising white cream is the brightest focus. Keep tray hands and claws distinct. No extra utensils, dishes, drinks, twists of hair over the food, lettering or clutter. Match the reference series’ luminous anime storybook oil painting. Carve out the volumes with deliberate broad, bristly, directional strokes and broken color. Group the shadows, keep the distance loose and save the thickest dabs of light for the focus. A single strong action legible even as a 140px thumbnail. Main gesture in central 80%. No writing, lettering, signature, watermark, symbols in the air, frame, interface, border, graphic effects, collage, photographic rendering, or 3D gloss. Paint all the way to every edge.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/cards/C04.png",
+          "art/cards/B01-fan.png",
+          "reference/claude.png"
+        ]
+      },
+      {
+        "saved": "art/cards/U09.png",
+        "prompt": "Use case: precise-object-edit. Output format LANDSCAPE 25:19, almost 4:3, 1438 px wide by 1093 px tall, matching image 1 canvas EXACTLY. One edge-to-edge painting. Image 1 is a reference only for the dimensions, brushwork and the woman's face. IMAGE 2 (whipped cream on tray) is the edit target. \nFix one crucial issue in image 2. The two mechanical grabbers must visibly come IN FROM THE LEFT AND RIGHT EDGES of the painting at the lady's shoulder height. They belong to two OFFSCREEN guests. The woman's human hands hold the tray much lower down. Leave broad clear open gaps between her wrists and the machines. \nRemove the machines growing from her wrists. Instead, from the left frame edge at about 43 percent of the way DOWN from the TOP, a horizontal black and brass metal rod extending from offscreen passes ACROSS IN FRONT of her upper arm, then bends down at a brass hinge to a curved brass birdlike mechanical talon grasping down-right for the cream. Likewise, coming in HORIZONTALLY from the far right border at shoulder level, a scarlet enamel mechanical arm goes in front of her right shoulder then bends downward, a red mechanical crab pincer reaching down-left for the cream. Keep those two pincer tips close to the top of the whipped cream without touching it. Show long continuous shafts attached to them, going all the way out of frame. The two machines are in front of her and entirely separate from her white sleeves or hands. \nKeep all else matching image 2: scale, head and shoulders, expression, hair, white costume, two normal human hands holding the silver tray, one glass bowl, whipped cream, shadows, light and colors. No helmet, fan, other guests' faces, words, frame or UI.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/cards/C04.png",
+          "art/review/tea-03/U09-first.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U13",
+    "file": "art/cards/U13.png",
+    "caption": "她转过脸望向空荡荡的长廊，只有发红的耳尖还留在灯下。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/cards/U13.png",
+        "prompt": "Use case: stylized-concept. One NEW landscape full-bleed painting. Output format LANDSCAPE 25:19, almost 4:3, 1438 px wide by 1093 px tall, matching image 1 canvas EXACTLY. Interior illustration for an original fantasy deckbuilding card. Image 1 sets canvas size and oil paint texture. Image 1 is also the woman's likeness, image 2 her original design, image 3 the anatomy of the left ear and her hair ornament, image 4 the glow of the wall lamp. Change the composition completely. \nLook Away. “Look ahead.” There was nothing there. A CINEMATIC OVER-THE-SHOULDER shot, from behind and slightly to the left of an adult lady on an empty palace gallery at night. We are standing just behind her. The back of her capelet and flowing copper hair fill the lower RIGHT corner. She has just turned her face AWAY from us towards the dark empty passage on the LEFT. Only a little of her left profile can still be seen, one open amber eye studiously looking into empty space. Her cheek, nose, lips and that eye have just slipped entirely into rich blue-green shadow under an arch. A narrow slice of warm lamplight from a hanging brass lantern on the wall at the upper RIGHT stops EXACTLY at her ear. Her softly rounded human ear is the last part to catch that light, delicately flushed a glowing coral-red, with a loose curl stirred by her quick turn. She is trying to hide embarrassment. Lady Claude is the same original adult human noblewoman. Amber almond eyes, pointed sweeping fringe, thick hip-length copper-orange hair, just one radial persimmon flower with a black bow and ivory tassels on HER OWN LEFT temple, normal human ears. Ivory ruffled high collar, central orange flower pinned to black cravat, ivory capelet embroidered with orange sprigs, full ivory sleeves with fitted crisscross-laced fluted cuffs, high black waist cincher with fine gold watch chain, layered ivory skirt edged in orange embroidery with black and persimmon insets. Adult proportions. Aloof, perceptive, quietly shy. No grin.  Show the black bow and radial orange flower just above and behind that ear, the tassels falling behind it without obscuring it.\nStory focus is the turn and the eyeline into an absolutely empty, deep, almost abstract procession of petrol-blue arches shrinking into darkness along the entire LEFT half of the picture. Use atmospheric space, scale and contrast. The head should fill about 55 percent of the picture HEIGHT, allowing room for her shoulders, wind-tossed locks and the architecture. Lamp just in frame high behind her, kept soft. Preserve warm copper only on the rim of her hair and the ear. NO fan, hands, rain, snow, letter, guest, eye contact, smile, closed eyes, or tears. An elegant nocturne. Format exactly 25:19. Match the reference series’ luminous anime storybook oil painting. Carve out the volumes with deliberate broad, bristly, directional strokes and broken color. Group the shadows, keep the distance loose and save the thickest dabs of light for the focus. A single strong action legible even as a 140px thumbnail. Main gesture in central 80%. No writing, lettering, signature, watermark, symbols in the air, frame, interface, border, graphic effects, collage, photographic rendering, or 3D gloss. Paint all the way to every edge.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/cards/B03.png",
+          "reference/claude.png",
+          "art/cards/U15.png",
+          "art/cards/C17.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U16",
+    "file": "art/cards/U16.png",
+    "caption": "门缝里，两双鞋尖隔着门槛相对。那只手一直没敲下去。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/review/tea-03/U16-first.png",
+        "prompt": "Use case: stylized-concept. One NEW landscape full-bleed painting. Output format LANDSCAPE 25:19, almost 4:3, 1438 px wide by 1093 px tall, matching image 1 canvas EXACTLY. Interior illustration for an original fantasy deckbuilding card. Image 1 sets canvas size and oil paint texture. Image 1 provides the precise ivory lace-up boots, embroidered dress hem and door, image 2 the two different shoes, image 3 the dark wood paneling. Behind the Door. Two people have been standing silently on either side of the very same partly closed door, neither daring to knock. \nA single clever first-person composition looking sharply DOWN from the visitor's perspective at the threshold. Very close foreground upper LEFT, a single normal adult hand emerging from a midnight blue gentleman's coat sleeve with a slim ivory shirt cuff. His fingers curled loosely into a tentative knocking fist, its knuckles hovering just short of the smooth vertical panel of the dark wooden door. Show a thin amber sliver of air and its cast shadow between knuckles and wood. No contact, no impact. The door is narrowly AJAR, a wedge of warm light cutting across the cold blue stone sill toward us, the door's vertical edge slightly left of center and the opening to the right. \nOur eye follows the strong perspective downward to the floor. At lower center, two polished black shoe toes of the visitor enter FROM THE BOTTOM edge, pointing away from the viewer, close together, only the fronts visible. Exactly opposite these, in the narrow opening immediately across the sill at middle right, we discover a PAIR of ivory Victorian lace-up ankle boots, toes pointing TOWARD us under the very lowest ruffle of the young woman's orange-embroidered ivory gown. They are standing perfectly still just on the other side. Only four shoes in all. A gap of a few inches between two pairs of toes. \nThe entire story read in one still frame, a single continuous angle of view down, hand naturally much nearer and larger, toes further below. Rich russet wood, a warm pool of amber lit floorboards beyond, cool blue corridor. No other hands, faces, torsos, fan, dance, text, soles, panels dividing the image, anything floating, rain or snow. Canvas 25:19. Match the reference series’ luminous anime storybook oil painting. Carve out the volumes with deliberate broad, bristly, directional strokes and broken color. Group the shadows, keep the distance loose and save the thickest dabs of light for the focus. A single strong action legible even as a 140px thumbnail. Main gesture in central 80%. No writing, lettering, signature, watermark, symbols in the air, frame, interface, border, graphic effects, collage, photographic rendering, or 3D gloss. Paint all the way to every edge.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/cards/C14.png",
+          "art/cards/U08.png",
+          "art/cards/C11.png"
+        ]
+      },
+      {
+        "saved": "art/cards/U16.png",
+        "prompt": "Use case: precise-object-edit. One full-bleed oil painting. Output format LANDSCAPE 25:19, almost 4:3, 1438 px wide by 1093 px tall, matching image 1 canvas EXACTLY. Image 1 is for canvas size and oil texture ONLY. Image 2 is the edit target. Repaint image 2 faithfully into the slightly taller format of image 1. Preserve the complete downward POV: one visitor's curled hand hovering about to knock in left foreground, two black shoe toes entering from bottom and two matching ivory boots opposite under the ivory and orange skirt in the warm light beyond the sill. Preserve wood grain, clothing, copper illumination, wedge of light, door angle and beautiful oil paint handling. As you extend the canvas a little, REMOVE the low brass drop handle on the left hand door panel. Continue the smooth wood there so the hand is the only shape on that dark left door. This door is seen well below the handle, pointing down at the feet. No snow or other figures. No border, text, graphic design, watermark or UI. Edge-to-edge painted canvas 25:19.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/cards/C14.png",
+          "art/review/tea-03/U16-first.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U22",
+    "file": "art/cards/U22.png",
+    "caption": "风把桌布掀了起来。她一手压着裙摆，另一手还按着你椅背上的披肩。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/cards/U22.png",
+        "prompt": "Use case: stylized-concept. One NEW landscape full-bleed painting. Output format LANDSCAPE 25:19, almost 4:3, 1438 px wide by 1093 px tall, matching image 1 canvas EXACTLY. Interior illustration for an original fantasy deckbuilding card. Image 1 sets canvas size and oil paint texture. Mind the Hem. New pose. Image 1 is our original adult lady and the plaid shawl. Image 2 shows the blue velvet chair design and her clothes, image 3 her face and proportions. A sudden gust sweeps across an outdoor summer tea terrace and blows a sea-green tablecloth high off a small wooden table behind her on the left. A striking diagonal, slightly high camera. The woman in the center leans forward against the wind, her own RIGHT hand visible pressing a fold of her full ivory skirt down. Her other arm reaches out and holds a russet plaid shawl down firmly over the top rail of the EMPTY chair on the RIGHT side of the picture. Hands well separated, both clearly visible. She glances to our left with a quietly determined expression. Her long copper hair sweeps to the right with the wind. The orange rosette and black bow with ivory tassels are fixed on her own left temple. Preserve her high black waist, watch chain, layered embroidered ivory and orange gown, central brooch. Three quarter figure framed from head to below knees. Behind her, the corner of the billowing sea-green cloth breaks like a wave against a stormy turquoise sky. Distant stone balustrade, three windblown leaves and the last golden glimmer of sunlight. Only one chair, only one person, no window, flying cups, snow, lantern or broken tiles. 25:19 exactly. Match the reference series’ luminous anime storybook oil painting. Carve out the volumes with deliberate broad, bristly, directional strokes and broken color. Group the shadows, keep the distance loose and save the thickest dabs of light for the focus. A single strong action legible even as a 140px thumbnail. Main gesture in central 80%. No writing, lettering, signature, watermark, symbols in the air, frame, interface, border, graphic effects, collage, photographic rendering, or 3D gloss. Paint all the way to every edge.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/cards/C10.png",
+          "art/cards/U01.png",
+          "art/cards/C06.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U24",
+    "file": "art/cards/U24.png",
+    "caption": "白靴比黑皮鞋快了半步，石廊上的影子却已经并肩。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/review/tea-03/U24-first.png",
+        "prompt": "Use case: stylized-concept. One NEW landscape full-bleed painting. Output format LANDSCAPE 25:19, almost 4:3, 1438 px wide by 1093 px tall, matching image 1 canvas EXACTLY. Interior illustration for an original fantasy deckbuilding card. Image 1 sets canvas size and oil paint texture. Image 1 gives the two very different pairs of shoes, image 2 the stone gallery and long skirt, image 3 the ivory boots. NEW composition. Out of Step. Two companions walking toward us in a long stone cloister. A study of steps and cast shadows, high angle looking down at the limestone paving underfoot, ALL FOUR shoes oriented in the SAME direction. At the LOWER LEFT edge her two ivory lace-up ankle boots, one slightly ahead, peek out of the orange embroidered folds of that generous ivory, black and orange ruffled gown. Just half a pace further back on the RIGHT, his two polished dark shoes advance below deep blue trouser cuffs. She slows to let her companion catch up. Calm space between the pairs of feet. We see the real figures ONLY BELOW MID-CALF. \nThe important storytelling detail is their two long cast shadows stretching away BEHIND them side by side along the lit floor toward the top of the picture. Although her boots are one half step ahead of his, the shoulders of their two shadows are exactly level and almost touching. The first shadow is recognizably hers, a bell skirt, slim waist and long hair in silhouette. The second shadow of a companion in a long coat. Both unbroken, each starts at the correct pair of feet. A warm low sun falls across long flagstones of weathered bluish grey, elongated cool indigo shadows, a receding row of sunlit column bases just hinted at the edge. Restrained, elegiac. Focus on the rhythm and proximity of the footsteps. No physical heads or faces, no upper bodies, hands, grass, chalk, scuff mark, snow or stairs. No heels touching. Canvas matches image 1, 25:19. Match the reference series’ luminous anime storybook oil painting. Carve out the volumes with deliberate broad, bristly, directional strokes and broken color. Group the shadows, keep the distance loose and save the thickest dabs of light for the focus. A single strong action legible even as a 140px thumbnail. Main gesture in central 80%. No writing, lettering, signature, watermark, symbols in the air, frame, interface, border, graphic effects, collage, photographic rendering, or 3D gloss. Paint all the way to every edge.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/cards/U08.png",
+          "art/cards/C17.png",
+          "art/cards/C14.png"
+        ]
+      },
+      {
+        "saved": "art/review/tea-03/U24-second.png",
+        "prompt": "Use case: illustration-story. Make one REVISED full-bleed oil painting, format LANDSCAPE 25:19, almost 4:3, 1438 px wide by 1093 px tall, matching image 1 canvas EXACTLY. Image 1 shows the required SIDE VIEW of her shoe facing SCREEN RIGHT with a skirt that extends right off the TOP EDGE of the picture. Image 2 gives the dress, two pairs of shoes, light and two shadows. Image 2 is a failed perspective with legs dissolving into the ground, so change the camera angle COMPLETELY. \nView both walkers FROM THE SIDE as they walk towards the RIGHT EDGE of the painting. Imagine the camera to their right side looking obliquely down the length of a sunlit arcade. Place ALL THE ACTUAL FEET IN THE RIGHT HALF of the composition, toes pointing screen RIGHT. Her beautiful ruffled skirt enters continuously from the TOP RIGHT edge down to the ankles, just like image 1, with her two ivory boot toes stepping to the right. Beside and half a stride BEHIND her, a man's legs in dark navy trousers likewise extend in unbroken solid fabric ALL THE WAY UP AND OUT OF FRAME at TOP CENTER, his pair of dark polished shoes in mid-step towards the RIGHT a bit further away from us. Natural anatomy and clear silhouettes, people continue offscreen. No floating limbs, no dissolving into shadows. \nThe LEFT SIDE OF THE CANVAS is all golden empty stone floor for their SHADOWS. Strong low sunlight coming from offscreen RIGHT casts the pair of long dark blue SHADOWS along the paving all the way to the LEFT. Their long silhouettes on the floor touch shoulder to shoulder, her shadow recognisable by the flowing mane of hair, his by the long coat. Keep their shadow heads near the LEFT EDGE. Foreshorten the shadows naturally on the yellow limestone. Keep the same peach sunlight, cool ultramarine shadows and impressionist bristle strokes of image 2. No text or border, no photos, glowing effects, snow or door.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/cards/C14.png",
+          "art/review/tea-03/U24-first.png"
+        ]
+      },
+      {
+        "saved": "art/cards/U24.png",
+        "prompt": "Use case: precise-object-edit. One full-bleed oil painting. Output format LANDSCAPE 25:19, almost 4:3, 1438 px wide by 1093 px tall, matching image 1 canvas EXACTLY. Image 1 is for canvas size and oil texture ONLY. Image 2 is the edit target. Repaint image 2 faithfully into the slightly taller format of image 1. The walking side-view in image 2 is just right. Extend the skirt and trouser fabric at top, and give the tip of the front ivory boot and the two shadow heads a little air at the edges. Preserve each of the four feet walking to the right on separate planes, the two complete cast shadows on the floor to their left and the warm ochre light in an endless stone gallery. Keep all legs solid and skirts naturally continuing off the top edge of the picture. No doors or snow. Retain impasto matching image 1. No border, text, graphic design, watermark or UI. Edge-to-edge painted canvas 25:19.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/cards/C14.png",
+          "art/review/tea-03/U24-second.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U27",
+    "file": "art/cards/U27.png",
+    "caption": "她把蓝椅子推到窗边，让午后的阳光落在坐垫上。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/cards/U27.png",
+        "prompt": "Use case: stylized-concept. One NEW landscape full-bleed painting. Output format LANDSCAPE 25:19, almost 4:3, 1438 px wide by 1093 px tall, matching image 1 canvas EXACTLY. Interior illustration for an original fantasy deckbuilding card. Image 1 sets canvas size and oil paint texture. Image 1 also guides the small full figure inside expansive scenery. Image 2 shows the design of the walnut chair upholstered in midnight blue velvet with a single gold sprig, in this picture entirely intact and on the surface of the floor. Image 3 shows the lady's right-facing profile. Image 4 the original adult character design. \nWindow Seat. A fresh, wide and sunlit interior in spring, from slightly above, a tender gesture done unseen. At LEFT of center the hostess in strict right-facing side view gently pushes that one empty chair to the RIGHT, into the brightest patch of honey sunshine pouring in through a beautiful tall open arched window. Full figure, her height just over half the painting. BOTH hands resting visibly along the crest of the dark chair back, elbows a little bent, leaning in with one ivory boot behind for leverage. The chair seen at a slight angle FROM THE SIDE, the whole blue velvet cushion and all four intact legs visible. She's watching the edge of the light on the seat with quiet satisfaction and a perfectly reserved face. Her thick copper hair and single black rear sash bow trail behind. HER RIGHT TEMPLE FACING US IS BARE. Flower hidden behind the head on the far side. Ivory high ruffled gown, orange embroidery, black cinched waist, finely linked watch chain, white Victorian boots. Head and feet in frame. \nThe theme is deliberately giving someone the warmest patch of sun. A strong diagonal shaft of glowing apricot and pale gold cuts across the deep cool peacock-blue shadows from the high window on the RIGHT, lighting her hands, the whole empty seat and the inlaid parquet floor. She stays mostly in the shade. Gauzy linen curtain lifts in the breeze at the right border, one white flowering citrus branch outside against a lemon and celadon garden. Dust glows in air. Quiet dark empty space behind her on left, expressive broad paint, high contrast, everyday magic. No guests, additional furniture, snow, rain, cracks, sunken legs, broom, or night sky. 25:19. Match the reference series’ luminous anime storybook oil painting. Carve out the volumes with deliberate broad, bristly, directional strokes and broken color. Group the shadows, keep the distance loose and save the thickest dabs of light for the focus. A single strong action legible even as a 140px thumbnail. Main gesture in central 80%. No writing, lettering, signature, watermark, symbols in the air, frame, interface, border, graphic effects, collage, photographic rendering, or 3D gloss. Paint all the way to every edge.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/cards/C17.png",
+          "art/cards/U01.png",
+          "art/cards/C11.png",
+          "reference/claude.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U30",
+    "file": "art/cards/U30.png",
+    "caption": "她凑到邻座耳边，金边黑扇替两个人挡住了满厅的目光。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/review/tea-03/U30-first.png",
+        "prompt": "Use case: stylized-concept. One NEW landscape full-bleed painting. Output format LANDSCAPE 25:19, almost 4:3, 1438 px wide by 1093 px tall, matching image 1 canvas EXACTLY. Interior illustration for an original fantasy deckbuilding card. Image 1 sets canvas size and oil paint texture. Image 1 also gives the precise heroine likeness. Image 2 gives the black lacquer folding fan with a burst of orange petals and a narrow scalloped gold edge. Image 3 her costume and subtle expression. New scene. \nUnder Her Breath. So many voices in the busy ballroom, and only the person beside her hears. A close, intimate two-shot from a little above, looking from the outside at a shared secret. In the LEFT foreground only the back of the shoulder and a narrow sliver of a listening ADULT guest's dark wavy hair and ear over a midnight blue coat collar, soft edged and anonymous, no face visible. At center-right the same original adult Lady Claude, drawn in close to the listener's ear, tilting her head down and left to whisper with gentle, conspiratorial intent. Her expressive half-lidded AMBER eyes open and looking sideways to the guest. Quiet composure, soft brow, no grin. Thick copper-orange fringe and long soft locks, normal human ears. One many-petaled orange rosette with black bow and two little ivory tassels on HER OWN LEFT temple at our right. A hint of the orange embroidered ivory capelet. \nMOST IMPORTANT: between them and us one large OPEN black lacquer folding fan at an oblique angle in lower foreground, deliberately held as a screen, its gold-edged scalloped arc sweeps from the listener's neck to just above the lady's chin, hiding her lips from everyone else and enclosing a small triangular pocket of warm darkness between her lowered eyes and the guest's ear. No contact between faces. A glimpse of a few fingertips supporting the brass pivot near the lower border. Strongly graphic fan with subtle radiating copper petal motif. Surrounding chatter suggested only by soft out-of-focus strokes of mauve evening dress and old gold chandelier dapples in the distance. A quiet island of shade inside the festive rose-and-amber glow. Focus on her eyes and the gold edge. No clear other faces, kisses, rain, letters, silverware, hats, weapons, magical marks, speech bubbles or words. 25:19. Match the reference series’ luminous anime storybook oil painting. Carve out the volumes with deliberate broad, bristly, directional strokes and broken color. Group the shadows, keep the distance loose and save the thickest dabs of light for the focus. A single strong action legible even as a 140px thumbnail. Main gesture in central 80%. No writing, lettering, signature, watermark, symbols in the air, frame, interface, border, graphic effects, collage, photographic rendering, or 3D gloss. Paint all the way to every edge.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/cards/B03.png",
+          "art/cards/B02-fan.png",
+          "art/cards/C04.png"
+        ]
+      },
+      {
+        "saved": "art/cards/U30.png",
+        "prompt": "Use case: precise-object-edit. One full-bleed oil painting. Output format LANDSCAPE 25:19, almost 4:3, 1438 px wide by 1093 px tall, matching image 1 canvas EXACTLY. Image 1 is for canvas size and oil texture ONLY. Image 2 is the edit target. Repaint image 2 faithfully into the slightly taller format of image 1. Preserve the intimacy of the second painting. Leave the exact lowered look towards the listener and the large black orange-and-gold fan hiding her mouth. Allow slightly more air at the upper edge of her hair. Retain her copper waves, one orange hair flower above her own left ear with black ribbon and ivory tassels, and the dark-haired adult guest who leans in to listen with back towards us. Preserve the graceful fingers at the fan pivot. Hold the luminous brushwork of the ballroom lights. No flying envelope or outdoor scene. No border, text, graphic design, watermark or UI. Edge-to-edge painted canvas 25:19.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/cards/B03.png",
+          "art/review/tea-03/U30-first.png"
+        ]
+      }
+    ]
+  }
+]

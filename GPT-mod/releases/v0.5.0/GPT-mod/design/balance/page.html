@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark"><link rel="icon" href="art/items/L01.png">
+<title>留白　·　收笔与终盘</title><style><!--STYLE--></style>
+</head>
+<body>
+<header><div class="wrap top"><a href="留白-初见.html" class="brand"><img alt="" src="art/items/L01.png">留白 <span>v0.3.3</span></a>
+<nav><a href="#index">逐牌复盘</a><a href="留白-卡面集.html">卡面集</a><a href="留白-战斗演练.html">战斗演练 ↗</a></nav></div></header>
+<main class="wrap">
+<section class="cover"><img class="painting" src="art/cards/R26.png" alt="夜港的白龙俯首，鼻尖轻触金色纸船。">
+<div class="preface">
+<p class="eyebrow">稀有能力　/　3 费　/　收笔与终盘</p>
+<h1>白龙形态</h1>
+<p class="lead">每张白龙形态，都从上场后第一次解结算起。<br>续写和转意一起计数，每次只触发其中一项。</p>
+<div class="calc" role="group" aria-label="预估下次解结的形态收益">
+<div class="count">
+<label for="opened">第一张已解</label>
+<div class="stepper"><button data-d="-1" data-field="opened" aria-label="第一张少解一次">−</button><input id="opened" type="number" min="0" max="999" value="2" inputmode="numeric"><button data-d="1" data-field="opened" aria-label="第一张多解一次">＋</button></div>
+<label class="up"><input type="checkbox" id="upgrade" aria-label="升级第一张白龙形态"> 升级</label>
+<button id="stack" aria-controls="second" aria-expanded="false">叠一张</button></div>
+<div class="count" id="second" hidden>
+<label for="later">第二张已解</label>
+<div class="stepper"><button data-d="-1" data-field="later" aria-label="第二张少解一次">−</button><input id="later" type="number" min="0" max="2" value="0" inputmode="numeric"><button data-d="1" data-field="later" aria-label="第二张多解一次">＋</button></div>
+<label class="up"><input type="checkbox" id="upgradeLater" aria-label="升级第二张白龙形态" checked> 升级</label>
+</div>
+<div id="tally" role="status" aria-live="polite" aria-atomic="true">
+<p><span>续写　群伤 <b id="damage"></b></span><em>或</em><span>转意　格挡 <b id="guard"></b></span></p>
+<small id="progress"></small></div>
+<small>空过、自动打牌和重放都不涨次数。没收笔就留爪。</small></div>
+<div class="links"><a class="gold" href="留白-战斗演练.html#preset=dragon">试打四回合　→</a><a href="#R26" class="text-link">查看牌文</a></div>
+</div></section>
+<section class="exercises">
+<div class="head"><h2>同一手牌，换个顺序</h2><span>固定局面　/　点击进入训练场</span></div>
+<div class="trials">
+<a href="留白-战斗演练.html#preset=scales"><img src="art/cards/R06.png" alt=""><span><strong>激怒木偶　↗</strong>敌人每见一张技能加 3 力量。两片鳞拿来挡，还是交给剥茧？</span></a>
+<a href="留白-战斗演练.html#preset=flood"><img src="art/cards/R11.png" alt=""><span><strong>存盾与溃堤　↗</strong>这轮接 18 伤。试试先叠盾再龙眠，下轮能把多少格挡打出去？</span></a>
+<a href="留白-战斗演练.html#preset=hang"><img src="art/cards/R14.png" alt=""><span><strong>倒悬的先后手　↗</strong>先选裂谷就会先打它吗？留意比它更靠上的叩门打击。</span></a>
+</div></section>
+<details class="versus" id="timing">
+<summary>先变龙，还是先贴地？<span>　第三回合，能挡住 16 点吗？</span></summary>
+<p>你还剩 61 血，木偶剩 67 血，准备打 16。你有 3 费，场上有长夜将尽和逆鳞。上轮续写过一次，现在有爪结。只打下面这两张，你会先打哪一张？</p>
+<div class="order" role="group" aria-label="选先打的牌">
+<button type="button" data-lead="R26" aria-pressed="false"><img src="art/cards/R26.png" alt=""><span>白龙形态<small>3 费　先变龙</small></span></button>
+<button type="button" data-lead="C16" aria-pressed="false"><img src="art/cards/C16.png" alt=""><span>贴地<small>0 费　先转意</small></span></button>
+</div>
+<div class="outcome" role="status" aria-live="polite" aria-atomic="true">选一张看看结果。也可以直接接手这一轮。</div>
+<div id="compare" hidden>
+<div class="rows"><table><caption>同一副牌，只换出牌顺序和白龙形态的升级状态</caption>
+<thead><tr><th scope="col">第三轮牌序</th><th scope="col">本轮格挡</th><th scope="col">自己剩血</th><th scope="col">下轮形态群伤</th><th scope="col">下轮木偶剩血</th></tr></thead>
+<tbody id="sequences"></tbody></table></div>
+<p>第四轮用防御续写翼结，得 5 ＋ 4 点格挡。形态只打群伤，因此得挡只有两次。逆鳞打 5，溃堤打两段各 13。表中木偶剩血算到这一步。</p>
+<p>沿用默认种子 271，前面只打表里的牌。第五轮用细嚼慢咽消耗一张防御，再打借势。先变龙就能击倒木偶，先贴地还需补一张打击。</p>
+</div>
+<div class="links"><a class="gold" href="留白-战斗演练.html#preset=timing">从第三轮接手　→</a><a href="留白-战斗演练.html#preset=timing&amp;turn=1">从第一轮打起　↗</a><a href="<!--UPGRADE-->">只升级形态　↗</a></div>
+<p class="opening">升级练习从第一轮开始。先打长夜将尽、逆鳞、防御，第二轮再打防御、借势、打击。</p>
+</details>
+<details class="versus" id="hands">
+<summary>换同一张牌，哪一手能救回来？<span>　6,720 组首手对照</span></summary>
+<p>给两副牌各发 96 手，每手比较跳过和六张奖励。每种拿法分别试五个目标。v0.2.1 有 3,017 组能过，v0.3.3 有 3,336 组能过。新增 355 组，失去 36 组。两副牌和备选奖励里都没有白龙形态。</p>
+<div class="chooseGoal"><label>牌组 <select id="whichDeck"><option value="D4">D4　小银秤与受伤</option><option value="D2">D2　开信刀</option></select></label>
+<label>当前目标 <select id="whichGoal"><option value="burst">单体打 19</option><option value="swarm">清三只 6 血木偶</option><option value="guard">挡住 16</option><option value="mixed">打 10 挡住 12</option><option value="blind">禁抽，打 10 挡住 12</option></select></label></div>
+<div class="rows"><table><thead><tr><th>第五张</th><th>旧版</th><th>新版</th><th>新增解</th><th>失去解</th></tr></thead><tbody id="outcomes"></tbody></table></div>
+<p id="pairNote" aria-live="polite"></p>
+<p>点带下划线的数字，试一手发生变化的牌。上限四张主动出牌，三点能量，起手空结。拿牌时把奖励放进第五格，原第五张移到牌顶。每行各有 96 手，按同一拿法比较两个版本。整副牌的数值都随版本变化，结果不能当成单卡胜率。</p>
+</details>
+<section id="index">
+<div class="head"><h2>全池复盘 <em>93</em></h2><span>对照 v0.2.1　/　57 张调整　·　35 张沿用　·　1 张新增</span></div>
+<p class="note">按本机 v0.115.0 的六个角色和无色池对照了 611 张牌。每张留白牌列两个原版参照，合计 155 张不同的牌，含衍生牌。箭头表示基础到升级。以下判断来自相同费用、触发条件和收益的比较，不能替代通关统计。</p>
+<div id="filters" class="filters"></div>
+<div class="workspace">
+<aside><div class="controls"><input type="search" id="q" placeholder="搜留白牌名、原版参照或机制" aria-label="搜索卡牌和机制">
+<select id="type" aria-label="选择牌型"><option value="">全部牌型</option><option>攻击</option><option>技能</option><option>能力</option></select></div>
+<div class="bar"><span id="total" role="status"></span><button id="reset">重置筛选</button></div>
+<div id="results" aria-label="牌表"></div></aside>
+<article id="paper" aria-live="polite"></article>
+</div>
+</section>
+<details><summary>怎么读这些对照</summary>
+<p>逐牌统计对照 v0.2.0 和 v0.2.1 共用的费用与牌文。基础牌改名为打击、防御，数值沿用。常规池从 80 张变为 81 张。白龙形态是 v0.3.0 新增的稀有牌，详情另列变更前的效果。</p>
+<p class="knots"><img src="art/ui/claw.png" alt="三道银金弧线">爪结由攻击续写，<img src="art/ui/wing.png" alt="龙翼">翼结由技能续写。换一种牌解结就是转意。上回合的结和本回合收笔预告分别看大结、小结。</p>
+<p>“旧版偏弱”标出裸打、升级幅度或触发代价明显吃亏的 29 张牌。“旧版相近”标出核心动作高度重合的 17 张非基础牌。两组有重叠。参照来自本机牌池，对不同角色的专属资源没有按统一汇率折算。</p>
+<p>“重点观察”收录需要下一轮实战检验的高收益组合。尤其留意长夜加力、易伤多段、形态的成长速度，以及事件去除登云梯消耗后的循环。训练场演示固定条件和牌序，激怒木偶没有模拟完整首领的换阶段、出招和能力。</p>
+</details>
+</main>
+<footer class="wrap">留白　/　全池复盘　·　非官方角色模组　<span>v0.3.3</span></footer>
+<script type="application/json" id="db"><!--DATA--></script>
+<script type="application/json" id="pairs"><!--PAIRS--></script>
+<script><!--SCRIPT--></script>
+</body></html>

@@ -1,0 +1,9 @@
+{
+  "id": "Wither3",
+  "method": "image_gen",
+  "refs": [
+    "art/ailments/Wither1.png"
+  ],
+  "prompt": "Horizontal 25:19 fantasy deckbuilder art, use case: stylized-concept. The FINAL wilted stage of this painting. Depict the SAME location under cold moonlight after the flower has COMPLETELY WITHERED. Same exact composition and perspective, same beautiful violet cloister and single stem with this small white braided silk knot charm and tassel. But now a starkly different silhouette: the stem has bent OVER into an upside-down hook, and the parched remains of the lily are hanging DOWN. A bare black seed head with ONE shrivelled dark russet, paper-thin twisted remnant of a petal hanging from it. No other petal on the flower, no bloom, no fresh leaves. The dry brown leaf has collapsed over the bottom edge. A few curled dead dry petals below. The little WHITE SILK KNOT and tassel on the bent stem remain luminous, very recognizable. A shaft of cold moonlight behind the dark drooping silhouette. Visible blocky bristle marks, dark blues and burnt sienna, restrained. Original expressive oil painting. No letters no frame. 25:19.",
+  "saved": "art/ailments/Wither3.png"
+}

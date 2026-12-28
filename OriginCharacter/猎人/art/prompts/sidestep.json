@@ -1,0 +1,19 @@
+{
+  "id": "SIDESTEP",
+  "name": "侧步",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "压低视线，用赤足横移与箭镞落地之间的一线空隙表现闪躲。",
+  "alt": "缠着浅色亚麻布的小腿向左侧跨开，黑羽箭落在抬起的赤足旁，金黄石面迸出碎屑。",
+  "refs": [
+    "art/cards/footwork.png"
+  ],
+  "prompt": "Use case: illustration-story. Paint ONE completely new, borderless, landscape 25:19 (near 4:3) fantasy card illustration. Full bleed to all four edges.\nReference 1 shows the hunter's costume, the restraint of the brushwork and the shape language only. Invent a different composition, color and action for SIDESTEP. A view right down by a dusty ochre stone floor, almost face-on, cropped just below an athletic adult huntress's knees. From the upper left two dark trouser legs, lower calves in broad loose ivory linen wraps that stop above the ankles, lean hard to the LEFT. Both feet are completely bare, warm light tan, correct and simplified. One forefoot is planted in the left third to take her sideways weight. The other foot twists away with its heel up near the center, narrowly clear of just ONE long black arrow which has just buried its steel point in the ground at center right. Arrow shaft slopes up to upper right. A few wedges of pale stone kick out from the impact. Short, emphatic horizontal streak of chalk dust behind that lifted heel, and torn dark moss-green cloak hem snapping rightward along the top. The story is the slim sunlit gap between the fleeing heel and the arrow. Warm honey yellow dust lit from the right, broad Aubergine-black angular shadow from left, ivory glints on linen. Flat abstract stone planes. No ripple, water, magic rings, stockings or shoes. Keep the feet graceful and structurally natural.\nHand-painted physical impasto oils, thick palette-knife ridges and bristly dry paint skipping across coarse ground. Large angular planes, a few emphatic strokes, deep quiet shadow shapes, powerful graphic silhouette and selective hard edges. Very legible at 250 by 190 pixels, with the key action well within the crop. No text, letters, logos, signatures, symbols, UI, frame, typography or collage. No photo, polished CGI, anime, glow bloom or micro-detail.",
+  "saved": "art/cards/sidestep.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "no": "84",
+  "sha256": "16a26f0244cc8d203221bf96f2cfe35efccc7b86361c4e3eadd0f256a81a703e"
+}

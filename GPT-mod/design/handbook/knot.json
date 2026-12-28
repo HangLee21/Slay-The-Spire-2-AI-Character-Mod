@@ -1,0 +1,287 @@
+{
+  "first": [
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "C16"
+  ],
+  "openings": {
+    "none": [
+      "B01",
+      "C16",
+      "B03",
+      "B04"
+    ],
+    "claw": [
+      "B01",
+      "C16",
+      "B03",
+      "B04"
+    ],
+    "wing": [
+      "B01",
+      "C16",
+      "B04",
+      "B03"
+    ]
+  },
+  "goals": {
+    "pressure": {
+      "title": "打10防住三击",
+      "stat": "safe",
+      "min": 10
+    },
+    "tighter": {
+      "title": "打11防住三击",
+      "stat": "safe",
+      "min": 11
+    },
+    "higher": {
+      "title": "打13防住三击",
+      "stat": "safe",
+      "min": 13
+    },
+    "burst": {
+      "title": "仅要求次轮打19",
+      "stat": "damage",
+      "min": 19
+    }
+  },
+  "totals": [
+    {
+      "reward": "skip",
+      "cases": 504,
+      "results": {
+        "pressure": {
+          "blind": {
+            "none": 0,
+            "claw": 256,
+            "wing": 0
+          },
+          "peek": {
+            "none": 0,
+            "claw": 256,
+            "wing": 0
+          },
+          "adaptive": 256
+        },
+        "tighter": {
+          "blind": {
+            "none": 0,
+            "claw": 0,
+            "wing": 0
+          },
+          "peek": {
+            "none": 0,
+            "claw": 0,
+            "wing": 0
+          },
+          "adaptive": 0
+        },
+        "higher": {
+          "blind": {
+            "none": 0,
+            "claw": 0,
+            "wing": 0
+          },
+          "peek": {
+            "none": 0,
+            "claw": 0,
+            "wing": 0
+          },
+          "adaptive": 0
+        },
+        "burst": {
+          "blind": {
+            "none": 280,
+            "claw": 420,
+            "wing": 336
+          },
+          "peek": {
+            "none": 280,
+            "claw": 420,
+            "wing": 336
+          },
+          "adaptive": 420
+        }
+      }
+    },
+    {
+      "reward": "C01",
+      "cases": 1260,
+      "results": {
+        "pressure": {
+          "blind": {
+            "none": 0,
+            "claw": 550,
+            "wing": 0
+          },
+          "peek": {
+            "none": 0,
+            "claw": 550,
+            "wing": 0
+          },
+          "adaptive": 550
+        },
+        "tighter": {
+          "blind": {
+            "none": 0,
+            "claw": 230,
+            "wing": 0
+          },
+          "peek": {
+            "none": 0,
+            "claw": 230,
+            "wing": 0
+          },
+          "adaptive": 230
+        },
+        "higher": {
+          "blind": {
+            "none": 0,
+            "claw": 230,
+            "wing": 0
+          },
+          "peek": {
+            "none": 0,
+            "claw": 230,
+            "wing": 0
+          },
+          "adaptive": 230
+        },
+        "burst": {
+          "blind": {
+            "none": 895,
+            "claw": 1144,
+            "wing": 1068
+          },
+          "peek": {
+            "none": 895,
+            "claw": 1144,
+            "wing": 1068
+          },
+          "adaptive": 1168
+        }
+      }
+    },
+    {
+      "reward": "C03",
+      "cases": 1260,
+      "results": {
+        "pressure": {
+          "blind": {
+            "none": 0,
+            "claw": 530,
+            "wing": 320
+          },
+          "peek": {
+            "none": 0,
+            "claw": 530,
+            "wing": 320
+          },
+          "adaptive": 640
+        },
+        "tighter": {
+          "blind": {
+            "none": 0,
+            "claw": 210,
+            "wing": 320
+          },
+          "peek": {
+            "none": 0,
+            "claw": 210,
+            "wing": 320
+          },
+          "adaptive": 320
+        },
+        "higher": {
+          "blind": {
+            "none": 0,
+            "claw": 210,
+            "wing": 0
+          },
+          "peek": {
+            "none": 0,
+            "claw": 210,
+            "wing": 0
+          },
+          "adaptive": 210
+        },
+        "burst": {
+          "blind": {
+            "none": 715,
+            "claw": 1080,
+            "wing": 1044
+          },
+          "peek": {
+            "none": 715,
+            "claw": 1080,
+            "wing": 1044
+          },
+          "adaptive": 1128
+        }
+      }
+    },
+    {
+      "reward": "C10",
+      "cases": 1260,
+      "results": {
+        "pressure": {
+          "blind": {
+            "none": 260,
+            "claw": 779,
+            "wing": 670
+          },
+          "peek": {
+            "none": 260,
+            "claw": 779,
+            "wing": 670
+          },
+          "adaptive": 935
+        },
+        "tighter": {
+          "blind": {
+            "none": 260,
+            "claw": 490,
+            "wing": 670
+          },
+          "peek": {
+            "none": 260,
+            "claw": 490,
+            "wing": 670
+          },
+          "adaptive": 679
+        },
+        "higher": {
+          "blind": {
+            "none": 260,
+            "claw": 299,
+            "wing": 670
+          },
+          "peek": {
+            "none": 260,
+            "claw": 299,
+            "wing": 670
+          },
+          "adaptive": 670
+        },
+        "burst": {
+          "blind": {
+            "none": 895,
+            "claw": 1080,
+            "wing": 1068
+          },
+          "peek": {
+            "none": 895,
+            "claw": 1080,
+            "wing": 1068
+          },
+          "adaptive": 1152
+        }
+      }
+    }
+  ],
+  "commands": 132444,
+  "verifiedPairs": 32
+}

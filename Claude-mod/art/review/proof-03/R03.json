@@ -1,0 +1,9 @@
+{
+  "id": "R03",
+  "file": "art/review/proof-03/R03.png",
+  "via": "built-in image_gen",
+  "prompt": "Use case: precise local paint correction to an existing fantasy oil illustration for a series. Image 1 is the exact painting to edit. Deliver the complete single full-bleed LANDSCAPE painting 1440x1094 pixels, 25:19 aspect. Preserve original hand-painted thick directional strokes, warm impasto, deep cool shadows, restrained anime facial rendering, proportions, clothing, color and existing details outside the edit. No text, lettering, borders, signatures, collage or UI. Keep this tender scene on the snowy parapet with the small floating eight-pointed star. Fix the anatomy of the bare hand under the star. Repose the entire raised forearm: let the elbow relax down and toward the body a little further RIGHT, the forearm now rises diagonally up and left to the palm, so that the wrist forms a gentle CONTINUOUS natural curve with it instead of bending at a right angle. Palm cups up slightly toward us under the star, slim soft tapered fingers in a loose arc staggered in height and naturally curled catching the glow, four delicate fingers plus a shorter offset thumb with convincing fleshy base. Show palm space, light falling on the palm. No straight parallel spikes or fused web. Also articulate individual finger edges on her resting hand on the snow with natural contact shadows. Same quiet expression and star size. Place the woman's amber eye at 35% of height, glowing star at 45%, by adding a little more indigo sky above. Keep rich broad warm copper and ultramarine knife strokes. No busy speckles or distracting detail.",
+  "referenced_image_paths": [
+    "art/cards/R03.png"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "R08",
+  "file": "art/review/proof-03/R08.png",
+  "via": "built-in image_gen",
+  "prompt": "Use case: precise local paint correction to an existing fantasy oil illustration for a series. Image 1 is the exact painting to edit. Deliver the complete single full-bleed LANDSCAPE painting 1440x1094 pixels, 25:19 aspect. Preserve original hand-painted thick directional strokes, warm impasto, deep cool shadows, restrained anime facial rendering, proportions, clothing, color and existing details outside the edit. No text, lettering, borders, signatures, collage or UI. Repaint with a more focused restrained palette and a strong sense of early morning. Preserve the exact composition, bird with bright copper breast, two navy wings and brass key singing atop the bell clapper; keep both clawed feet planted, the eye and beak clearly lit. Change the distracting yellow-lime saturated stained glass dome and overbright sunbeams behind it into a MUCH quieter muted deep petrol-blue and sea-glass green backdrop with broad scumbled strokes, hazy lower contrast, partly lost structure. One delicate soft oblique amber shaft of dawn. The brightest paint, tiny painterly warm impasto of creamy copper and gold, belongs to the chest and beak of the singing bird, secondarily edge of the bronze bell. Soft-edged shadow and large color shapes. No added gears, no confetti, no new objects.",
+  "referenced_image_paths": [
+    "art/cards/R08.png"
+  ]
+}

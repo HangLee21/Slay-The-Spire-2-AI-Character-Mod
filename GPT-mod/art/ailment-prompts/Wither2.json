@@ -1,0 +1,9 @@
+{
+  "id": "Wither2",
+  "method": "image_gen",
+  "refs": [
+    "art/ailments/Wither1.png"
+  ],
+  "prompt": "Horizontal 25:19 fantasy deckbuilder art, use case: stylized-concept. The second act of this very same oil painting. Keep the exact framing, painterly strokes, violet cloister, and existing base of the stem. Advance time several hours. Half the petals of this ONE flower have fallen. The open lily is now drooping horizontally, with only THREE large curling petals attached. They are STILL half silver-white near their bases but scorched a deep honey-orange and crumpled on the outer half. Two fallen brittle dry petals on the flagstones. Stem now arches left under the weight of the wilt. The right leaf yellows. The pale braided silk charm and dangling white tassel remain intact and clearly visible. Sunset has deepened to muted amber, shadows are dark plum. A very clear difference in silhouette showing mid-stage wilt. No other flowers, no lettering, no UIs. Same original broad oil strokes. Exact 25:19 full bleed.",
+  "saved": "art/ailments/Wither2.png"
+}

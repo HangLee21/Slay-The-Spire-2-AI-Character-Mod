@@ -1,0 +1,69 @@
+#port{width:min(1180px,calc(100% - 70px));margin:15px auto;line-height:1.75}
+.top-line:has(.voyage-mark) h1{color:var(--cream)}
+.overline,.trip-tail,.route-line,.baggage,.voyage-option,.trip-settings,.draft,.trip-cap,.trip-foot,.pick-relic,.reward-tile,.belongings,.belonging,.trip-fights,.bag-cards a,.speaking,.road-book li,.odds{display:flex;align-items:center;gap:12px}
+.overline,.trip-foot,.trip-tail,.trip-cap,.road-book li{justify-content:space-between}
+.route-line b{font:600 23px/1.4 var(--serif);color:var(--cream)}
+.route-line span{color:#cab2e546}.route-line small{font-size:14px}.baggage{font-size:14px;gap:16px}
+.baggage button{padding:5px 14px;font-size:14px}
+.trip-plate{margin-top:20px;background:linear-gradient(155deg,#453260,#29203b 80%);border-radius:19px;overflow:hidden;border:1px solid #ffddb85c;box-shadow:0 16px 70px #170c2d78;}
+.trip-plate.split{display:grid;grid-template-columns:1.06fr 1fr;align-items:stretch}
+.panorama{display:flex;align-items:center;justify-content:center;position:relative;background:linear-gradient(25deg,#2d2044,#765381);overflow:hidden}
+.panorama img{width:100%;height:100%;object-fit:cover;object-position:62% center;position:absolute;inset:0}
+.panorama img[src$="select.png"]{object-position:77% center}
+.panorama img[src$="E03.png"]{object-position:60% center}
+.panorama:after{content:'';position:absolute;inset:0;box-shadow:inset -14px 0 44px #21143632;pointer-events:none}
+.trip-copy{padding:clamp(26px,3.3vw,46px)}
+.trip-copy h2{font:600 clamp(25px,2.5vw,38px)/1.35 var(--serif);letter-spacing:.06em;color:#ffe7bc}
+.trip-copy .trip-lead{font-size:16px;color:#f1e6fd;margin:16px 0;white-space:pre-line;line-height:1.9}
+.trip-choices,.counter{display:grid;gap:10px;margin:20px 0}
+.voyage-option,.pick-relic{width:100%;padding:12px 17px;gap:4px;background:#2b203ce0;border-color:#dbc4fb59;align-items:stretch;text-align:left;flex-direction:column}
+.voyage-option b,.pick-relic b{font-size:16px;color:#ffe8bc}
+.voyage-option span,.pick-relic small{font-size:14px;color:#dbcee8;line-height:1.7}
+.voyage-option:hover:enabled,.trip-card:hover:enabled,.pick-relic:hover:enabled,.pick-list button:hover:enabled{background:#5b4979;border-color:#ffd99c}
+.trip-details{font-size:14px;margin:13px 0;color:#dfc9ff;max-width:100%}
+.trip-details summary{cursor:pointer;color:#ffe7b4;outline-offset:4px}
+.trip-details p,.trip-copy .explanation{margin:10px 0;color:#cbbddc;line-height:1.8}
+.trip-copy .tint{font-size:15px;color:#e6dced;padding:12px 17px;margin:18px 0;background:#241a38b2}
+.trip-settings{gap:12px;margin:13px 0}
+.trip-settings label{min-width:0;flex:1}
+.trip-settings input,.trip-settings select{display:block;margin-top:4px;width:100%;font-size:15px;padding:6px 10px}
+.wide .trip-copy{max-width:1120px;margin:auto;padding:clamp(24px,4vw,52px)}
+.draft{align-items:stretch;gap:clamp(16px,2vw,30px);margin:26px 0 18px}
+.trip-card{padding:12px 12px 16px;display:flex;flex-direction:column;align-items:stretch;gap:9px;flex:1;min-width:0;text-align:left;border:1px solid #ecd4ff52;background:#281d3e;box-shadow:0 6px 17px #1e0d2947}
+.trip-card img{display:block;aspect-ratio:25 / 19;object-fit:contain;width:100%;border-radius:5px}
+.trip-cap b{color:#ffe6b5;font:600 22px var(--serif)}.trip-rule{font-size:15px;color:#f8f1ff}
+.trip-reason{color:#d4c6e7;display:block;font-size:14px;line-height:1.68;margin-top:auto;padding-top:11px;border-top:1px solid var(--edge)}
+.trip-foot{align-items:flex-start;gap:15px;flex-wrap:wrap}.trip-foot>button{font-size:14px;flex-shrink:0}
+.trip-foot .trip-details{margin:6px 0;max-width:55%}
+.trip-foot .trip-details summary{font-size:15px}.odds{justify-content:space-between;gap:10px;margin-top:10px}
+.odds span{display:grid;font-size:14px}.odds b{font:600 22px Georgia;color:var(--cream)}.odds small{font:14px Georgia;line-height:1.6}
+.pick-list,.bag-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:19px 0 0}
+.pick-list button,.bag-cards a{display:grid;align-items:center;grid-template-columns:72px 1fr;gap:11px;min-width:0;padding:10px;text-align:left;font-size:14px;background:#241d37a8;border:1px solid #c9abf023}
+.bag-cards{grid-template-columns:1fr 1fr}.pick-list img,.bag-cards img{width:100%;border-radius:5px}
+.bag-cards a{border-radius:9px}.bag-cards a:hover{background:#443964}.bag-cards b{font-weight:650;line-height:1.2}.bag-cards a p,.pick-list small{color:#d6cae5;margin:4px 0 0;display:block;font-size:13px;line-height:1.5}
+.pick-relic{align-items:center;flex-direction:row;gap:14px;padding:9px 13px}.pick-relic img{width:68px;height:68px;object-fit:contain}
+.pick-relic small{display:block;margin-top:4px}
+.belongings{flex-wrap:wrap;gap:8px;margin:13px 0}.belonging{gap:6px;background:#20153573;border-radius:12px;padding:6px 11px;font-size:14px}
+.belonging img{width:32px;height:32px;object-fit:contain}.trip-fights{font-size:14px;align-items:stretch;flex-direction:column;margin:15px 0;gap:5px}
+.trip-fights b{display:inline-block;color:var(--tea);min-width:70px;margin-right:8px}
+.road-book{padding-left:0;font-size:14px;margin:13px 0}.road-book li{border-bottom:1px solid var(--edge);padding:6px 0;line-height:1.6}.road-book b{font-weight:500;color:#eee4ff;text-align:right}
+.trip-plate.wide:has(.reward-tile){max-width:820px;margin:24px auto}
+.speaking{align-items:baseline;line-height:1.6;margin:19px 0;font-size:16px}.speaking b{font-weight:600;color:#ffdfb3;min-width:75px}
+.reward-tile{gap:24px;padding:18px 0;border-block:1px solid var(--edge);margin:24px 0 18px}
+.reward-tile h3{margin:0 0 7px}.reward-tile img{width:min(210px,38%);object-fit:contain;max-height:156px;border-radius:9px}
+.reward-tile .small{margin-top:8px;color:#d1c1e0;font-size:14px}
+.trip-copy .buttons{gap:10px;margin-top:21px}
+.trip-copy .buttons a{font-size:14px;color:var(--cream);padding:6px 8px}
+.trip-tail{font-size:13px;color:#c5b3d8;margin-top:16px}#tripError{color:#ffcea0;margin:10px 0}
+#tripStatus{font-size:14px;color:var(--cream)}
+@media(max-width:950px){#port{width:calc(100% - 38px);margin-top:10px}.trip-plate.split{grid-template-columns:.91fr 1.12fr}.trip-copy{padding:23px}.pick-list{grid-template-columns:1fr 1fr}.baggage{font-size:13px;gap:9px}.trip-card{padding:9px}.trip-cap{gap:7px;flex-wrap:wrap}.trip-cap b{font-size:19px}.trip-plate.wide{margin-top:13px}.trip-rule{font-size:14px}.trip-reason{font-size:13px}.trip-plate.split:has(.road-book) .panorama img{object-position:68% center}}
+@media(max-width:760px){.trip-plate.split{display:block}.panorama{height:clamp(175px,45vw,315px)}.panorama img{object-fit:cover;object-position:center 42%}.panorama img[src$="select.png"]{object-position:65% 15%}.trip-plate{margin-top:13px;border-radius:14px}.trip-plate .trip-copy{padding:19px}.route-line b{font-size:19px}.route-line{gap:5px}.route-line small,.route-line span{display:none}.trip-copy .trip-lead{font-size:15px;margin:9px 0;line-height:1.75}.trip-choices,.counter{margin:14px 0;gap:9px}.voyage-option,.pick-relic{padding:10px 13px;gap:3px}.pick-relic{gap:9px}.voyage-option span,.pick-relic small{font-size:13px}.trip-details{margin:10px 0}.baggage button{padding:5px 8px;font-size:13px}.overline{gap:9px;flex-wrap:wrap}.trip-tail{font-size:12px}.trip-foot .trip-details{max-width:100%}.draft{flex-direction:column;gap:10px;margin:14px 0}.draft .trip-card{display:grid;grid-template-columns:29% 1fr;grid-template-rows:auto auto auto;gap:5px 12px;align-items:center}.draft .trip-card img{grid-row:1/4}.draft .trip-card .trip-reason{padding:0;border:none;line-height:1.45}.trip-cap b{font-size:18px}.trip-cap small{font-size:12px}.trip-rule{line-height:1.5}.trip-foot{gap:8px}.pick-list,.bag-cards{grid-template-columns:1fr;margin-top:12px}.trip-settings input,.trip-settings select{font-size:14px}.trip-copy .buttons{margin-top:10px}.road-book li{line-height:1.4}.speaking{font-size:15px;margin:14px 0;gap:6px}.speaking b{min-width:63px}.reward-tile{gap:16px}.top nav{gap:11px}.top nav .movelink{display:none}#tripStatus{display:none}}
+@media(max-width:540px){#port{width:calc(100% - 22px)}.trip-plate .trip-copy{padding:16px}.baggage{gap:8px;flex-wrap:wrap}.baggage button{font-size:12px;padding:5px}.route-line b{font-size:17px}.trip-tail{letter-spacing:0;gap:5px;flex-wrap:wrap}.top nav .gallery-short{display:none}.reward-tile{align-items:flex-start;gap:13px}.reward-tile img{width:29%}.reward-tile p{font-size:14px}.trip-copy .buttons a{padding-inline:0}.baggage span{font-size:12px}.trip-plate .trip-copy h2{font-size:24px}.trip-card .trip-rule{font-size:14px}.draft .trip-card{grid-template-columns:28% 1fr;column-gap:10px}}
+@media(max-width:382px){.draft .trip-card{gap:5px 8px}.draft .trip-card img{grid-row:1/3}.draft .trip-card .trip-reason{grid-column:1/-1}.voyage-option,.pick-relic{padding:8px 10px}.overline{justify-content:flex-end}.route-line{margin-right:auto}.route-line b{font-size:16px}.baggage{gap:6px}.trip-cap b{font-size:16px}.baggage button{font-size:12px}.overline{gap:4px}.odds b{font-size:19px}.odds small{font-size:12px}}
+
+.journal{border-block-end:1px solid var(--edge);padding:14px 0;color:#dfd2ed}
+.journal summary{cursor:pointer;color:var(--cream);font-size:17px}.journal p{line-height:1.82;margin:9px 0}.journal b{font-weight:550;color:var(--tea)}
+.journal ol{padding-left:23px;margin-bottom:4px}.journal li p{font-size:14px;margin:3px 0 13px}
+#sheet>.tint{margin-top:10px}.journal+.buttons{margin-top:20px;color:var(--cream)}.journal+.buttons a{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:485px){.top .in-battle .more-label,.top:has(.voyage-mark) #switchMode{display:none}.top .top-line{gap:7px}.top nav{gap:10px}}
+@media(max-width:359px){.top .identity img{display:none}.top .identity b{font-size:18px}.top nav{gap:7px}.top .top-line{gap:6px}.top h1{padding-left:6px}}

@@ -1,0 +1,9 @@
+{
+  "id": "R16",
+  "file": "art/review/proof-03/R16.png",
+  "via": "built-in image_gen",
+  "prompt": "Precise localized correction of the supplied original painting. Output one full-bleed landscape card illustration in exactly 25:19 aspect ratio, about 1440 x 1094. Image 1 is the edit target. Preserve the painter's style exactly, the bold directional impasto oil-brush marks, copper-orange light against deep cool shadows, deliberate strokes and crisp small silhouette accents. No borders, lettering, frames, watermarks or UI. Preserve the scene, colors, subject identity, scale, expression, crop and all unstated details as closely as possible. Only retouch the specified hand, keeping a single anatomically correct thumb and four fingers, natural joint bends, finger lengths, gravity and occlusion. Make ONE tiny clean-up to the woman's bare hand coming from the RIGHT in the warm room. ERASE the single stray detached-looking little sliver of fingertip sticking out from BEHIND THE BASE OF HER THUMB at approx 70.6% width from the left, 47.8% from top. Restore the dark petrol blue door panel here. There must be just dark blue empty space on the LEFT of the thumb all the way down to the wrist, with a single clean silhouette. The little finger should curl entirely OUT OF SIGHT into her palm on the far side. Keep the visible thumb and index gently pinching the end of the brass lever, and the other fingers relaxed and foreshortened behind them. No change at all to the brass lever, orange flower medallion, door, thin vertical view of the snowy outdoors, the visitor's raised dark blue gloved fist on the left or the white laced cuff. Exactly two hands in this scene, no faces.",
+  "referenced_image_paths": [
+    "art/cards/R16.png"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "sleeve",
+  "prompt": "Use case: precise-object-removal for a single inpainted layer of a game animation. The attached 16:9 painting is the edit target, keep it identical in every possible way. \nRemove ONLY the tiny triangular ivory paper boat immediately above the hands at image coordinates x=60% y=30%. Leave the hands cupped exactly where they are, empty now, nestled inside their loose white sleeves, as if she simply lifted the boat off the cloth. Preserve the amber rim light from the right. ALSO remove only the near pale lavender bat wing from her back behind her shoulders at x=79%, y=34%, continuing a few of her long silver white hair locks behind where the wing was, and continuing the purple bridge and mist. Keep all other parts of her, her two horns, her tail and the knot ornaments. Preserve the big purple sailboat on the water at image center. Keep every other pixel intact, particularly the exact positions and shape of her smiling face and white dress. Retain the oil and gouache brushwork, original gentle peach and violet color. Do not zoom or change any proportions. Keep an identical full landscape 16:9 canvas. No text or UI or frame.",
+  "refs": [
+    "art/review/v034/harbor-before.png"
+  ],
+  "transparent_background": false,
+  "saved": "art/stage/sleeve.png"
+}

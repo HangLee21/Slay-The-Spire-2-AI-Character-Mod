@@ -1,0 +1,156 @@
+[
+  {
+    "id": "point",
+    "file": "art/hands/point.png",
+    "caption": "右手只伸食指，橙色绣边下系着交叉织带。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/review/stage/hand-point.png",
+        "prompt": "Use case: precise-object-edit. Image 1 is our pointer-arm sprite template. Edit only the CLOTHING and gently adjust the warmth of the skin lighting to turn this into an alternate sprite for another adult human noblewoman. Keep the exact position, proportions, vertical scale, transparency and gesture of image 1. Exactly the same 743 by 2116 very tall narrow portrait canvas, aspect 422:1200. PNG TRUE transparent alpha everywhere outside this single arm. The index fingertip is the active pointer and MUST remain at about x=43%, y=1.5%, just below the top border. Bare right hand occupies ONLY the top 30 percent of the frame. Hold the wrist exactly fixed at 50% across and 30% down the image. Keep the back of the right hand facing us, thumb on the viewer's LEFT bent beside the raised straight index; middle, ring and pinky folded in descending order on the right like image 1. Exactly five natural slim digits, short pale nails, warm peach adult skin and a few creamy highlights. No rings, claws, glove, second hand, props or face.\nReplace the lavender silk knot costume COMPLETELY. Image 2 is our new sleeve reference: a fluted ivory ruffle which flares just below the wrist, a fitted smooth ivory satin forearm cuff with neat dark brown ribbon cross lacing threaded through TWO parallel columns of little brass eyelets down the center, then full loose ivory silk puffed sleeve in broad folds to the bottom. Image 3 supplies the proportions of her white costume and her distinctive tangerine embroidery: add a slim tangerine vine embroidered around the edge of the white ruffle and a single embroidered orange daisy on the full sleeve below the lacing. No violet knot, no bow, no jewelry, fan, watch or extra objects. Straight centered forearm continues vertically down through the very BOTTOM EDGE and is cut off there just like the original. Transparent negative space along both sides. Do not shorten the long sleeved forearm, move the arm, or zoom in on the hand. \nPainted with broad directional traditional oil bristle strokes, a few warm flecks of impasto, ivory key light from top left, quiet lavender-blue shadows and a thin dark plum painted edge. No glows, background, particles, drop shadow, text, line art, UI, stickers or border. Single unbroken silhouette only. Match the tall 743x2116 canvas of image 1 precisely.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "../GPT-mod/art/hands/point.png",
+          "art/cards/C18.png",
+          "art/lady.png"
+        ]
+      },
+      {
+        "saved": "art/review/stage/hand-point-2.png",
+        "prompt": "Edit the supplied arm sprite in image 1 to make ONE alternate costume. Same 743 by 2116 vertical format as input 1, very tall narrow portrait canvas 422:1200 or 1:3 aspect ratio, TRUE transparency. Use the EXACT long slender aspect and geometry of the FIRST image. Keep its natural bare right hand pointing straight up in the top 30%, with its extended index fingertip at x=43% y=1.5% very close to the upper edge. Preserve every anatomical feature of the hand in image 1, just slightly warmer light on the fingers. Keep the wrist position at 30% down the arm and centered at x=50%. Change ONLY the white and lilac clothing on the forearm in input 1. Replace it with the long white sleeve from image 2: neat fluted ivory ruffle with orange embroidered vines, fitted ivory silk forearm with chestnut brown ribbon crisscrossed through two columns of gold eyelets, puffy ivory silk drapery with a single orange flower embroidered on it. Do not include a lavender knot. The second image serves only as costume reference. Sleeve meets the bottom of canvas, cut off flush. Keep the beautiful hand-painted oil brushwork, warm honey key light, soft cool lavender shade and crisp silhouette. No shadows outside the arm, no text, no effects or anything else. Output dimensions of image 1, an extremely tall thin banner format. Width to height 1:3.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "../GPT-mod/art/hands/point.png",
+          "art/review/stage/hand-point.png"
+        ]
+      },
+      {
+        "saved": "art/review/stage/hand-point-3.png",
+        "prompt": "Edit the supplied arm sprite, input 1. Same 743 by 2116 vertical format, TRUE transparency. The entire right hand geometry, fingertip, peach skin, orientation, position and size are LOCKED to the FIRST image. This is an exact registration exercise for a tabletop cursor, the bare hand and wrist in input 1 are already perfect. Just the extended index pointing straight up, nail side visible, tip is slightly left of center at x=42.5 percent and 1 percent down from the top. Little clear margin above the tip. Thumb on viewer's left, three neatly folded fingers on right. Normal adult human anatomy. No other hands, objects or effects. Change ONLY the long sleeve and cuff BELOW the hand of image 1. Give it the ivory outfit in image 2, including the orange-embroidered ruffle exactly at her wrist, brown cross lacing and brass eyelets on the forearm, big orange rosette on puffed white silk near bottom. No lavender knot. Continue the sleeve through the bottom edge. Match this clothing's clean, luminous painted oils and shadow. Maintain all the negative space in image 1 to either side of her hand. Tall portrait format exactly as input 1, 743px by 2116px.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "../GPT-mod/art/hands/point.png",
+          "art/review/stage/hand-point-2.png"
+        ]
+      },
+      {
+        "saved": "art/review/stage/hand-point-4.png",
+        "prompt": "One original 2D cutout sprite for an animated tabletop cursor. PNG TRUE transparent alpha, tall narrow portrait canvas 422:1200 aspect ratio. Use the supplied oil painting. Preserve this same single right arm, the exact ivory sleeve with orange embroidery, brass eyelets, brown ribbon lacing, peach skin, beautiful matte brushwork, pose, location, scale and lighting. The bare pointing right hand in the top 30% of the frame needs a tiny adjustment for its use as a cursor. Move the index finger and knuckles very slightly toward the left, so the pointing index fingertip is at x=42 percent, y=1 percent, i.e. the finger ends just below the upper edge, a little left of center. Keep the back of the hand facing us, one pointing index, thumb on the viewer's left, three folded fingers to the right of the index, same exact anatomy. Keep the wrist, ruffle, laced cuff, floral embroidery, forearm and their proportions and positions in the lower 70% exactly as they already are. Sleeve continues all the way down and is cut off through the bottom edge. Nothing else in the image but this arm. Long slim vertical output 422:1200, 743 pixels wide by 2116 pixels tall.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/review/stage/hand-point-2.png"
+        ]
+      },
+      {
+        "saved": "art/hands/point.png",
+        "prompt": "Edit the supplied game cursor image. Same 724 by 2172 vertical format, 1:3, true transparent alpha. Only the very top of the raised index finger changes. The tip of the upright finger needs 10 pixels more breathing room above it, and should move 9 pixels toward the right. Exactly the same pointing pose but the extended fingertip is a hair shorter and leaning just barely to the right. A slim strip of fully transparent air, 20 pixels total, between the top of the nail and the top edge, finger center at x305. Keep natural lovely short rounded nails, soft peach skin. Maintain the exact warm oil-painted brush texture. Lock everything else: the position and shape of the thumb on left and three curled knuckles on right, back of right hand, wrist, ivory ruffle embroidered with an orange vine, long ribbon laced sleeve with orange rosette below, through the bottom edge. No other clothes, no text, no additional elements.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/review/stage/hand-point-4.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rock",
+    "file": "art/hands/rock.png",
+    "caption": "右手握拳，四个指节朝上，拇指收在画面左侧。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/hands/rock.png",
+        "prompt": "Edit the supplied arm sprite to make ONE new gesture. Same 724 by 2172 vertical format, 1:3 canvas. True transparent alpha. Change ONLY the bare hand in the top 30% of the image, keep the wrist, white ruffle with orange vine, brown cross laces through gold eyelets, ivory forearm, orange flower embroidery, full lower sleeve, position, size, clothing and bottom 70% exactly where they are. The sleeve must continue all the way down through the bottom edge, cropped there. DO NOT enlarge the hand. Maintain original OIL PAINT texture and the same lighting. Keep the BACK of her right hand facing us, palm facing away, gentle peach skin and graceful adult human anatomy. No objects, shadows, words or effects. Replace the pointing pose ENTIRELY. Gesture: ROCK, a gentle closed fist. Fold down the pointing index finger completely, so all four long fingers are folded inward forming a compact fist. Back of hand facing us. Four rounded, separate knuckles form a low arc along the top silhouette of the fist, index, middle, ring, pinky from left to right. The thumb wraps OUTSIDE the fist, mostly hidden beyond the folded fingers with just its side visible on the viewer's LEFT. No extended digit. Hand remains exactly the same scale as original, wrist stays in place. This leaves a generous EMPTY transparent area above the fist, about 14 percent of the image height.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/hands/point.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "paper",
+    "file": "art/hands/paper.png",
+    "caption": "右手五指张开，拇指向左，中指朝上。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/hands/paper.png",
+        "prompt": "Edit the supplied arm sprite to make ONE new gesture. Same 724 by 2172 vertical format, 1:3 canvas. True transparent alpha. Change ONLY the bare hand in the top 30% of the image, keep the wrist, white ruffle with orange vine, brown cross laces through gold eyelets, ivory forearm, orange flower embroidery, full lower sleeve, position, size, clothing and bottom 70% exactly where they are. The sleeve must continue all the way down through the bottom edge, cropped there. DO NOT enlarge the hand. Maintain original OIL PAINT texture and the same lighting. Keep the BACK of her right hand facing us, palm facing away, gentle peach skin and graceful adult human anatomy. No objects, shadows, words or effects. Replace the pointing pose ENTIRELY. Gesture: PAPER. A natural, open spread right hand, seen from the BACK. Exactly FIVE widely splayed fingers, held in a single plane, with beautiful clean gaps reaching down to the webbing. All five short nails visible. The THUMB fans out much lower and shorter toward viewer's LEFT. The four long fingers are extended up in a gentle fan, index angled to upper left, longest middle finger points straight up near the middle, ring just to the right, shorter pinky toward upper right. Thumb plus FOUR other digits, FIVE in total. Keep the middle fingertip very near the top edge with one percent clear margin, all fingertips inside the image with an ample transparent gap on either side. No cropped fingers.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/hands/point.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scissors",
+    "file": "art/hands/scissors.png",
+    "caption": "食指和中指分开向上，无名指与小指收拢。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/hands/scissors.png",
+        "prompt": "Edit the supplied arm sprite to make ONE new gesture. Same 724 by 2172 vertical format, 1:3 canvas. True transparent alpha. Change ONLY the bare hand in the top 30% of the image, keep the wrist, white ruffle with orange vine, brown cross laces through gold eyelets, ivory forearm, orange flower embroidery, full lower sleeve, position, size, clothing and bottom 70% exactly where they are. The sleeve must continue all the way down through the bottom edge, cropped there. DO NOT enlarge the hand. Maintain original OIL PAINT texture and the same lighting. Keep the BACK of her right hand facing us, palm facing away, gentle peach skin and graceful adult human anatomy. No objects, shadows, words or effects. Replace the pointing pose ENTIRELY. Gesture: SCISSORS. A very readable peace sign V made by exactly TWO raised fingers. Index finger extends upward and toward the viewer's left, longest middle finger extends up toward the right. A large wedge of clear space in between the two all the way down to the webbing. Ring finger and pinky both folded into the palm beyond the hand, leaving TWO short bent knuckles to the right. Thumb folds in from the left against the curled fingers, mostly hidden beyond the hand with just the very side visible at the left. Exactly TWO extended, TWO curled, ONE folded thumb; five digits total. Both extended fingernails are visible. Fingertips near the top edge, leave 1 to 2% breathing room above them, nothing cropped. No physical pair of scissors.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/hands/point.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "select",
+    "file": "art/special/select.png",
+    "caption": "铜橙发丝掠过肩头。她半开黑扇，目光悄悄移向一侧。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/special/select.png",
+        "prompt": "Use case: identity-preserve. Create one NEW original cutout portrait for a deckbuilding game's character select button, true PNG transparency everywhere outside the silhouette. Exact vertical 132:195 aspect ratio, narrow 2:3, about 1030 px by 1526 px. Use image 1 ONLY as reference for how closely to frame the head and shoulders and how to paint with big brushstrokes at icon size. Do not carry over the subject of image 1. The character to paint is exclusively the adult HUMAN noblewoman from image 2, Lady Claude, face and open fan from image 3, character colors and costume of image 4. No dragon features, no horns, no pointed ears, no white hair or violet eyes.\nA tightly framed, charming HEAD AND SHOULDERS BUST, painted from slightly below eye level. Both of her clearly visible almond-shaped, honey-amber eyes are open with glints of light. Head tilted slightly, turned a little to the viewer's LEFT; she shyly looks off to our left past us, a trace of warmth on her cheeks and lips softly pressed together in a restrained expression. Composed, quietly observing, unexpectedly fond. Her luminous copper-orange hair cascades down in chunky flowing locks and sweeping side bangs, a few windblown stray curls. ONE very distinctive, many-petalled burnt-orange sunburst flower on a BLACK ribbon bow with two short ivory tassels at HER OWN LEFT temple, on the viewer's RIGHT only, a normal rounded human ear below. Ruffled high ivory collar, black cravat with orange flower clasp, ivory capelet with orange vine embroidery. A partially opened elegant black lacquer folding fan with a narrow scalloped gilt edge and just a glimpse of orange rays enters from LOWER LEFT near her cheek and rests just below the corner of her chin. Keep both her mouth and nose uncovered. No hands, no watch.\nBig simple shapes with the FACE filling the portrait. Eyes around 43% height. Her entire crown and flower are within the image with 4 percent clear overhead. Both top corners must be empty and transparent. Shoulders and hair naturally fill the lower width and continue through the cropped BOTTOM edge as in image 1. The whole character must be legible in a tiny 88 by 130 px slot. Rich, hand-made traditional storybook oil painting on panel, broad sure brush strokes following the forms, bold masses of copper-orange and warm ivory against inky black, golden highlights, lost and found edges, soft cool mauve shadows, painterly luminous amber irises. A few bright opaque impasto accents. No background, halo, cast shadow, scene, frame, badge, filigree, sparkles, letters, numbers, text, UI, airbrush or cel shading. Transparent portrait 132:195.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "../GPT-mod/art/special/select.png",
+          "reference/claude.png",
+          "art/cards/U31.png",
+          "art/lady.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map",
+    "file": "art/special/map.png",
+    "caption": "金边黑扇托着橙色放射花，金色坠尖朝下指路。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/special/map.png",
+        "prompt": "One NEW and original isolated MAP PIN cutout sprite, for a fantasy card game's map. True PNG alpha, transparent outside the object. Squarish VERTICAL canvas aspect ratio 49:64, like image 1. Use reference 1 ONLY for framing and the silhouette of a compact hanging charm with a gold point at its bottom, and for the chunky traditional oil-paint brushwork. Replace the subject completely. No dragon, face, human or figure of any kind.\nDesign one bold miniature charm for Lady Claude. A beautifully opened BLACK LACQUER FOLDING FAN viewed straight on, with a thick fluted gold scalloped edge and just seven broad midnight black fan pleats like reference 2. The fan is open symmetrically about 100 degrees with its top rim curving up like an umbrella. It fills the top 60 percent and nearly the whole width of this picture. One BIG bright tangerine-orange sunburst flower like her distinctive hair flower in image 3, a single tier of plump flame-orange petals radiating out from a small honey-gold button center, is pinned to the fan hinge at the bottom center, overlapping the lower third of the black fan. The flower is about half as wide as the fan so its petals read clearly on the black. From the very bottom of that flower hangs ONE short bold downward-pointing faceted gold triangular spike like a map pin, the very lowermost tip centered at x50 percent, y95 percent. The whole object is one continuous connected symmetrical silhouette, no separate parts. No clock, watch, chains, hand, dragon, hair or portrait.\nElegant and incredibly clear at just 30 pixels. Simple powerful design. Broad opaque hand-painted brush strokes, cool dark mulberry highlights on the black pleats, striking golden light along the rim, warm tangerine impasto petals against black. Thick near-black painted shadow hugging the outline to read on a parchment map. No extra ornament or patterns, no floating particles. Keep the entire silhouette, including pin tip, clearly INSIDE the canvas, leaving at least 4% clear margin on every side. No backdrop, scenery, platform, UI, text, numbers, border, badge, halo or cast shadow. No vector outlines, airbrush gradients, photorealism or 3D rendering. Outside fully transparent.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "../GPT-mod/art/special/map.png",
+          "art/cards/B02-fan.png",
+          "art/cards/U31.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cookie",
+    "file": "art/special/cookie.png",
+    "caption": "奶油酥饼烤成扇形，黑巧克力和橙花糖霜旁缺了一小口。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/special/cookie.png",
+        "prompt": "ONE new, unmistakably EDIBLE, tiny hand-iced butter cookie isolated on TRUE TRANSPARENT ALPHA for a fantasy deckbuilding game. Square 1:1 canvas like image 1, about 1254 x 1254. Image 1 is ONLY for the sumptuous tactile painted biscuit material, the thickness of the visible crust and the generous empty framing. Completely change its shape and subject. No dragon, horns, face, eyes, mouth, creature or person. The motif of Lady Claude from image 2 is transformed here into a sweet little FAN SHAPED BAKED COOKIE. Leave off the whole bottom golden pendant, no dangling point, no jewellery. \nDepict a short thick golden butter shortbread stamped in a charming scalloped miniature folding-fan shape, with a rounded bottom. Show off its thick toasted flaky biscuit edge on the lower and right sides. Angle in 3/4 view slightly from above, rotate it about 20 degrees counterclockwise. Front covered in luscious rounded, glossy almost black dark chocolate icing, five broad plump piped ridges like pleats that fan out from the base. A thick scalloped ribbon of pearly vanilla-white icing follows the upper rim. Nestled into the chocolate in the lower middle is one big ORANGE FLOWER of glossy tangerine icing, eight broad plump teardrop petals around a warm cream sugar pearl. One little bite taken from the upper right corner in two rounded notches, revealing the biscuit interior. No loose crumbs. Big simple color areas. The crust and all the icing are on ONE contiguous cute cookie shape. \nChunky hand-painted oil brushstrokes with a few thick ivory impasto glints on the curved frosting. Strong upper left light, buttery tones and dark warm mulberry shadow hugging the edges. No metallic surfaces. Bold and charming even at 48x48. Center it and zoom out to keep the WHOLE biscuit INSIDE the central four fifths of the square. A generous entirely CLEAR TRANSPARENT margin of at least 10 percent on each side. No dust, disconnected details or glow. No backdrop or cast shadow, frame or plate, sparkles, text, numbers, UI, watermark, characters, fine details, photorealism, airbrush gradients or 3D render.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "../GPT-mod/art/special/cookie.png",
+          "art/special/map.png"
+        ]
+      }
+    ]
+  }
+]

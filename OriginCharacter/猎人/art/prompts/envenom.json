@@ -1,0 +1,17 @@
+{
+  "id": "ENVENOM",
+  "name": "涂毒",
+  "type": "能力",
+  "tool": "OpenAI image_gen",
+  "brief": "把毒滴落上小刀的瞬间拉到眼前，借毒牙与刃口之间的细丝表现毒液如何附上刀锋。",
+  "alt": "暗红底色前，一线黄绿色毒液从弯曲的象牙色毒牙垂落，顺着钢刃淌向右下方。",
+  "refs": [
+    "art/cards/neutralize.png"
+  ],
+  "prompt": "Paint a new, original standalone oil illustration. Single LANDSCAPE canvas, width to height 25:19 (1438 by 1093 pixels), matching the format of the supplied painting exactly. Image 1 is a reference ONLY for brushwork, scale of marks, and the confident way metal and bone are suggested in a few strokes. Different shapes and composition.\nAn extreme macro view of a blade being envenomed. Crop away everything but one massive curved ivory viper fang descending like a hook from the top left, a sharp sloping plane of blue-grey steel cutting across the bottom half of the canvas, and one exquisitely viscous, brilliant chartreuse drop stretching between them. The fang curves toward the middle of the picture. The weight of venom has just touched the blade near the center, it flattens into a narrow bright green rivulet creeping down the steel bevel to the right, on the verge of spilling over that edge. Convey the tension of one sticky thread from tooth to metal. Leave breathing space above the steel on the right. No hilt in view. No monster and no jaw, only that one large fang, chipped and warm like old ivory, emerging from shadow. Make the glossy yellow-green poison the boldest light and color, solidly painted, a few tiny flecks of buttery white. Background is nothing but a deep matte oxblood red field with burnt sienna streaks. Steel is cold, forged, dark, blue-grey with a single long bright scrape.\nDo it as bold direct real oil impasto, thick flat hog bristle marks turning with each shape, angular wet palette knife edges and broken dry dragged underpaint. The work is iconic and simple, legible at 150 pixels. No decorative details, magic glow, skull motif, stars, skin, hands, symbols, bottle, multiple knives or fangs. Avoid fussy realism, CGI chrome and airbrush gradients. Absolutely no writing, signature, border or typography. Full bleed.",
+  "saved": "art/cards/envenom.png",
+  "px": [
+    1486,
+    1058
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "SilentBrush",
+  "name": "静默猎手 · 林间刃影",
+  "author": "OriginCharacter",
+  "description": "93 张厚涂卡画。替换静默猎手的 91 张牌，以及小刀和孤注一掷。保留原有角色外观、卡框、文字和玩法。",
+  "version": "v1.0.0",
+  "min_game_version": "0.115.0",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}

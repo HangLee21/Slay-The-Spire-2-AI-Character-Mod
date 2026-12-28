@@ -1,0 +1,18 @@
+{
+  "id": "FOOTWORK",
+  "name": "灵动步法",
+  "type": "能力",
+  "tool": "OpenAI image_gen",
+  "brief": "把视角拉远，用一道窄光概括赤足，让大圈涟漪表现几乎没落下去的那一步。",
+  "alt": "画面右上一角的绿披风和绑带扬起，赤足轻点靛蓝水面，薄荷色涟漪绕着倒影弯成弧线。",
+  "refs": [
+    "art/review/v04/cards/footwork.png",
+    "art/cards/afterimage.png"
+  ],
+  "prompt": "New drawing within our illustrated series, flat stylized shapes designed for a tiny game card, finished in thick broken oil paint. A single full-bleed HORIZONTAL 25:19 image (1439 x 1093). No text or marks, border, signature, logos or UI. Sharp, expressive, non-realist shape design. Simple strong silhouettes, dark negative space, little incident. Only broad directional masses of brushwork, bitten edges of dry bristle and a very few crisp impasto strokes; big almost-black shadow planes. No lifelike rendering, CGI, soft realism, naturalistic modeling, weightless decorative particles, glow filters or glossy anime linework.\nFOOTWORK. Restage the step in image ONE as a barefoot step by the huntress. Image two provides only the extraordinary economy of graphic shapes of an afterimage. Do not paint its masks, face or birds. \nDraw an almost calligraphic gesture, a crescent of jade-white light on blue-black water meeting ONE pointed BARE foot of an adult runner descending into view from the upper right at a sharp angle. The figure is moving quickly left. Pull back a little from the reference. The bare foot is SMALLER in the picture, in clean, pure side silhouette like an anime cut painted in two bold shapes. Cool, dark shadow, one fast chisel stroke of light warm wheat along the upper edge. Narrow ankle, graceful curve through the instep. Toes overlap and are just subtly suggested by a notch or two at the tip, unambiguously barefoot. The heel rises high, one toe meeting the pond at a single point of white and kicking the inner ring open. Loose old ivory linen bindings END ABOVE the ankle. A long white strip of wrapping, and a torn flap of jade cloak cross the top right, streaming BACK to the right. The other leg has already swept out of the frame, leave ONLY a long narrow, broken sea-green brush stroke in the upper left where it was. Single visible foot. Emphasize the VAST cool crescent ripples, broken broad arcs of pale opal and mint dragged in a low ellipse through deep cobalt water, a long, almost black reflection of the leg. The lace of light on the water matters more than the foot. Make the dark parts merge. NO nails, veins, muscle shading, flesh detailing, anatomical studies, sandals, shoes or straps; no pin-ups, no realism, no outlines, no other figures. No scenery, sparkles, big splashes or leaves.",
+  "saved": "art/cards/footwork.png",
+  "px": [
+    1487,
+    1058
+  ]
+}

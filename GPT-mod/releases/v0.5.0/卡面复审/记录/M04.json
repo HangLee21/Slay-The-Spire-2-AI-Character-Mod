@@ -1,0 +1,11 @@
+{
+  "id": "M04",
+  "prompt": "Revise the FIRST artwork, a user-provided original illustration of the white dragon lady Liubai for her card deck. One finished landscape full-bleed painting, exactly the first image’s wide 25:19 aspect, no border, text, symbols, logos, marks, or split views. Preserve its handmade oil painting language and visual simplicity. Broad confident directional bristle strokes and solid planes of broken color, soft lavender-violet shadows, pearl-white and buttery warm light, strong silhouette at tiny card size. Only a few crisp edges at focus. No glossy digital polish, noise filter, busy sparkles or hard black outlines. Preserve exactly the lyrical image 1: tiny folded white paper boat crossing a turquoise crest, amused white dragon lady looking upward, rushing wave threat from left and distant bridges in dusk. Replace the small hooded yellow passenger ONLY with WAN YIN, the same auburn-haired young adult woman in images 2 and 3. She is seated next to Liubai, her head the same adult size as Liubai's. Warm copper curls fly right in the wind, distinctive small orange blossom with pearl tassel and midnight navy bow, the top of an ivory and navy capelet. Wan Yin looks wide-eyed to the LEFT at the suddenly looming wall of water, startled, her lips a little parted. Both hands completely hidden in the boat. Preserve adorable surprised round mouths and natural head size. One shared boat. No yellow hood. No more passengers. Keep paper folds, water paint strokes, dragon wings and the white tail. Additional images are ONLY reference for the identity, costume or brushwork as specified. Do not copy their scene or layout.",
+  "paths": [
+    "../../GPT-mod/art/cards/M04.png",
+    "../../../../../Claude-mod/art/cards/D01.png",
+    "../../GPT-mod/art/cards/D01.png"
+  ],
+  "label": "M04",
+  "source": "exec-dd1be733-db17-4ad7-9759-1714dba4c8e1.png"
+}

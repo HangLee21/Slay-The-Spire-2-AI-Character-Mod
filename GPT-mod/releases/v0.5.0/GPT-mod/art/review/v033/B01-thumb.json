@@ -1,0 +1,10 @@
+{
+  "id": "B01",
+  "stage": "初稿",
+  "method": "内置图像生成",
+  "refs": [
+    "art/review/v033/B01-angle.png"
+  ],
+  "saved": "art/review/v033/B01-thumb.png",
+  "prompt": "Use case: precise-object-edit. Image 1 is the edit target. Deliver the same single landscape 25:19 card illustration (1438 × 1093), same framing. Preserve it very closely. Make ONE small surgical anatomy correction to the striking hand only: move the whole tip of the thumb away from the wall and bend it down by a little more. Keep the count of four curled fingers beneath the one folded thumb.\nAn elegant and properly closed boxing fist seen from the palm side, adult slender feminine left hand. The THUMB currently reaches too far forward. Pull its bent end back toward the wrist on the LEFT so its small oval nail sits near the middle of the middle finger's length, well inside the silhouette. Angle this short thumb down instead of forward, smoothly hinged in from the mound of the palm. Leave a clearly visible band of the curled index and middle fingers to the RIGHT of the end of the thumbnail. Bring those two upper striking knuckles firmly into contact with the stone at the amber glint. Only the folded fingers hit the stone. Define the subtle flattened angled planes and the folds of these four gently tapering curled fingers and keep their tips tucked out of sight. A single neatly foreshortened thumb, just one nail visible. Preserve the hand's scale and straight wrist. No extra fingers, no duplicated thumb, no sharp claw or gap at the point of contact.\nDo not change any other element, preserve the small pearly knot with tassel on her cuff, pale lavender fabric and brushstrokes, background, diagonal shaft of light, warm skin, rock and impact, quiet empty space and precise widescreen composition as in input image. Painterly warm hand-painted oils, simple readable silhouette. No text, markup, comic effects or borders. A single painting at the input 25:19 proportion."
+}

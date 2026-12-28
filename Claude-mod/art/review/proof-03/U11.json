@@ -1,0 +1,9 @@
+{
+  "id": "U11",
+  "file": "art/review/proof-03/U11.png",
+  "via": "built-in image_gen",
+  "prompt": "Precise localized correction of the supplied original painting. Output one full-bleed landscape card illustration in exactly 25:19 aspect ratio, about 1440 x 1094. Image 1 is the edit target. Preserve the painter's style exactly, the bold directional impasto oil-brush marks, copper-orange light against deep cool shadows, deliberate strokes and crisp small silhouette accents. No borders, lettering, frames, watermarks or UI. Preserve the scene, colors, subject identity, scale, expression, crop and all unstated details as closely as possible. Only retouch the specified hand, keeping a single anatomically correct thumb and four fingers, natural joint bends, finger lengths, gravity and occlusion. Repaint ONLY the little outstretched hand at the left side of the image between the flared white ruffle and the closest blue porcelain shard. Give her a relaxed dancer's hand, the back of her right hand visible, her palm turned diagonally DOWN. A graceful continuous arc from wrist to knuckles with all four fingers sweeping out towards image LEFT, nearly horizontal, softly staggered one behind another, rounded tips trailing very gently downward in unison, a tiny natural interval between the index and middle finger. The thumb starts lower by the wrist, short, relaxed, slightly separate below the index. Remove the two unnatural straight vertical spikes under the palm. Keep the hand small, slim, fluid and anatomically precise, and do not let it touch any shard. Preserve the position, action and scale of everything else including her entire face and gentle shy expression safely below the upper edge, the other hand at image right gathering up her skirt, swooping hair, cobalt arches and swirling blue and white shards.",
+  "referenced_image_paths": [
+    "art/review/proof-02/U11b.png"
+  ]
+}

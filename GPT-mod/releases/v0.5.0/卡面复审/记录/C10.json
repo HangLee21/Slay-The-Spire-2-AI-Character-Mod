@@ -1,0 +1,12 @@
+{
+  "id": "C10",
+  "prompt": "Revise the FIRST artwork, a user-provided original illustration of the white dragon lady Liubai for her card deck. One finished landscape full-bleed painting, exactly the first image’s wide 25:19 aspect, no border, text, symbols, logos, marks, or split views. Preserve its handmade oil painting language and visual simplicity. Broad confident directional bristle strokes and solid planes of broken color, soft lavender-violet shadows, pearl-white and buttery warm light, strong silhouette at tiny card size. Only a few crisp edges at focus. No glossy digital polish, noise filter, busy sparkles or hard black outlines. Paint a new composition for FROST FANG. The first piece has an anonymous huge jaw that does not belong to her; remove ALL large monster teeth, the shield and mouth. Now show the recognizable Liubai on the right in charming left-facing three-quarter profile, lips parted in a subtle mischievous grin revealing one tiny elegant canine. In front of her lips in the cold air a SINGLE translucent pale blue shard of frost in the shape of a curved fang forms from a puff of white mist, pointed diagonally left down, a trace of rim light and one ice fleck. Make the shard a confident graphic silhouette left of the face at thumbnail size. Her breath connects to it. Very clear amethyst iris, small nose and slim adult chin from ref 2, silver locks, pale ridged horns, high collar, tassel, tiny glimpse of one lilac wing. No hands. A simple dark midnight blue vaulted corridor in shadow, warm lilac light on her cheeks. More than half picture quiet. The face of ref 2 and paint handling of 3, model 4. Additional images are ONLY reference for the identity, costume or brushwork as specified. Do not copy their scene or layout.",
+  "paths": [
+    "../../GPT-mod/art/cards/C10.png",
+    "../../GPT-mod/art/cards/D01.png",
+    "../../GPT-mod/art/cards/C17.png",
+    "../../GPT-mod/reference/gpt.png"
+  ],
+  "label": "C10",
+  "source": "exec-8d3fa898-dfa4-4734-ab1d-a6f4669d303f.png"
+}

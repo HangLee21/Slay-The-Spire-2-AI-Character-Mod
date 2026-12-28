@@ -1,0 +1,9 @@
+{
+  "id": "U21",
+  "file": "art/review/proof-02/U21.png",
+  "via": "built-in image_gen",
+  "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Ref only for material and oils, no watch. 'Not a single word.' Diagonal composition of a CLOSED black folding fan with gold ribs and a small orange tassel, tip lightly tapping the upper lip of a single elegant EMPTY ivory tea cup with gilt rim on a dark polished walnut table at dusk. The fan runs from out of frame upper left to cup at center, a tiny copper blossom on lacquered guard. Readable physical point of contact. One correctly attached handle and saucer; rim and saucer parallel ellipses. Far out of focus at table's end a small copper teapot partly peeking from behind a stack of books. Still air, dusk window reflections, no stars, no hand, no person or letters. Thick rich orange and blue strokes.",
+  "referenced_image_paths": [
+    "art/cards/B04.png"
+  ]
+}

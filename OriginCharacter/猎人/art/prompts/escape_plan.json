@@ -1,0 +1,18 @@
+{
+  "id": "ESCAPE_PLAN",
+  "name": "逃脱计划",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "让图上的一笔金线拐过石墙，到了尽头才变成真正的台阶。",
+  "alt": "金线从左下的铜针起笔，绕过蓝紫色高墙，通向右上方亮着的拱门。",
+  "refs": [
+    "art/cards/footwork.png",
+    "art/cards/piercing_wail.png"
+  ],
+  "prompt": "A fresh, very graphic hand-painted illustration in the attached small-card series. Single HORIZONTAL LANDSCAPE 25:19 (1438×1094), one full-bleed painting to all four edges, no lettering, symbols, numerals, borders, signatures, watermarks, card furniture or typography. Take ONLY the visual language and quality of PAINT from the references. Strongly simplified shapes and severe silhouettes with breathing room. Imperfect dragged strokes of an actual loaded flat bristle brush, broad thickly worked oil, contrasting sharp ridges of impasto in the highlights, dry scumbling over masses of almost black. Spare and powerful when reduced to 250 by 190. No lifelike or 3D rendering, airbrush, translucent digital glows, sparks, photorealism, fine decorative flecks or fussy details. Use large dark quiet areas as boldly as the light.\nESCAPE PLAN. A piece of impossible architecture with the force and economy of a gouged woodcut, in thick palette-knife oil. A maze scratched onto the floor has turned into a real fortress. In the lower left foreground, on a plane of near-black ultramarine stone scratched with a FEW broken parallel blue grooves of a map, a little dull brass sewing pin leans, stuck in the plan. ONE CONTINUOUS THICK line of pale luminous apricot-yellow impasto unwinds from this point. It takes two dramatic switchback turns around deep blue-black blocks, guiding the eye up and across the whole painted surface. In the upper RIGHT the line turns unexpectedly into a narrow sunlit stair of five or six heavy strokes, each thinner than the last, receding directly into a small, brilliantly butter-white open arched doorway high in the fortress wall. NO other light source. Impossible perspective as if the chart becomes real as we look, almost a dream. Enormous sharp wedges of midnight, inky cobalt and purple violet rising all around that slender line of gold, subtle slate blue ridges of paint on just a few top edges. Make the yellow line and door clearly legible, the brightest two accents by far. Immense, lonely, abstract, haunting. No people, hands, faces, feet, birds, sky, sea or figures. NO ARROWS, marks, icons, labels, repetitive pattern, lettering, graphs or decorative frames. No miniatures or busy masonry. One lucid direct gesture in paint.",
+  "saved": "art/cards/escape_plan.png",
+  "px": [
+    1486,
+    1058
+  ]
+}

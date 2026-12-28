@@ -1,0 +1,11 @@
+{
+  "id": "R11",
+  "prompt": "Revise the FIRST artwork, a user-provided original illustration of the white dragon lady Liubai for her card deck. One finished landscape full-bleed painting, exactly the first image’s wide 25:19 aspect, no border, text, symbols, logos, marks, or split views. Preserve its handmade oil painting language and visual simplicity. Broad confident directional bristle strokes and solid planes of broken color, soft lavender-violet shadows, pearl-white and buttery warm light, strong silhouette at tiny card size. Only a few crisp edges at focus. No glossy digital polish, noise filter, busy sparkles or hard black outlines. Keep this sweet scene viewed from above, an adult white dragon lady curled asleep on a round straw mat by soft firelight. Correct only pose and tail path so the viewer can trace one continuous thick-to-thin tail emerging naturally from her sacrum BEHIND THE LOWER BACK on the RIGHT below the folded wings. It curls clockwise with a wide pearly scaled base on the RIGHT of her hip, travels along the bottom/front edge of the mat and tapers gently to a much narrower end beside her cheek on the left. She is lying on her side facing left. Her cheek rests on both folded ivory sleeves (hands covered). Knees tucked under opaque white skirt. The tail tucks against her sleeves at its fine end; an unmistakable separation between tail and arms, no tail attached to her face. No gaps, floating ends or multiple tails. Lilac wings folded at shoulder blades and two small symmetric horns on her head, hair lies out behind her. Match anatomy and elegance of image 2. Keep the warm fire glow, stool and little bag of the original. Additional images are ONLY reference for the identity, costume or brushwork as specified. Do not copy their scene or layout.",
+  "paths": [
+    "../../GPT-mod/art/cards/R11.png",
+    "../../GPT-mod/reference/gpt.png",
+    "../../GPT-mod/art/cards/U16.png"
+  ],
+  "label": "R11",
+  "source": "exec-5d23cc43-7617-4c72-9ae5-8440745b1284.png"
+}

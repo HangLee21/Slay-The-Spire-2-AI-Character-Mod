@@ -1,0 +1,19 @@
+{
+  "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.CARD_POOL∴LIUBAI-INK_CARD_POOL.title": "Silver Violet",
+  "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.CARD_POOL∴LIUBAI-INK_CARD_POOL.description": "Choose 1 card of each rarity from Liubai’s Common, Uncommon, and Rare cards. Choose from {Cards} each time.",
+  "LIUBAI-AFTER_THE_SPIRE.title": "When We Get Out",
+  "LIUBAI-AFTER_THE_SPIRE.pages.INITIAL.description": "A letter is wedged between two stones. It’s signed with your name.\n“When we get out…”\nThe page ends in a perfectly straight tear.\nAs you reach for it, the white dragon shakes seventeen identical half pages out of her sleeve.\n“Think it through this time. We’re almost out of paper.”",
+  "LIUBAI-AFTER_THE_SPIRE.pages.INITIAL.options.S01.title": "Let’s go to the sea.",
+  "LIUBAI-AFTER_THE_SPIRE.pages.INITIAL.options.S01.description": "Lose 4 Max HP. Remove 1 card.",
+  "LIUBAI-AFTER_THE_SPIRE.pages.LOCKED.options.S01.title": "Let’s go to the sea.",
+  "LIUBAI-AFTER_THE_SPIRE.pages.LOCKED.options.S01.description": "Requires more than 4 Max HP and at least 1 removable card.",
+  "LIUBAI-AFTER_THE_SPIRE.pages.S01.description": "She folds the seventeen pages into seventeen little boats. She presses the last one into your palm.",
+  "LIUBAI-AFTER_THE_SPIRE.pages.INITIAL.options.S02.title": "Where do you want to go?",
+  "LIUBAI-AFTER_THE_SPIRE.pages.INITIAL.options.S02.description": "Transform 1 card. Strike becomes Feint. Defend becomes Hidden Claw. Keep its upgrade.",
+  "LIUBAI-AFTER_THE_SPIRE.pages.LOCKED.options.S02.title": "Where do you want to go?",
+  "LIUBAI-AFTER_THE_SPIRE.pages.LOCKED.options.S02.description": "Requires an unenchanted Strike or Defend that can be Transformed.",
+  "LIUBAI-AFTER_THE_SPIRE.pages.S02.description": "“The pier.” She’s already carrying her shoes in one hand. “I get to pick the boat this time.”",
+  "LIUBAI-AFTER_THE_SPIRE.pages.INITIAL.options.S03.title": "Hand her the pen.",
+  "LIUBAI-AFTER_THE_SPIRE.pages.INITIAL.options.S03.description": "Obtain Half a Ticket. Heal 8 HP at the next Rest Site. You can still take a Rest Site action.",
+  "LIUBAI-AFTER_THE_SPIRE.pages.S03.description": "She leans across your back and writes for a long time. She even blows on the ink before folding the letter."
+}

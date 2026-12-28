@@ -1,0 +1,18 @@
+{
+  "id": "DEFEND_SILENT",
+  "name": "防御",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "把原卡两边的攻击收成左上方一次撞击，视线落在抵住来势的斗篷和眼睛之间。",
+  "alt": "猎人用缠着披风的双臂格挡，左上方一笔铬黄撞上绿色布褶，骨面下露出一只绿眼。",
+  "refs": [
+    "art/cards/survivor.png",
+    "art/cards/blade_dance.png"
+  ],
+  "prompt": "Use case: style transfer from our approved series to a DIFFERENT illustration. A single full bleed HORIZONTAL 25:19 painted panel, near 1438×1093. No typography, letters, watermark, logo, card, UI, borders or signature. Use the oil paint handling of the references. Real painterly economy on dark underpaint. Loaded square hog-bristle strokes, occasional long stabs of a palette knife, broken scumble, big masses of dark and unpainted shadow. Irregular edges with different pressures. No texture filter, gradients, bloom, polished digital fantasy rendering, ornament or magical particles. A few big shapes that read vividly at 250px wide.\nDEFEND. This is a fresh design in the series. Use the second image for the identity of an adult huntress, not the pose. Deep brown skin, cropped wisps of white hair, hard green eye under a deep moss-green hood, a weathered elongated deer-bird skull worn askew over one eye with small natural forked antlers, dark scarf, bare brown upper arms and strips of old warm ivory linen wound around forearms above dark half gloves. Taciturn, tense, entirely unsmiling. Simplify, lose face to shadow. \nA remarkably tight crop of an instinctive block. Shoulder braced, chin down, she has whipped up her cloak around her crossed forearms which fill the lower two thirds in a big broken X of two strong ridges of malachite fabric. A twist of linen glimpsed between folds. She peers left out through the notch in the cloth, her battered ivory half-mask just above it in the upper right. One fierce narrowed eye visible. The near raised forearm knocks aside a single heavy blow coming steeply in from top left. Depict the blow as one thick slash of pure lemon paint which STRIKES the emerald fold and breaks into a few angular strokes of lead white and yellow, knocked back up. Keep the contact edge extremely crisp. No electricity effects. Behind the green silhouette a plane of strong ultramarine and dark Prussian blue. Cropped tips of the horns, crop out hands, hair blown towards right. No weapons, no actual shield or armor plates. Make it an immediate, almost claustrophobic color shape, all force and resistance. No water, no knives, no full figure or scene from the references.",
+  "saved": "art/cards/defend_silent.png",
+  "px": [
+    1438,
+    1093
+  ]
+}

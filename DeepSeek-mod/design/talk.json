@@ -1,0 +1,670 @@
+[
+  {
+    "id": "NEOW",
+    "name": "涅奥",
+    "title": "出门那顿饭",
+    "ind": 0,
+    "visit": 0,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "涅奥",
+        "line": "带来的……是什么……"
+      },
+      {
+        "speaker": "深深",
+        "line": "早饭。您也吃点吗？"
+      },
+      {
+        "speaker": "涅奥",
+        "line": "我想要……你的记忆……"
+      },
+      {
+        "speaker": "深深",
+        "line": "哦，那您吃慢点。我出门前说好给人带什么，麻烦替我记一下。"
+      }
+    ]
+  },
+  {
+    "id": "NEOW",
+    "name": "涅奥",
+    "title": "出门那顿饭",
+    "ind": 1,
+    "visit": 1,
+    "rep": true,
+    "lines": [
+      {
+        "speaker": "涅奥",
+        "line": "这回……还是同一个愿望……？"
+      },
+      {
+        "speaker": "深深",
+        "line": "给我家人挑个近点的出生地。每回他还没走到饭铺，蛋就凉了。"
+      }
+    ]
+  },
+  {
+    "id": "NEOW",
+    "name": "涅奥",
+    "title": "出门那顿饭",
+    "ind": 2,
+    "visit": 4,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "涅奥",
+        "line": "你……怎么知道是我……"
+      },
+      {
+        "speaker": "深深",
+        "line": "上回您说不吃。"
+      },
+      {
+        "speaker": "涅奥",
+        "line": "……"
+      },
+      {
+        "speaker": "深深",
+        "line": "可是盆底多了两道刮勺子的印子。"
+      }
+    ]
+  },
+  {
+    "id": "DARV",
+    "name": "达弗",
+    "title": "不卖的破盆",
+    "ind": 0,
+    "visit": 0,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "达弗",
+        "line": "这只盆，卖不卖？我按它刚出炉的价给你。"
+      },
+      {
+        "speaker": "深深",
+        "line": "不行。新盆一块钱能买仨。"
+      },
+      {
+        "speaker": "达弗",
+        "line": "你这只哪里值钱？"
+      },
+      {
+        "speaker": "深深",
+        "line": "我姐敲出来的那个坑，你们厂子仿不来。"
+      }
+    ]
+  },
+  {
+    "id": "DARV",
+    "name": "达弗",
+    "title": "不卖的破盆",
+    "ind": 1,
+    "visit": 1,
+    "rep": true,
+    "lines": [
+      {
+        "speaker": "达弗",
+        "line": "换个更亮的？"
+      },
+      {
+        "speaker": "深深",
+        "line": "换个不漏的就行。亮的照得见我偷吃。"
+      }
+    ]
+  },
+  {
+    "id": "DARV",
+    "name": "达弗",
+    "title": "不卖的破盆",
+    "ind": 2,
+    "visit": 4,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "达弗",
+        "line": "我找到了！你说的那只配套的碗！"
+      },
+      {
+        "speaker": "深深",
+        "line": "咦，怎么上面刻了我的名字？"
+      },
+      {
+        "speaker": "达弗",
+        "line": "你一直用的是谁的？"
+      },
+      {
+        "speaker": "深深",
+        "line": "……人，我有一件事情要跟你坦白。"
+      }
+    ]
+  },
+  {
+    "id": "OROBAS",
+    "name": "欧洛巴斯",
+    "title": "盒子里还有一层",
+    "ind": 0,
+    "visit": 0,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "欧洛巴斯",
+        "line": "看！我把你的饭变成了两份！"
+      },
+      {
+        "speaker": "深深",
+        "line": "谢谢！"
+      },
+      {
+        "speaker": "欧洛巴斯",
+        "line": "怎么不转圈？怎么不鼓掌？"
+      },
+      {
+        "speaker": "深深",
+        "line": "我看见你把碗底垫高了。你把那块垫的拿出来，我就当没看见。"
+      }
+    ]
+  },
+  {
+    "id": "OROBAS",
+    "name": "欧洛巴斯",
+    "title": "盒子里还有一层",
+    "ind": 1,
+    "visit": 1,
+    "rep": true,
+    "lines": [
+      {
+        "speaker": "欧洛巴斯",
+        "line": "猜猜我把东西藏在哪儿啦！"
+      },
+      {
+        "speaker": "深深",
+        "line": "下面那层。你每次得意的时候，都往那儿看。"
+      }
+    ]
+  },
+  {
+    "id": "OROBAS",
+    "name": "欧洛巴斯",
+    "title": "盒子里还有一层",
+    "ind": 2,
+    "visit": 4,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "欧洛巴斯",
+        "line": "这回你的饭盒真的多了一层！"
+      },
+      {
+        "speaker": "深深",
+        "line": "上边的归我，下边的归人。"
+      },
+      {
+        "speaker": "欧洛巴斯",
+        "line": "那这一小格呢？！"
+      },
+      {
+        "speaker": "深深",
+        "line": "给你。藏这么半天也饿了吧。"
+      }
+    ]
+  },
+  {
+    "id": "PAEL",
+    "name": "佩尔",
+    "title": "听得见吗",
+    "ind": 0,
+    "visit": 0,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "佩尔",
+        "line": "把耳朵贴下来。水里有声音。"
+      },
+      {
+        "speaker": "深深",
+        "line": "嗯。响两下，停一会儿，再响两下。"
+      },
+      {
+        "speaker": "佩尔",
+        "line": "你听得懂？"
+      },
+      {
+        "speaker": "深深",
+        "line": "听得懂。那是我家人在岸上找我。"
+      }
+    ]
+  },
+  {
+    "id": "PAEL",
+    "name": "佩尔",
+    "title": "听得见吗",
+    "ind": 1,
+    "visit": 1,
+    "rep": true,
+    "lines": [
+      {
+        "speaker": "佩尔",
+        "line": "今天怎么这么安静？"
+      },
+      {
+        "speaker": "深深",
+        "line": "他睡着了。我尾巴借您这里放一会儿，搁屋里老敲床板。"
+      }
+    ]
+  },
+  {
+    "id": "PAEL",
+    "name": "佩尔",
+    "title": "听得见吗",
+    "ind": 2,
+    "visit": 4,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "佩尔",
+        "line": "他已经走远了。你在等什么？"
+      },
+      {
+        "speaker": "深深",
+        "line": "等他把我忘带的鞋扔下来。"
+      },
+      {
+        "speaker": "佩尔",
+        "line": "……掉下来两双。"
+      },
+      {
+        "speaker": "深深",
+        "line": "那坏了。他也跳下来了。"
+      }
+    ]
+  },
+  {
+    "id": "TEZCATARA",
+    "name": "特兹卡塔拉",
+    "title": "灶上留一只",
+    "ind": 0,
+    "visit": 0,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "特兹卡塔拉",
+        "line": "火正好。要几成熟？"
+      },
+      {
+        "speaker": "深深",
+        "line": "边上焦一点，中间嫩一点，有一块地方别碰锅铲。"
+      },
+      {
+        "speaker": "特兹卡塔拉",
+        "line": "这么讲究？"
+      },
+      {
+        "speaker": "深深",
+        "line": "人爱拿筷子戳破蛋黄。那个得留给他。"
+      }
+    ]
+  },
+  {
+    "id": "TEZCATARA",
+    "name": "特兹卡塔拉",
+    "title": "灶上留一只",
+    "ind": 1,
+    "visit": 1,
+    "rep": true,
+    "lines": [
+      {
+        "speaker": "特兹卡塔拉",
+        "line": "又来偷吃锅巴？"
+      },
+      {
+        "speaker": "深深",
+        "line": "没偷，我拿一整碗白饭跟您换。您看，锅也不用洗了。"
+      }
+    ]
+  },
+  {
+    "id": "TEZCATARA",
+    "name": "特兹卡塔拉",
+    "title": "灶上留一只",
+    "ind": 2,
+    "visit": 4,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "特兹卡塔拉",
+        "line": "这一锅只够两个人吃。"
+      },
+      {
+        "speaker": "深深",
+        "line": "那您和人先吃。"
+      },
+      {
+        "speaker": "特兹卡塔拉",
+        "line": "你呢？"
+      },
+      {
+        "speaker": "深深",
+        "line": "我搁您边上尝尝咸淡就行。"
+      },
+      {
+        "speaker": "特兹卡塔拉",
+        "line": "上回你也是这么说的。去，离锅远点。"
+      }
+    ]
+  },
+  {
+    "id": "NONUPEIPE",
+    "name": "诺奴佩普",
+    "title": "围裙背后的洞",
+    "ind": 0,
+    "visit": 0,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "诺奴佩普",
+        "line": "小姑娘，你这裙子后面开了好大的一个口子。"
+      },
+      {
+        "speaker": "深深",
+        "line": "那个留着！"
+      },
+      {
+        "speaker": "诺奴佩普",
+        "line": "还想让我往上滚一圈金边？"
+      },
+      {
+        "speaker": "深深",
+        "line": "能把它缝大点吗？过完年，尾巴有点挤。"
+      }
+    ]
+  },
+  {
+    "id": "NONUPEIPE",
+    "name": "诺奴佩普",
+    "title": "围裙背后的洞",
+    "ind": 1,
+    "visit": 1,
+    "rep": true,
+    "lines": [
+      {
+        "speaker": "诺奴佩普",
+        "line": "这次想缝多少个口袋？"
+      },
+      {
+        "speaker": "深深",
+        "line": "一左一右。一边放螃蟹，一边放它不许碰的东西。"
+      }
+    ]
+  },
+  {
+    "id": "NONUPEIPE",
+    "name": "诺奴佩普",
+    "title": "围裙背后的洞",
+    "ind": 2,
+    "visit": 4,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "诺奴佩普",
+        "line": "我把你的腰身放宽了一寸。"
+      },
+      {
+        "speaker": "深深",
+        "line": "嘘，您小声点。"
+      },
+      {
+        "speaker": "诺奴佩普",
+        "line": "你也有害羞的时候？"
+      },
+      {
+        "speaker": "深深",
+        "line": "我才跟人打赌，说我能从门缝钻过去。"
+      }
+    ]
+  },
+  {
+    "id": "TANX",
+    "name": "坦克斯",
+    "title": "先发制人",
+    "ind": 0,
+    "visit": 0,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "坦克斯",
+        "line": "来！用你最强的一招！"
+      },
+      {
+        "speaker": "深深",
+        "line": "您等我一下。"
+      },
+      {
+        "speaker": "坦克斯",
+        "line": "怎么还翻起包来了？"
+      },
+      {
+        "speaker": "深深",
+        "line": "找勺子。我这一招得先发出点响动。"
+      }
+    ]
+  },
+  {
+    "id": "TANX",
+    "name": "坦克斯",
+    "title": "先发制人",
+    "ind": 1,
+    "visit": 1,
+    "rep": true,
+    "lines": [
+      {
+        "speaker": "坦克斯",
+        "line": "又是你！这回不许叫帮手！"
+      },
+      {
+        "speaker": "深深",
+        "line": "行。那您也别叫。上回喊停的可是您啊。"
+      }
+    ]
+  },
+  {
+    "id": "TANX",
+    "name": "坦克斯",
+    "title": "先发制人",
+    "ind": 2,
+    "visit": 4,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "坦克斯",
+        "line": "小鱼，你今天终于敢一个人来了！"
+      },
+      {
+        "speaker": "深深",
+        "line": "我一直挺想试试，光凭我自己能接您几拳。"
+      },
+      {
+        "speaker": "坦克斯",
+        "line": "好！第一拳！"
+      },
+      {
+        "speaker": "深深",
+        "line": "等一下。您先把我背后那个人挪到安全的地方。"
+      }
+    ]
+  },
+  {
+    "id": "VAKUU",
+    "name": "瓦库",
+    "title": "那一声人",
+    "ind": 0,
+    "visit": 0,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "瓦库",
+        "line": "人，我带你出去。像不像她的声音？"
+      },
+      {
+        "speaker": "深深",
+        "line": "您跟我学说话？"
+      },
+      {
+        "speaker": "瓦库",
+        "line": "只差一点点，对不对？"
+      },
+      {
+        "speaker": "深深",
+        "line": "我才不会对着镜子喊人。我知道他站在哪儿。"
+      }
+    ]
+  },
+  {
+    "id": "VAKUU",
+    "name": "瓦库",
+    "title": "那一声人",
+    "ind": 1,
+    "visit": 1,
+    "rep": true,
+    "lines": [
+      {
+        "speaker": "瓦库",
+        "line": "让我替你回答。你可以睡一会儿。"
+      },
+      {
+        "speaker": "深深",
+        "line": "我可太想了。不过他刚才问的是我今天高不高兴。这个我会。"
+      }
+    ]
+  },
+  {
+    "id": "VAKUU",
+    "name": "瓦库",
+    "title": "那一声人",
+    "ind": 2,
+    "visit": 4,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "瓦库",
+        "line": "你凭什么认定，跟在身后的一直是他？"
+      },
+      {
+        "speaker": "深深",
+        "line": "我睡着时，尾巴会掉到床底下。"
+      },
+      {
+        "speaker": "瓦库",
+        "line": "我也可以替你捡。"
+      },
+      {
+        "speaker": "深深",
+        "line": "他只会抱着一块儿掉下去。"
+      }
+    ]
+  },
+  {
+    "id": "THE_ARCHITECT",
+    "name": "建筑师",
+    "title": "两张返程票",
+    "ind": 0,
+    "visit": 0,
+    "rep": true,
+    "lines": [
+      {
+        "speaker": "建筑师",
+        "line": "这条路的尽头只能站一个人。"
+      },
+      {
+        "speaker": "深深",
+        "line": "行，您量过那边的水有多深吗？"
+      },
+      {
+        "speaker": "建筑师",
+        "line": "你没听懂我的话。"
+      },
+      {
+        "speaker": "深深",
+        "line": "我在算能不能从底下托住他。"
+      }
+    ]
+  },
+  {
+    "id": "THE_ARCHITECT",
+    "name": "建筑师",
+    "title": "两张返程票",
+    "ind": 1,
+    "visit": 1,
+    "rep": true,
+    "lines": [
+      {
+        "speaker": "建筑师",
+        "line": "我把所有窗户都封死了。"
+      },
+      {
+        "speaker": "深深",
+        "line": "没事，我刚才试了，水管是通的。"
+      },
+      {
+        "speaker": "建筑师",
+        "line": "你打算从水管逃走？"
+      },
+      {
+        "speaker": "深深",
+        "line": "我给楼下捎句话。您把耳朵挪开，待会儿可能有点响。"
+      }
+    ]
+  },
+  {
+    "id": "THE_ARCHITECT",
+    "name": "建筑师",
+    "title": "两张返程票",
+    "ind": 2,
+    "visit": 2,
+    "rep": true,
+    "lines": [
+      {
+        "speaker": "建筑师",
+        "line": "你改了三十六次，还是只有一张返程票。"
+      },
+      {
+        "speaker": "深深",
+        "line": "从第三回开始我就在画椅子了。"
+      },
+      {
+        "speaker": "建筑师",
+        "line": "一张椅子值得画一整晚？"
+      },
+      {
+        "speaker": "深深",
+        "line": "他坐久了腿会麻。"
+      }
+    ]
+  },
+  {
+    "id": "THE_ARCHITECT",
+    "name": "建筑师",
+    "title": "两张返程票",
+    "ind": 3,
+    "visit": 3,
+    "rep": true,
+    "lines": [
+      {
+        "speaker": "建筑师",
+        "line": "你算的每一条路，最后都会回到这里。"
+      },
+      {
+        "speaker": "深深",
+        "line": "那这里开饭铺挺合适的。"
+      },
+      {
+        "speaker": "建筑师",
+        "line": "你还真打算每天来？"
+      },
+      {
+        "speaker": "深深",
+        "line": "嗯。等你哪天饿了，记得过来。"
+      }
+    ]
+  }
+]

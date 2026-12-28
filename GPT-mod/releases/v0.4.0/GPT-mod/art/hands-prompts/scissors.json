@@ -1,0 +1,8 @@
+{
+  "id": "scissors",
+  "refs": [
+    "art/hands/point.png"
+  ],
+  "prompt": "Edit the supplied arm sprite to make ONE new gesture. Same 743 by 2116 vertical format, TRUE transparency. Change ONLY the bare hand in the top 30% of the image, keep the wrist, knotted silk cord, forearm, sleeve, position, size, clothing and bottom 70% exactly where they are. DO NOT enlarge hand. Maintain original OIL PAINT texture and the same lighting. Keep the BACK of the RIGHT hand facing us. No other objects or effects. Replace the pointing pose ENTIRELY. Gesture: SCISSORS. An unmistakable victory V sign. Exactly TWO upper fingers extended in a wide V: index finger stretches upward and toward the viewer's LEFT and the long middle finger stretches upward and toward the RIGHT. Clearly separate them down to the webbing. The shorter ring finger and separate short pinkie both folded into the palm, forming ONLY TWO bent knuckles to the right, and thumb curls in from the left against the folded fingers on the far side of the hand. Just the edge of thumb is visible. TWO raised, TWO curled, ONE folded thumb. All five digits accounted for. Nails on the two extended fingers visible, slender, natural spacing.",
+  "saved": "art/hands/scissors.png"
+}

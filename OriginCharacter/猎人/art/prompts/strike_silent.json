@@ -1,0 +1,17 @@
+{
+  "id": "STRIKE_SILENT",
+  "name": "打击",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "让银刃刮起一整片孔雀石绿，刀口留一笔亮黄绿。",
+  "alt": "环首匕首向左下方斜刺，银亮刃口刮开深绿的厚颜料。",
+  "refs": [
+    "art/review/v04/cards/strike_silent.png"
+  ],
+  "prompt": "A color study. Edit ONLY the red paint. Keep the exact graphic composition in this horizontal 1438 x 1093 oil painting, the single slashing knife and its entire outline, its tarnished bronze ring, wrapped handle, and cold white-grey blade in the same position and colors. The blade has just carved a deep gouge in a field of pigment. Change the vermilion field to rich MALACHITE GREEN, with broad rough slabs of dense viridian, very dark peacock blue at the corners, one forward stroke of sumptuous EMERALD where the knife breaks the paint, and a small sharp accent of bright fresh pear green on the ragged ridge. Preserve the huge dry brush sweeps at the margins and simple powerful diagonal motion. A few loaded broad strokes of high-contrast wet alla prima impasto. No sparkles, glows, highlights on the blade beyond what's already there, magic, letters or frames. No other objects. Full bleed. This is the same painting in a different pigment.",
+  "saved": "art/cards/strike_silent.png",
+  "px": [
+    1439,
+    1093
+  ]
+}

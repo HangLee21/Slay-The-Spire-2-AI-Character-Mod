@@ -1,0 +1,21 @@
+{
+  "id": "BACKFLIP",
+  "name": "后空翻",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "用青碧色转弯的笔锋把赤足收进翻身动作，后脚只留一个暗色侧影。",
+  "alt": "缠布的小腿和赤足随猎人翻过青碧色弧线，矛尖贴着倒悬的骨面掠过。",
+  "refs": [
+    "art/review/v04/cards/backflip.png",
+    "art/cards/footwork.png"
+  ],
+  "prompt": "A small art-direction correction to the FIRST image, a loose thickly painted graphic of a hooded adult acrobat somersaulting to avoid a spear. Keep exactly the same confident sweep of bright turquoise-green oil paint on blue-black, the tucked limbs behind the green cape and the precise gap between the bone mask and the spear. Retain the proportions, the whole composition, 1439 x 1093 landscape full bleed, no lettering or logos. Image 2 is ONLY for the simplified brush shapes of the single bare foot in shadow.\nCorrect the feet ONLY on the first painting. Reduce their prominence. Make them slightly smaller, slimmer at the heel, more gestural and darker, stylized ANIME shapes, with a broad bluish shadow on the farther foot and a small warm ochre wedge of light on the nearer foot. Keep both feet bare. See both from the SIDE, arched with the roll, an elegant curve against the green air. The toes OVERLAP into one shape, naturally suggested with one small notch; no toenails or individual toe detail, no knobby shapes. Preserve the wraps ENDING above the ankle. Preserve the feet pointing to the RIGHT, but angle the lower foot down by a few degrees to follow the sweep of the curve. Simplified large shapes only as in image 2, scraped bristly paint, NO smooth anatomy modeling, no realism. No shoes, stockings or straps. No water or other scene elements from the second image.",
+  "prior_prompts": [
+    "Use case: carefully art-directed edit of our own fantasy oil illustration. Keep the reference composition, crop, direction, visual metaphor and bold shapes recognizable. Change ONLY the specified details. Preserve the thick paint, loaded angular hog bristle strokes with broken edges, gestural planes and palette-knife ridges over a dark scumble, quiet negative space, compact expressive silhouettes. No digital glow or airbrushing, no lettering, border, watermark, frame or UI. Full bleed single horizontal painting approximately 25:19, 1439 x 1093.\nBACKFLIP. Keep the exact tightly tucked pose as she flips upside down and barely clears the spear. Preserve the white hair, ivory beaked half-mask, olive green hood, cropped ankle-length dark trousers, little frayed linen bindings, hands holding legs, and warm ivory spearhead. The adult huntress is entirely barefoot on BOTH feet. The fraying old ivory linen bindings end cleanly just above the ankle bones, the feet are BARE from ankle down. No boots, heels, socks, straps or footwear. Natural weight-bearing feet, anatomically sound, five natural toes per foot with believable overlaps in profile, concise shapes. Never add digits. Keep the emphasis on the motion. Lightly sun-tanned warm wheat-beige skin, earthy golden ochre rubbed into pale peach highlights with a cool olive shadow. A touch of tan from working outdoors. Keep the shadow shapes, not a deep brown complexion or porcelain white. Both feet small, in graceful simple side view pointing toward the right, angled with the roll. One behind the other, slightly offset. Heels turned up, toes extending naturally in line with the arc, one broad plane of shadow on the far foot. Keep them proportionate to her head and calves. Paint the exposed arm the same lightly sun-kissed warm wheat shade.\nRadically change the BACKGROUND COLORS ONLY. Replace all orange-red paint with three striking sickle swaths of bright peacock green and vivid spearmint through a nearly black petrol and deep indigo field, swept around her in exactly the same curve as the original red paint. The pale tips of the curved strokes suggest rapidly curling air. Increase the separation between her olive-dark form and the bright strokes behind it. Leave deep dark-blue stillness in corners. Rim light in pale cool green, never fire, no red. No energy rings, no stars, no lightning, no added detail."
+  ],
+  "saved": "art/cards/backflip.png",
+  "px": [
+    1439,
+    1093
+  ]
+}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>白龙形态 · 回环试打笔记</title><link rel="icon" href="结饰/rest.png"><link rel="stylesheet" href="src/notes.css">
+</head><body>
+<header><a class="mark" href="银结试映.html"><img src="结饰/rest.png" alt="">留白</a>
+<nav><a href="银结试映.html">银结试映</a><a href="银结试映.html#paper">借来的明天</a><a href="白龙回环试打.html#weave/silk">去试打 ↗</a></nav></header>
+<main class="read">
+<section class="lead"><div>
+<p class="kicker">白龙形态　 / 　3 费稀有能力　 / 　试案</p>
+<h1>一张接一张，<br>洗回来怎么算？</h1>
+<p>建议试「收束」。打击接打击能追击，防御接防御能多挡，交替打就能换牌。三张打击从爪结起手，正好 30 伤。三张防御从翼结起手，正好 27 挡。想抽牌，换一下顺序就行。</p>
+<p><a href="白龙回环试打.html#weave/silk">试这手五张接力 ↗</a></p>
+</div><img alt="留白的白龙形态原画" src="画稿/R26.png"></section>
+<section class="chit"><div><h3>白龙形态 · 收束</h3>
+<p>虚无。每张攻击或技能牌每回合首次主动打出时，解结。每次主动打出后，重新系结。</p>
+<small>升级移除虚无，仍为 3 费。没旧结时只系新结。两张同名牌各算一次。同一张牌本回合洗回来只系结。自动打出、重放和能力都跳过，空过不留爪。</small></div>
+<div><h3>双生龙结 · 配套试案</h3>
+<p>每回合首次续写时，获得 1 张落鳞。首次转意时，获得 1 点能量。</p>
+<small>只限制这件遗物的额外奖励。爪续写的尾击 4、翼续写的 4 挡、转意的抽 1，仍随每次成功解结触发。</small></div></section>
+<section class="measure"><div class="rowline"><h2>三费多久能打回来？</h2><a href="白龙回环试打.html#pay/silk">试试暂时不开 ↗</a></div>
+<p>每个格子是 256 种牌序的均值。切换牌组和回合，可以看到白龙何时追回开局让出的伤害，以及为此多付了多少生命。</p>
+<div class="switches"><button data-pack="basic" aria-pressed="false">基础牌组</button><button data-pack="mixed" aria-pressed="true">混合牌组</button><button data-pack="light" aria-pressed="false">低费牌组</button>
+<select id="phase" aria-label="对照时点"><option value="3">实付三费 · 四回合累计</option><option value="0">实付三费 · 第一回合</option><option value="1">实付三费 · 两回合累计</option><option value="2">实付三费 · 三回合累计</option><option value="4">已变身 · 起手一回合</option></select></div>
+<div class="tbl"><table aria-label="固定牌组的平均试打结果"><thead><tr><th>试案</th><th>伤害</th><th>获得格挡</th><th>额抽</th><th>解结</th><th>失血</th></tr></thead><tbody id="values"></tbody></table></div>
+<p id="finding" aria-live="polite"></p>
+<p id="detail"></p>
+<details id="method"><summary>看本组牌表与试打方法</summary><p id="list"></p>
+<ul>
+<li>用本地训练场的卡牌和遗物规则，分别试同一副牌的 256 种固定乱序。所有牌未升级，基础能量 3，每回合抽 5。木偶生命设得足够高，避免尾击因提前击杀而停止。</li>
+<li>实付三费组从空结开始，形态放起手第一张并立即打出，占用一张起手和三费。无形态对照按相同相对顺序拿普通牌。木偶四回合依次打 12、14、16、18 点。已变身组从爪结或翼结各起手 128 次，不收启动费用，只看这一回合，木偶打 12 点。</li>
+<li>出牌依固定规则，优先零费。当前格挡不足时先找技能，足够后优先攻击，同类按手牌顺序。每回合最多出 40 张。累计获得格挡含溢出，失血计实际漏掉的伤害，额抽不含回合开始抽牌或生成牌。</li>
+<li>报告里的实付组强制开形态，所以无法从均值推断去虚无的收益。看<a href="白龙回环试打.html#pay/silk">错过变身</a>能亲自验证升级所保留的选择。</li>
+<li>只用于比较牌序与启动成本。未模拟完整尖塔、其他模组、最优出牌或实际胜率。<a href="校验/同局试打.json">查看原始汇总</a></li>
+</ul></details></section>
+<section class="measure"><h2>三个能亲手复现的边界</h2>
+<div class="routes">
+<a href="白龙回环试打.html#six/loop"><b>六张小牌组 ↗</b><p>贴地、抢白各一，另加四张牌。爪结起手先贴地，之后攻技交替。第一张抽掉牌底，从第二张起能抽回上一张。不限版连续打 48 张仍有 3 费。</p></a>
+<a href="白龙回环试打.html#twin/loop"><b>双生回费 ↗</b><p>翼结起手，打击接防御。双生让每次转意同时抽牌和回费。即使没有零费牌，也能形成相同循环。按牌限次就能截断这条路。</p></a>
+<a href="白龙回环试打.html#scales/once"><b>落鳞接力 ↗</b><p>翼结接防御得 9 挡，落鳞续写又得 7 挡。新落鳞有独立身份，「一线」每次还能再领。换到「收束」后停在 16 挡。</p></a>
+</div>
+<p>压力测试另用 18 张混合牌组，开场已有白龙和双生。不限版在 256 种牌序中全都碰到 40 张测试上限，只限每张牌的「一线」约有 96.5% 碰到上限。「收束」没有碰到上限，平均每回合解结 6.04 次。这里的上限仅用于终止测试。</p>
+</section>
+<section class="measure"><h2>怎么敲这张牌</h2>
+<p>先保留原来的 3 费，基础版虚无，升级后去虚无。遇上大伤害，可以先靠防御过回合，等下一圈再开。低费牌组已经能把收益推得很高，没必要让升级再送能量或过牌。</p>
+<p>实战最值得看的是，首轮三费能否留出安全开形态的机会，以及和<a href="白龙回环试打.html#night/silk">长夜将尽</a>同场时转意是否把防守变得过于容易。两张牌仍各有分工，白龙让出牌顺序决定解结次数，长夜把每次转意变成格挡，力量仍只在收笔时给一次。</p>
+</section>
+</main><footer><span>仅限离线比较 · 游戏内的白龙形态保持不变</span><a href="白龙回环试打.html#weave/silk">拿一手牌 ↗</a></footer>
+<script src="src/metrics.js"></script></body></html>

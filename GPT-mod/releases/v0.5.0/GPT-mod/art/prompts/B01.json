@@ -1,0 +1,11 @@
+{
+  "id": "B01",
+  "stage": "定稿",
+  "method": "内置图像生成",
+  "refs": [
+    "art/review/v033/B01-angle.png",
+    "art/review/v033/B01-thumb.png"
+  ],
+  "saved": "art/cards/B01.png",
+  "prompt": "Use case: precise-object-edit. This is an exact matching game card art task. The output canvas must be LANDSCAPE 25:19, almost four-to-three (1438 pixels wide × 1093 pixels tall). Use the proportions, corners and full bleed framing of INPUT 1.\nINPUT 1 is the card to update. Replace the bare fist in image 1 with the corrected hand from INPUT 2 ONLY. Image 2 is the definitive accurate pose. Match image 2's fist very closely: four separate curled fingers tapering down in size in a compact row, AND the thumb angled downward with its small nail resting over the middle of the middle finger well back from the point of impact. The upper two knuckles strike the tiny golden spark. Keep the gentle straight wrist continuous. Use the same skin tone, shadows and painterly brush strokes. Keep image 1's silver knot, flowing silk cuff in the lower left, background, right-hand cliff, chips, spark, and warm diagonal illumination undisturbed. No text, panels, borders or anything new. Output one full-bleed picture in the original 25:19 frame of Image 1."
+}

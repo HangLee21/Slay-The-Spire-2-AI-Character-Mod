@@ -1,0 +1,18 @@
+{
+  "id": "TOOLS_OF_THE_TRADE",
+  "name": "必备工具",
+  "type": "能力",
+  "tool": "OpenAI image_gen",
+  "brief": "把一整面兵器收成一卷旧绿布，日光只落在最常用的那把弯刀上。",
+  "alt": "绿布上放着弯刀和星镖，布袋里露出两根开锁钩。",
+  "refs": [
+    "art/cards/blade_of_ink.png",
+    "art/cards/footwork.png"
+  ],
+  "prompt": "A fresh, very graphic hand-painted illustration in the attached small-card series. Single HORIZONTAL LANDSCAPE 25:19 (1438×1094), one full-bleed painting to all four edges, no lettering, symbols, numerals, borders, signatures, watermarks, card furniture or typography. Take ONLY the visual language and quality of PAINT from the references. Strongly simplified shapes and severe silhouettes with breathing room. Imperfect dragged strokes of an actual loaded flat bristle brush, broad thickly worked oil, contrasting sharp ridges of impasto in the highlights, dry scumbling over masses of almost black. Spare and powerful when reduced to 250 by 190. No lifelike or 3D rendering, airbrush, translucent digital glows, sparks, photorealism, fine decorative flecks or fussy details. Use large dark quiet areas as boldly as the light.\nTOOLS OF THE TRADE. A quiet, sharp cut-paper-like still life. Warm, side-lit, close overhead view of a travelling huntress's UNROLLED DARK PETROL GREEN TOOL CLOTH lying diagonally across a glowing honey-ochre ground. This is a used, spare portable kit. The painting leans strongly southwest to northeast. The large dominant object is a single whole short, curved, bright ivory-steel skinning knife lying diagonally across the top on the green cloth. With a distinctive slight S wave to the blade edge, point towards the upper right, dark green wrapped grip and a worn small brass ring pommel at lower left. BESIDE this, one small four-point dark steel throwing star under the curling flax tie of the roll and two slim dark lock picks with silver tips peeking from a pocket. A loosely coiled thick ochre cord trails off an edge. Very simple readable overlapping shapes, no regular grid. One long hard dark blue cast shadow under the ivory blade pulls the shapes together. A thin sliver of light catches one edge of each tool. Only big planes of honey and burnt gold and the rumpled dark green cloth, raw indigo shadows like wedges, a glint of old brass. Beautiful economy: one hero knife, every other shape subordinate. The eye sees what a person who has filed and wound the tools by hand will pick up first. No lettering or pattern whatsoever, no people, hands, masks, ink splashes, dripping paint, floating weapons, woodland, horizon or magic. Do not copy the knife silhouette of the reference.",
+  "saved": "art/cards/tools_of_the_trade.png",
+  "px": [
+    1486,
+    1058
+  ]
+}

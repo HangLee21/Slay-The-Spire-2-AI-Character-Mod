@@ -1,0 +1,29 @@
+{
+  "id": "SPEEDSTER",
+  "name": "速行者",
+  "type": "能力",
+  "tool": "OpenAI image_gen",
+  "brief": "以赤足蹬水的一瞬画疾奔，白发、披风和飞沫一起向身后甩开。",
+  "alt": "白发猎人戴着分叉鹿角骨面，侧身向左疾奔，赤足蹬出水花，身后是一抹明黄绿。",
+  "refs": [
+    "art/review/第三轮/过程稿/speedster_88.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Refine the first image, SPEEDSTER. Keep its exact lively sprinter's pose, running left across water, sweeping lime-green zigzag against very dark forest, reflection, powerful graphic silhouette and 25:19 landscape composition. Use the second image for angular expressive thick brush strokes only. Make the huntress a little less literal and more mysterious, more like a shadow beneath the cape. Preserve the long white hair, thin forked antlers and green hood. Set her bright ivory elongated bird skull mask a little LOWER to completely cover her nose and replace her exposed human nose and prominent chin with a dark shadow under the mask, like a black cloth veil over the lower face. One tiny cold amber eye in the socket. De-emphasize muscles, make her arms cast more in shadow. Correct the two hands: leftward front hand is a compact natural fist, four fingers with thumb folded over. Back hand stretches behind her to the right and is open, with exactly FIVE fingers: one thumb down, four tapered fingers trailing to the right. Slim long hands of a runner. Correct the trailing bare foot at waterline: heel raised, natural toes bent under, lower half hidden in the spray. Both feet completely bare. Hands and feet graphic paint shapes, slight glint along the edge. Enough abstraction, confident scumbling and thick broken directional paint strokes instead of realistic rendering, do not multiply elements. No text, typography, frame or UI.",
+  "saved": "art/cards/speedster.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "prior_prompts": [
+    "Use case: illustration-story. Paint ONE completely new, borderless, landscape 25:19 (near 4:3) fantasy card illustration. Full bleed to all four edges.\nNew scene: SPEEDSTER. Image 1 is the adult human huntress's exact character design and costume. Image 2 guides the energy, rough pigment and high contrast of the brush strokes only. A ferociously fast flat-out SPRINT toward the LEFT in strict athletic side profile. Low ground-level viewpoint across shallow black water. Place the hunter's head toward the left third, her whole body pitched far forward, weight committed, one fist driving forward under her chin with elbow bent, opposite arm streaking back, one knee lifted high in front, the opposite leg stretched far back to her bare toes pushing off. Exactly two arms and two legs, natural running anatomy and a highly recognizable sprint silhouette. Her leading profile is a pointed ivory bone half-mask covering eyes and nose, over a small stern closed jaw, under a dark moss hood with two slender forked antlers. Long loose white hair and torn cape fly almost horizontally behind her toward the right into long coarse bristle marks. Black sleeveless tunic, dark fitted trousers, warm lightly tan skin, old ivory linen around forearms and shins, completely bare feet, no shoes. A violent wedge of pale celadon spray shears backward from her push-off, a broken reflection below. Background: one great acid citron-yellow horizontal slab of sunlit mist between black-green strokes, weighty near-black underpainting. Compact bodily power, fierce spare design, every mark sweeps back. No magical ribbons, no projectiles, no double image, no detailed landscape.\nHand-painted physical impasto oils, thick palette-knife ridges and bristly dry paint skipping across coarse ground. Large angular planes, a few emphatic strokes, deep quiet shadow shapes, powerful graphic silhouette and selective hard edges. Very legible at 250 by 190 pixels, with the key action well within the crop. No text, letters, logos, signatures, symbols, UI, frame, typography or collage. No photo, polished CGI, anime, glow bloom or micro-detail."
+  ],
+  "prior_refs": [
+    [
+      "art/cards/acrobatics_v2.png",
+      "art/ancient/wraith_form.png"
+    ]
+  ],
+  "no": "88",
+  "sha256": "2ed314cbf5ee54ebde318e514dfda83cd7373c78e2d0910e4db1a0b4669b75e2"
+}

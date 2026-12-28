@@ -1,0 +1,20 @@
+{
+  "id": "SUCKER_PUNCH",
+  "name": "突然一拳",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "从右下猛然上勾，借甲虫头部后仰和碎裂的甲片突出猝不及防的重击。",
+  "alt": "缠着亚麻布的拳头从右下击中巨型甲虫的下颚，橙色背景中飞起黑色甲片。",
+  "refs": [
+    "art/cards/survivor.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Use case: illustration-story. Paint ONE completely new, borderless, landscape 25:19 (near 4:3) fantasy card illustration. Full bleed to all four edges.\nImage 1 is the warrior's linen hand wraps and a reference for simplified anatomy only. Image 2 guides raw, forceful mark-making only. Invent a new scene: SUCKER PUNCH. An explosive, unexpected uppercut to a hulking insect warrior. Very close crop. A single athletic human forearm in frayed ivory linen wraps rips diagonally from the LOWER RIGHT up to the center, the tight bare-knuckled fist actually slamming under the jaw of a black-blue horned stag beetle monster at upper left. The fist is the hero shape, seen from the side, wrist aligned with the forearm, four fingers curled firmly inward, thumb clamped across the outside of the fingers. Warm light tan exposed skin, broad simple forms. The armored bug's massive head recoils left, heavy mandibles flung up, one round, startled amber eye, a few angular pieces of dark chitin knocked loose, no blood. No other hands or human body, no full monster, no costume accessories. Make contact evident. One emphatic wedge of butter-white and pale lemon impasto explodes from behind the point of contact. The rest of the background is a broad field of burnt orange against indigo-black. Keep it visceral, simple and a bit wry. No drawn stars, radiating comic lines, lettering, water, ornamental detail or bugs in the background.\nHand-painted physical impasto oils, thick palette-knife ridges and bristly dry paint skipping across coarse ground. Large angular planes, a few emphatic strokes, deep quiet shadow shapes, powerful graphic silhouette and selective hard edges. Very legible at 250 by 190 pixels, with the key action well within the crop. No text, letters, logos, signatures, symbols, UI, frame, typography or collage. No photo, polished CGI, anime, glow bloom or micro-detail.",
+  "saved": "art/cards/sucker_punch.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "no": "90",
+  "sha256": "23287903dffa164617f3cef93c9994aa2285198fd31f03db9f56835f2deced33"
+}

@@ -1,0 +1,1848 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' file: data:; base-uri 'none'; form-action 'none'">
+<title>留白 · 试牌手册</title>
+<style>
+:root{--ink:#242139;--dim:#6a667a;--paper:#f7f6f9;--navy:#292441;--violet:#604594;--vlt:#eee8fa;--teal:#11695f;--mint:#e1f3ee;--gold:#805318;--line:#e1dde8;--edge:1px solid var(--line);--title:"STZhongsong","Songti SC","SimSun",serif;--ui:"Microsoft YaHei UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.62 var(--ui);-webkit-text-size-adjust:100%;font-variant-numeric:tabular-nums}
+h1,h2,h3,p{margin:0}h1,h2{font-family:var(--title)}h1{font-size:30px;line-height:1.35}h2{font-size:23px;line-height:1.4}h3{font-size:16px;line-height:1.45}
+button,select,input{font:inherit;color:inherit;min-width:0;max-width:100%;border:var(--edge);border-radius:8px;padding:7px 12px;background:white;line-height:1.45}button,select,input[type=checkbox],label{cursor:pointer}button{transition:background .12s,border-color .12s}button:disabled{cursor:default;opacity:.52}input[type=checkbox]{accent-color:var(--violet);width:16px;height:16px;vertical-align:middle;margin:0 7px 1px 0}
+button:hover:enabled,select:hover{border-color:#9a85be;background:#f3effa}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #bc85ea;outline-offset:2px}
+button.primary,button.on{color:white;background:var(--violet);border-color:var(--violet)}button.primary:hover:enabled,button.on:hover:enabled{background:#4d3779;color:white}button.flat{color:var(--violet);background:transparent;border-color:transparent;padding:5px 9px;font-size:14px}
+small,.meta,.dim,footer{font-size:13px;color:var(--dim)}b{font-weight:650}.teal{color:var(--teal)}.violet{color:var(--violet)}.mono{font-family:Consolas,monospace;font-size:13px}
+[hidden]{display:none!important}
+header{background:white;border-bottom:var(--edge)}
+.frame{width:min(1280px,calc(100% - 72px));margin:auto}
+header .frame,.row,.line,.wrap{display:flex;align-items:center;gap:10px}.row,.wrap{flex-wrap:wrap}.line{justify-content:space-between}.line>*{min-width:0}.wrap{gap:7px}
+header .frame{min-height:77px;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:12px;white-space:nowrap}.brand svg{width:43px;height:43px;color:var(--violet)}.brand strong{font:700 26px var(--title);letter-spacing:.08em}.brand span{color:var(--dim);font-size:14px;letter-spacing:.1em}
+nav{display:flex;gap:4px;align-self:stretch}
+nav button{font-weight:600;border:none;position:relative;padding:0 20px;color:var(--dim);border-radius:0;white-space:nowrap}
+nav button[aria-current=page]{color:var(--violet)}nav button[aria-current=page]::after{content:"";height:3px;background:var(--violet);position:absolute;bottom:0;left:14px;right:14px;border-radius:3px}
+.stamp{color:var(--dim);font-size:13px}.stamp b{letter-spacing:.03em;font:600 13px Consolas,monospace;color:var(--teal);margin-right:8px}
+main{padding:29px 0 10px}.intro{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:19px}.intro p{font-size:14px;color:var(--dim);margin-top:5px}
+.plate{background:white;border:var(--edge);border-radius:14px;min-width:0;padding:21px}.stack{display:grid;gap:16px;align-content:start;min-width:0}
+.lab{display:grid;grid-template-columns:minmax(0,2.5fr) minmax(294px,1fr);gap:18px;align-items:start}
+.ledger{background:linear-gradient(108deg,#27213f 0%,#443367 100%);color:#fff;padding:20px 24px 15px;border-radius:15px}
+.values{display:grid;grid-template-columns:repeat(5,1fr)}.value{border-right:1px solid #ffffff27;padding:1px 12px 2px 22px}.value:first-child{padding-left:1px}.value:last-child{border-right:0}.value span{color:#d8d1ec;font-size:13px}.value b{display:block;font:600 34px/1.25 Georgia,"Microsoft YaHei",sans-serif}.value b.text{font:700 25px/1.7 var(--title);white-space:nowrap}.value b.aqua{color:#a9f0de}
+.ledger .status{margin-top:13px;border-top:1px solid #ffffff29;padding-top:12px;font-size:14px;display:flex;flex-wrap:wrap;gap:5px 15px}.status .hint{color:#e5dbff}.stage{margin:0 0 12px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.tiny{font-size:13px}.headerline{margin:0 0 13px}.slips{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:9px}.slip{text-align:left;border-radius:11px;min-height:174px;border:1px solid #dfd6eb;background:linear-gradient(168deg,#f3eefb,#fff 88%);padding:12px;display:flex;flex-direction:column;gap:7px;min-width:0;align-items:stretch}
+.slip.skill{background:linear-gradient(168deg,#e7f5f2,#fff 88%);border-color:#c9e6e0}.slip:hover:enabled{border-color:var(--violet);box-shadow:0 2px 5px #3f2b6214}.slip.skill:hover:enabled{border-color:var(--teal);background:#eef9f6}
+.slip:disabled{opacity:.61;background:#f6f6f8;border-color:#e4e4ec}.slip strong{font-size:18px;letter-spacing:.02em;line-height:1.3}.slip .desc{font-size:13px;line-height:1.55}.slip .price{display:flex;align-items:center;justify-content:space-between;font-size:12px;color:var(--violet)}.skill .price{color:var(--teal)}.price b,.fee{color:#fff;background:var(--violet);font:600 16px/27px Georgia;display:inline-block;min-width:27px;height:27px;text-align:center;border-radius:50%}.skill .price b,.fee.skill{background:var(--teal)}.fee.power{background:#98611b}
+.slip .why{margin-top:auto;font-size:12px;font-weight:650;color:var(--dim)}
+.pathButtons button{font-weight:600;font-size:14px;color:var(--violet);background:var(--vlt);border-color:transparent}.pathButtons button:hover:enabled{border-color:var(--violet)}
+section .separate{border-top:var(--edge);padding-top:14px;margin-top:14px}.setting{font-size:14px;display:grid;gap:12px;margin-top:10px}.setting select{font-size:14px}.sheetnote{background:var(--mint);color:#104f49;padding:14px 17px;border-radius:11px;font-size:14px;line-height:1.7}.sheetnote b{display:block;margin-bottom:3px}.knot{background:#f0ebfa;border-radius:10px;padding:13px 15px;color:#4e367d;font-size:14px}.knot b{display:block;margin-bottom:4px}
+.output{display:flex;flex-direction:column;gap:9px;max-height:258px;overflow:auto}.act{display:grid;grid-template-columns:25px 1fr;gap:9px;align-items:start;font-size:14px}.act .index{display:block;text-align:center;background:#efedf5;color:#665889;border-radius:6px;font:600 13px/25px Consolas,monospace}.act small{display:block;line-height:1.65;margin-top:3px}.path{font-size:14px;margin-top:12px;color:#514463;overflow-wrap:anywhere}
+.pills button,.pill{background:var(--vlt);font-size:13px;color:var(--violet);padding:5px 9px;border:1px solid transparent;border-radius:7px;display:inline-flex;align-items:center;gap:5px;line-height:1.42}.pills button.on{background:var(--violet);color:white}.pills button.in{background:var(--mint);color:var(--teal)}.pills button:hover:enabled{border-color:currentColor}
+dialog{width:min(530px,92vw);border:var(--edge);border-radius:16px;padding:24px;box-shadow:0 30px 90px #29214234;color:var(--ink)}dialog::backdrop{background:#221d3c66}dialog p{color:var(--dim);font-size:14px;margin:10px 0 17px}
+.market{display:grid;grid-template-columns:minmax(260px,1.02fr) minmax(320px,1.32fr) minmax(295px,1.1fr);gap:15px;align-items:start}
+.library{display:grid;grid-template-columns:minmax(230px,.81fr) minmax(0,1.95fr);gap:17px;align-items:start}
+.group{display:grid;gap:10px;margin:0 0 12px}.group>input{width:100%}.group>.wrap{gap:7px}.group select{flex:1;padding-left:6px;padding-right:3px;font-size:13px;min-height:37px}
+.scroller{max-height:536px;overflow:auto;scrollbar-width:thin;scrollbar-color:#cbc5d7 transparent;padding:1px 4px 2px 1px}.pick{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:10px;border:1px solid transparent;border-bottom:var(--edge);border-radius:0;min-height:53px}
+.pick .grow{flex:1;min-width:0;overflow-wrap:anywhere}.pick .grow small{display:block;margin-top:2px;line-height:1.4}.pick.selected{border:1px solid #c8b8e2;border-radius:9px;background:#f4f0fc;color:var(--violet)}.pick b{font-size:15px;line-height:1.4}.badge{font-weight:600;color:var(--teal);font-size:13px;white-space:nowrap}
+.effect{border-radius:10px;background:#f4f1fa;padding:15px;margin:13px 0;font-size:16px;line-height:1.75}.added{color:var(--teal);font-weight:650}.role{font-size:14px;margin-top:13px}.role h3{font-size:13px;color:var(--dim);margin-bottom:5px}.role .pills{margin:7px 0 4px}.role.warn{background:#fff6e4;color:#734b15;padding:12px 14px;border-radius:9px}.role.warn h3{color:#875719}
+.controls button{font-size:14px}.controls .plus{color:var(--teal);border-color:#bbdcd5}.counter{font:600 15px/1 Consolas,monospace;min-width:19px;text-align:center}.deck-item{display:flex;align-items:center;gap:4px;padding:6px 1px;border-bottom:var(--edge)}.deck-item .name{flex:1;text-align:left;border:none;padding:3px 2px;color:var(--ink);font-size:14px}.deck-item button.tiny{min-width:27px;padding:4px}.deck-item button.crown{min-width:43px;color:var(--teal)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin:5px 0 12px;gap:5px}.stats>div{border-radius:8px;text-align:center;background:#f6f4fa;padding:8px 2px;font-size:12px;color:var(--dim)}.stats b{display:block;font-size:20px;color:var(--ink)}
+summary{cursor:pointer;color:var(--violet);font-size:14px;font-weight:650;padding:8px 0}details p{margin:5px 0 9px;font-size:14px}.story p,.story blockquote{white-space:pre-line;overflow-wrap:anywhere;line-height:1.8;margin:7px 0 15px}.story h3{font-size:14px;color:var(--teal);margin-top:14px}.story h2{margin-bottom:14px}.story blockquote{margin:12px 0;padding:12px 15px;border-left:3px solid #c3b0e3;background:#f5f2fb}
+#bookInfo .plate{padding:24px 27px}.titleExtra{margin:5px 0 12px}.mono{word-break:break-word}.bookPick{padding:10px 12px}.ribbon{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 17px}.ribbon button{font-size:14px}footer{border-top:var(--edge);padding:16px 0 22px;margin:10px 0 0}.empty{color:var(--dim);font-size:14px;padding:12px 0}
+
+@media(max-width:1100px){.frame{width:calc(100% - 40px)}.market{grid-template-columns:minmax(233px,1fr) minmax(300px,1.45fr)}#deck{grid-column:span 2}.lab{grid-template-columns:minmax(0,1fr) 295px}.slips{grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}.value{padding-left:13px}.plate{padding:16px}.stamp{display:none}.ledger{padding:17px}.brand span{font-size:13px}nav button{padding:0 12px}}
+@media(max-width:870px){.lab{grid-template-columns:1fr}.slips{grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}.intro{flex-wrap:wrap}.lab>aside{grid-template-columns:1fr 1fr}.lab>aside .sheetnote{grid-column:span 2}.library{grid-template-columns:240px 1fr}.brand span{display:none}nav button{padding:0 13px}.row{gap:7px}}
+@media(max-width:670px){.frame{width:calc(100% - 26px)}header .frame{flex-direction:column;align-items:stretch;gap:0}.brand{padding:12px 2px 8px}.brand svg{width:32px;height:32px}.brand strong{font-size:22px}.brand span{display:block}.intro{gap:10px;align-items:stretch;flex-direction:column;margin:0 0 15px}.intro h1{font-size:25px}.intro p{font-size:13px}.intro .row{justify-content:space-between}.intro select{flex:1}nav{width:100%;display:grid;grid-template-columns:repeat(3,1fr);align-self:auto}nav button{font-size:14px;padding:11px 2px}.lab,.stack,.library,.market{gap:12px}.lab>aside{display:grid;grid-template-columns:1fr}.lab>aside .sheetnote{grid-column:span 1}.market,.library{grid-template-columns:1fr}#deck{grid-column:auto}main{padding-top:18px}.values{grid-template-columns:repeat(5,1fr)}.value{padding:1px 6px 1px 9px}.value b{font-size:26px}.value b.text{font-size:18px;line-height:1.8}.value span{font-size:12px}.value:last-child{padding-right:0}.ledger{padding:14px}.ledger .status{font-size:13px;gap:4px 9px;margin-top:9px;padding-top:9px}.plate,#bookInfo .plate{padding:14px}.slip{min-height:137px;padding:10px;gap:6px}.slip strong{font-size:16px}.slip .desc{font-size:13px}.slips{gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}.handPanel{display:flex;flex-direction:column}.handPanel .pathButtons{order:-1;margin:0 0 12px;padding:0 0 12px;border-top:none;border-bottom:var(--edge)}.pathButtons .meta{display:none}.handPanel .pathButtons button{flex:1}.slips>.slip:last-child:nth-child(odd){grid-column:1/-1;min-height:100px}.scroller{max-height:235px}.stage{align-items:flex-start}.ribbon{gap:5px;margin-bottom:13px}.ribbon button{font-size:13px;padding:7px 9px}button{min-height:35px}input,select{font-size:16px}.pathButtons{gap:6px}.pathButtons button{padding:8px;font-size:13px}.library .pick{min-height:46px}.headerline{margin-bottom:11px}h2{font-size:21px}.path{font-size:13px}.market .pick .grow small{font-size:12px}.story p{font-size:14px}#chosen,#bookInfo{scroll-margin-top:12px}}
+@media(max-width:370px){.value{padding:1px 4px 1px 6px}.value b.text{font-size:16px}.status{font-size:12px}.ledger{padding:10px}.slip{padding:9px}.plate{padding:11px}nav button{font-size:13px}.slip strong{font-size:15px}.line{gap:4px}.frame{width:calc(100% - 20px)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.bar{height:9px;background:#f0eef6;border-radius:5px;overflow:hidden;margin:7px 0}.bar i{height:100%;display:block;background:#8b75b0;border-radius:5px}.bar i.win{background:var(--teal)}
+.to-gallery{font-size:14px;text-decoration:none;color:var(--violet);font-weight:600;letter-spacing:0;border-left:var(--edge);padding-left:12px}.to-gallery:hover{text-decoration:underline}
+.slip .painting,.panel-painting{display:block;width:100%;height:auto;aspect-ratio:25/19;object-fit:contain;border-radius:6px}
+.slip .painting{max-height:143px;align-self:center;width:auto;max-width:100%}
+.panel-painting{max-width:360px;margin:0 auto 14px;border-radius:12px}
+@media(max-width:670px){.brand{gap:8px}.brand .to-gallery{margin-left:auto}.slip .painting{max-height:114px}.slips>.slip:last-child:nth-child(odd){display:grid;grid-template-columns:40% 1fr;align-items:center;column-gap:12px}.slip:last-child:nth-child(odd) .painting{grid-column:1;grid-row:1/5;width:100%;max-height:155px}.slip:last-child:nth-child(odd) span,.slip:last-child:nth-child(odd) strong{grid-column:2}.panel-painting{max-width:251px}}
+@media(max-width:340px){.brand span{display:none}}
+.mini-icon,.item-icon{width:46px;height:46px;object-fit:contain;flex-shrink:0}.item-icon{display:block;width:148px;height:148px;margin:18px auto 12px;filter:drop-shadow(0 4px 8px #3e25432d)}
+.story-image{display:block;width:100%;max-width:640px;height:auto;margin:13px auto;border-radius:12px}
+.story-status{color:var(--dim);font-size:14px;flex-wrap:wrap;gap:12px 24px}.story-status b{color:var(--violet)}
+.ticket{display:inline-flex;align-items:center;gap:5px}.ticket .mini-icon{width:32px;height:32px}
+.narration{white-space:pre-line;line-height:1.85}.choices{display:grid;gap:9px}.story-choice{text-align:left;display:grid;gap:4px 12px;grid-template-columns:minmax(136px,29%) 1fr;align-items:start;color:#312751;background:#faf8fd;padding:13px 15px}.story-choice span{font-size:14px;font-weight:400;line-height:1.6}.story-choice small{grid-column:1/-1}
+#letterMax,#letterHP{width:93px}.story details p{line-height:1.7}.story details summary{cursor:pointer}
+@media(max-width:670px){.story-choice{grid-template-columns:1fr}.mini-icon{width:36px;height:36px}.item-icon{width:100px;height:100px}}
+.home{color:var(--ink);text-decoration:none}.home:hover{color:var(--violet)}.battle-link{display:inline-flex;align-items:center;justify-content:center;font:600 14px/1.45 var(--ui);border-radius:8px;border:1px solid var(--violet);background:var(--violet);color:white;text-decoration:none;padding:7px 14px;gap:6px}.battle-link:hover{background:#4d3779}.battle-link:focus-visible,.home:focus-visible{outline:3px solid #bc85ea;outline-offset:3px}.battle-link i{font-style:normal}#deck .headerline{flex-wrap:wrap}.battle-link span{opacity:.8}
+</style>
+</head>
+<body>
+<header>
+  <div class="frame">
+    <div class="brand">
+      <svg viewBox="-25 -25 50 50" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <ellipse cx="0" cy="0" rx="7" ry="22"/><ellipse cx="0" cy="0" rx="7" ry="22" transform="rotate(60)"/>
+        <ellipse cx="0" cy="0" rx="7" ry="22" transform="rotate(120)"/><circle r="4" fill="#9775c2" stroke="white" stroke-width="1.8"/>
+      </svg>
+      <a class="home" href="留白-初见.html" aria-label="回到留白的角色主页"><strong>留白</strong></a><span>龙娘试牌手册</span><a class="to-gallery" href="留白-全池复盘.html" target="_blank" rel="noopener">全池复盘 ↗</a><a class="to-gallery" href="留白-卡面集.html" target="_blank" rel="noopener">卡面集 ↗</a>
+    </div>
+    <nav aria-label="手册目录"><button data-go="lab">演算一手牌</button><button data-go="pool">挑牌与试组</button><button data-go="book">拿牌与事件</button></nav>
+    <span class="stamp"><b>v0.3.0</b>收笔与终盘</span>
+  </div>
+</header>
+<main class="frame">
+<section id="lab">
+  <div class="intro">
+    <div><h1 id="scenarioTitle"></h1><p id="challenge"></p></div>
+    <div class="row"><label class="meta" for="scenario">换一手</label><select id="scenario"></select></div>
+  </div>
+  <div class="lab">
+    <div class="stack">
+      <div class="ledger" aria-live="polite" id="meter"></div>
+      <div class="plate handPanel">
+        <div class="stage"><h3 id="handLabel">点一张牌打出</h3><div class="wrap"><button id="rewind" class="tiny">撤回一步</button><button id="again" class="tiny">重新出牌</button></div></div>
+        <div class="slips" id="hand"></div>
+        <div class="path" id="history"></div>
+        <div class="separate wrap pathButtons" id="examples"></div>
+      </div>
+      <div class="plate">
+        <div class="line headerline"><h3>逐张结算</h3><small id="plays"></small></div>
+        <div id="lines" class="output"></div>
+      </div>
+    </div>
+    <aside class="stack">
+      <div class="plate">
+        <h3>改变这一手的条件</h3>
+        <div class="setting">
+          <div class="line"><label for="old">上回合留下</label><select id="old"><option value="">空结</option><option value="爪">爪结</option><option value="翼">翼结</option></select></div>
+          <label><input type="checkbox" id="double">双生龙结替换六瓣结</label>
+          <label><input type="checkbox" id="lock">禁抽，保持同样的起手</label>
+          <label id="caseRule"><input type="checkbox" id="conditional"><span></span></label>
+          <small id="sceneSetup"></small>
+        </div>
+        <div class="separate"><div id="future" class="knot"></div></div>
+      </div>
+      <div id="lesson" class="sheetnote"></div>
+      <a class="battle-link" href="留白-战斗演练.html" target="_blank" rel="noopener">去训练场试「一片鳞，两种用法」<span>↗</span></a>
+      <div class="plate">
+        <h3>六瓣结怎么算</h3>
+        <p class="role">上回合最后打的攻击留爪，技能留翼。这回合第一张攻击或技能解结。同类追加 4 伤或 4 挡，异类抽 1。</p>
+        <details><summary>特殊收笔与演算边界</summary><p>佯攻留翼，翼下藏锋留爪。双生龙结在同类时再送一张落鳞，异类时再加一点能量。能力、自动和重放都不能改写收笔。</p><p>这里只演算四组固定手牌，改条件会重开。抽牌按预设牌顶，不洗牌。目标无格挡、生命充足。群攻另列给每个其他敌人的伤害。禁抽只模拟回合内限制。</p><p id="deckTop"></p></details>
+      </div>
+    </aside>
+  </div>
+</section>
+<section id="pool" hidden>
+  <div class="intro"><div><h1>这副牌还缺什么？</h1><p>挑一张看用途和代价。编辑的是下方试组，演算页使用固定手牌。</p></div>
+    <div class="row"><label class="meta" for="preset">牌组</label><select id="preset"></select><button class="primary" id="loadDeck">载入</button></div>
+  </div>
+  <div class="market">
+    <div class="plate" id="catalog">
+      <div class="group">
+        <input id="search" type="search" aria-label="搜索卡牌" placeholder="查牌名、编号、关键词或效果">
+        <div class="wrap"><select id="from" aria-label="来源"></select><select id="role" aria-label="缺口"></select></div>
+        <div class="wrap"><select id="typ" aria-label="牌型"></select><select id="fee" aria-label="基础费用"></select><select id="rare" aria-label="稀有度"></select></div>
+        <div class="line"><span class="meta" id="hits"></span><button id="clearSearch" class="flat">清空筛选</button></div>
+      </div>
+      <div class="scroller" id="results"></div>
+    </div>
+    <div id="chosen" class="plate"></div>
+    <div id="deck" class="plate"></div>
+  </div>
+</section>
+<section id="book" hidden>
+  <div class="intro"><div><h1>拿牌、先古与问号房</h1><p>按战况找下一手，再查原版入口。问号房收录了等待实机核对的交互。</p></div></div>
+  <div id="shelves" class="ribbon"></div>
+  <div class="library">
+    <div class="plate">
+      <div class="group"><input id="find" type="search" aria-label="检索本栏" placeholder="在本栏搜索牌名、事件或效果"><div class="line"><span class="meta" id="found"></span><button class="flat" id="resetFind">清空搜索</button></div></div>
+      <div class="scroller" id="matches"></div>
+    </div>
+    <div id="bookInfo" class="stack"></div>
+  </div>
+</section>
+<footer>留白 · 角色设计 0.3.0　｜　参照游戏 v0.115.0 和 BaseLib v3.4.10。手册使用离线训练场的规则。试组只在本次打开期间保留。</footer>
+</main>
+<dialog id="materials"><h2>细嚼慢咽</h2><p>先抽 3 张，再从现在的手牌里选 1 张消耗。消耗落鳞不会额外获得格挡。</p><div class="wrap" id="materialList"></div><div class="separate"><button class="flat" id="cancelMeal">取消</button></div></dialog>
+<noscript>请允许本地 JavaScript 以使用手册。也可以打开同目录的设计工作簿。</noscript>
+<script id="design" type="application/json">{"cards":[{"id":"B01","name":"打击","pool":"初始","rarity":"基础","type":"攻击","cost":1,"costPlus":1,"text":"造成6点伤害。","plus":"造成9点伤害。","roles":["单攻"],"inputs":[],"outputs":["攻击"],"pass":"有更好的定点输出时优先删，留意打击附魔。","tags":["Strike"],"keywords":[],"count":4,"partner":"C04","line":"先用裂帛挂易伤，再让基础打击兑现剩余能量。","gainsBlock":false},{"id":"B02","name":"防御","pool":"初始","rarity":"基础","type":"技能","cost":1,"costPlus":1,"text":"获得5点格挡。","plus":"获得8点格挡。","roles":["格挡"],"inputs":[],"outputs":["格挡","技能"],"pass":"防守有余时可删，已有黏糊时重估。","tags":["Defend"],"keywords":[],"count":4,"partner":"U03","line":"防御先给一次格挡，借势就能多打一次加成。格挡留在身上。","gainsBlock":true},{"id":"B03","name":"佯攻","pool":"初始","rarity":"基础","type":"攻击","cost":1,"costPlus":1,"text":"造成8点伤害。收笔时留下翼结。","plus":"造成11点伤害。收笔时留下翼结。","roles":["单攻","跨回合"],"inputs":[],"outputs":["攻击","改结"],"pass":"失去绳结收益且一费攻击拥挤时可换。","tags":[],"keywords":[],"count":1,"end":"翼","partner":"C11","line":"打伤害留翼结，下回合折返先挡，再留住重牌。","gainsBlock":false},{"id":"B04","name":"翼下藏锋","pool":"初始","rarity":"基础","type":"技能","cost":1,"costPlus":1,"text":"获得7点格挡。收笔时留下爪结。","plus":"获得10点格挡。收笔时留下爪结。","roles":["格挡","跨回合"],"inputs":[],"outputs":["格挡","技能","改结"],"pass":"删它会失去本角色唯一的古老牙齿目标。","tags":[],"keywords":[],"count":1,"end":"爪","partner":"C01","line":"技能收笔留爪结，下回合追问能打出追加段和尾击。","gainsBlock":true},{"id":"C01","name":"追问","pool":"常规","rarity":"普通","type":"攻击","cost":1,"costPlus":1,"text":"造成7点伤害。若此牌触发续写，再造成5点伤害。","plus":"造成10点伤害。若此牌触发续写，再造成8点伤害。","roles":["单攻","爆发"],"inputs":["续写","力量"],"outputs":["攻击"],"pass":"常用技能起手，或手里已有足量单攻。","tags":[],"keywords":[],"partner":"U31","line":"追问的第二段也吃力量，固定尾击单独结算。","gainsBlock":false},{"id":"C02","name":"扫尾","pool":"常规","rarity":"普通","type":"攻击","cost":1,"costPlus":1,"text":"对所有敌人造成6点伤害。若本回合解过结，额外造成3点伤害。","plus":"对所有敌人造成9点伤害。若本回合解过结，额外造成3点伤害。","roles":["群攻"],"inputs":["续写","转意"],"outputs":["攻击","群伤"],"pass":"已过群怪密集区，又有稳定清场手段。","tags":[],"keywords":[],"partner":"U25","line":"化雪先挡，再让扫尾在命中前给全场挂易伤。","gainsBlock":false},{"id":"C03","name":"抢白","pool":"常规","rarity":"普通","type":"攻击","cost":0,"costPlus":0,"text":"造成3点伤害。若此牌触发转意，给予目标1层易伤。","plus":"造成5点伤害。若此牌触发转意，给予目标2层易伤。","roles":["单攻","易伤"],"inputs":["转意"],"outputs":["攻击","零费","易伤"],"pass":"缺抽牌且起手位置已被更强的牌占用。","tags":[],"keywords":[],"partner":"R02","line":"翼结起手抢白，转意抽牌并挂易伤，白虹多打一段。","gainsBlock":false},{"id":"C04","name":"裂帛","pool":"常规","rarity":"普通","type":"攻击","cost":2,"costPlus":2,"text":"造成12点伤害。给予2层易伤。","plus":"造成16点伤害。给予3层易伤。","roles":["单攻","易伤"],"inputs":[],"outputs":["攻击","易伤","高费"],"pass":"已有稳定易伤来源，且两费牌太多。","tags":[],"keywords":[],"partner":"C05","line":"裂帛挂易伤，下一轮多段攻击还能受益。升级后留给白虹贯日的层数更多。","gainsBlock":false},{"id":"C05","name":"飞剪","pool":"常规","rarity":"普通","type":"攻击","cost":1,"costPlus":1,"text":"造成4点伤害2次。若你本回合打出过技能牌，再攻击1次。","plus":"造成6点伤害2次。若你本回合打出过技能牌，再攻击1次。","roles":["单攻","爆发"],"inputs":["技能","力量","易伤"],"outputs":["攻击","多段"],"pass":"没有加成，或下场敌人会按受击次数反制。","tags":[],"keywords":[],"partner":"U31","line":"折返先挡，飞剪多剪一下。每段都吃力量，但只算打出一张攻击。","gainsBlock":false},{"id":"C06","name":"叩门打击","pool":"常规","rarity":"普通","type":"攻击","cost":1,"costPlus":1,"text":"造成8点伤害。抽1张牌。若此牌触发续写，再抽1张牌。","plus":"造成11点伤害。抽1张牌。若此牌触发续写，再抽1张牌。","roles":["单攻","过牌"],"inputs":["续写","控顶"],"outputs":["攻击","抽牌"],"pass":"一费攻击已经够多，缺的是能量。","tags":["Strike"],"keywords":[],"partner":"U21","line":"退潮先把叩门打击放到牌顶并留爪结。下回合从它起手，能抽两张。","gainsBlock":false},{"id":"C07","name":"削鳞","pool":"常规","rarity":"普通","type":"攻击","cost":1,"costPlus":1,"text":"造成6点伤害。将1张落鳞加入手牌。","plus":"造成9点伤害。将1张落鳞加入手牌。","roles":["单攻","格挡"],"inputs":[],"outputs":["攻击","衍生"],"pass":"手牌常满，或出牌次数受限。","tags":[],"keywords":[],"partner":"C14","line":"用削鳞产生的落鳞垫给蜕衣，省掉消耗关键手牌的代价。","gainsBlock":false},{"id":"C08","name":"掠雪","pool":"常规","rarity":"普通","type":"攻击","cost":2,"costPlus":2,"text":"造成14点伤害。若你拥有格挡，额外造成5点伤害。","plus":"造成18点伤害。若你拥有格挡，额外造成5点伤害。","roles":["单攻","爆发"],"inputs":["格挡"],"outputs":["攻击","高费"],"pass":"两费牌过多，出手前难以先挡。","tags":[],"keywords":[],"partner":"C16","line":"贴地零费起盾，掠雪保留整整两费输出。","gainsBlock":false},{"id":"C09","name":"回钩","pool":"常规","rarity":"普通","type":"攻击","cost":1,"costPlus":1,"text":"造成10点伤害。可将弃牌堆中的1张技能牌置于抽牌堆顶。若如此做，下回合多抽1张牌。","plus":"造成13点伤害。可将弃牌堆中的1张技能牌置于抽牌堆顶。若如此做，下回合多抽1张牌。","roles":["单攻","回收","控顶","跨回合"],"inputs":["弃堆"],"outputs":["攻击","回收","控顶","抽牌"],"pass":"缺值得回收的技能，重复见到防御反而拖慢输出。","tags":[],"keywords":[],"partner":"C12","line":"回钩找回吹雪。留到下回合抽，不会挤掉原本要抽的牌。","gainsBlock":false},{"id":"C10","name":"霜牙","pool":"常规","rarity":"普通","type":"攻击","cost":1,"costPlus":1,"text":"造成8点伤害。给予1层虚弱。收笔时留下翼结。","plus":"造成10点伤害。给予2层虚弱。收笔时留下翼结。","roles":["单攻","减伤"],"inputs":[],"outputs":["攻击","虚弱","改结"],"pass":"已有足够虚弱，或需要应付整群敌人。","tags":[],"keywords":[],"partner":"U01","line":"升级霜牙留翼结。下一轮用裂冰起手转意时，虚弱还在，裂冰就能挂易伤。","gainsBlock":false,"end":"翼"},{"id":"C11","name":"折返","pool":"常规","rarity":"普通","type":"技能","cost":1,"costPlus":1,"text":"获得6点格挡。可使1张其他手牌在本回合获得保留。","plus":"获得9点格挡。可使1张其他手牌在本回合获得保留。","roles":["格挡","跨回合"],"inputs":["高费"],"outputs":["格挡","保留","技能"],"pass":"已持符文金字塔，或手牌经常溢出。","tags":[],"keywords":[],"partner":"R02","line":"把未到时机的白虹留到易伤窗口，再找能量打出。","gainsBlock":true},{"id":"C12","name":"吹雪","pool":"常规","rarity":"普通","type":"技能","cost":1,"costPlus":1,"text":"给予一名敌人2层虚弱。抽1张牌。","plus":"给予一名敌人3层虚弱。抽1张牌。","roles":["减伤","过牌"],"inputs":["控顶"],"outputs":["虚弱","抽牌","技能"],"pass":"下场需要挡多名敌人，或已有长时虚弱。","tags":[],"keywords":[],"partner":"R21","line":"吹雪挂虚弱时增长敏捷，顺带抽来的防御立即受益。","gainsBlock":false},{"id":"C13","name":"半句话","pool":"常规","rarity":"普通","type":"技能","cost":0,"costPlus":0,"text":"抽1张牌。可将1张手牌置于抽牌堆顶。若置顶的是攻击牌，以此牌收笔时留下爪结。消耗。","plus":"抽2张牌。可将1张手牌置于抽牌堆顶。若置顶的是攻击牌，以此牌收笔时留下爪结。消耗。","roles":["过牌","控顶","跨回合"],"inputs":["控顶"],"outputs":["控顶","抽牌","零费","消耗","技能","改结"],"pass":"已经有足够抽牌，且牌组想靠保留或弃牌来安排下轮。","tags":[],"keywords":["消耗"],"partner":"R14","line":"可以跳过置顶。放回追问并收笔，下轮能直接续写。想在这轮打出重牌，就接倒悬。","gainsBlock":false,"endIfAttack":"爪"},{"id":"C14","name":"蜕衣","pool":"常规","rarity":"普通","type":"技能","cost":1,"costPlus":1,"text":"获得5点格挡。可消耗1张其他手牌。若如此做，获得1张落鳞。","plus":"获得8点格挡。可消耗1张其他手牌。若如此做，获得1张落鳞。","roles":["格挡","精简"],"inputs":["衍生","杂牌"],"outputs":["技能","消耗","格挡","衍生"],"pass":"需要留下每张手牌，且已不缺格挡。","tags":[],"keywords":[],"partner":"U29","line":"烧掉伤口，旧伤成甲先给格挡。新生的落鳞可以拿来挡，也可以交给剥茧。","gainsBlock":true},{"id":"C15","name":"振翼","pool":"常规","rarity":"普通","type":"技能","cost":1,"costPlus":1,"text":"抽2张牌。丢弃1张牌。收笔时，下回合多抽1张牌。","plus":"抽3张牌。丢弃1张牌。收笔时，下回合多抽1张牌。","roles":["过牌","筛牌"],"inputs":["杂牌","衍生","控顶"],"outputs":["抽牌","弃牌","技能","弃堆"],"pass":"能量紧，或战斗中禁止抽牌。","tags":[],"keywords":[],"partner":"U30","line":"振翼弃手牌会触发风读。如果不再出攻技，下一手还能多抽一张。","gainsBlock":false},{"id":"C16","name":"贴地","pool":"常规","rarity":"普通","type":"技能","cost":0,"costPlus":0,"text":"获得4点格挡。若此牌触发续写，此数值增加3。","plus":"获得7点格挡。若此牌触发续写，此数值增加3。","roles":["格挡"],"inputs":["续写"],"outputs":["格挡","零费","技能"],"pass":"手牌比能量稀缺，或敌人反制大量出牌。","tags":[],"keywords":[],"partner":"U10","line":"翼结续写时，贴地本身给7点格挡，翼结另给4点。两次格挡让裂谷少花两费。","gainsBlock":true},{"id":"C17","name":"换气","pool":"常规","rarity":"普通","type":"技能","cost":0,"costPlus":0,"text":"抽1张牌。收笔时，下回合获得1点能量。消耗。","plus":"抽2张牌。收笔时，下回合获得1点能量。消耗。","roles":["回费","过牌","跨回合"],"inputs":["高费"],"outputs":["能量","抽牌","零费","消耗","技能"],"pass":"急需当回合回费，或每次都想把抽到的牌直接打掉。","tags":[],"keywords":["消耗"],"partner":"R03","line":"换气收笔让下回合多1点能量。全投进倾盆时，每个敌人多吃一段伤害。","gainsBlock":false},{"id":"C18","name":"鳞雨","pool":"常规","rarity":"普通","type":"技能","cost":1,"costPlus":1,"text":"将2张落鳞加入手牌。","plus":"将3张落鳞加入手牌。","roles":["格挡"],"inputs":[],"outputs":["衍生","技能"],"pass":"有天鹅绒颈圈，或出牌次数、手牌空间很紧。","tags":[],"keywords":[],"partner":"U23","line":"细嚼慢咽先抽牌，再用一片鳞支付消耗，另一片仍能挡伤害。","gainsBlock":false},{"id":"C19","name":"伏山","pool":"常规","rarity":"普通","type":"技能","cost":2,"costPlus":2,"text":"获得14点格挡。收笔时，下回合多抽1张牌。","plus":"获得18点格挡。收笔时，下回合多抽2张牌。","roles":["格挡","过牌","跨回合"],"inputs":[],"outputs":["格挡","抽牌","技能","高费"],"pass":"两费防御会挤掉当回合唯一的输出。","tags":[],"keywords":[],"partner":"U33","line":"伏山的原费能触发腹稿，收笔再补下回合抽牌。","gainsBlock":true},{"id":"C20","name":"侧身","pool":"常规","rarity":"普通","type":"技能","cost":1,"costPlus":1,"text":"获得6点格挡。若你本回合打出过攻击牌，再获得4点格挡。","plus":"获得9点格挡。若你本回合打出过攻击牌，再获得4点格挡。","roles":["格挡"],"inputs":["攻击"],"outputs":["格挡","技能"],"pass":"攻击牌极少，或已能稳定挡满。","tags":[],"keywords":[],"partner":"C03","line":"抢白零费满足侧身的攻击条件，省下费用继续输出。","gainsBlock":true},{"id":"U01","name":"裂冰","pool":"常规","rarity":"罕见","type":"攻击","cost":1,"costPlus":1,"text":"造成9点伤害。若目标有虚弱，给予2层易伤。","plus":"造成12点伤害。若目标有虚弱，给予3层易伤。","roles":["单攻","易伤"],"inputs":["虚弱"],"outputs":["攻击","易伤"],"pass":"虚弱太少，或本来就能稳定挂易伤。","tags":[],"keywords":[],"partner":"U06","line":"压风先给全场虚弱，再挑一个优先目标挂易伤。","gainsBlock":false},{"id":"U02","name":"绕梁","pool":"常规","rarity":"罕见","type":"攻击","cost":1,"costPlus":1,"text":"对所有敌人造成6点伤害。若你本回合消耗过牌，再造成一次。","plus":"对所有敌人造成9点伤害。若你本回合消耗过牌，再造成一次。","roles":["群攻","爆发"],"inputs":["消耗","力量"],"outputs":["攻击","群伤","多段"],"pass":"打不出廉价消耗，且已有扫尾。","tags":[],"keywords":[],"partner":"T01","line":"先手动打落鳞触发消耗，再用绕梁做两轮群伤。","gainsBlock":false},{"id":"U03","name":"借势","pool":"常规","rarity":"罕见","type":"攻击","cost":1,"costPlus":1,"text":"造成5点伤害。本回合每获得过1次格挡，额外造成5点伤害。","plus":"造成7点伤害。本回合每获得过1次格挡，额外造成7点伤害。","roles":["单攻","爆发"],"inputs":["格挡"],"outputs":["攻击"],"pass":"只有单次大格挡，或总在借势打出后才开始防守。","tags":[],"keywords":[],"partner":"U16","line":"越冬先在回合开始时给一段格挡。再打出两次小格挡，借势就有三份加成。","gainsBlock":false},{"id":"U04","name":"破晓","pool":"常规","rarity":"罕见","type":"攻击","cost":2,"costPlus":2,"text":"造成18点伤害。若这是你本回合打出的第一张攻击牌，抽2张牌。","plus":"造成23点伤害。若这是你本回合打出的第一张攻击牌，抽2张牌。","roles":["单攻","过牌"],"inputs":["控顶","保留","能量"],"outputs":["攻击","抽牌","高费"],"pass":"必须先用其他攻击挂易伤，或缺稳定防御。","tags":[],"keywords":[],"partner":"C11","line":"折返把破晓留到下回合。可以先打技能，再让破晓成为首张攻击。","gainsBlock":false},{"id":"U05","name":"断线","pool":"常规","rarity":"罕见","type":"攻击","cost":0,"costPlus":0,"text":"造成4点伤害。可丢弃1张其他手牌，若丢弃的是技能牌，再造成4点伤害。","plus":"造成6点伤害。可丢弃1张其他手牌，若丢弃的是技能牌，再造成4点伤害。","roles":["单攻","筛牌"],"inputs":["技能","衍生"],"outputs":["攻击","弃牌","零费","弃堆"],"pass":"手牌太少，或没有丢弃收益。","tags":[],"keywords":[],"partner":"U30","line":"丢掉一张落鳞，既补伤害又触发风读。","gainsBlock":false},{"id":"U06","name":"压风","pool":"常规","rarity":"罕见","type":"攻击","cost":2,"costPlus":2,"text":"对所有敌人造成11点伤害。给予所有敌人1层虚弱。","plus":"对所有敌人造成15点伤害。给予所有敌人2层虚弱。","roles":["群攻","减伤"],"inputs":[],"outputs":["攻击","群伤","虚弱","高费"],"pass":"单体首领临近且有更省费的虚弱。","tags":[],"keywords":[],"partner":"U35","line":"压风兼顾群攻和减伤，用攻击收笔让偏锋再收残血。","gainsBlock":false},{"id":"U07","name":"藏锋不露","pool":"常规","rarity":"罕见","type":"攻击","cost":1,"costPlus":1,"text":"保留。造成8点伤害。每次保留此牌，本场战斗中此牌伤害增加5。","plus":"保留。造成11点伤害。每次保留此牌，本场战斗中此牌伤害增加7。","roles":["单攻","成长","跨回合"],"inputs":[],"outputs":["攻击","保留"],"pass":"战斗很短，或满手时容易少抽。","tags":[],"keywords":["保留"],"partner":"R23","line":"有重读时，藏锋不露每次保留都能成长。下回合优先打它，才能稳拿重放。","gainsBlock":false},{"id":"U08","name":"余响打击","pool":"常规","rarity":"罕见","type":"攻击","cost":1,"costPlus":1,"text":"造成7点伤害。若本回合你已打出过另一张0费牌，抽2张牌。","plus":"造成10点伤害。若本回合你已打出过另一张0费牌，抽2张牌。","roles":["单攻","过牌"],"inputs":["零费"],"outputs":["攻击","抽牌"],"pass":"几乎没有零费牌，或常在第一张就用它。","tags":["Strike"],"keywords":[],"partner":"T01","line":"先打落鳞，余响打击用零费条件过两张。","gainsBlock":false},{"id":"U09","name":"摘星","pool":"常规","rarity":"罕见","type":"攻击","cost":1,"costPlus":1,"text":"造成8点伤害。查看抽牌堆顶的2张牌，可将其中1张加入手牌，其余按原顺序放回。","plus":"造成11点伤害。查看抽牌堆顶的4张牌，可将其中1张加入手牌，其余按原顺序放回。","roles":["单攻","检索","筛牌","控顶"],"inputs":["控顶"],"outputs":["攻击","控顶"],"pass":"抽牌堆常空，或控制牌顶的价值很低。","tags":[],"keywords":[],"partner":"U20","line":"照夜先把牌堆顶的杂牌送走，摘星再找最需要的一张。","gainsBlock":false},{"id":"U10","name":"裂谷","pool":"常规","rarity":"罕见","type":"攻击","cost":3,"costPlus":3,"text":"造成24点伤害。每当你在手中持有此牌时获得格挡，此牌本回合少耗1点能量。","plus":"造成31点伤害。每当你在手中持有此牌时获得格挡，此牌本回合少耗1点能量。","roles":["单攻","爆发"],"inputs":["格挡","能量"],"outputs":["攻击","高费"],"pass":"常在挡完后才抽到它，又没有保留。","tags":[],"keywords":[],"partner":"C18","line":"持有裂谷时打出鳞雨产生的两片鳞，三费变一费。","gainsBlock":false},{"id":"U11","name":"掀帘","pool":"常规","rarity":"罕见","type":"攻击","cost":1,"costPlus":1,"text":"虚无。造成12点伤害。将1张落鳞加入手牌。","plus":"虚无。造成16点伤害。将2张落鳞加入手牌。","roles":["单攻","格挡"],"inputs":[],"outputs":["攻击","衍生","虚无"],"pass":"抽到关键回合可能因虚无失去主力输出。","tags":[],"keywords":["虚无"],"partner":"U14","line":"掀帘产生的落鳞可当抖落的燃料，连杂牌一起消耗。","gainsBlock":false},{"id":"U12","name":"咬尾","pool":"常规","rarity":"罕见","type":"攻击","cost":1,"costPlus":1,"text":"造成8点伤害。可将弃牌堆中1张原费为0的技能牌加入手牌。消耗。","plus":"造成11点伤害。可将弃牌堆中1张原费为0的技能牌加入手牌。消耗。","roles":["单攻","回收"],"inputs":["零费","弃堆"],"outputs":["攻击","回收","消耗"],"pass":"所有零费技能都会消耗，弃牌堆里很少有目标。","tags":[],"keywords":["消耗"],"partner":"C16","line":"贴地用过进弃牌堆后，咬尾能把这张技能牌拿回来。","gainsBlock":false},{"id":"U13","name":"回雪","pool":"常规","rarity":"罕见","type":"攻击","cost":1,"costPlus":1,"text":"随机对敌人造成3点伤害3次。获得2点格挡，每多命中1名不同的敌人，此值增加2。收笔时留下翼结。","plus":"随机对敌人造成4点伤害3次。获得3点格挡，每多命中1名不同的敌人，此值增加3。收笔时留下翼结。","roles":["爆发","跨回合","格挡"],"inputs":["力量","易伤"],"outputs":["攻击","多段","改结","格挡"],"pass":"必须集中火力或敌人有荆棘。","tags":[],"keywords":[],"end":"翼","partner":"U31","line":"三段全中一人给2挡，分中三人给6挡，合并为一次。让随机分散也有回报，收笔还可以安排翼结。","gainsBlock":true},{"id":"U14","name":"抖落","pool":"常规","rarity":"罕见","type":"技能","cost":0,"costPlus":0,"text":"可消耗至多2张其他手牌。每消耗1张，获得4点格挡。消耗。","plus":"可消耗至多2张其他手牌。每消耗1张，获得6点格挡。消耗。","roles":["格挡","精简"],"inputs":["衍生","杂牌"],"outputs":["格挡","零费","消耗","技能"],"pass":"薄牌组且抽到的牌都不能少。","tags":[],"keywords":["消耗"],"partner":"R08","line":"抖落消耗两张再消耗自身，至少让旧誓多打一段。","gainsBlock":true},{"id":"U15","name":"偷闲","pool":"常规","rarity":"罕见","type":"技能","cost":0,"costPlus":0,"text":"获得1点能量。可将1张其他手牌置于抽牌堆顶，若如此做，下回合多抽1张牌。消耗。","plus":"获得1点能量。可将1张其他手牌置于抽牌堆顶，若如此做，下回合多抽2张牌。消耗。","roles":["回费","过牌","控顶","跨回合"],"inputs":["高费"],"outputs":["能量","控顶","抽牌","消耗","零费","技能"],"pass":"缺的是即时过牌，铺垫反而让手里无牌可打。","tags":[],"keywords":["消耗"],"partner":"U04","line":"这回合先赚一费，把破晓压到牌顶。只要不再动牌堆，下回合就有机会用它起手。","gainsBlock":false},{"id":"U16","name":"越冬","pool":"常规","rarity":"罕见","type":"技能","cost":1,"costPlus":1,"text":"获得8点格挡。收笔时，下回合开始时再获得8点格挡。","plus":"获得11点格挡。收笔时，下回合开始时再获得11点格挡。","roles":["格挡","跨回合"],"inputs":[],"outputs":["格挡","技能"],"pass":"敌人下回合空过，且眼前要大额格挡。","tags":[],"keywords":[],"partner":"U28","line":"越冬收笔预存的格挡会在次回合触发逆鳞。","gainsBlock":true},{"id":"U17","name":"霜镜","pool":"常规","rarity":"罕见","type":"技能","cost":1,"costPlus":1,"text":"获得7点格挡。抽1张牌。若本回合转意过，再抽1张牌。","plus":"获得9点格挡。抽1张牌。若本回合转意过，再抽2张牌。","roles":["格挡","过牌"],"inputs":["转意"],"outputs":["格挡","抽牌","技能"],"pass":"经常同类起手，已有足够一费防御。","tags":[],"keywords":[],"partner":"C03","line":"抢白触发转意后，霜镜在防守的同时抽两张。","gainsBlock":true},{"id":"U18","name":"留一手","pool":"常规","rarity":"罕见","type":"技能","cost":1,"costPlus":1,"text":"抽2张牌。可使1张手牌本回合获得保留。若选中攻击牌，获得7点格挡。","plus":"抽3张牌。可使1张手牌本回合获得保留。若选中攻击牌，获得7点格挡。","roles":["过牌","跨回合","格挡"],"inputs":["控顶","高费"],"outputs":["抽牌","保留","技能","格挡"],"pass":"手牌拥挤，抽到的东西花不出去。","tags":[],"keywords":[],"partner":"R05","line":"把攻击留给重读，先用7点格挡接下这一轮的伤害。","gainsBlock":true},{"id":"U19","name":"逆风","pool":"常规","rarity":"罕见","type":"技能","cost":1,"costPlus":1,"text":"给予所有敌人1层虚弱。每有一名带虚弱的存活敌人，获得4点格挡。","plus":"给予所有敌人2层虚弱。每有一名带虚弱的存活敌人，获得5点格挡。","roles":["减伤","格挡"],"inputs":[],"outputs":["虚弱","格挡","技能"],"pass":"只剩单个敌人且虚弱充足。","tags":[],"keywords":[],"partner":"R07","line":"逆风给全场虚弱，再用雪盲让仍带虚弱的敌人失去力量。","gainsBlock":true},{"id":"U20","name":"照夜","pool":"常规","rarity":"罕见","type":"技能","cost":0,"costPlus":0,"text":"查看抽牌堆顶的3张牌。将其中任意张置入弃牌堆，其余按原顺序放回。","plus":"查看抽牌堆顶的5张牌。将其中任意张置入弃牌堆，其余按原顺序放回。","roles":["控顶","筛牌"],"inputs":[],"outputs":["控顶","弃堆","技能","零费"],"pass":"没有后续抽牌且敌人给的压力很大。","tags":[],"keywords":[],"partner":"U09","line":"抽牌堆够厚时，照夜把第一张状态送入弃牌堆，摘星再从接下来的两张里选。","gainsBlock":false},{"id":"U21","name":"退潮","pool":"常规","rarity":"罕见","type":"技能","cost":1,"costPlus":1,"text":"获得6点格挡。将弃牌堆中的1张攻击牌置于抽牌堆顶。收笔时留下爪结。","plus":"获得9点格挡。将弃牌堆中的1张攻击牌置于抽牌堆顶。收笔时留下爪结。","roles":["格挡","回收","控顶","跨回合"],"inputs":["弃堆"],"outputs":["格挡","回收","控顶","技能","改结"],"pass":"回收低质量攻击会拖延关键能力上手。","tags":[],"keywords":[],"end":"爪","partner":"C01","line":"确认弃牌堆有追问后用退潮收笔，下一手同时安排爪结与追问。","gainsBlock":true},{"id":"U22","name":"袖中风","pool":"常规","rarity":"罕见","type":"技能","cost":0,"costPlus":0,"text":"虚无。抽3张牌。下回合少抽1张牌。消耗。","plus":"虚无。抽4张牌。下回合少抽1张牌。消耗。","roles":["过牌"],"inputs":["控顶"],"outputs":["抽牌","零费","消耗","技能"],"pass":"下回合更危险，或缺乏填补手牌的办法。","tags":[],"keywords":["虚无","消耗"],"partner":"C19","line":"袖中风透支抽牌，若能以伏山收笔，下一回合少抽的牌就能补回来。","gainsBlock":false},{"id":"U23","name":"细嚼慢咽","pool":"常规","rarity":"罕见","type":"技能","cost":1,"costPlus":1,"text":"抽3张牌。消耗1张手牌。","plus":"抽4张牌。消耗1张手牌。","roles":["精简","过牌"],"inputs":["杂牌","衍生"],"outputs":["消耗","抽牌","技能"],"pass":"手牌很薄、牌堆里全是核心，或本回合禁止抽牌。","tags":[],"keywords":[],"partner":"U34","line":"先看看摸来什么，再决定烧哪张。若全想留，用掉书袋给的落鳞支付。","gainsBlock":false},{"id":"U24","name":"抄近路","pool":"常规","rarity":"罕见","type":"技能","cost":1,"costPlus":1,"text":"从抽牌堆中选择1张攻击牌加入手牌。它本回合少耗1点能量。消耗。","plus":"从抽牌堆中选择1张攻击牌加入手牌。它本回合少耗2点能量。消耗。","roles":["检索","回费"],"inputs":["高费"],"outputs":["检索","减费","技能","消耗"],"pass":"没有高价值攻击可找，或关键牌常在弃牌堆。","tags":[],"keywords":["消耗"],"partner":"U10","line":"找到裂谷后再逐次起盾，检索减费和格挡减费可以衔接。","gainsBlock":false},{"id":"U25","name":"化雪","pool":"常规","rarity":"罕见","type":"技能","cost":1,"costPlus":1,"text":"获得5点格挡。本回合你的下一张攻击牌在首次命中每个目标前，给予该目标1层易伤。","plus":"获得8点格挡。本回合你的下一张攻击牌在首次命中每个目标前，给予该目标2层易伤。","roles":["格挡","易伤"],"inputs":["攻击","群伤"],"outputs":["格挡","易伤","技能"],"pass":"缺攻击或先后顺序很难满足。","tags":[],"keywords":[],"partner":"R02","line":"化雪先挂易伤，再计算白虹贯日的段数。升级后一次挂两层，也只消耗一层人工制品。","gainsBlock":true},{"id":"U26","name":"换鳞","pool":"常规","rarity":"罕见","type":"技能","cost":1,"costPlus":1,"text":"抽2张牌。将1张手牌丢弃。将1张落鳞加入手牌。","plus":"抽2张牌。将1张手牌丢弃。将2张落鳞加入手牌。","roles":["筛牌","格挡","过牌"],"inputs":["杂牌"],"outputs":["抽牌","弃牌","衍生","技能","弃堆"],"pass":"手牌空间不足，或急需一次性大额格挡。","tags":[],"keywords":[],"partner":"U30","line":"先找两张，丢掉一张触发风读。剩下的落鳞可以防守，也可以给剥茧。","gainsBlock":false},{"id":"U27","name":"白息","pool":"常规","rarity":"罕见","type":"技能","cost":1,"costPlus":1,"text":"本回合一名敌人失去7点力量。获得6点格挡。消耗。","plus":"本回合一名敌人失去10点力量。获得9点格挡。消耗。","roles":["减伤","格挡"],"inputs":[],"outputs":["格挡","消耗","技能","减力"],"pass":"敌人多为单次重击或伤害来自非攻击效果。","tags":[],"keywords":["消耗"],"partner":"U03","line":"白息先压制多段攻击，余下格挡还能被借势利用。","gainsBlock":true},{"id":"U28","name":"逆鳞","pool":"常规","rarity":"罕见","type":"能力","cost":1,"costPlus":1,"text":"每个你的回合首次获得格挡时，对所有敌人造成5点伤害。","plus":"每个你的回合首次获得格挡时，对所有敌人造成7点伤害。","roles":["群攻","成长"],"inputs":["格挡"],"outputs":["群伤"],"pass":"战斗只剩一两回合，或很少主动获取格挡。","tags":[],"keywords":[],"partner":"C16","line":"先开逆鳞再贴地，当回合立刻打出群伤。","gainsBlock":false},{"id":"U29","name":"旧伤成甲","pool":"常规","rarity":"罕见","type":"能力","cost":1,"costPlus":1,"text":"在你的回合内，每消耗1张牌，获得4点格挡。每回合最多触发3次。","plus":"在你的回合内，每消耗1张牌，获得5点格挡。每回合最多触发3次。","roles":["格挡","成长"],"inputs":["消耗"],"outputs":["格挡"],"pass":"牌组没有稳定消耗，或主要在回合末因虚无消耗。","tags":[],"keywords":[],"partner":"U14","line":"抖落消耗两张手牌再自耗，正好触发三次。","gainsBlock":false},{"id":"U30","name":"风读","pool":"常规","rarity":"罕见","type":"能力","cost":1,"costPlus":1,"text":"每个你的回合首次主动丢弃手牌时，抽2张牌。","plus":"每个你的回合首次主动丢弃手牌时，抽3张牌。","roles":["过牌","成长"],"inputs":["弃牌"],"outputs":["抽牌"],"pass":"只有牌堆筛选，没有主动丢弃手牌。","tags":[],"keywords":[],"partner":"C15","line":"风读铺好后，振翼主动弃一张可多抽两张。回合末清手牌不触发。","gainsBlock":false},{"id":"U31","name":"晨练","pool":"常规","rarity":"罕见","type":"能力","cost":1,"costPlus":1,"text":"每个你的回合打出第2张攻击牌时，获得1点力量。","plus":"每个你的回合打出第2张攻击牌时，获得2点力量。","roles":["成长"],"inputs":["攻击","零费"],"outputs":["力量"],"pass":"攻击少且单次伤害为主。","tags":[],"keywords":[],"partner":"C03","line":"先出抢白，第二张攻击结算后拿力量，再把多段牌接上。","gainsBlock":false},{"id":"U32","name":"枕书","pool":"常规","rarity":"罕见","type":"能力","cost":1,"costPlus":1,"text":"回合结束时，若你保留了至少1张牌，下回合获得5点格挡。","plus":"回合结束时，若你保留了至少1张牌，下回合获得8点格挡。","roles":["格挡","成长","跨回合"],"inputs":["保留"],"outputs":["格挡"],"pass":"单靠符文金字塔，未真正保留牌。","tags":[],"keywords":[],"partner":"U07","line":"藏锋不露每次成功保留，既增长伤害又预存格挡。","gainsBlock":false},{"id":"U33","name":"腹稿","pool":"常规","rarity":"罕见","type":"能力","cost":1,"costPlus":1,"text":"每个你的回合首次打出其他原费至少为2的牌后，抽1张牌。","plus":"每个你的回合首次打出其他原费至少为2的牌后，抽2张牌。","roles":["过牌","成长"],"inputs":["高费"],"outputs":["抽牌"],"pass":"高费牌很少或打完就没有后续能量。","tags":[],"keywords":[],"partner":"U10","line":"裂谷即使减到零费，原费仍为三，能引发腹稿。","gainsBlock":false},{"id":"U34","name":"掉书袋","pool":"常规","rarity":"罕见","type":"能力","cost":1,"costPlus":1,"text":"每个你的回合开始时，将1张落鳞加入手牌。","plus":"每个你的回合开始时，将2张落鳞加入手牌。","roles":["格挡","成长"],"inputs":[],"outputs":["衍生"],"pass":"有出牌上限，或连续回合都会塞满手牌。","tags":[],"keywords":[],"partner":"R06","line":"从下回合开始，落鳞可以补防，也可以留给剥茧作材料。升级后每回合多一片。","gainsBlock":false},{"id":"U35","name":"偏锋","pool":"常规","rarity":"罕见","type":"能力","cost":1,"costPlus":1,"text":"以攻击牌收笔时，对生命值最低的敌人造成5点伤害。以技能牌收笔时，获得4点格挡。","plus":"以攻击牌收笔时，对生命值最低的敌人造成7点伤害。以技能牌收笔时，获得6点格挡。","roles":["单攻","格挡","成长"],"inputs":["攻击","技能"],"outputs":["伤害","格挡"],"pass":"需要点杀指定敌人、战斗很短，或常只打能力和自动牌。","tags":[],"keywords":[],"partner":"B04","line":"翼下藏锋按技能取得偏锋格挡，同时把下一回合改成爪结。","gainsBlock":false},{"id":"R01","name":"万籁俱寂","pool":"常规","rarity":"稀有","type":"攻击","cost":2,"costPlus":2,"text":"造成14点伤害。若本回合转意过，再攻击1次并获得8点格挡。","plus":"造成18点伤害。若本回合转意过，再攻击1次并获得12点格挡。","roles":["单攻","格挡"],"inputs":["转意"],"outputs":["攻击","格挡","高费","多段"],"pass":"缺启动过牌，或需要稳定的一费防御。","tags":[],"keywords":[],"partner":"C03","line":"用抢白触发转意，挂好易伤。万籁俱寂既能增伤，又能提供格挡。","gainsBlock":true},{"id":"R02","name":"白虹贯日","pool":"常规","rarity":"稀有","type":"攻击","cost":2,"costPlus":2,"text":"造成5点伤害3次。目标每有1层易伤，就多攻击1次，最多额外攻击4次。","plus":"造成6点伤害3次。目标每有1层易伤，就多攻击1次，最多额外攻击4次。","roles":["单攻","爆发"],"inputs":["力量","易伤"],"outputs":["攻击","多段","高费"],"pass":"没有力量和易伤，或有多段反制。","tags":[],"keywords":[],"partner":"C04","line":"化雪先挂易伤。再叠裂帛，白虹贯日最多能打七段，力量对每段都有效。","gainsBlock":false},{"id":"R03","name":"倾盆","pool":"常规","rarity":"稀有","type":"攻击","cost":"X","costPlus":"X","text":"对所有敌人造成5点伤害X次。本场战斗每解开过1个结，每次伤害增加1点，最多计5个结。","plus":"对所有敌人造成6点伤害X次。本场战斗每解开过1个结，每次伤害增加2点，最多计5个结。","roles":["群攻","爆发","成长"],"inputs":["能量","力量","续写","转意"],"outputs":["攻击","群伤","多段"],"pass":"还在打短战，没有结或额外能量，又必须先花费能量格挡。","tags":[],"keywords":[],"partner":"R10","line":"续写和转意都能蓄雨。第五次解结后，倾盆每段打10，升级后打16。登云梯再给两段。","gainsBlock":false},{"id":"R04","name":"溃堤","pool":"常规","rarity":"稀有","type":"攻击","cost":2,"costPlus":2,"text":"对所有敌人造成9点伤害，再造成等同于你当前格挡的伤害。若本回合获得过至少3次格挡，再造成等同于格挡一半的伤害（向下取整）。","plus":"对所有敌人造成13点伤害，再造成等同于你当前格挡的伤害。若本回合获得过至少3次格挡，再造成等同于格挡一半的伤害（向下取整）。","roles":["爆发","群攻"],"inputs":["格挡","能量"],"outputs":["攻击","群伤","多段","高费"],"pass":"只有昂贵的防御，凑不齐同回合的费用。","tags":[],"keywords":[],"partner":"U16","line":"越冬先存一份格挡，再打两张落鳞。溃堤能把格挡转成一整段群伤，再补半段。","gainsBlock":false},{"id":"R05","name":"借来的明天","pool":"常规","rarity":"稀有","type":"攻击","cost":1,"costPlus":1,"text":"造成19点伤害。下回合少获得1点能量。若以此牌收笔，免除此代价。","plus":"造成25点伤害。下回合少获得1点能量。若以此牌收笔，免除此代价。","roles":["爆发","单攻"],"inputs":["能量"],"outputs":["攻击"],"pass":"下回合敌人要重击，且无法提前结束战斗。","tags":[],"keywords":[],"partner":"U18","line":"用留一手留住这张牌，等其他牌打完再收笔免罚。","gainsBlock":false},{"id":"R06","name":"剥茧","pool":"常规","rarity":"稀有","type":"攻击","cost":1,"costPlus":1,"text":"造成9点伤害。可消耗至多3张其他手牌，每消耗1张再造成6点伤害。","plus":"造成12点伤害。可消耗至多3张其他手牌，每消耗1张再造成8点伤害。","roles":["单攻","爆发","精简"],"inputs":["衍生","杂牌","力量"],"outputs":["攻击","多段","消耗"],"pass":"手牌少且每张都重要，或薄牌组已稳定。","tags":[],"keywords":[],"partner":"U29","line":"消耗三张杂牌的同时获得三次格挡，不把出牌数算成四次。","gainsBlock":false},{"id":"R07","name":"雪盲","pool":"常规","rarity":"稀有","type":"攻击","cost":2,"costPlus":2,"text":"对所有敌人造成14点伤害。所有带虚弱的敌人失去2点力量。消耗。","plus":"对所有敌人造成18点伤害。所有带虚弱的敌人失去3点力量。消耗。","roles":["群攻","减伤"],"inputs":["虚弱"],"outputs":["攻击","群伤","消耗","高费"],"pass":"无虚弱且已不缺群伤，或敌人有人工制品。","tags":[],"keywords":["消耗"],"partner":"U06","line":"有4费时，同一回合先压风，再用雪盲削力。只有3费就用逆风起手。","gainsBlock":false},{"id":"R08","name":"旧誓","pool":"常规","rarity":"稀有","type":"攻击","cost":1,"costPlus":1,"text":"造成6点伤害。消耗堆中每有2张牌，就多攻击1次，最多额外攻击4次。","plus":"造成8点伤害。消耗堆中每有2张牌，就多攻击1次，最多额外攻击4次。","roles":["单攻","成长"],"inputs":["消耗","力量","易伤"],"outputs":["攻击","多段"],"pass":"没有持续消耗手段，下一战需要立即爆发。","tags":[],"keywords":[],"partner":"C18","line":"两片落鳞进消耗堆，旧誓就多打一段。力量和易伤会放大每一段。","gainsBlock":false},{"id":"R09","name":"换骨","pool":"常规","rarity":"稀有","type":"技能","cost":1,"costPlus":1,"text":"消耗所有其他手牌。然后每成功消耗1张，抽1张牌并获得3点格挡。消耗。","plus":"消耗所有其他手牌。然后每成功消耗1张，抽1张牌并获得4点格挡。消耗。","roles":["精简","过牌","格挡"],"inputs":["衍生","杂牌"],"outputs":["格挡","抽牌","消耗","技能"],"pass":"有关键牌不能烧，或持有小提琴。","tags":[],"keywords":["消耗"],"partner":"U34","line":"用落鳞充实手牌再换骨，让每片鳞变成格挡和新牌。","gainsBlock":true},{"id":"R10","name":"登云梯","pool":"常规","rarity":"稀有","type":"技能","cost":0,"costPlus":0,"text":"获得2点能量。下回合获得1点能量。将1张晕眩洗入抽牌堆。消耗。","plus":"获得3点能量。下回合获得1点能量。将1张晕眩洗入抽牌堆。消耗。","roles":["回费"],"inputs":["高费"],"outputs":["能量","杂牌","消耗","零费","技能"],"pass":"没有费用出口，小牌组怕状态牌打断循环。","tags":[],"keywords":["消耗"],"partner":"U23","line":"登云梯分两轮供费。细嚼慢咽先抽后烧，有机会把刚摸到的晕眩直接清掉。","gainsBlock":false},{"id":"R11","name":"龙眠","pool":"常规","rarity":"稀有","type":"技能","cost":2,"costPlus":2,"text":"保留。获得14点格挡。下回合开始时，再获得等同于你此刻格挡值的格挡。消耗。","plus":"保留。获得19点格挡。下回合开始时，再获得等同于你此刻格挡值的格挡。消耗。","roles":["格挡","跨回合"],"inputs":["格挡","保留"],"outputs":["格挡","保留","消耗","技能","高费"],"pass":"必须立刻挡下单次重击，或本回合就要结束战斗。","tags":[],"keywords":["消耗","保留"],"partner":"R04","line":"格挡叠好后再用龙眠。即使敌人打光这轮格挡，下一轮溃堤还能用上存下的数值。","gainsBlock":true},{"id":"R12","name":"故纸堆","pool":"常规","rarity":"稀有","type":"技能","cost":1,"costPlus":1,"text":"从弃牌堆选择至多2张牌加入手牌。它们本回合各少耗1点能量。消耗。","plus":"从弃牌堆选择至多3张牌加入手牌。它们本回合各少耗1点能量。消耗。","roles":["回收","检索"],"inputs":["弃堆"],"outputs":["回收","手牌","技能","减费","消耗"],"pass":"首轮就要决胜，或弃牌堆大多是零费牌。","tags":[],"keywords":["消耗"],"partner":"C16","line":"先回收两张一费牌。它们减到零费，能触发余响打击。","gainsBlock":false},{"id":"R13","name":"留白","pool":"常规","rarity":"稀有","type":"技能","cost":1,"costPlus":0,"text":"本回合结束时，可保留至多3张手牌。下回合获得1点能量并多抽2张牌。消耗。","plus":"本回合结束时，可保留至多3张手牌。下回合获得1点能量并多抽2张牌。消耗。","roles":["跨回合","回费"],"inputs":["高费"],"outputs":["保留","能量","消耗","技能","抽牌"],"pass":"强敌当回合压血，或手牌很难剩下来。","tags":[],"keywords":["消耗"],"partner":"R02","line":"留住重牌，下一轮用两张额外抽牌找易伤或回费。把保留牌和起手一起算，别挤满手牌。","gainsBlock":false},{"id":"R14","name":"倒悬","pool":"常规","rarity":"稀有","type":"技能","cost":1,"costPlus":0,"text":"查看抽牌堆顶的4张牌。选至多2张非X费攻击或技能，按原顺序免费自动打出。跳过已离开抽牌堆的牌。消耗。","plus":"查看抽牌堆顶的6张牌。选至多2张非X费攻击或技能，按原顺序免费自动打出。跳过已离开抽牌堆的牌。消耗。","roles":["控顶","检索","回费"],"inputs":["控顶","高费"],"outputs":["检索","减费","技能","消耗"],"pass":"抽牌堆快空了，或者大多是能力、状态和X费牌。","tags":[],"keywords":["消耗"],"partner":"C13","line":"半句话安排第一张重牌，倒悬接两张。先选抽牌时要小心，它可能把后一张抽走。","gainsBlock":false},{"id":"R15","name":"落雪无声","pool":"常规","rarity":"稀有","type":"技能","cost":0,"costPlus":0,"text":"给予所有敌人1层虚弱和1层易伤。消耗。","plus":"给予所有敌人2层虚弱和2层易伤。消耗。","roles":["减伤","易伤"],"inputs":[],"outputs":["虚弱","易伤","零费","技能","消耗"],"pass":"已有稳定双减益且缺少即时伤害。","tags":[],"keywords":["消耗"],"partner":"U02","line":"落雪无声自耗并挂全体易伤，绕梁同回合得到第二轮伤害。","gainsBlock":false},{"id":"R16","name":"回信","pool":"常规","rarity":"稀有","type":"技能","cost":1,"costPlus":1,"text":"抽3张牌。可将1张其他手牌放在抽牌堆顶，若如此做，获得1张落鳞。","plus":"抽4张牌。可将1张其他手牌放在抽牌堆顶，若如此做，获得1张落鳞。","roles":["过牌","控顶","格挡"],"inputs":["杂牌"],"outputs":["抽牌","控顶","衍生","技能"],"pass":"缺能量多于缺牌，或不允许抽牌。","tags":[],"keywords":[],"partner":"U08","line":"回信给的落鳞可开启余响打击，牌顶安排的牌也能被抽来。","gainsBlock":false},{"id":"R17","name":"避风港","pool":"常规","rarity":"稀有","type":"技能","cost":2,"costPlus":1,"text":"获得10点格挡。本回合每消耗过1张牌，额外获得3点格挡。你的格挡在下回合开始时不会被移除。消耗。","plus":"获得10点格挡。本回合每消耗过1张牌，额外获得3点格挡。你的格挡在下回合开始时不会被移除。消耗。","roles":["格挡","跨回合"],"inputs":["格挡","消耗"],"outputs":["格挡","消耗","技能","高费"],"pass":"每回合都被打空格挡，留不下盈余。","tags":[],"keywords":["消耗"],"partner":"R04","line":"抖落烧完材料再进避风港，多余的格挡留给下一轮溃堤。","gainsBlock":true},{"id":"R18","name":"龙骨长城","pool":"常规","rarity":"稀有","type":"能力","cost":2,"costPlus":1,"text":"每个你的回合开始时，获得等同于消耗堆中卡牌数的格挡，最多12点。","plus":"每个你的回合开始时，获得等同于消耗堆中卡牌数的格挡，最多12点。","roles":["格挡","成长"],"inputs":["消耗"],"outputs":["格挡","高费"],"pass":"战斗短且产鳞少，能力生效太慢。","tags":[],"keywords":[],"partner":"C14","line":"把状态牌从卡组里烧掉，下一回合开始就能变成格挡。","gainsBlock":false},{"id":"R19","name":"一字千钧","pool":"常规","rarity":"稀有","type":"能力","cost":2,"costPlus":2,"text":"每个你的回合首次打出其他原费至少为2的牌后，获得2点力量。","plus":"每个你的回合首次打出其他原费至少为2的牌后，获得3点力量。","roles":["成长"],"inputs":["高费"],"outputs":["力量","高费"],"pass":"重牌多但攻击频率很低，或首轮费用紧。","tags":[],"keywords":[],"partner":"U10","line":"裂谷即使只付一费也能触发原费检查，先结算伤害后加力量。","gainsBlock":false},{"id":"R20","name":"长夜将尽","pool":"常规","rarity":"稀有","type":"能力","cost":1,"costPlus":1,"text":"收笔时，获得1点力量。若本回合续写过，改为获得2点力量。转意时，获得6点格挡。","plus":"收笔时，获得1点力量。若本回合续写过，改为获得3点力量。转意时，获得9点格挡。","roles":["成长","格挡"],"inputs":["续写","转意"],"outputs":["力量","格挡"],"pass":"战斗快要结束，或只靠自动出牌、几乎不主动收笔。","tags":[],"keywords":[],"partner":"U21","line":"退潮留爪结。下回合攻击续写，回合末得到更多力量。若需先防，转意也能补挡并在收笔时拿一点力量。","gainsBlock":false},{"id":"R21","name":"薄冰","pool":"常规","rarity":"稀有","type":"能力","cost":2,"costPlus":1,"text":"每个你的回合首次给予敌人虚弱时，获得2点敏捷。","plus":"每个你的回合首次给予敌人虚弱时，获得2点敏捷。","roles":["成长","格挡"],"inputs":["虚弱"],"outputs":["敏捷","高费"],"pass":"格挡主要来自遗物与能力，敏捷受益少。","tags":[],"keywords":[],"partner":"C10","line":"霜牙给虚弱顺带叠敏捷，适合一回合多次小额格挡。","gainsBlock":false},{"id":"R22","name":"风眼","pool":"常规","rarity":"稀有","type":"能力","cost":1,"costPlus":1,"text":"每个你的回合第一次打出0费牌时，抽1张牌。","plus":"每个你的回合第一次打出0费牌时，抽2张牌。","roles":["过牌","成长"],"inputs":["零费"],"outputs":["抽牌"],"pass":"零费牌太少，或当前缺少伤害。","tags":[],"keywords":[],"partner":"T01","line":"先打落鳞能抽牌，手里没有零费攻击也能启动。","gainsBlock":false},{"id":"R23","name":"重读","pool":"常规","rarity":"稀有","type":"能力","cost":2,"costPlus":1,"text":"若本回合转意过，回合结束时可保留1张攻击牌。每回合主动打出的第一张上回合保留过的攻击牌额外重放1次。","plus":"若本回合转意过，回合结束时可保留1张攻击牌。每回合主动打出的第一张上回合保留过的攻击牌额外重放1次。","roles":["成长","爆发"],"inputs":["保留","攻击","转意"],"outputs":["重放","保留","高费"],"pass":"很难把攻击留过一轮，或当回合就要出伤害。","tags":[],"keywords":[],"partner":"C11","line":"转意后可留一张攻击。也能用折返保留，下一轮主动打出的第一张已保留攻击会重放。","gainsBlock":false},{"id":"R24","name":"吞云吐雾","pool":"常规","rarity":"稀有","type":"能力","cost":2,"costPlus":2,"text":"每个你的回合，当你打出第3张技能牌时，对所有敌人造成9点伤害，并获得1点能量。","plus":"每个你的回合，当你打出第3张技能牌时，对所有敌人造成13点伤害，并获得1点能量。","roles":["群攻","回费","成长"],"inputs":["技能","零费"],"outputs":["能量","群伤","高费"],"pass":"很难在一个回合打出三张技能。","tags":[],"keywords":[],"partner":"C18","line":"鳞雨加两片落鳞刚好三张技能，耗一费再返一费。","gainsBlock":false},{"id":"R25","name":"白龙过隙","pool":"常规","rarity":"稀有","type":"能力","cost":2,"costPlus":1,"text":"每个你的回合前4次消耗牌时，对生命值最低的敌人造成4点伤害。本回合每触发过1次，伤害增加2点。","plus":"每个你的回合前4次消耗牌时，对生命值最低的敌人造成4点伤害。本回合每触发过1次，伤害增加2点。","roles":["单攻","成长"],"inputs":["消耗"],"outputs":["伤害","高费"],"pass":"需要精确指定目标，或消耗只发生在回合末。","tags":[],"keywords":[],"partner":"C14","line":"先用两片落鳞，再抖落杂牌。同一层白龙过隙本轮前四次分别打4、6、8、10。","gainsBlock":false},{"id":"R26","name":"白龙形态","pool":"常规","rarity":"稀有","type":"能力","cost":3,"costPlus":3,"text":"变身后第N次解结，续写对所有敌人造成3×N点伤害，转意获得2×N点格挡。未收笔时留下爪结。","plus":"变身后第N次解结，续写对所有敌人造成4×N点伤害，转意获得3×N点格挡。未收笔时留下爪结。","roles":["成长","群攻","格挡"],"inputs":["续写","转意"],"outputs":["群伤","格挡","高费"],"pass":"短战来不及回本，或三费铺下去就会吃到致命伤。","tags":[],"keywords":[],"partner":"U21","line":"尽早变身，用退潮留下爪结。下回合想打群伤就先攻击，想挡伤就先打技能。两种选择都让下一次解结更强。","gainsBlock":false},{"id":"A01","name":"一翼遮天","pool":"先古","rarity":"先古","type":"技能","cost":1,"costPlus":1,"text":"获得16点格挡。抽2张牌。下回合获得1点能量。收笔时留下爪结。","plus":"获得22点格挡。抽2张牌。下回合获得1点能量。收笔时留下爪结。","roles":["格挡","过牌","回费","跨回合"],"inputs":["高费"],"outputs":["格挡","抽牌","能量","改结","技能"],"pass":"已有足量防御且当下缺输出时，比较同次先古的其他奖励。","tags":[],"keywords":[],"end":"爪","partner":"C01","line":"藏锋变化后照样能留爪结，后续多出的能量让追问后还能打重牌。","gainsBlock":true},{"id":"A02","name":"未完之书","pool":"先古","rarity":"先古","type":"能力","cost":3,"costPlus":2,"text":"回合结束时，记录你本回合最后主动打出的非X费攻击或技能，跳过本书的复制品。下回合开始时获得其0费复制品。它具有虚无与消耗。","plus":"回合结束时，记录你本回合最后主动打出的非X费攻击或技能，跳过本书的复制品。下回合开始时获得其0费复制品。它具有虚无与消耗。","roles":["成长","回费","跨回合"],"inputs":["高费"],"outputs":["减费","复制","高费"],"pass":"首领战很短，或收尾经常只有一张落鳞。","tags":[],"keywords":[],"partner":"U06","line":"以压风收笔，下回合得到免费压风，补全体虚弱并留出费用。","gainsBlock":false},{"id":"M01","name":"遮雨","pool":"联机","rarity":"罕见","type":"技能","cost":1,"costPlus":1,"text":"你和另一名指定队友各获得6点格挡。","plus":"你和另一名指定队友各获得8点格挡。","roles":["格挡","支援"],"inputs":[],"outputs":["格挡","技能"],"pass":"只需保护一人，且手上已有高额单体防御。","tags":[],"keywords":[],"partner":"U28","line":"遮雨给自己的格挡可以触发逆鳞。","gainsBlock":true},{"id":"M02","name":"抛绳","pool":"联机","rarity":"罕见","type":"技能","cost":0,"costPlus":0,"text":"一名其他队友抽2张牌。你获得1张落鳞。消耗。","plus":"一名其他队友抽3张牌。你获得1张落鳞。消耗。","roles":["过牌","支援","格挡"],"inputs":["高费"],"outputs":["衍生","零费","消耗","技能","队友抽牌"],"pass":"队友手牌已满或已结束回合。","tags":[],"keywords":["消耗"],"partner":"U08","line":"打出抛绳产生的落鳞，再用余响打击为自己抽牌。","gainsBlock":false},{"id":"M03","name":"指路","pool":"联机","rarity":"罕见","type":"攻击","cost":1,"costPlus":1,"text":"造成8点伤害。本回合下次有其他队友攻击此敌人时，在命中前给予该敌人1层易伤。","plus":"造成11点伤害。本回合下次有其他队友攻击此敌人时，在命中前给予该敌人2层易伤。","roles":["单攻","易伤","支援"],"inputs":["攻击"],"outputs":["攻击","易伤"],"pass":"队友已结束回合，或目标会被这一击击杀。","tags":[],"keywords":[],"partner":"C04","line":"指路把易伤机会留给队友，裂帛能继续延长同一目标的易伤。","gainsBlock":false},{"id":"M04","name":"同舟","pool":"联机","rarity":"稀有","type":"能力","cost":2,"costPlus":1,"text":"每个你的回合首次获得格挡时，其他存活队友各获得7点格挡。","plus":"每个你的回合首次获得格挡时，其他存活队友各获得7点格挡。","roles":["格挡","成长","支援"],"inputs":["格挡"],"outputs":["格挡","高费"],"pass":"缺稳定格挡来源或战斗即将结束。","tags":[],"keywords":[],"partner":"U16","line":"越冬的次回合格挡会早早给同舟提供机会。","gainsBlock":false},{"id":"M05","name":"接力","pool":"联机","rarity":"稀有","type":"技能","cost":1,"costPlus":0,"text":"让另一名队友下回合多抽2张牌并获得1点能量。你抽2张牌。消耗。","plus":"让另一名队友下回合多抽2张牌并获得1点能量。你抽2张牌。消耗。","roles":["过牌","回费","支援","跨回合"],"inputs":["控顶"],"outputs":["抽牌","技能","消耗","队友抽牌","队友能量"],"pass":"队友下一回合无法行动，或战斗必须立即结束。","tags":[],"keywords":["消耗"],"partner":"C13","line":"半句话安排牌顶，接力抽回它，同时把下回合的资源交给队友。","gainsBlock":false},{"id":"T01","name":"落鳞","pool":"衍生","rarity":"衍生","type":"技能","cost":0,"costPlus":0,"text":"虚无。获得3点格挡。消耗。","plus":"虚无。获得5点格挡。消耗。","roles":["格挡"],"inputs":["敏捷"],"outputs":["格挡","零费","技能","消耗"],"pass":"不进入奖励。手动打出会改变收尾，也可以留作弃牌或消耗素材。","tags":[],"keywords":["虚无","消耗"],"partner":"U23","line":"落鳞直接挡3还是换抽3张，取决于压力和剩余能量。","gainsBlock":true}],"ports":[{"id":"Q01","title":"有牌打不出去","ask":"今天差一费，还是下回合差一费？","feed":["U15","R10","U24","R13","C17","A01"],"use":["C04","U06","R03","R04","R02","R26"],"links":"棱彩宝石、佩尔之泪、褪色书签","why":"偷闲能立刻救费用，换气适合收笔。登云梯两轮都给能量，还能把晕眩留给细嚼慢咽。","alt":"拿到小提琴后，别把抽不到的牌也算进这笔能量预算。"},{"id":"Q02","title":"有费没牌打","ask":"能多看几张，手里有没有牌可交？","feed":["C15","C06","C12","U18","U23","R16","U22","C09","R13"],"use":["C03","C16","U05","U10","R03"],"links":"小提琴、天鹅绒颈圈、两面印","why":"缺过牌时先看叩门打击，能接爪结就多抽一张。细嚼慢咽先摸再烧，能处理刚抽到的晕眩。","alt":"禁抽时，用咬尾、故纸堆或抄近路把牌直接拿到手里。"},{"id":"Q03","title":"打完还能挡","ask":"这张攻击能顺带解决下一击吗？","feed":["B01","C03","C07","C10","U06"],"use":["C20","C08","U03","U10","R04"],"links":"精致折扇、钻石头冠","why":"抢白或打击接侧身，格挡从6变10。削鳞产出的落鳞还可以提前给裂谷减费。","alt":"敌人不攻击时，把格挡转成伤害。手里有折返时，也能把另一张防守留到下回合。"},{"id":"Q04","title":"打一张还是烧一张","ask":"落鳞现在值几张牌？","feed":["C07","C18","U11","U26","U34","R16"],"use":["C08","U23","U14","U05","U08","R24","R06","R08"],"links":"鳞光露、开信刀、天鹅绒颈圈","why":"打出落鳞能挡3，记一次零费技能和一次消耗。交给剥茧会多一击，交给断线则只算弃牌。","alt":"出牌次数紧或敌人会被技能激怒时，剥茧能一次处理三片鳞。回合结束才因虚无消耗，会错过主动消耗收益。"},{"id":"Q05","title":"让废牌有去处","ask":"消耗触发看次数，还是看消耗堆？","feed":["C14","U14","U23","R06","R09","T01"],"use":["U02","U29","R08","R18","R25"],"links":"遗忘之墓、空心龙角、大～抱抱","why":"抖落烧两张再消耗自己，触发三次旧伤成甲和白龙过隙。旧誓每攒两张才加一击，多一张时留意奇偶。","alt":"回合末虚无只增加消耗堆，不能追认出牌阶段的奖励。去掉自耗后要重算次数。"},{"id":"Q06","title":"把防守转成伤害","ask":"需要挡过一击、每次起盾，还是留住总量？","feed":["B02","C16","C20","U16","U29","R17","R11","U18"],"use":["C08","U03","U10","U28","R04"],"links":"佩尔的士兵、钻石头冠、精致折扇","why":"借势看本轮获得格挡的次数，溃堤看剩余格挡，得挡三次才多打半盾。贴地续写本体和翼结各算一次。","alt":"连续两轮吃重击时，先叠格挡再龙眠。越冬和龙眠给的新格挡能计一次，避风港留下的旧格挡不另算。"},{"id":"Q07","title":"把减伤转成爆发","ask":"虚弱能不能留下来？","feed":["C10","C12","U06","U19","R15"],"use":["U01","R07","R21","C05","R02"],"links":"人工制品、苦无、空心龙角","why":"霜牙接裂冰，给目标挂虚弱和易伤。带薄冰时，第一次成功挂虚弱还能加敏捷。","alt":"人工制品按次抵挡。升级的化雪一次挂两层，只会消耗一层人工制品。先用吹雪破掉再接多段。"},{"id":"Q08","title":"多段需要什么","ask":"加力量、挂易伤，还是只求打够三张？","feed":["C04","U01","U25","U31","R19","R15"],"use":["C05","U13","R02","R03","R06","R08"],"links":"手里剑、打击木偶、空心龙角","why":"白虹贯日每层易伤多打一段，最多七段。抢白可凑晨练需要的第二张攻击，后续每一击都能吃力量。","alt":"飞剪多段只算一次出牌。遇到荆棘先看掠雪或借势，或改用白龙形态和白龙过隙。"},{"id":"Q09","title":"手牌太杂","ask":"主动弃手牌与整理抽牌堆能否分清？","feed":["C15","U05","U26","U30","U20","C09"],"use":["U30","C09","U12","U21","R12"],"links":"小银秤、逆水梭、倒流沙","why":"换鳞先抽两张，再丢技能触发风读。回钩找回丢掉的技能，下轮还多抽一张。照夜从牌顶送进弃牌堆不触发风读。","alt":"能量充裕且没有弃牌奖励时，换成蜕衣、细嚼慢咽，直接减少本场要再抽到的废牌。"},{"id":"Q10","title":"怕关键牌晚一轮","ask":"是现在找到，还是保证下轮起手？","feed":["C09","U21","C13","U20","U15","R16"],"use":["C01","U04","C06","U09","R14"],"links":"逆水梭、倒流沙、额外洗牌","why":"退潮收笔同时找回攻击、留下爪结。半句话把重牌压顶，倒悬能接两张。若第一张会抽走第二张，就只会自动打出一张。","alt":"顶牌会被提前抽走。真想跨过一轮留到手上，就用折返或留一手。"},{"id":"Q11","title":"把牌带到对的回合","ask":"是留好牌，还是让保留本身产生收益？","feed":["C11","U18","U07","R13","R23"],"use":["R02","U04","R05","U32","R23"],"links":"压信石、符文金字塔、明日酿","why":"转意后重读自己能留一张攻击。留一手还能替你拿格挡。等下回合先打易伤，再用保留的白虹贯日吃重放。","alt":"金字塔让牌留在手里，只有实际保留才触发重读。留白下轮多抽两张，手牌上限要给它留空。"},{"id":"Q12","title":"打到第几张","ask":"需要低费攻击、技能，还是任意0费？","feed":["C03","C16","C18","U05","U20","T01"],"use":["U08","U31","R22","R24","C20"],"links":"开信刀、手里剑、两面印、天鹅绒颈圈","why":"鳞雨加两张落鳞是三张技能，但只提供两次零费。抢白是一次零费和一次攻击，能接侧身。","alt":"有张数上限时改拿压风或伏山。额外尾击不会占一次打出，多段也不多计。"},{"id":"Q13","title":"重牌越来越多","ask":"打不起，找不到，还是打完断牌？","feed":["C04","C08","C19","U06","U10","R02","R26"],"use":["U24","U33","R19","R14","A02"],"links":"异蛇之眼、棱彩宝石、十字弓","why":"先让低费格挡给裂谷减费。原费仍是3，付0时也能触发腹稿或一字千钧，并满足余响打击。","alt":"昂贵牌虽多却抽不到时，先补检索与保留。别再添一张要先花两费的能力。"},{"id":"Q14","title":"下回合想怎么起手","ask":"现在想收笔的牌，和下回合想打的牌搭吗？","feed":["B03","B04","U13","U21","C17","U16","C10"],"use":["C01","C03","U17","R01","R20","U35","C02","C06","R03","R23","R26"],"links":"六瓣结、双生龙结、褪色书签","why":"翼下藏锋留爪。用追问起手记一次续写，用霜镜转意可抽牌防守。及早打出白龙形态，之后两种选择都能让下次解结更强。","alt":"需要眼前格挡时可以改结。白龙形态单独打满三费也会兜底留爪，不会触发长夜将尽的收笔加力。"},{"id":"Q15","title":"这场要打很久","ask":"成长靠重复小动作，还是持续积累？","feed":["C10","C18","U07","U14","U16","U34"],"use":["U28","U29","U32","R08","R18","R21","R20","R25","R03","R26"],"links":"苦无、手里剑、空心龙角","why":"白龙形态只算变身后的解结。先续写两次、转意一次，再转意时普通版挡8。若刚刚才变身，这次只挡2。续写的群伤可绕开多段攻击反制。","alt":"掉书袋要到下轮才发鳞，长夜将尽到收笔才加力。短战别让第一轮都用来铺能力。"},{"id":"Q16","title":"下间房有一群怪","ask":"第一轮要全打，还是来得及铺能力？","feed":["U25","C18","U06","R15","U16"],"use":["C02","U02","U28","R03","R04","R07","R24"],"links":"开信刀、蜕下的尾尖、天鹅绒颈圈","why":"最早只要一张扫尾就能清残血。化雪接扫尾时，每个实际命中的目标都能吃到易伤。已能打出落鳞时，再考虑绕梁。","alt":"敌人两轮就能收掉，先补便宜群攻。需要反复清杂兵时，逆鳞或吞云吐雾更值启动费。"},{"id":"Q17","title":"要扛首领重击","ask":"单次重击、多段，还是接连两回合？","feed":["U27","U19","R11","U16","R17","A01"],"use":["U03","U10","R04","U28","C08"],"links":"人工制品、符文金字塔、压信石","why":"白息压多段，龙眠存下结算当时的格挡，还能接借势。存好之后，哪怕这一轮格挡被打空，下轮也能拿到。","alt":"避风港只留用剩的格挡，龙眠会另存一份。相同的盾可以先用来接重击，再用下回合那份打溃堤。"},{"id":"Q18","title":"联机时帮谁出牌","ask":"还能立刻动手，还是下个回合才用得上？","feed":["C13","U16","C16","C07","U27"],"use":["M01","M02","M03","M04","M05"],"links":"仅联机、队友行动状态、手牌上限","why":"队友能马上动，就用抛绳让对方抽牌，自己拿落鳞。队友已经收手，改用接力约定下一轮。缺防时可用遮雨或同舟。","alt":"指路要等其他队友命中才挂易伤。同舟固定给存活队友各7挡，每轮一次，彼此触发也不会无限来回。"}],"items":[{"id":"L01","name":"六瓣结","kind":"遗物","rarity":"初始","source":"随留白开局","effect":"以攻击或技能收笔，分别留爪结或翼结。下回合第一张主动攻击或技能解结。同类续写，爪追加4伤害或翼获得4格挡。异类转意，抽1张。","example":"翼下藏锋用技能留爪结。下回合追问先打7和4，再补4点尾击。","limit":"首回合空结。每回合最多响应一次。全回合无有效牌则旧结消散。","flavor":"你只管往前走，我记得回去的路。"},{"id":"L02","name":"双生龙结","kind":"遗物","rarity":"先古","source":"欧洛巴斯之触替换六瓣结","effect":"继承六瓣结。续写时，再将1张落鳞加入手牌。转意时，再获得1点能量。","example":"续写给的鳞能供细嚼慢咽，转意的能量能打刚抽到的牌。","limit":"替换后只保留一个监听者。落鳞须手动打出才改收笔。禁止抽牌时照常回费。","flavor":"两个线头，一端在我手里。"},{"id":"L03","name":"蜕下的尾尖","kind":"遗物","rarity":"普通","source":"留白普通遗物池","effect":"每场战斗第一次攻击续写时，把4点尾击改为对所有存活敌人各造成4点伤害。","example":"追问先集中处理主目标，尾击顺手补全场。","limit":"替换原尾击。主目标已死仍可打其余敌人。单体战没有额外伤害。","flavor":"它还会自己动。别塞进枕头。"},{"id":"L04","name":"褪色书签","kind":"遗物","rarity":"罕见","source":"留白罕见遗物池","effect":"每场战斗第一次转意时，获得1点能量。","example":"抢白起手后可把多出来的费用交给压风。","limit":"和双生龙结分别结算，首次转意合计多2能量。","flavor":"那一页翻得太勤，连墨都掉了。"},{"id":"L05","name":"小银秤","kind":"遗物","rarity":"罕见","source":"留白罕见遗物池","effect":"在你的出牌阶段，首次主动丢弃或消耗牌时，获得4点格挡。每回合一次。","example":"振翼丢牌、蜕衣烧牌和落鳞自耗均可启动逆鳞。","limit":"两种条件共用一次。回合末弃牌、牌顶筛选和虚无不算。","flavor":"秤盘两头，一边是纸，一边是雪。"},{"id":"L06","name":"逆水梭","kind":"遗物","rarity":"稀有","source":"留白稀有遗物池","effect":"每回合首次将弃牌堆中的牌直接移回手牌或牌堆顶时，获得1点能量。","example":"退潮置顶赚费，故纸堆回收两张也只赚一次。","limit":"普通洗牌、复制、抽牌和回手失败不触发。先置位再回费。","flavor":"我曾用它从瀑布底下捞回一行字。"},{"id":"L07","name":"两面印","kind":"遗物","rarity":"稀有","source":"留白稀有遗物池","effect":"每回合你主动打出至少2张攻击和2张技能后，抽2张牌。每回合一次。","example":"削鳞、鳞雨、落鳞与抢白仅花2费就能完成。","limit":"按实际主动打牌计，重放、多段和自动牌不增加计数。","flavor":"翻过来看看。这边也盖过章。"},{"id":"L08","name":"空心龙角","kind":"遗物","rarity":"稀有","source":"留白稀有遗物池","effect":"每场战斗在你的出牌阶段累计消耗第3张牌时，获得2点力量与1点敏捷。","example":"抖落烧两张再自耗，立刻为多段攻击和落鳞提供成长。","limit":"一场一次。回合末虚无不算，消耗来源可来自其他颜色。","flavor":"风一吹，就有人在极远的地方答话。"},{"id":"L09","name":"压信石","kind":"遗物","rarity":"商店","source":"留白商店遗物池","effect":"每场战斗首回合结束时，可选择至多2张手牌，使其在本回合保留。","example":"留下一张进攻和一张防守，次回合兼容重读与枕书。","limit":"在保留检查前选牌。虚无仍遵守原版顺序。跳过时也消耗本场机会。","flavor":"一块很普通的石头。是你第一次送我的。"},{"id":"L10","name":"半张船票","kind":"遗物","rarity":"事件","source":"专属事件中把笔递给她","effect":"进入下一个休息处时额外回复8点生命，翻到背面读信，此后失效。","example":"可照常锻造。给不愿删牌或改动附魔的人一个有代价的等待选项。","limit":"仅一次，满血也翻面。没有后续休息处时只在结局展示信，不补生命。","flavor":"背面写着两个人的名字。"},{"id":"P01","name":"鳞光露","kind":"药水","rarity":"普通","source":"留白普通药水池","effect":"战斗中将2张落鳞+加入手牌。","example":"可分开挡两次，也能拿去丢弃或消耗。","limit":"饮用不解结，手动打鳞才解。预览空位，溢出依原版。","flavor":"瓶底有两片小小的月亮。"},{"id":"P02","name":"倒流沙","kind":"药水","rarity":"罕见","source":"留白罕见药水池","effect":"战斗中从弃牌堆选择1张牌加入手牌。它本回合少耗1点能量。","example":"回收跨色攻击或防御，能触发逆水梭。","limit":"弃牌堆空或手牌已满时不可用。X费不减，减费最低为0。","flavor":"沙粒升到瓶口就停住了。"},{"id":"P03","name":"明日酿","kind":"药水","rarity":"稀有","source":"留白稀有药水池","effect":"本回合结束时可保留至多3张手牌。下回合开始时获得2点能量。","example":"把白虹、易伤和防御一起带到首领重击回合。","limit":"使用时登记下一回合，保留选择在回合末处理。额外回合也算下回合。","flavor":"喝下去之后，先醉的是明天的你。"}],"decks":[{"id":"D1","facing":"第一幕，下一战有三名小怪","cards":["B01","B01","B01","B01","B02","B02","B02","B02","B03","B04","C07","C08","C20","C16"],"relic":"六瓣结","choice":"拿扫尾。若敌人各有6点生命，第一轮就能清场的起手从34.3%升到56.2%。","pass":"暂时不拿第二张掠雪。若改打单体、要抢19点伤害，那一张就能把达标率从50.0%提到66.6%。","switch":"遇到一轮要挡12的敌人时，考虑第二张贴地。抽到细嚼慢咽后，削鳞产生的落鳞又可以换抽3张。"},{"id":"D2","facing":"多目标房，已有开信刀","cards":["B01","B01","B02","B02","B02","B03","B04","C02","C07","C18","C12","U02","U28","U23","U20","U06"],"relic":"六瓣结、开信刀","choice":"鳞雨和两片落鳞能凑出开信刀的三张技能。绕梁正好把两片鳞的消耗变成第二轮群攻。","pass":"第二张逆鳞起效慢。下一战若两回合就结束，不为它加厚牌组。","switch":"遇颈圈时优先打压风。鳞雨只出一张落鳞启动消耗，另一片可以交给细嚼慢咽。"},{"id":"D3","facing":"缺点杀，弃牌堆已有追问","cards":["B01","B01","B02","B02","B03","B04","C01","C05","C10","C11","C13","C15","U01","U08","U18","U21","U35","R02","C12"],"relic":"六瓣结、褪色书签","choice":"退潮能把追问送到顶端并留爪结。若需要虚弱，下一回合改用吹雪起手，同样有收益。","pass":"没见到好攻击时不先囤第二张退潮。","switch":"力量少也可走霜牙、裂冰、飞剪。抽到重读后，折返又能把白虹带到下一轮。"},{"id":"D4","facing":"负面牌多，防守开始跟不上","cards":["B01","B02","B02","B03","B04","C07","C10","C14","C15","C18","U03","U14","U16","U23","U29","R08","R16","R18"],"relic":"六瓣结、小银秤","choice":"抖落和蜕衣能把受伤换成当下的防守。能稳定消耗后再让旧誓承担输出。","pass":"还没有消耗手段时，龙骨长城会连续几个回合给零格挡。","switch":"若没有旧誓，借势也能吃旧伤成甲给的格挡。遇去消耗附魔先看是否会断掉第三次消耗。","extra":"受伤×1"},{"id":"D5","facing":"首领多段重击，保留资源","cards":["B01","B01","B02","B02","B03","A01","C05","C11","C12","C16","U01","U07","U18","U19","U24","U25","U27","R02","R17","R21","R23","U16","U03"],"relic":"六瓣结、压信石","choice":"保留白虹等易伤。敌人要多段重击时，白息与虚弱比继续加爆发更有用。","pass":"不把符文金字塔当作重读的触发器。已有留牌手段时也要防手满。","switch":"没有白虹时，保留飞剪仍有用。把越冬或避风港留下的格挡交给借势，也能填伤害缺口。","plus":["R02"]},{"id":"D6","facing":"先古与跨色，能量充裕","cards":["B01","B01","B02","B02","B03","B04","C09","C11","C12","C15","C16","C19","U06","U10","U15","U24","U33","R01","R14","A02"],"relic":"六瓣结、棱彩宝石","choice":"棱彩宝石多给一费。打出魔典给的未完之书+和压风，次回合可用免费压风续写，也可先耸肩无视转意。","pass":"握有充足能量时，少拿只补能量的牌。外色候选优先能立刻补虚弱、过牌或单体输出的牌。","switch":"回钩能把1费的耸肩无视送回牌顶。它自己挡8抽1，若以它解爪结，则共抽2张。外色牌也能以技能收笔。","extra":"铁甲战士的耸肩无视×1","plus":["A02"]},{"id":"D7","facing":"薄牌检验，抽牌比能量多","cards":["C16","C03","R16","R16","R24"],"relic":"六瓣结","choice":"这是刻意压缩到极端的测试残局。假设能力已铺，重复使用贴地、抢白、回信。","pass":"不能拿它当成按图搜两张稀有牌的爬塔路线。多一张状态牌就可能抽不齐。","switch":"未完成压缩时，回信配合削鳞、细嚼慢咽照样能找关键牌。对禁抽与出牌上限分别做反例。"}],"events":[{"id":"BRAIN_LEECH","title":"脑蛭","area":["共享"],"model":"BrainLeech","kind":"牌池","role":"本色与无色奖励来自不同池。","test":"选本色时检查三档常规牌，切到无色后不应强行塞入留白牌。用无色攻击也能解爪结。"},{"id":"CRYSTAL_SPHERE","title":"水晶球","area":["共享"],"model":"CrystalSphere","kind":"流程","role":"诅咒与预知地图沿用原事件。","test":"得到的诅咒可供蜕衣尝试消耗，回合结束仍不能写结。核对地图线索读档后保持。"},{"id":"DOLL_ROOM","title":"玩偶室","area":["共享"],"model":"DollRoom","kind":"流程","role":"保留原版玩偶候选与生命代价。","test":"受损后再选玩偶，不能触发战斗中才生效的鳞、格挡与耗牌收益。"},{"id":"FAKE_MERCHANT","title":"商人？？？","area":["共享"],"model":"FakeMerchant","kind":"流程","role":"假商店会转入事件战斗。","test":"核对战斗开始空结、一次性遗物重置，以及假货打击木偶与真品识别同一标签。"},{"id":"MUSEUM_OF_TORTURE","title":"酷刑博物馆","area":["共享"],"model":"MuseumOfTorture","kind":"流程","role":"随机展品中可能有拇指夹、黑曜石钳子或苦痛项圈。","test":"拇指夹让同一次攻击指令的飞剪加一段。苦痛项圈在精英战开场给全体2层虚弱，第一张裂冰即可挂易伤。带诅咒离开后，战斗中的消耗不永久删牌。"},{"id":"POTION_COURIER","title":"药水快递员","area":["共享"],"model":"PotionCourier","kind":"药水池","role":"随机罕见药水会合并角色与共享池。","test":"用固定候选验证倒流沙可以入池，鳞光露和明日酿不能出现在罕见专选。"},{"id":"RANWID_THE_ELDER","title":"长者兰伟德","area":["共享"],"model":"RanwidTheElder","kind":"遗物池","role":"献出药水或随机可交易遗物。","test":"交出倒流沙后槽位清空。六瓣结、双生龙结与半张船票不进可交易候选。"},{"id":"RELIC_TRADER","title":"遗物交换商","area":["共享"],"model":"RelicTrader","kind":"遗物池","role":"各人至少5件可交易遗物才满足入口，各抽至多3件候选。","test":"换走小银秤后主动弃牌不再给4格挡。测试4件、5件边界及交易后读档。"},{"id":"ROOM_FULL_OF_CHEESE","title":"满屋芝士","area":["共享"],"model":"RoomFullOfCheese","kind":"牌池","role":"从8张普通牌中取2张。","test":"只取常规普通牌，查无基础、先古和衍生。可同选削鳞与蜕衣，当场获得两种用法。"},{"id":"SELF_HELP_BOOK","title":"自助指南","area":["共享"],"model":"SelfHelpBook","kind":"附魔","role":"按攻击、技能和能力分别检查对应附魔。技能路线的灵巧还要求能直接获得格挡。","test":"可附魔的侧身为正例，鳞雨只生成落鳞，不通过这项检查。无能力时禁用对应选项。收笔改结不改变牌型。"},{"id":"SLIPPERY_BRIDGE","title":"滑脚木桥","area":["共享"],"model":"SlipperyBridge","kind":"删改","role":"检查可移除条件、重抽排除及候选不足时的回退。","test":"核对永恒牌不可移除。若失去最后一张翼下藏锋，刷新古老牙齿资格。"},{"id":"STONE_OF_ALL_TIME","title":"永恒之石","area":["共享"],"model":"StoneOfAllTime","kind":"附魔","role":"交药水或为攻击附魔。","test":"使用鳞光露做交易只移除药水，不在非战斗中生成落鳞。检查多段攻击附魔预览。"},{"id":"SYMBIOTE","title":"共生体","area":["共享"],"model":"Symbiote","kind":"附魔","role":"攻击附魔或变化。","test":"佯攻仍属攻击，翼下藏锋仍属技能。若选择变化，旧牌的收笔特性不附到新牌上。"},{"id":"TEA_MASTER","title":"茶艺大师","area":["共享"],"model":"TeaMaster","kind":"流程","role":"茶效果按原事件结算。","test":"所选茶的遗物效果与压信石并存，核对开局加成与回合结束保留的先后顺序。"},{"id":"THE_FUTURE_OF_POTIONS","title":"药水的未来？","area":["共享"],"model":"TheFutureOfPotions","kind":"牌池","role":"按药水稀有度及抽中的牌型给3张已升级候选。普通不抽能力。","test":"检查普通攻技、罕见与稀有攻技能共8格，每格至少3种。遗物与衍生均不得混入。"},{"id":"THE_LEGENDS_WERE_TRUE","title":"传说是真的","area":["共享"],"model":"TheLegendsWereTrue","kind":"药水池","role":"药水分支使用合并池，藏宝图沿用原路线。","test":"药水满槽时走原版取舍，不挤掉已有药水。地图分支不修改首回合状态。"},{"id":"THIS_OR_THAT","title":"这个还是那个？","area":["共享"],"model":"ThisOrThat","kind":"流程","role":"在诅咒加遗物与损血加金币间取舍。","test":"选择拿诅咒后，抖落可将它转成战斗资源。获得遗物不得绕过稀有度。"},{"id":"WAR_HISTORIAN_REPY","title":"战史学家 付袭","area":["共享"],"model":"WarHistorianRepy","kind":"流程","role":"延续灯火钥匙事件链。","test":"有钥匙与无钥匙各检查一次。交钥匙后只移除该任务物品，船票状态不变。"},{"id":"WELCOME_TO_WONGOS","title":"欢迎来到旺购百货","area":["共享"],"model":"WelcomeToWongos","kind":"遗物池","role":"售价与可售遗物按原版过滤，另有随机降级。","test":"普通位测蜕下的尾尖，稀有位测逆水梭。随机降级后费用及数值都还原，不能卖初始和先古物。"},{"id":"BATTLEWORN_DUMMY","title":"战痕累累的训练假人","area":["荣耀"],"model":"BattlewornDummy","kind":"药水池","role":"事件战测试药水、随机升级和遗物三种战后奖励。","test":"短战与长战均从空结开始，升级两张时不能抽到战斗中生成的落鳞。"},{"id":"GRAVE_OF_THE_FORGOTTEN","title":"遗忘之墓","area":["荣耀"],"model":"GraveOfTheForgotten","kind":"附魔","role":"取得腐朽并选灵魂之力可移除一张合格牌的消耗。另一项遗忘之魂关注消耗。","test":"去掉偷闲或登云梯的消耗后会有薄牌组循环，见回合推演。遗忘之魂与回合末虚无另测，小银秤只认出牌阶段。"},{"id":"HUNGRY_FOR_MUSHROOMS","title":"蘑菇饥渴","area":["荣耀"],"model":"HungryForMushrooms","kind":"流程","role":"蘑菇分支给予自身专属物品。","test":"选完到下一场战斗确认事件物品和留白遗物都可见，消耗记录按战斗清空。"},{"id":"REFLECTIONS","title":"镜中倒影  影倒中镜","area":["荣耀"],"model":"Reflections","kind":"删改","role":"复制整副牌组或先降后升。","test":"复制两张翼下藏锋后，古老牙齿只变第一张合格实例。检查升级、附魔、保留标记互不串联。"},{"id":"ROUND_TEA_PARTY","title":"圆桌茶会","area":["荣耀"],"model":"RoundTeaParty","kind":"流程","role":"生命门槛及喝茶分支由原事件处理。","test":"各人当前生命11与12时核对入口。回血不等于进入休息处，不消费船票。"},{"id":"SHRINE_OF_THE_WARLORD","title":"战将神龛","area":["荣耀"],"model":"ShrineOfTheWarlord","kind":"跨色","role":"原事件给武器、防具或带代价的遗物。","test":"主动打出的外来攻击或技能按实际类别响应。笨拙不解结，越过虚无阶段不触发小银秤。"},{"id":"THERMAE_NONUPEIPE","title":"诺奴佩普的浴场","area":["荣耀"],"model":"ThermaeNonupeipe","kind":"流程","role":"检查交钱、受伤和负面牌分支。","test":"多张愧疚可给换骨提供材料。离开战斗后这些牌仍在，不能永久净化。"},{"id":"TINKER_TIME","title":"打造时间","area":["荣耀"],"model":"TinkerTime","kind":"跨色","role":"自制牌采用最终的攻击、技能或能力类型。","test":"三种造物逐一试，自动打出的内层牌不能抢收笔。未完之书复制时要保留定制参数。"},{"id":"TRIAL","title":"审判","area":["荣耀"],"model":"Trial","kind":"牌池","role":"判决可触发多次卡牌奖励、升级或变化。","test":"连续两次选牌各走角色池。诅咒和变化加入主牌组后读档，检查事件阶段不重复。"},{"id":"AMALGAMATOR","title":"熔合者","area":["巢穴"],"model":"Amalgamator","kind":"标签","role":"每人需至少2张可移除的基础打击和2张可移除的基础防御。","test":"只认打击与防御。非基础叩门打击、余响打击不能替代材料。验证仅1张时不出现。"},{"id":"BUGSLAYER","title":"害虫杀手","area":["巢穴"],"model":"Bugslayer","kind":"跨色","role":"选择事件专有卡牌。","test":"两张事件牌不进留白战后奖励池。手打看真实牌型，重复结算不可多解一次结。"},{"id":"COLORFUL_PHILOSOPHERS","title":"色彩哲学家","area":["巢穴"],"model":"ColorfulPhilosophers","kind":"颜色扩展","role":"原版颜色顺序固定六池，随机删减到最多3个颜色选项。","test":"模组在抽样前追加银紫色。用留白检查她只能取其他颜色。换角色检查银紫色至多出现一次，入选后可依次选普通、罕见、稀有牌各1张。"},{"id":"COLOSSAL_FLOWER","title":"巨大花卉","area":["巢穴"],"model":"ColossalFlower","kind":"流程","role":"逐层损血换金币或遗物。","test":"每次继续只结算本层代价。若触发生命保护，检查角色文案与下一层选择，战斗外无格挡。"},{"id":"FIELD_OF_MAN_SIZED_HOLES","title":"人形洞穴之地","area":["巢穴"],"model":"FieldOfManSizedHoles","kind":"附魔","role":"完美契合与删牌加诅咒沿用原条件。","test":"检查原版可附魔判断。若删掉两张初始特殊牌，六瓣结仍能靠普通攻击与技能工作。"},{"id":"INFESTED_AUTOMATON","title":"被寄生的自动机械","area":["巢穴"],"model":"InfestedAutomaton","kind":"牌池","role":"研究分支取能力，触碰核心分支查原始费用0且非X。","test":"用逆鳞和贴地检查正例。倾盆、临时免费裂谷、升级后才到0费的留白均不能按基础0费入选。"},{"id":"LOST_WISP","title":"迷失鬼火","area":["巢穴"],"model":"LostWisp","kind":"流程","role":"诅咒或金币分支有生命相关限制。","test":"生命不足时保留原版限制，拿到的诅咒不触发六瓣结，不能被压信石误当作已打出。"},{"id":"SPIRIT_GRAFTER","title":"灵魂嫁接者","area":["巢穴"],"model":"SpiritGrafter","kind":"跨色","role":"羽化或升级一张牌。","test":"羽化等外来牌使用原有类别。升级佯攻后只改变伤害，收笔仍留翼结。"},{"id":"THE_LANTERN_KEY","title":"灯火钥匙","area":["巢穴"],"model":"TheLanternKey","kind":"流程","role":"进入事件战、取得或放弃钥匙。","test":"验收钥匙持有状态和付袭后续。选择战斗时应重置双生龙结和褪色书签的战斗标记。"},{"id":"ZEN_WEAVER","title":"修禅织网者","area":["巢穴"],"model":"ZenWeaver","kind":"删改","role":"付费删除或获取外来牌。","test":"移除最后一张翼下藏锋不补发先古牌，开悟影响现费但不改变原费判定。"},{"id":"AROMA_OF_CHAOS","title":"混沌芳香","area":["密林"],"model":"AromaOfChaos","kind":"文案","role":"读取留白专属 aromaPrinciple。","test":"两条路线都有角色独白。变化翼下藏锋应丢失牙齿资格，升级它则保留资格和升级状态。"},{"id":"BYRDONIS_NEST","title":"多尼斯异鸟巢","area":["密林"],"model":"ByrdonisNest","kind":"跨色","role":"加最大生命或取得原事件牌。","test":"事件牌按原规则进出牌组，不加入常规奖励。确认召唤与额外动作均不改主动打牌记录。"},{"id":"DENSE_VEGETATION","title":"茂密的植被","area":["密林"],"model":"DenseVegetation","kind":"流程","role":"回复后进入事件战，或用生命换钱。","test":"战斗前先结清生命变化，第一回合不继承上一场结。另一分支不触发战后遗物。"},{"id":"JUNGLE_MAZE_ADVENTURE","title":"丛林迷宫奇遇","area":["密林"],"model":"JungleMazeAdventure","kind":"流程","role":"单人与多人使用原版分歧和生命条件。","test":"不同玩家的选择互不覆盖。联机同步时分别检验金币与生命，不能共享留白标记。"},{"id":"LUMINOUS_CHOIR","title":"冷光合唱团","area":["密林"],"model":"LuminousChoir","kind":"删改","role":"随机遗物或移除两张后取得特殊牌。","test":"删任意两张的选择中不能出现落鳞。新牌使用原有池与实际牌型。"},{"id":"MORPHIC_GROVE","title":"变形灵林谷","area":["密林"],"model":"MorphicGrove","kind":"删改","role":"每人至少100金币且有2张可变化的牌才通过入口。","test":"验证99与100金币边界。变化后用新牌真实类型，旧牌的改结效果不能残留。"},{"id":"SAPPHIRE_SEED","title":"蓝宝石种子","area":["密林"],"model":"SapphireSeed","kind":"附魔","role":"升级或附魔。","test":"对同一张特殊初始牌先升级再遇古老牙齿，核对预览与实际保留的附魔。"},{"id":"SUNKEN_STATUE","title":"沉没雕像","area":["密林","暗港"],"model":"SunkenStatue","kind":"流程","role":"密林和暗港共用同一事件。","test":"只登记一次事件标识，两个地区分别测试受伤和遗物。不能给共享事件重复加权。"},{"id":"TABLET_OF_TRUTH","title":"真理石板","area":["密林"],"model":"TabletOfTruth","kind":"删改","role":"随机或全牌组升级。","test":"检查降费型和数值型的升级各一次。已升级不能再叠数值，落鳞不在永久牌组。"},{"id":"UNREST_SITE","title":"无休之处","area":["密林"],"model":"UnrestSite","kind":"流程","role":"承受上限损失或回复。","test":"事件即便回复满血也不当作正式休息处，半张船票保留。"},{"id":"WELLSPRING","title":"泉水","area":["密林"],"model":"Wellspring","kind":"药水池","role":"删牌带入诅咒或领取随机药水。","test":"允许出现三类专属药水。删除翼下藏锋后不再把其他基础技能冒充目标。"},{"id":"WHISPERING_HOLLOW","title":"低语空谷","area":["密林"],"model":"WhisperingHollow","kind":"药水池","role":"金币换药水或失去生命变化牌。","test":"两瓶药水逐一进槽。变化后不继承旧结，检查再次打开牌组与读档。"},{"id":"WOOD_CARVINGS","title":"木雕","area":["密林"],"model":"WoodCarvings","kind":"删改","role":"两类变化会选可变化的基础牌，另一路按蛇行附魔筛选。","test":"翼下藏锋和佯攻均可作为基础牌候选。非基础打击不能仅因有打击标签入选。"},{"id":"ABYSSAL_BATHS","title":"深渊浴场","area":["暗港"],"model":"AbyssalBaths","kind":"流程","role":"升生命上限并损血，或回复。","test":"按72初始生命测试多次分支。生命改变不触发逆鳞，回复不消耗船票。"},{"id":"DROWNING_BEACON","title":"淹水灯塔","area":["暗港"],"model":"DrowningBeacon","kind":"流程","role":"发光水消耗全部手牌再抽10。另一项失去13点最大生命换菲涅耳透镜。","test":"发光水能触发旧伤成甲与白龙过隙，核对上限3次与4次。透镜可给符合原条件的侧身附魔。只生成落鳞的削鳞和鳞雨不会直接给格挡。"},{"id":"ENDLESS_CONVEYOR","title":"无尽传送带","area":["暗港"],"model":"EndlessConveyor","kind":"药水池","role":"连续购买中可获得共享药水、本色药水或无色牌。","test":"药水按合并池，随机无色牌不从留白池抽。连续购买后存档不重复结算。"},{"id":"PUNCH_OFF","title":"重拳出击","area":["暗港"],"model":"PunchOff","kind":"流程","role":"事件战或获得受伤和遗物。","test":"用细嚼慢咽消耗受伤，战后主牌组仍应有受伤。核对无战斗分支不刷新计数。"},{"id":"SPIRALING_WHIRLPOOL","title":"螺旋漩涡","area":["暗港"],"model":"SpiralingWhirlpool","kind":"标签","role":"涡旋只给合规的基础打击或防御，赋予额外重放。","test":"打击重放造成两段本体伤害，爪结仅追加一次4。佯攻和叩门打击都不符合。"},{"id":"SUNKEN_TREASURY","title":"淹水金库","area":["暗港"],"model":"SunkenTreasury","kind":"文案","role":"读取留白专属 goldMonologue。","test":"检查大小宝箱与贪婪分支，独白不泄漏键名。诅咒不能改写结。"},{"id":"DOORS_OF_LIGHT_AND_DARK","title":"光与暗的门扉","area":["暗港"],"model":"DoorsOfLightAndDark","kind":"删改","role":"删牌或升级。","test":"分别试升级翼下藏锋和删除它，检查古老牙齿预览随实例变化。"},{"id":"TRASH_HEAP","title":"垃圾堆","area":["暗港"],"model":"TrashHeap","kind":"跨色","role":"旧日遗物或卡牌归原事件。","test":"主动打出的旧日攻技能解结。特殊代价按原规则，不往留白牌池永久增项。"},{"id":"WATERFALL_OF_OBVIOUS_SECRETS","title":"明显有秘密的瀑布","area":["暗港"],"model":"WaterfallOfObviousSecrets","kind":"牌池","role":"付费分支能给随机稀有牌。","test":"按剩余金币和角色池取候选，单人无联机牌。旧物与诅咒路线不额外发稀有。"},{"id":"WATERLOGGED_SCRIPTORIUM","title":"水漫缮写室","area":["暗港"],"model":"WaterloggedScriptorium","kind":"附魔","role":"稳定附魔和生命分支沿用原判定。","test":"多张牌同时附魔后保留各自费用与收笔规则。读档验证同名不同实例。"},{"id":"WUPPY_IN_TROUBLE","title":"落难瓦皮","area":["暗港"],"model":"WuppyInTrouble","kind":"药水池","role":"分支包含同伴、受伤和药水。","test":"瓦皮自身行动不能记作玩家手动攻击，选药水时可走留白池，联机目标仍按原版。"}],"integration":[{"owner":"欧洛巴斯","item":"古老牙齿","actual":"在牌组顺序中找首张已登记的初始牌，复制升级状态和附魔后变化。","plan":"仅翼下藏锋登记 ITranscendenceCard，目标一翼遮天。1费技能的定位保留。","check":"删光后无其他合格牌则不进候选。两张时只变第一张。混色按全局顺序。附魔需复测实际兼容性。","source":"ArchaicTooth.GetTranscendenceStarterCard / ITranscendenceCard"},{"owner":"欧洛巴斯","item":"欧洛巴斯之触","actual":"取第一个初始稀有度遗物，换成对应的先古版本。","plan":"六瓣结的 GetUpgradeReplacement 返回双生龙结。只由后者结算原奖励和附加奖励。","check":"替换后主动打两攻只响应一次。与牙齿共用第三个抽选位，常规流程不会同屏给二者。","source":"TouchOfOrobas.SetupForPlayer / StarterUpgradePatches"},{"owner":"达弗","item":"尘封魔典","actual":"默认取可用先古牌并排除牙齿目标。入组时升级。","plan":"未完之书为另一张先古牌，明确实现 ITomeCard 并绑定留白。魔典正常给予2费的未完之书+。","check":"删掉翼下藏锋也能给书，绝不把一翼遮天混进来。魔典给牌，不改造已有牌。","source":"DustyTome.SetupForPlayer / ITomeCard"},{"owner":"欧洛巴斯","item":"海玻璃","actual":"按被抽到的角色命名，普通、罕见、稀有各5张，允许选零张。","plan":"外人抽到留白时显示霜鳞玻璃。所有常规牌脱离六瓣结仍有基础效果。","check":"以其他角色生成5加5加5。留白本人正常抽别人的牌池。检查单人排除联机牌。","source":"SeaGlass.Title / AfterObtained"},{"owner":"欧洛巴斯","item":"棱彩宝石与玻璃眼珠","actual":"前者可混入外色奖励，后者分档取本色牌。","plan":"留白主动打出的跨色攻击、技能均可解结和收笔。外人拿留白牌不能凭空获得六瓣结。","check":"检查同一张抢白在外人手上仍能打3。抽到换气时没有遗物也可凭收笔取得下回合能量。","source":"PrismaticGem / GlassEye"},{"owner":"涅奥","item":"涅奥的护符与树叶药膏","actual":"分别处理基础打击和基础防御的升级或变化。","plan":"只匹配 B01 与 B02，保留 B03 与 B04。","check":"护符核对各一张升级。药膏去掉一对后，牙齿目标仍在。","source":"NeowsTalisman / LeafyPoultice"},{"owner":"涅奥","item":"巨大扭蛋","actual":"从角色池中各找第一张基础打击、防御。","plan":"各登记唯一 Basic + Strike 与 Basic + Defend。","check":"增加的一对是打击和防御。不能因叩门打击排在前面而错选。","source":"LargeCapsule.GetStrikeForCharacter"},{"owner":"涅奥","item":"卷轴箱","actual":"需要至少4种普通与2种罕见，组成两个卡包。","plan":"完整常规池覆盖。早期做小样时也要满足入口条件再测。","check":"两个包各2普通与1罕见，核对不跨包重复。","source":"ScrollBoxes.IsAllowedAtNeow"},{"owner":"涅奥","item":"奥术卷轴与沉重石板","actual":"一个随机发稀有，一个从稀有候选选牌并带来受伤。","plan":"常规稀有可以落地使用，受伤为蜕衣或细嚼慢咽提供素材。","check":"无联机、先古、落鳞。不能把受伤变成本角色专属衍生牌。","source":"ArcaneScroll / HeftyTablet"},{"owner":"涅奥","item":"万花筒","actual":"从其他角色池给奖励。","plan":"跨色卡只读取持有者的本回合记录。","check":"任意外来技能可留翼结。留白进入他人候选时不附送改色遗物。","source":"Kaleidoscope"},{"owner":"达弗","item":"潘多拉魔盒","actual":"变化可移除的基础打击和防御。","plan":"满初始组应命中8张，留下佯攻与翼下藏锋。","check":"若1张打击已永恒，则仅变化7张。普通和罕见的打击不在范围。","source":"PandorasBox / CardModel.IsBasicStrikeOrDefend"},{"owner":"达弗","item":"符文金字塔","actual":"禁用手牌自动清空。","plan":"枕书与重读要求显式保留，单纯跨回合留在手上不计。","check":"分别测试只拿金字塔、折返主动保留、藏锋不露自带保留。满手时遵守原版。","source":"RunicPyramid.ShouldFlush"},{"owner":"达弗","item":"异蛇之眼与天鹅绒颈圈","actual":"变动现费或限制每回合打出张数。","plan":"零费看锁定的本次费用，高费看永久原费。落鳞会占一张，尾击不占。","check":"裂谷降到0可接余响打击且仍可触发腹稿。颈圈下执行第六张后禁止第七张。","source":"SneckoEye / VelvetChoker"},{"owner":"达弗","item":"添水","actual":"禁止正常获得药水。","plan":"专属药水同样调用原生获取流程。","check":"禁止获得时不能把药水强塞进槽。事件和商店不得绕过限制。","source":"Sozu.ShouldProcurePotion"},{"owner":"佩尔","item":"佩尔之爪","actual":"黏糊附魔按防御标签匹配，使牌获得消耗并成长。","plan":"只有防御带 Defend。附魔后的防御可接旧誓和旧伤成甲。","check":"原始4张可附魔防御全部入选，落鳞和翼下藏锋无此标签。","source":"PaelsClaw / Goopy.CanEnchant"},{"owner":"佩尔","item":"佩尔之眼","actual":"判断未主动出牌的回合并处理额外回合。","plan":"没有有效收笔时旧结自然到期，额外回合独立计数。","check":"只打能力不留结但算主动出牌。与低语耳环同持时尊重原版首轮例外。","source":"PaelsEye.AnyCardsPlayedThisTurn"},{"owner":"佩尔","item":"佩尔之泪","actual":"剩余能量可换下一回合能量。","plan":"换气的收笔能量和原奖励分别入账。","check":"记录本回合是否有余费，下一回合只各加一次，检验提前结束回合。","source":"PaelsTears"},{"owner":"佩尔","item":"佩尔的士兵","actual":"只放大符合原规则的卡牌格挡。","plan":"能放大落鳞本体。翼结固定4格挡按遗物处理。","check":"用普通防御测试卡牌来源与遗物来源分开，不能把合计再翻倍。","source":"PaelsLegion.ModifyBlockMultiplicative"},{"owner":"佩尔","item":"佩尔之牙","actual":"暂时移除牌，后续战斗陆续升级返还。","plan":"只看当前主牌组，不把被吞掉的牌当可选择目标。","check":"验证返还时恢复实体、升级和可用性。与古老牙齿分别处理。","source":"PaelsTooth"},{"owner":"特兹卡塔拉","item":"营养汤","actual":"基础打击附魔余烬，变为0费并获得永恒。","plan":"只匹配打击。可接风眼、余响打击和晨练。","check":"检查永恒不能被熔合者和魔盒当作可移除材料。","source":"NutritiousSoup / TezcatarasEmber"},{"owner":"特兹卡塔拉","item":"美味饼干","actual":"升级4张牌。外观随角色而变。","plan":"沿用原版升级逻辑，用 CustomYummyCookie 换成短角被咬了一口的龙形小饼。大小图独立导入。","check":"升级候选不足4张走原版。图片制作前保留回退，不交付空资源。","source":"YummyCookie / CustomCharacterModel"},{"owner":"特兹卡塔拉","item":"大～抱抱","actual":"移除4张牌，重洗时加入煤灰。","plan":"给薄牌组提供新的清理负担。","check":"用蜕衣处理煤灰后再洗牌，检查循环仍会受污染。","source":"BiiigHug"},{"owner":"特兹卡塔拉","item":"玩具盒","actual":"蜡制遗物可融化。","plan":"蜡制副本失效时必须停止其触发，不能靠全局常驻状态继续给奖励。","check":"测褪色书签和逆水梭各融化一次。","source":"ToyBox"},{"owner":"诺奴佩普","item":"钻石头冠","actual":"开局格挡可带到第二回合。","plan":"为借势、掠雪、溃堤提供现成格挡。","check":"失去的格挡不参与换算，按打出时当前数值计算。","source":"DiamondDiadem"},{"owner":"诺奴佩普","item":"华美手镯","actual":"部分牌第一次打出会额外抽牌。","plan":"与转意、余响打击各自按原条件发牌。","check":"手牌接近上限时逐次检查，不能把额外抽牌算作主动出牌。","source":"BeautifulBracelet / Swift"},{"owner":"坦克斯","item":"十字弓","actual":"本色随机攻击，本回合免费。","plan":"生成后主动打出可解结。原费和花费分开，X费依原版。","check":"自动生成不等于自动打出。核对首张牌、零费、重放三项。","source":"Crossbow"},{"owner":"坦克斯","item":"利爪","actual":"把若干卡牌变化为撕咬。","plan":"变化后的攻击按原牌型解结，与旧实体登记彻底分开。","check":"不继承佯攻留翼结的规则。","source":"Claws"},{"owner":"瓦库","item":"小提琴","actual":"每回合起手多抽2张，回合中不能再抽牌。","plan":"转意仍成立，抽不到牌时不补发。褪色书签与双生龙结照常回费。","check":"区分抽牌、直接从弃牌堆取回、生成落鳞，禁止把后两者写成抽牌。","source":"Fiddle.ShouldDraw"},{"owner":"瓦库","item":"低语耳环","actual":"首回合由瓦库自动操作。","plan":"自动打出的牌不解结、不记收笔、不录入未完之书。","check":"次回合第一张主动牌不能凭空触发续写。自动选牌用游戏的选择上下文。","source":"WhisperingEarring / CardPlay.IsAutoPlay"},{"owner":"瓦库","item":"音乐盒","actual":"本回合第一张攻击生成一张虚无复制品。","plan":"复制进手不触发。亲手打出的复制品是新的一次主动出牌。","check":"区别于原地重放。若复制的是书的临时回声，要继承防重录标记。","source":"MusicBox"},{"owner":"瓦库","item":"选择悖论与宝石面具","actual":"战前拿保留牌或从抽牌堆取一张能力免费打出。","plan":"主动使用能力不解结也不改写收笔，仍占真实出牌次序。","check":"打能力后破晓不再算本回合第一张，追问仍可解爪结。","source":"ChoicesParadox / JeweledMask"},{"owner":"通用","item":"打击木偶与士兵炖汤","actual":"按 Strike 标签加伤或重放。","plan":"打击、叩门打击、余响打击有标签，佯攻没有。","check":"士兵炖汤重放只解一次结，叩门打击本体抽牌按重放次数执行。","source":"StrikeDummy / SoldiersStew"},{"owner":"通用","item":"开信刀","actual":"同回合每3张技能对全体造成5点伤害。","plan":"鳞雨和手动打出的两张落鳞正好触发一轮。","check":"附加吞云吐雾时是两笔伤害。打出三次，消耗两次，解结至多一次。","source":"LetterOpener"},{"owner":"通用","item":"手里剑、苦无与精致折扇","actual":"同回合打出3张攻击分别带来力量、敏捷或格挡。","plan":"多段仍是一次打牌。保留原版对重放的判断，额外尾击不算攻击牌。","check":"回雪打三段只有一次打牌计数。第三张攻击后检查折扇能否引发逆鳞。","source":"Shuriken / Kunai / OrnamentalFan"},{"owner":"通用","item":"大帽子与幽灵种子","actual":"大帽子寻找虚无牌，幽灵种子改变基础攻防。","plan":"本色池提供掀帘与袖中风两种天然虚无。幽灵种子不改变改结牌。","check":"虚无在回合末未打出时消耗，不计入主动消耗奖励。","source":"BigHat / GhostSeed"},{"owner":"通用","item":"攻击、技能、能力药水与欧洛巴斯之酸","actual":"按类型从可生成牌中取战斗实例。","plan":"保证三型都有独立可用牌，按原版过滤，不主动把先古牌注入随机生成。","check":"每种普通类型药水能给3种选项。欧洛巴斯之酸按三类各取1。","source":"AttackPotion / SkillPotion / PowerPotion / OrobicAcid"},{"owner":"通用","item":"骇人头盔与象牙麻将牌","actual":"前者在本次费用值至少为2的牌结算前给4格挡。后者在至少为3的牌结算后返1能量。","plan":"空格挡时，2费掠雪会先拿到4格挡，随后打出19。付0的裂谷仍能触发腹稿。","check":"分别按费用值0、2、3测试。不能把牌的永久原费或实际扣款直接当作本次费用值。","source":"IntimidatingHelmet / IvoryTile"},{"owner":"通用","item":"拇指夹","actual":"同一次攻击指令的命中次数大于1时增加一次。","plan":"飞剪和白虹贯日用多段指令。追问额外的一段与掠雪的加伤区分，尾击属于遗物。","check":"飞剪从两段到三段。单段攻击触发尾击不能冒充多段。普通化雪加白虹+对无人工制品目标打四段，化雪+对应五段。","source":"Thumbscrew.ModifyAttackHitCount"},{"owner":"通用","item":"怀表","actual":"上回合出牌至多3张时，多抽3张起手。","plan":"手中多余的落鳞即使免费也未必要打。保持第3张收笔与多打一次各有收益。","check":"出三张后停手，再用相同起手多打一张落鳞。核对下回合结与抽牌数。","source":"Pocketwatch.ModifyHandDraw"},{"owner":"通用","item":"菲涅耳透镜与灵巧","actual":"透镜会为合格的新牌附加灵巧，灵巧另查直接获得格挡的标志。","plan":"区分原版GainsBlock与设计用途“格挡”。侧身直接给格挡。鳞雨、削鳞只生成衍生牌。","check":"核对新增卡和奖励预览一致。禁止给只间接产鳞的牌错误标记，比较直接给格挡的落鳞本身。","source":"FresnelLens / Nimble.CanEnchant"},{"owner":"通用","item":"发光水与苦痛项圈","actual":"发光水先消耗手牌，再抽10。苦痛项圈在精英战开场给全体2层虚弱。","plan":"分别接旧伤成甲与白龙过隙、裂冰与雪盲，原版就可以提供关键条件。","check":"消耗五张时，格挡奖励最多三次，伤害奖励最多四次。精英与普通战分别测试开局虚弱。","source":"GlowwaterPotion / TormentousCollar"},{"owner":"建筑师","item":"终局对话与攻击演出","actual":"终局不允许通用角色对话兜底，读取角色的攻击特效列表。","plan":"给建筑师4组全行带重复后缀的专属对白。实现时返回非空、可加载的攻击特效列表。","check":"检查初见、再见和多次通关。跳过动画也能正常结束。","source":"TheArchitect / GetArchitectAttackVfx"}],"traces":[{"title":"一手牌走进攻","state":"空结，3能量。手中有削鳞、掠雪、细嚼慢咽、侧身、防御。","order":"削鳞，落鳞，掠雪。","result":"单体25，格挡3。收笔留爪。","why":"先拿3格挡才能让掠雪从14提高到19。落鳞在这里是一张免费防御。"},{"title":"一手牌走防守","state":"上一行的同一手牌。敌人本轮准备打10。","order":"削鳞，细嚼慢咽先抽3张再选落鳞消耗，侧身。","result":"单体6，格挡10，抽3张。收笔留翼。","why":"侧身看见之前的削鳞，合计挡10。也可以烧刚摸到的废牌，把落鳞留在手里。"},{"title":"一费打群怪","state":"空结，已铺逆鳞与吞云吐雾，有开信刀。","order":"鳞雨，两次手动落鳞。","result":"每敌19，格挡6。花1费，返1费。","why":"三张技能触发5点开信刀和9点吞云吐雾。第一次格挡另打5点逆鳞。"},{"title":"无稀有过渡","state":"空结，3能量。敌人无人工制品。","order":"霜牙，裂冰，飞剪。","result":"单体29，虚弱1，易伤2。","why":"霜牙8、裂冰9，裂冰命中后才挂易伤。没打技能，飞剪两段各6。若人工制品挡虚弱，这条链会断。"},{"title":"准备好下一抽","state":"上回合追问在弃牌堆，抽牌堆非空，无其他洗牌或触顶效果。","order":"退潮置顶追问并收笔。下回合先打追问。","result":"上回合格挡6，次回合单体16。","why":"退潮是技能却留爪结。追问本体7，加打5，最后独立尾击4。目标死亡后不再补打。"},{"title":"一轮内转三次","state":"空结，3能量，旧伤成甲已生效。五张手牌为削鳞、受伤、抖落、旧誓、借势。","order":"削鳞，抖落消耗落鳞与受伤，旧誓，借势。","result":"单体48，格挡20。消耗堆新增3张。","why":"抖落两次各4挡，三次旧伤成甲各4挡。五次格挡让借势打30。消耗堆从空变3张，旧誓打12，再加削鳞6。"},{"title":"两张牌的爆发","state":"空结，3能量，无力量，敌人无人工制品。","order":"化雪，白虹贯日+。","result":"单体36，格挡5，易伤1。","why":"化雪先挂易伤，再锁段数。升级白虹每段6，易伤后9，四段共36。"},{"title":"同一张鳞也会坏事","state":"翼下藏锋准备收笔，手上还有落鳞。下回合能抽到追问。","order":"不打鳞次回合先追问。对照改为先打鳞再结束。","result":"前者追问16。后者多3格挡，次回合追问7并抽1。","why":"让出9点下一轮输出，换3挡和下轮转意抽牌。若顺序可换，先出落鳞再翼下藏锋能保住爪结。"},{"title":"改结不改牌型","state":"上一回合留下翼结，偏锋已生效。","order":"翼下藏锋并结束回合。","result":"格挡15，次回合爪结。","why":"本体7，翼结4，偏锋按技能再给4。留爪是下一回合的事。"},{"title":"双生结与书签","state":"有双生龙结、褪色书签，上一轮翼结，首次转意。","order":"抢白起手，随后打万籁俱寂。","result":"共45伤，8格挡，抽1张，回2费，挂1易伤。","why":"抢白3后挂易伤，万籁俱寂两段各21。两个回费来源分别结算，只解开一个结。"},{"title":"薄牌重复出牌","state":"已铺吞云吐雾。空结，3能量。手牌贴地、抢白、回信甲。弃牌堆仅回信乙。","order":"贴地、抢白、回信，拒绝置顶。两张回信交替，最后再出贴地和抢白。","result":"4轮加2次，共14次。单体15，另全体9，格挡20。","why":"第三张技能只返一次。结算回信时它还没进弃牌堆。忽略敌方干扰和其他遗物。"},{"title":"上限或禁抽","state":"同上，只比较出牌限制的效果，固定起手。","order":"加颈圈时从4费开始。禁抽场景只改变能否抽牌。","result":"颈圈6次共2轮。禁抽3次共1轮。","why":"小提琴起手额外抽牌对整局的影响未模拟。这里只隔离回合内禁抽。"},{"title":"首洗受污染","state":"同上，另把1张无用状态放入弃牌堆。","order":"第一张回信从4张不同的牌里抽3。","result":"下一整组齐备的概率为25%。","why":"24种等概率有序结果，只有6种同时抽到回信乙、贴地、抢白。不代表整局胜率。"},{"title":"人工制品改变最优解","state":"3能量空结，敌人有1层人工制品，无易伤无虚弱。以下两条分别重置。","order":"甲为霜牙、裂冰、飞剪。乙为化雪、白虹贯日+。","result":"甲打25，乙打18并挡5。没有人工制品时分别为29和36。","why":"甲的虚弱被挡，裂冰无法给易伤。乙的易伤被挡，白虹既没有倍率也少一段。抢斩杀和防一击要分开判断。"},{"title":"同一轮换一件遗物","state":"旧伤成甲已生效。参考第6个例子，额外持有小银秤。消耗堆起初为空。","order":"削鳞，然后抖落烧掉落鳞与诅咒受伤，旧誓，借势。","result":"单体53，格挡24。无小银秤则单体48，格挡20。","why":"小银秤本轮第一次主动消耗给4挡，借势因此再多打5。抖落共消耗三张，旧伤成甲触发三次，小银秤只触发一次。"},{"title":"灵魂之力与偷闲","state":"遗忘之墓选灵魂之力去掉偷闲的消耗。手握偷闲、余响打击甲。抽牌堆空，弃牌堆只剩余响乙。腐朽在手。","order":"偷闲不置顶，余响甲花1费抽2，拿回偷闲与余响乙。换甲乙再打。","result":"理论上每两次出牌打7，返还所花的1费，关键牌回到原位。","why":"要求事件、压缩与正常抽牌。禁抽会中断，颈圈至多打六张。当前保留这个配合，需看实际成形率。"},{"title":"灵魂之力与登云梯","state":"去掉登云梯的消耗。牌堆空，手上有登云梯、两张细嚼慢咽、腐朽，可额外留着倾盆。","order":"登云梯，甲先抽晕眩与登云梯再烧腐朽。再打登云梯，乙抽新晕眩、甲与登云梯，再烧新晕眩。","result":"每两次出牌净得1费，下回合额外1费，消耗1张。空结时，连做10组可从零费打出50点倾盆群伤。","why":"细嚼慢咽先抽后烧，没带腐朽也可以直接烧刚抽到的晕眩。只在事件去消耗、可抽牌且牌堆足够薄时成立。"}],"rules":[{"key":"开局","rule":"72点生命，3能量，每回合抽5张。初始牌为4张打击、4张防御、1张佯攻、1张翼下藏锋。","veto":"这是起始提案。数值要在原版难度和首领压力下校准。"},{"key":"收笔","rule":"看本回合最后主动打出的攻击或技能。每次合格出牌覆盖旧候选，回合结束只兑现最后一张的收笔效果。","veto":"能力、状态、诅咒、任务牌、自动打出和额外重放不覆盖。只有一张时它既是起手又是收笔。"},{"key":"留结","rule":"六瓣结、双生龙结或白龙形态使攻击收笔留爪、技能收笔留翼。佯攻、霜牙、回雪反写翼，翼下藏锋、退潮、一翼遮天反写爪。半句话放回攻击牌时也反写爪。","veto":"没有收笔时旧结到期。白龙形态会补一个新爪结，不会凭空触发收笔收益。特殊收笔不改牌型，跨色拿牌不会赠送遗物。"},{"key":"续写","rule":"本回合第一个合格动作与旧结同类。爪额外尾击4，翼额外格挡4。先确认响应再结算牌本体，最后兑现一次遗物。","veto":"爪尾击优先原单体目标，已死亡则停止。无指定目标则找最低血量的可打敌人，同血按战斗位置。单独固定伤害受敌方格挡。"},{"key":"转意","rule":"首张合格牌与旧结异类，抽1。转意是否成立在该牌本体前锁定，因此霜镜可当场生效。","veto":"禁抽和手满不取消转意。尾击和额外格挡都属于遗物，不能叠力量、敏捷或自行再触发打牌。"},{"key":"白龙形态","rule":"从打出每张白龙形态后开始计数。第N次解结时，续写对所有敌人造成3×N点伤害，或转意获得2×N点格挡。升级后各为4×N、3×N。两种解结都会推进N。","veto":"变身前的解结不计，后加的形态单独起算。同次只触发一项，各层合并一次结算。自动出牌、重放、空过不解结。未收笔时补爪结，不触发收笔收益。"},{"key":"落鳞","rule":"0费衍生技能。虚无，获得3点格挡，升级为5点，消耗。手打能解结、收笔、计技能。","veto":"丢掉只进弃牌堆，被别张牌烧掉只算消耗，不会自动获得格挡。回合末因虚无离场不计出牌阶段的触发。"},{"key":"自动与重放","rule":"按打出者分开记录。只用非自动且系列首段的攻技更新起手和收笔。打到手里的复制品，亲手再打才算新动作。","veto":"首次响应和写结只做一次。重放会重复本体，明确写“此牌触发”的单次奖励只算首段。原版计数按各自钩子。"},{"key":"先后次序","rule":"破晓只看本回合是否已打出攻击。先打能力和技能不占先，先自动打出一张攻击会占先。其他注明首次某类的效果各自计数。","veto":"打出多段攻击只计一次出牌。额外回合算新回合。计数按玩家隔离，换场重置。"},{"key":"保留","rule":"保留看上回合明确获得保留并实际留在手里的牌实例。重读只认上轮满足者。","veto":"符文金字塔跳过弃牌不等于保留。结算时还要查实际保留标志，虚无按原版处理，同一张只登记一次。"},{"key":"费用","rule":"原费指当前永久升级形态的牌面费用，不含临时减费与混乱。0费触发看本次打出的费用，X即便投入0也不算。","veto":"锁定本次费用值，排除X。自动打出可能实付0而费用值仍为3。风眼判断费用值，腹稿看永久原费。"},{"key":"弃与耗","rule":"主动丢弃只认从手牌因效果进入弃牌堆。照夜只把牌从牌顶移入弃堆。清理阶段不算主动弃牌。","veto":"当前消耗堆数量可包括上轮虚无。限定主动阶段的消耗奖励不追溯它。一次消耗多张按张结算，遵守上限。"},{"key":"未完之书","rule":"记录最后一张合规非X攻技。找不到则空过。次回合给0费、虚无、消耗的战斗复制品，保留升级与合法附魔。","veto":"普通战斗克隆另加虚无和消耗。跳过本书来源及复制链，回声可解结，不可重录。独立结算临时费用、目标和重放序号。"},{"key":"段数与增伤","rule":"掠雪和借势的额外伤害加到原来一击上，借势看本轮获得正值格挡的次数。旧誓每两张消耗多一段，最多五段。多段均逐段计算力量与易伤。","veto":"化雪只在首次命中每个目标前挂一次易伤，升级一次挂两层，遇人工制品一次全挡。白虹贯日按实际易伤层数加段，最多多打四段。"},{"key":"次数与叠加","rule":"普通出牌次数含实际打出的自动牌和重放，写明“主动”时排除这两者。第3张只查恰好第3张。多张同名能力累加数值，共用对应触发时点。","veto":"强度按层相加，旧伤成甲与白龙过隙的次数上限不变。重读每层再加一次重放。未完之书每层发一份复制品，均不可再记录。"},{"key":"先铺后算","rule":"写“首次”的能力只看生效期间第一次满足的动作。晨练看本轮第二张攻击，吞云吐雾看第三张技能，错过不补发。","veto":"风读在后续首次主动弃手牌时抽牌，掉书袋从下轮发鳞。能力上场不触发它自身的原费检查。"},{"key":"手牌处理","rule":"换骨先锁定并消耗其他手牌，再按实际成功数逐张抽牌、获得格挡。抖落、剥茧按成功消耗的张数计算。细嚼慢咽先抽后烧，可选刚抽到的牌。","veto":"消耗自身只在牌的本体结算结束后发生，不算本牌选择的材料。禁抽不取消格挡。手满和选取失败沿用原版动作处理。"},{"key":"收笔代价","rule":"借来的明天每次结算先记一笔下回合能量欠款。只有最终收笔那次主动首段免除一笔，同名别张与重放的欠款仍在。","veto":"换气、伏山、越冬的收笔奖励只发一次。下回合起始手牌与能量的增减各自合计，最低为0。战斗结束清空欠款。"},{"key":"牌顶与回收","rule":"摘星、倒悬和照夜只看当前抽牌堆，不足不洗牌。倒悬可选零至两张合法非X攻技，按牌顶原序打，前一张导致后一张离堆或被禁打时跳过。","veto":"回钩和退潮没有目标仍有基础效果。回钩仅在真正把技能置顶后才预存一次抽牌。后续抽牌、洗牌和新置顶都可能改写下一手。"},{"key":"不同来源","rule":"获得正值格挡才算一次。贴地续写时自身一次，翼结另一次。侧身追加挡可另算一次。溃堤达到三次时额外打一段半盾，向下取整。","veto":"龙眠记录结算到这一刻的格挡，下一轮清盾后再给一次。避风港留存余盾不另计次数。龙眠不会自动结束回合。"},{"key":"多人","rule":"五张M牌设为仅联机。只记录个人主动出牌。队友收到格挡不会替送出者留结。","veto":"转交给其他玩家的临时牌不得携带前任持有者的结、计数或保留记录。无有效队友时不允许指定目标。"},{"key":"直接格挡","rule":"卡牌的用途“格挡”含间接收益。原版GainsBlock只登记本体能直接提供格挡的牌，包括条件格挡。","veto":"仅给落鳞、仅获得敏捷或靠持续能力给格挡的牌，不凭用途标签通过灵巧筛选。联机给队友的牌单独验收。"},{"key":"版本","rule":"基准为本机 v0.115.0 与 BaseLib v3.4.10。对照本地模型、正式模组源码和训练场。","veto":"本地契约与真实客户端分开验收。联机、先古、事件改牌和长局平衡都还要结合实际对局判断。"}],"talk":[{"id":"NEOW","name":"涅奥","ind":0,"visit":0,"rep":false,"lines":[{"speaker":"涅奥","line":"你带回了……什么……","next":"张开掌心"},{"speaker":"留白","line":"一枚扣子。上次同行的人把它缝在了我的袖口。","next":"递过去"},{"speaker":"涅奥","line":"……那就……穿好它……","next":""}],"extra":{"title":"留白","shortTitle":"留白","titleObject":"留白","description":"一条收集半句话的白龙。\n以攻击或技能收笔，在下回合续写或转意。","possessiveAdjective":"她的","pronounObject":"她","pronounPossessive":"她的","pronounSubject":"她","aromaPrinciple":"我愿意忘掉那场火。可他最后说的话，也是在火里说的。","goldMonologue":"一袋买船，一袋买帆……剩下的，够两个人在岸边吃一碗面吗？","eventDeathPrevention":"等一等。我答应过，要把信送到。","bestiaryQuote":"把尾巴画得这么短？我得再去看它一眼。","banter.alive.endTurnPing":"慢慢想。我帮你挡着。","banter.dead.endTurnPing":"……替我把话说完。","cardsModifierDescription":"留白的卡牌现在会出现在奖励和商店中。","cardsModifierTitle":"留白的卡牌","unlockText":"留白在第一次启用模组时即可选择。"}},{"id":"NEOW","name":"涅奥","ind":1,"visit":1,"rep":true,"lines":[{"speaker":"涅奥","line":"……这回……记住了多少……","next":"数一数"},{"speaker":"留白","line":"半句话。比昨天多一个逗号。","next":""}]},{"id":"NEOW","name":"涅奥","ind":2,"visit":4,"rep":false,"lines":[{"speaker":"涅奥","line":"……为什么……不问我……那个人的名字……","next":"摸摸袖口"},{"speaker":"留白","line":"万一你说了，我下次只记得名字，忘了他要去哪儿呢。","next":""}]},{"id":"DARV","name":"达弗","ind":0,"visit":0,"rep":false,"lines":[{"speaker":"达弗","line":"别踩！你右脚底下那张纸，世上就剩这一张了！","next":"抬脚"},{"speaker":"留白","line":"这字是我写的。您收它做什么？","next":"听他估价"},{"speaker":"达弗","line":"背面还有半张去海边的车票。你知道这地方离海有多远吗？","next":""}]},{"id":"DARV","name":"达弗","ind":1,"visit":1,"rep":true,"lines":[{"speaker":"达弗","line":"要不要换个新结？这儿有个金的！","next":"拉紧线头"},{"speaker":"留白","line":"您先打个死结给我看看。用您那双手。","next":""}]},{"id":"DARV","name":"达弗","ind":2,"visit":4,"rep":false,"lines":[{"speaker":"达弗","line":"你上回寄存的东西，今天赎不赎？","next":"翻找钱袋"},{"speaker":"留白","line":"多少金？","next":"等他开价"},{"speaker":"达弗","line":"一句话。那天你说等你回来再告诉我结尾。","next":""}]},{"id":"OROBAS","name":"欧洛巴斯","ind":0,"visit":0,"rep":false,"lines":[{"speaker":"欧洛巴斯","line":"白的！白的里面藏了好多颜色！","next":"摊开翅膀"},{"speaker":"留白","line":"朝左一点。阳光穿过去的时候最好看。","next":"等光穿过去"},{"speaker":"欧洛巴斯","line":"啊啊啊我看见海了！！！","next":""}]},{"id":"OROBAS","name":"欧洛巴斯","ind":1,"visit":1,"rep":true,"lines":[{"speaker":"欧洛巴斯","line":"给我一颗牙！！！","next":"露出犬齿"},{"speaker":"留白","line":"上次给过了。这次轮到你。","next":""}]},{"id":"OROBAS","name":"欧洛巴斯","ind":2,"visit":4,"rep":false,"lines":[{"speaker":"欧洛巴斯","line":"你猜我把哪一根线变成了彩虹？！","next":"指向水面"},{"speaker":"留白","line":"最短的那根。","next":"拽一拽"},{"speaker":"欧洛巴斯","line":"你怎么知道的？！","next":"给它看另一端"},{"speaker":"留白","line":"长的系着我。你拽半天，我还在原地呢。","next":""}]},{"id":"PAEL","name":"佩尔","ind":0,"visit":0,"rep":false,"lines":[{"speaker":"佩尔","line":"小龙。你的鳞片掉了。","next":"捡起来"},{"speaker":"留白","line":"送你吧。你还能把它放回去吗？","next":"把鳞按上去"},{"speaker":"佩尔","line":"再陪我坐一会儿。等它沉下去。","next":""}]},{"id":"PAEL","name":"佩尔","ind":1,"visit":1,"rep":true,"lines":[{"speaker":"佩尔","line":"又见面了。想拿走我的哪一部分？","next":"挨着它坐下"},{"speaker":"留白","line":"今天能借我靠一会儿吗？翅膀有点沉。","next":""}]},{"id":"PAEL","name":"佩尔","ind":2,"visit":4,"rep":false,"lines":[{"speaker":"佩尔","line":"你给我的鳞，还在这里。","next":"俯身去看"},{"speaker":"留白","line":"都化得只剩一点白了。","next":"轻轻碰它"},{"speaker":"佩尔","line":"不。你瞧，整片水都亮了。","next":""}]},{"id":"TEZCATARA","name":"特兹卡塔拉","ind":0,"visit":0,"rep":false,"lines":[{"speaker":"特兹卡塔拉","line":"冻坏了吧？来，把信交给我，点起来就暖和了。","next":"护住信纸"},{"speaker":"留白","line":"烤尾巴可以。这些不行。","next":"把尾尖伸过去"},{"speaker":"特兹卡塔拉","line":"哎哟，鳞片还会炸开呢！","next":""}]},{"id":"TEZCATARA","name":"特兹卡塔拉","ind":1,"visit":1,"rep":true,"lines":[{"speaker":"特兹卡塔拉","line":"张嘴，刚烤好的！","next":"咬一小口"},{"speaker":"留白","line":"怎么把我的角也捏上去了……右边这只短了。","next":""}]},{"id":"TEZCATARA","name":"特兹卡塔拉","ind":2,"visit":4,"rep":false,"lines":[{"speaker":"特兹卡塔拉","line":"你偷偷藏了一块。给谁呀？","next":"掰成两半"},{"speaker":"留白","line":"给一个从没赶上早饭的人。","next":"收进袖子"},{"speaker":"特兹卡塔拉","line":"那就再拿一块。你咬过的归你。","next":""}]},{"id":"NONUPEIPE","name":"诺奴佩普","ind":0,"visit":0,"rep":false,"lines":[{"speaker":"诺奴佩普","line":"这么长的裙摆，没有哪条路会为它让开的。","next":"提起裙角"},{"speaker":"留白","line":"磨破一寸，我就知道自己走了一寸。","next":"让她靠近"},{"speaker":"诺奴佩普","line":"好吧。我给你缝一圈新的，省得你走到半路没法数了。","next":""}]},{"id":"NONUPEIPE","name":"诺奴佩普","ind":1,"visit":1,"rep":true,"lines":[{"speaker":"诺奴佩普","line":"想好今天穿什么去死了吗？","next":"拨开白发"},{"speaker":"留白","line":"穿上次那件。血迹都洗掉了，浪费可惜。","next":""}]},{"id":"NONUPEIPE","name":"诺奴佩普","ind":2,"visit":4,"rep":false,"lines":[{"speaker":"诺奴佩普","line":"上次别在你耳边的那颗珍珠呢？","next":"指向腰间"},{"speaker":"留白","line":"穿在绳结里。漂亮的东西我总舍不得摘。","next":"解开一层"},{"speaker":"诺奴佩普","line":"那你可别数。这里头有好几颗是你的眼泪。","next":""}]},{"id":"TANX","name":"坦克斯","ind":0,"visit":0,"rep":false,"lines":[{"speaker":"坦克斯","line":"爪子！翅膀！尾巴！你有这么多武器，怎么先伸手啊？！","next":"指指他的脚"},{"speaker":"留白","line":"您踩到我裙子了。","next":"等他挪开"},{"speaker":"坦克斯","line":"好！现在再来一遍！","next":""}]},{"id":"TANX","name":"坦克斯","ind":1,"visit":1,"rep":true,"lines":[{"speaker":"坦克斯","line":"敢不敢让我先打一下？！","next":"把翅膀合上"},{"speaker":"留白","line":"可以。你要盯紧我的尾巴。","next":""}]},{"id":"TANX","name":"坦克斯","ind":2,"visit":4,"rep":false,"lines":[{"speaker":"坦克斯","line":"我把你上次那招练会了！先挡！再甩尾！","next":"看看他身后"},{"speaker":"留白","line":"然后呢？","next":"后退一步"},{"speaker":"坦克斯","line":"然后……","next":"接住飞来的斧头"},{"speaker":"留白","line":"然后记得看看尾巴上还挂着谁的东西。","next":""}]},{"id":"VAKUU","name":"瓦库","ind":0,"visit":0,"rep":false,"lines":[{"speaker":"瓦库","line":"我可以让你听见那句话的后半截。","next":"看着他的嘴"},{"speaker":"留白","line":"说来听听。","next":"再近一点"},{"speaker":"瓦库","line":"先答应我一件小事。","next":"转身"},{"speaker":"留白","line":"他可从来不用我先答应什么。","next":""}]},{"id":"VAKUU","name":"瓦库","ind":1,"visit":1,"rep":true,"lines":[{"speaker":"瓦库","line":"要不要我替你开个头？","next":"把手放到耳边"},{"speaker":"留白","line":"只许第一句。敢替我说完，我就咬你。","next":""}]},{"id":"VAKUU","name":"瓦库","ind":2,"visit":4,"rep":false,"lines":[{"speaker":"瓦库","line":"你怎么确定，那个人不是我装的？","next":"让他摊开手"},{"speaker":"留白","line":"把这根线系好。","next":"等他打结"},{"speaker":"瓦库","line":"瞧，一模一样。","next":"拆开绳结"},{"speaker":"留白","line":"他不会。十七次，每次都是我帮他系的。","next":""}]},{"id":"THE_ARCHITECT","name":"建筑师","ind":0,"visit":0,"rep":true,"lines":[{"speaker":"建筑师","line":"我已经替你写好结尾了。","next":"抬起尾尖"},{"speaker":"留白","line":"那就劳烦你，把纸翻到背面。","next":""}]},{"id":"THE_ARCHITECT","name":"建筑师","ind":1,"visit":1,"rep":true,"lines":[{"speaker":"建筑师","line":"你又带来了一封空信。","next":"打开信封"},{"speaker":"留白","line":"上面的字得对着光才看得见。","next":"向上看"},{"speaker":"建筑师","line":"这里没有太阳。","next":"张开双翼"},{"speaker":"留白","line":"所以我来开一扇窗。","next":""}]},{"id":"THE_ARCHITECT","name":"建筑师","ind":2,"visit":2,"rep":true,"lines":[{"speaker":"建筑师","line":"你打碎这堵墙，后面还有一堵。","next":"凑近裂口"},{"speaker":"留白","line":"嗯，我听到了。","next":"侧耳"},{"speaker":"建筑师","line":"听到什么？","next":"再次扬起爪子"},{"speaker":"留白","line":"潮声。","next":""}]},{"id":"THE_ARCHITECT","name":"建筑师","ind":3,"visit":3,"rep":true,"lines":[{"speaker":"建筑师","line":"你想救的人，早就把你忘了。","next":"将扣子缝回袖口"},{"speaker":"留白","line":"轮到我去认识他了。","next":""}]}],"story":{"id":"LIUBAI-AFTER_THE_SPIRE","title":"等我们出去以后","scope":"单人使用留白时，第一幕密林或暗港第7层起的普通问号候选。每局至多进入一次。","text":"墙缝里塞着一封信，署名是你。\n「等我们出去以后，」\n纸在这里整整齐齐地断了。\n你伸手去拿，白龙却从袖子里抖出了另外十七张一模一样的前半页。\n「这次你先想好。纸快用完了。」","choices":[{"id":"S01","branch":"我们去海边。","condition":"最大生命大于4且至少有1张可移除牌。","effect":"失去4点最大生命，移除1张牌。","end":"她把十七张信纸折成了十七条小船。最后一条塞进你的手心。","verify":"先完成选牌再扣除生命上限，取消不扣。删掉翼下藏锋后古老牙齿要重新找目标。"},{"id":"S02","branch":"你想去哪？","condition":"有未附魔、可变化的打击或防御。","effect":"任选1张。打击变佯攻，防御变翼下藏锋。保留升级。","end":"“去码头。”她已经把鞋拎在手里了。“这回换我挑船。”","verify":"只按B01、B02实例判断，排除附魔和永恒。若再有两张翼下藏锋，古老牙齿只改第一张。"},{"id":"S03","branch":"把笔递给她。","condition":"始终可选。","effect":"获得事件遗物半张船票。进入下一处休息处时回复8点生命，不消耗营火行动。","end":"她趴在你背上写了好久，折起信纸时还特意吹了吹。","verify":"当场只发一次。下次休息处或终局读背面后翻票。满血、读档和直接结束旅途分别测。"}],"back":"等我们出去以后，先别忙着去海边。你上次说码头那碗面太咸，我想再尝尝。","state":"由半张船票保存是否已翻面。先结算回复再展示信，只读一次。没有下一个休息处时只在可用的结局回顾展示文字，死亡不触发治疗。"},"opening":{"pressure":[{"intent":5,"hands":252,"full":251,"both":249,"optimal":249},{"intent":7,"hands":252,"full":231,"both":229,"optimal":125},{"intent":10,"hands":252,"full":226,"both":225,"optimal":173},{"intent":12,"hands":252,"full":166,"both":121,"optimal":121},{"intent":15,"hands":252,"full":126,"both":81,"optimal":81}],"rewards":[{"add":"skip","name":"跳过","size":14,"hands":2002,"swarm":686,"kill":1000,"cover":905,"guard":1536},{"add":"C02","name":"扫尾","size":15,"hands":3003,"swarm":1687,"kill":1471,"cover":1295,"guard":2107},{"add":"C08","name":"掠雪","size":15,"hands":3003,"swarm":861,"kill":2001,"cover":1301,"guard":2107},{"add":"C16","name":"贴地","size":15,"hands":3003,"swarm":861,"kill":1366,"cover":1426,"guard":2367}]},"painted":["B01","B02","B03","B04","C01","C02","C03","C04","C05","C06","C07","C08","C09","C10","C11","C12","C13","C14","C15","C16","C17","C18","C19","C20","U01","U02","U03","U04","U05","U06","U07","U08","U09","U10","U11","U12","U13","U14","U15","U16","U17","U18","U19","U20","U21","U22","U23","U24","U25","U26","U27","U28","U29","U30","U31","U32","U33","U34","U35","R01","R02","R03","R04","R05","R06","R07","R08","R09","R10","R11","R12","R13","R14","R15","R16","R17","R18","R19","R20","R21","R22","R23","R24","R25","R26","A01","A02","M01","M02","M03","M04","M05","T01"],"icons":["L01","L02","L03","L04","L05","L06","L07","L08","L09","L10","P01","P02","P03"],"scenes":["E00","E01","E02","E03","E04"]}</script>
+<script data-lesson="engine.js">
+/* 留白 · 本地木偶训练场。标识和文字取自设计数据，结算细则见 ENGINE.md。 */
+(function () {
+  'use strict';
+
+  const ATTACK = '攻击', SKILL = '技能', POWER = '能力';
+  const LIMIT = 10;
+  const STANDARD = ['B01', 'B01', 'B01', 'B01', 'B02', 'B02', 'B02', 'B02', 'B03', 'B04'];
+  const ITEM_NAMES = {
+    L01: '六瓣结', L02: '双生龙结', L03: '蜕下的尾尖', L04: '褪色书签', L05: '小银秤',
+    L06: '逆水梭', L07: '两面印', L08: '空心龙角', L09: '压信石', L10: '半张船票',
+    P01: '鳞光露', P02: '倒流沙', P03: '明日酿', 开信刀: '开信刀', 棱彩宝石: '棱彩宝石'
+  };
+  const EXTRA = {
+    INJURY: ['受伤', '诅咒', '无法打出。'],
+    WOUND: ['伤口', '状态', '无法打出。'],
+    DAZED: ['晕眩', '状态', '虚无。无法打出。'],
+    DECAY: ['腐朽', '诅咒', '无法打出。回合结束时若仍在手牌，受到2点伤害。'],
+    SHRUG: ['耸肩无视', SKILL, '获得8点格挡。抽1张牌。', '获得11点格挡。抽1张牌。']
+  };
+  const AREA = ['C02', 'U02', 'U06', 'U19', 'R03', 'R04', 'R07', 'R15'];
+  const SUPPORT = ['M01', 'M02', 'M05'];
+  const copy = obj => JSON.parse(JSON.stringify(obj));
+  const own = (obj, k) => Object.prototype.hasOwnProperty.call(obj, k);
+  const requireThat = (ok, message) => { if (!ok) throw new Error(message); };
+  const has = (s, id) => s.relics.includes(id);
+  const hasKnot = s => has(s, 'L01') || has(s, 'L02') || power(s, 'R26') > 0;
+  const active = s => s.status === 'playing';
+  const live = s => s.enemies.filter(e => e.hp > 0);
+  const lowest = s => live(s).reduce((best, e) => !best || e.hp < best.hp ? e : best, null);
+  const info = (s, uid) => s.defs[s.cards[uid].key];
+  const name = (s, uid) => info(s, uid).name;
+  const base = (s, uid) => info(s, uid).baseCost;
+  const ethereal = (s, uid) => info(s, uid).ethereal || s.cards[uid].echo;
+  const selfExhaust = (s, uid) => s.cards[uid].echo || (info(s, uid).exhaust && !s.cards[uid].noExhaust);
+  const keeps = (s, uid) => !ethereal(s, uid) && (info(s, uid).retained || s.cards[uid].keep);
+  const qualifying = type => type === ATTACK || type === SKILL;
+  const counters = () => ({ plays: 0, attacks: 0, skills: 0, exhausts: 0, discards: 0, damage: 0 });
+  const nextTurn = () => ({ energy: 0, draw: 0, block: 0, keepBlock: false, retain: [] });
+
+  function integer(n, label, min = 0, max = 1e6) {
+    requireThat(Number.isSafeInteger(n) && n >= min && n <= max, label + '须为 ' + min + ' 至 ' + max + ' 的整数。');
+    return n;
+  }
+
+  function counted(s, key, amount = 1) {
+    s.stats[key] += amount;
+    s.total[key] += amount;
+    return s.stats[key];
+  }
+
+  function note(s, text) {
+    s.log.push(text);
+    if (s.log.length > 180) s.log.shift();
+  }
+
+  function event(s, type, data = {}) { s.events.push({ type, ...data }); }
+
+  // 仅为可重复的洗牌、塞牌和随机攻击。绝不依赖页面全局随机状态。
+  function seedNumber(seed) {
+    if (Number.isSafeInteger(seed)) return seed >>> 0;
+    requireThat(typeof seed === 'string', '种子须为整数或字符串。');
+    let v = 2166136261;
+    for (const ch of seed) v = Math.imul(v ^ ch.codePointAt(0), 16777619);
+    return v >>> 0;
+  }
+
+  function rand(s, n) {
+    s.rng = (s.rng + 0x6D2B79F5) >>> 0;
+    let x = s.rng;
+    x = Math.imul(x ^ x >>> 15, x | 1);
+    x ^= x + Math.imul(x ^ x >>> 7, x | 61);
+    return Math.floor(((x ^ x >>> 14) >>> 0) / 4294967296 * n);
+  }
+
+  function shuffle(s, zone) {
+    for (let i = zone.length - 1; i > 0; --i) {
+      const j = rand(s, i + 1);
+      [zone[i], zone[j]] = [zone[j], zone[i]];
+    }
+  }
+
+  function remove(zone, uid) {
+    const at = zone.indexOf(uid);
+    requireThat(at !== -1, '这张牌已经离开了原来的位置。');
+    zone.splice(at, 1);
+  }
+
+  function targetMode(id, type) {
+    if (SUPPORT.includes(id)) return 'ally';
+    if (AREA.includes(id)) return 'all';
+    if (id === 'U13') return 'random';
+    if (type === ATTACK || id === 'C12' || id === 'U27') return 'enemy';
+    return 'self';
+  }
+
+  function definition(row, plus) {
+    let { id, name, type, text, cost, keywords } = row;
+    if (plus) { name += '+'; text = row.plus; cost = row.costPlus; }
+    return {
+      id, plus, name, type, text, end: row.end || null, endIfAttack: row.endIfAttack || null, baseCost: cost, target: targetMode(id, type),
+      ethereal: keywords.includes('虚无'), retained: keywords.includes('保留'), exhaust: keywords.includes('消耗')
+    };
+  }
+
+  function extraRow(id) {
+    const [name, type, text, plus] = EXTRA[id];
+    const cost = id === 'SHRUG' ? 1 : null;
+    return { id, name, type, cost, costPlus: cost, text, plus, keywords: id === 'DAZED' ? ['虚无'] : [] };
+  }
+
+  // 每个 uid 只属于一个区域。执行中的牌放在 resolving，抽弃洗均不会误取。
+  function instance(s, key, options = {}) {
+    requireThat(own(s.defs, key), '找不到牌 ' + key + '。');
+    const uid = ++s.serial;
+    s.cards[uid] = {
+      uid, key, discount: 0, keep: false, carried: false, growth: options.growth || 0,
+      echo: !!options.echo, noExhaust: !!options.noExhaust
+    };
+    return uid;
+  }
+
+  function prepareDeck(deck) {
+    if (Array.isArray(deck)) return { cards: deck, relics: ['L01'] };
+    requireThat(deck && Array.isArray(deck.cards), '请提供牌号数组或一条样例牌组。');
+    const plus = (deck.plus || []).slice();
+    const cards = deck.cards.map(id => {
+      const i = plus.indexOf(id);
+      if (i < 0) return id;
+      plus.splice(i, 1);
+      return id + '+';
+    });
+    if (deck.extra) {
+      if (deck.extra === '受伤×1') cards.push('INJURY');
+      else if (deck.extra === '铁甲战士的耸肩无视×1') cards.push('SHRUG');
+      else throw new Error('未识别的样例额外牌：' + deck.extra);
+    }
+    const relics = deck.relic ? deck.relic.split(/[、，,]/) : ['L01'];
+    return { cards, relics };
+  }
+
+  function itemIds(values, kind) {
+    requireThat(Array.isArray(values), '请用列表指定遗物和药水。');
+    return values.map(value => {
+      const id = Object.keys(ITEM_NAMES).find(k => k === value || ITEM_NAMES[k] === value);
+      requireThat(id && (id.startsWith('P') === (kind === '药水')), '无法使用' + kind + ' ' + value + '。');
+      return id;
+    });
+  }
+
+  function makeEnemies(opts) {
+    const raw = opts.enemies ?? 1;
+    const n = integer(Array.isArray(raw) ? raw.length : raw, '木偶数量', 1, 3);
+    const defaultHp = [0, 100, 54, 36][n];
+    const patterns = [
+      [], [[10, 1], [5, 3], [16, 1], [4, 2]],
+      [[6, 1], [3, 2], [9, 1], [4, 1]],
+      [[4, 1], [2, 2], [6, 1], [3, 1]]
+    ][n];
+    const dummies = ['枫木偶', '松木偶', '桦木偶'];
+    return Array.from({ length: n }, (_, id) => {
+      const cfg = Array.isArray(raw) ? raw[id] : {};
+      requireThat(cfg && typeof cfg === 'object', '木偶配置须为对象。');
+      const maxHp = integer(cfg.maxHp ?? cfg.hp ?? opts.enemyHp ?? defaultHp, '木偶生命上限', 1);
+      let intents = cfg.intents;
+      if (!intents) intents = patterns.map((_, i) => {
+        const [damage, hits] = patterns[(i + id) % patterns.length];
+        return { damage, hits };
+      });
+      requireThat(Array.isArray(intents) && intents.length, '至少给木偶一种意图。');
+      return {
+        id, name: String(cfg.name || dummies[id]), hp: integer(cfg.hp ?? maxHp, '木偶生命', 1, maxHp), maxHp,
+        block: integer(cfg.block ?? 0, '木偶格挡'), strength: integer(cfg.strength ?? 0, '木偶力量', -1e6),
+        weak: integer(cfg.weak ?? 0, '虚弱'), vulnerable: integer(cfg.vulnerable ?? 0, '易伤'),
+        artifact: integer(cfg.artifact ?? opts.artifact ?? 0, '人工制品'), temporary: 0, mark: 0, marks: [],
+        rage: integer(cfg.rage ?? 0, '木偶每张技能的力量', 0, 99),
+        intents: intents.map(i => ({ damage: integer(i.damage, '意图伤害'), hits: integer(i.hits ?? 1, '意图段数', 1, 100) }))
+      };
+    });
+  }
+
+  function create(cardsArray, opts = {}) {
+    requireThat(Array.isArray(cardsArray), '缺少卡牌设计数据。');
+    const rows = new Map(cardsArray.map(row => [row.id, row]));
+    for (const id of Object.keys(EXTRA)) rows.set(id, extraRow(id));
+    const setup = prepareDeck(opts.deck ?? STANDARD);
+    let relics = Array.from(new Set(itemIds(opts.relics ?? setup.relics, '遗物')));
+    if (relics.includes('L02')) relics = relics.filter(id => id !== 'L01');
+    const maxHp = integer(opts.maxHp ?? 72, '生命上限', 1);
+    const s = {
+      version: 1, status: 'playing', seed: opts.seed ?? 1, rng: seedNumber(opts.seed ?? 1),
+      defs: {}, cards: {}, serial: 0, turn: 0, hp: integer(opts.hp ?? maxHp, '生命', 1, maxHp), maxHp,
+      baseEnergy: integer(opts.energy ?? 3, '基础能量') + Number(relics.includes('棱彩宝石')),
+      baseDraw: integer(opts.draw ?? 5, '基础抽数', 0, LIMIT), noDraw: !!opts.noDraw,
+      maxPlays: integer(opts.maxPlays ?? 0, '出牌上限'), energy: 0, block: integer(opts.block ?? 0, '格挡'),
+      strength: integer(opts.strength ?? 0, '力量', -1e6), dexterity: integer(opts.dexterity ?? 0, '敏捷', -1e6),
+      hand: [], draw: [], discard: [], exhaust: [], powers: [], resolving: [], next: nextTurn(),
+      relics, potions: itemIds(opts.potions ?? ['P01', 'P02', 'P03'], '药水'),
+      enemies: makeEnemies(opts), ally: null, knot: null, opened: 0, continues: 0, pivots: 0, response: null, responseKnot: null,
+      finishUid: null, bookUid: null, ticketFlipped: false,
+      stats: counters(), total: counters(), flags: {}, once: {}, log: [], events: [], pending: null
+    };
+
+    // 只装载本局会出现的定义，让每一步撤销快照保持小巧。
+    function loadKey(key) {
+      if (own(s.defs, key)) return;
+      requireThat(typeof key === 'string', '牌号须为字符串。');
+      const plus = key.endsWith('+');
+      const id = plus ? key.slice(0, -1) : key;
+      const row = rows.get(id);
+      requireThat(row && (!plus || row.plus), '找不到牌 ' + key + '。');
+      s.defs[key] = definition(row, plus);
+    }
+    for (const key of ['T01', 'T01+', 'DAZED']) loadKey(key);
+    function seedZone(list) {
+      requireThat(Array.isArray(list), '请用数组指定牌堆。');
+      return list.map(item => {
+        const rec = typeof item === 'string' ? { id: item } : item;
+        requireThat(rec && typeof rec.id === 'string', '请传入牌号或牌实例设置。');
+        const key = rec.id + (rec.plus && !rec.id.endsWith('+') ? '+' : '');
+        loadKey(key);
+        requireThat(!rec.noExhaust || s.defs[key].exhaust, '灵魂之力只能移除牌上原有的消耗。');
+        return instance(s, key, { noExhaust: rec.noExhaust });
+      });
+    }
+    s.draw = seedZone(setup.cards);
+    s.discard = seedZone(opts.discard ?? []);
+    s.exhaust = seedZone(opts.exhaust ?? []);
+    for (const uid of seedZone(opts.powers ?? [])) {
+      requireThat(info(s, uid).type === POWER, '预置能力区只能放能力牌。');
+      enterPower(s, uid);
+    }
+    const enableAlly = opts.ally ?? Object.values(s.defs).some(row => row.id.startsWith('M'));
+    if (enableAlly) s.ally = { block: 0, draw: 0, energy: 0, nextDraw: 0, nextEnergy: 0, acted: false };
+    if (opts.knot != null) {
+      requireThat(['爪', '翼'].includes(opts.knot) && hasKnot(s), '预设旧结需要六瓣结、双生龙结或白龙形态，且只能设爪或翼。');
+      s.knot = opts.knot;
+    }
+    if (opts.shuffle !== false) shuffle(s, s.draw);
+    beginTurn(s, null);
+    settle(s);
+    return s;
+  }
+
+  // 多层能力共享同一触发点，按各自实际升级状况加总数值。
+  function power(s, id, normal = 1, upgraded = normal, exclude = null) {
+    let value = 0;
+    for (const uid of s.powers) {
+      const row = info(s, uid);
+      if (uid !== exclude && row.id === id) value += row.plus ? upgraded : normal;
+    }
+    return value;
+  }
+
+  function enterPower(s, uid) {
+    // 同名牌分开记入场时点。同一实例离场再打也从头计数。
+    if (info(s, uid).id === 'R26') s.cards[uid].dragonStart = s.opened;
+    s.powers.push(uid);
+  }
+
+  // 下一次真实解结，两种结果只兑现一种。当前解结前调用，故需把本次也算入。
+  function dragonForecast(s) {
+    let hit = 0, block = 0;
+    for (const uid of s.powers) {
+      const { id, plus } = info(s, uid);
+      if (id !== 'R26') continue;
+      const n = s.opened - s.cards[uid].dragonStart + 1;
+      hit += n * (plus ? 4 : 3);
+      block += n * (plus ? 3 : 2);
+    }
+    return { hit, block };
+  }
+
+  function once(s, flag) {
+    if (s.flags[flag]) return false;
+    s.flags[flag] = true;
+    return true;
+  }
+
+  function cost(s, uid) {
+    const c = s.cards[uid], n = base(s, uid);
+    if (typeof n !== 'number') return n;
+    return c.echo ? 0 : Math.max(0, n - c.discount);
+  }
+
+  function reasonCard(s, uid, auto = false) {
+    const row = info(s, uid);
+    if (!active(s)) return '训练已结束。';
+    if (s.pending) return '请先完成当前选择。';
+    if (!auto && !s.hand.includes(uid)) return '此牌不在手中。';
+    if (s.maxPlays && s.stats.plays >= s.maxPlays) return '本回合已达出牌上限。';
+    if (row.baseCost == null) return '这张牌无法打出。';
+    if (row.id.startsWith('M') && !s.ally) return '需要开启伙伴替身。';
+    if (!auto && typeof cost(s, uid) === 'number' && cost(s, uid) > s.energy) return '能量不足。';
+    return '';
+  }
+
+  function reasonPotion(s, id) {
+    if (!active(s)) return '训练已结束。';
+    if (s.pending) return '请先完成当前选择。';
+    if (id === 'P02') {
+      if (s.hand.length === LIMIT) return '手牌已满。';
+      if (!s.discard.length) return '弃牌堆中没有牌。';
+    }
+    return '';
+  }
+
+  function intent(s, e) {
+    if (!e.hp) return { damage: 0, hits: 0, total: 0, text: '已倒下' };
+    const plan = e.intents[(s.turn - 1) % e.intents.length];
+    const raw = plan.damage ? Math.max(0, plan.damage + e.strength + e.temporary) : 0;
+    const damage = Math.floor(raw * (e.weak ? 0.75 : 1));
+    const hits = plan.hits;
+    const text = !plan.damage ? '停手' : '攻击 ' + damage + (hits > 1 ? ' × ' + hits : '');
+    return { damage, hits, total: damage * hits, text };
+  }
+
+  function finishKnot(s) {
+    if (!hasKnot(s)) return null;
+    if (!s.finishUid) return power(s, 'R26') ? '爪' : null;
+    const row = info(s, s.finishUid);
+    if (row.endIfAttack && s.flags.topAttack) return row.endIfAttack;
+    return row.end || (row.type === ATTACK ? '爪' : '翼');
+  }
+
+  function forecast(s) {
+    if (!active(s)) return { energy: 0, draw: 0, block: 0, keepBlock: false };
+    const last = s.finishUid ? info(s, s.finishUid) : null;
+    const end = last?.id;
+    const retained = s.hand.some(uid => keeps(s, uid));
+    const ethereals = s.hand.filter(uid => ethereal(s, uid)).length;
+    return {
+      energy: Math.max(0, s.baseEnergy + s.next.energy + Number(end === 'R05' || end === 'C17')),
+      draw: Math.max(0, s.baseDraw + s.next.draw + Number(end === 'C15') + (end === 'C19' ? (last.plus ? 2 : 1) : 0)),
+      block: s.next.block + (end === 'U16' ? (last.plus ? 11 : 8) : 0) + (retained ? power(s, 'U32', 5, 8) : 0)
+        + Math.min(12, s.exhaust.length + ethereals) * power(s, 'R18'),
+      keepBlock: s.next.keepBlock
+    };
+  }
+
+  function cardView(s, uid) {
+    const row = info(s, uid), c = s.cards[uid];
+    let text = row.text;
+    if (c.noExhaust) text = text.replace('消耗。', '');
+    if (c.echo) {
+      if (!row.ethereal) text = '虚无。' + text;
+      if (!row.exhaust || c.noExhaust) text += '消耗。';
+    }
+    if (row.id === 'U07' && c.growth) text = text.replace(/造成\d+点/, '造成' + ((row.plus ? 11 : 8) + c.growth) + '点');
+    const reason = reasonCard(s, uid);
+    return {
+      uid, id: row.id, plus: row.plus, name: row.name, type: row.type, target: row.target, text,
+      cost: cost(s, uid), baseCost: row.baseCost, playable: !reason, reason,
+      retained: keeps(s, uid), carried: c.carried, ethereal: ethereal(s, uid),
+      exhaust: selfExhaust(s, uid), echo: c.echo, growth: c.growth, noExhaust: c.noExhaust
+    };
+  }
+
+  function view(s) {
+    const cards = zone => zone.map(uid => cardView(s, uid));
+    const powers = [];
+    for (const uid of s.powers) {
+      const { id, name, text, plus } = info(s, uid);
+      const held = powers.find(p => p.id === id && p.plus === plus);
+      if (held) ++held.value;
+      else powers.push({ id, name, text, plus, value: 1 });
+    }
+    const enemies = s.enemies.map(e => ({
+      id: e.id, name: e.name, hp: e.hp, maxHp: e.maxHp, block: e.block,
+      strength: e.strength + e.temporary, temporary: e.temporary,
+      weak: e.weak, vulnerable: e.vulnerable, artifact: e.artifact, rage: e.rage, mark: e.mark, intent: intent(s, e)
+    }));
+    const potions = s.potions.map((id, index) => {
+      const reason = reasonPotion(s, id);
+      const overflow = id === 'P01' ? Math.max(0, s.hand.length + 2 - LIMIT) : 0;
+      return { id, name: ITEM_NAMES[id], index, playable: !reason, reason, overflow };
+    });
+    const ready = active(s) && !s.pending;
+    let pending = null;
+    if (s.pending) {
+      const { kind, title, min, max, ids, peek } = s.pending;
+      const options = ids.map(uid => {
+        if (kind === 'target') {
+          const e = s.enemies[uid];
+          return { uid, id: uid, label: e.name + ' · ' + e.hp + '/' + e.maxHp };
+        }
+        const c = cardView(s, uid);
+        return { ...c, label: c.name + (c.echo ? ' · 书中复制' : '') + ' #' + uid };
+      });
+      pending = { kind, title, min, max, options, peek: cards(peek) };
+    }
+    return {
+      status: s.status, turn: s.turn, hp: s.hp, maxHp: s.maxHp, energy: s.energy, block: s.block,
+      strength: s.strength, dexterity: s.dexterity, knot: s.knot, opened: s.opened, continues: s.continues, pivots: s.pivots, blockGains: s.flags.blockGains || 0, response: s.response, responseKnot: s.responseKnot || null, finish: finishKnot(s),
+      lastCard: s.finishUid ? cardView(s, s.finishUid) : null, hand: cards(s.hand), draw: cards(s.draw),
+      discard: cards(s.discard), exhaust: cards(s.exhaust), powers, relics: s.relics.slice(), potions,
+      enemies, ally: s.ally && { ...s.ally, playable: ready && !s.ally.acted },
+      canEnd: ready, canRest: s.status === 'won' && has(s, 'L10') && !s.ticketFlipped,
+      ticketFlipped: s.ticketFlipped, log: s.log.slice(), events: copy(s.events), pending,
+      stats: { ...s.stats }, total: { ...s.total }, next: forecast(s), seed: s.seed,
+      noDraw: s.noDraw, maxPlays: s.maxPlays, melt: s.flags.melt || 0
+    };
+  }
+
+  // 询问点保存可复现的输入，不把闭包或 DOM 引用塞进状态。
+  class Choice {
+    constructor(data) { this.data = data; }
+  }
+
+  function ask(ctx, title, ids, min, max, peek = [], kind = 'cards') {
+    const { s } = ctx;
+    if (!active(s)) return [];
+    max = Math.min(max, ids.length);
+    if (!max) {
+      note(s, title + ' · 无可选对象。');
+      return [];
+    }
+    const answer = ctx.answers[ctx.cursor++];
+    if (!answer) throw new Choice({ kind, title, min, max, ids: ids.slice(), peek: peek.slice() });
+    requireThat(Array.isArray(answer) && answer.length >= min && answer.length <= max,
+      '本次需要选择 ' + (min === max ? min : min + ' 至 ' + max) + ' 项。');
+    requireThat(new Set(answer).size === answer.length && answer.every(id => ids.includes(id)),
+      '请选择当前候选，不可重复选择。');
+    if (!answer.length) note(s, title + ' · 已跳过。');
+    return answer.slice();
+  }
+
+  function aim(ctx, supplied) {
+    const ids = live(ctx.s).map(e => e.id);
+    if (supplied == null) return ask(ctx, '选择一名木偶', ids, 1, 1, [], 'target')[0];
+    requireThat(ids.includes(supplied), '请选择仍在场的木偶。');
+    return supplied;
+  }
+
+  function addEnergy(s, amount, source) {
+    if (!active(s)) return;
+    s.energy += amount;
+    note(s, source + ' · 获得 ' + amount + ' 点能量。');
+    event(s, 'energy', { amount, source });
+  }
+
+  function increase(s, key, amount, source) {
+    if (!active(s) || !amount) return;
+    s[key] += amount;
+    note(s, source + ' · ' + (key === 'strength' ? '力量' : '敏捷') + ' +' + amount + '。');
+    event(s, key, { amount, source });
+  }
+
+  // 先让最后一张牌离开打出区，再发送唯一的终场事件。
+  function settle(s) {
+    if (active(s)) return;
+    s.next = nextTurn();
+    note(s, s.status === 'won' ? '所有木偶倒下，训练获胜。' : '生命耗尽，训练结束。');
+    event(s, s.status);
+  }
+
+  function hurt(s, n, source) {
+    if (!active(s)) return;
+    const blocked = Math.min(s.block, n);
+    const amount = Math.min(s.hp, n - blocked);
+    s.block -= blocked;
+    s.hp -= amount;
+    event(s, 'hurt', { source, amount, blocked });
+    note(s, source + ' · 挡住 ' + blocked + '，失去 ' + amount + ' 点生命。');
+    if (s.hp <= 0) s.status = 'lost';
+  }
+
+  function damage(s, e, n, source) {
+    if (!active(s) || !e || !e.hp) return;
+    const blocked = Math.min(e.block, n);
+    const amount = Math.min(e.hp, n - blocked);
+    e.block -= blocked;
+    e.hp -= amount;
+    counted(s, 'damage', amount);
+    event(s, 'hit', { source, target: e.id, amount, blocked });
+    note(s, source + ' → ' + e.name + ' · ' + amount + ' 伤害' + (blocked ? '，抵挡 ' + blocked : '') + '。');
+    if (!live(s).length) s.status = 'won';
+  }
+
+  function fixedAll(s, n, source) {
+    for (const e of live(s)) damage(s, e, n, source);
+  }
+
+  function debuff(s, e, key, n, source) {
+    if (!e || !e.hp || !active(s)) return;
+    const label = { weak: '虚弱', vulnerable: '易伤', strength: '力量下降', temporary: '本回合力量下降' }[key];
+    if (e.artifact > 0) {
+      --e.artifact;
+      note(s, e.name + '的人工制品抵消了' + label + '。');
+      return;
+    }
+    e[key] += (key === 'strength' || key === 'temporary') ? -n : n;
+    note(s, source + ' → ' + e.name + ' · ' + label + ' ' + n + '。');
+    event(s, 'debuff', { source, target: e.id, name: label, amount: n });
+    if (key === 'weak' && power(s, 'R21') && once(s, 'R21')) increase(s, 'dexterity', power(s, 'R21', 2), '薄冰');
+  }
+
+  function allyBlock(s, amount, source) {
+    if (!active(s) || !s.ally || !amount) return;
+    s.ally.block += amount;
+    note(s, source + ' · 伙伴获得 ' + amount + ' 点格挡。');
+  }
+
+  function block(s, n, source, byCard = false) {
+    if (!active(s) || !n) return;
+    const amount = Math.max(0, n + (byCard ? s.dexterity : 0));
+    if (amount <= 0) return;
+    s.block += amount;
+    s.flags.blockGains = (s.flags.blockGains || 0) + 1;
+    event(s, 'block', { source, amount });
+    note(s, source + ' · 获得 ' + amount + ' 点格挡。');
+    for (const uid of s.hand) if (info(s, uid).id === 'U10') ++s.cards[uid].discount;
+    if (power(s, 'M04') && once(s, 'M04')) allyBlock(s, power(s, 'M04', 7), '同舟');
+    if (power(s, 'U28') && once(s, 'U28')) fixedAll(s, power(s, 'U28', 5, 7), '逆鳞');
+  }
+
+  function draw(s, n, source, start = false) {
+    if (!active(s) || !n) return;
+    if (s.noDraw && !start) {
+      note(s, source + ' · 当前禁止额外抽牌。');
+      return;
+    }
+    const names = [];
+    while (n-- > 0) {
+      if (s.hand.length >= LIMIT) {
+        note(s, '手牌已满，停止抽牌。');
+        break;
+      }
+      if (!s.draw.length) {
+        if (!s.discard.length) break;
+        s.draw = s.discard.splice(0);
+        shuffle(s, s.draw);
+        note(s, '弃牌洗回抽牌堆。');
+      }
+      const uid = s.draw.shift();
+      s.hand.push(uid);
+      names.push(name(s, uid));
+      event(s, 'draw', { uid, id: info(s, uid).id });
+    }
+    note(s, source + (names.length ? ' · 抽到' + names.join('、') + '。' : ' · 没有抽到牌。'));
+  }
+
+  function generate(s, key, source, opts = {}) {
+    if (!active(s)) return;
+    const uid = instance(s, key, opts);
+    const full = s.hand.length >= LIMIT;
+    (full ? s.discard : s.hand).push(uid);
+    note(s, source + ' · ' + name(s, uid) + (full ? '因手满进入弃牌堆。' : '加入手牌。'));
+    event(s, 'generate', { uid, id: info(s, uid).id, overflow: full });
+  }
+
+  function scales(s, count, source, plus = false) {
+    for (let i = 0; i < count; ++i) generate(s, plus ? 'T01+' : 'T01', source);
+  }
+
+  function scaleRelic(s) {
+    if (has(s, 'L05') && once(s, 'L05')) block(s, 4, '小银秤');
+  }
+
+  function discardCard(s, uid, source) {
+    remove(s.hand, uid);
+    s.discard.push(uid);
+    counted(s, 'discards');
+    note(s, source + ' · 丢弃' + name(s, uid) + '。');
+    event(s, 'discard', { uid, id: info(s, uid).id, source });
+    scaleRelic(s);
+    if (power(s, 'U30') && once(s, 'U30')) draw(s, power(s, 'U30', 2, 3), '风读');
+  }
+
+  function exhaustCard(s, uid, source, during = true) {
+    s.exhaust.push(uid);
+    note(s, source + ' · 消耗' + name(s, uid) + '。');
+    event(s, 'exhaust', { uid, id: info(s, uid).id, source });
+    if (!during) return;
+    counted(s, 'exhausts');
+    if (!active(s)) return;
+    scaleRelic(s);
+    if (power(s, 'U29') && (s.flags.U29 || 0) < 3) {
+      s.flags.U29 = (s.flags.U29 || 0) + 1;
+      block(s, power(s, 'U29', 4, 5), '旧伤成甲');
+    }
+    if (power(s, 'R25') && (s.flags.R25 || 0) < 4) {
+      s.flags.R25 = (s.flags.R25 || 0) + 1;
+      damage(s, lowest(s), power(s, 'R25', 4 + 2 * (s.flags.R25 - 1)), '白龙过隙');
+    }
+    if (has(s, 'L08') && s.total.exhausts === 3) {
+      increase(s, 'strength', 2, '空心龙角');
+      increase(s, 'dexterity', 1, '空心龙角');
+    }
+  }
+
+  function consume(s, ids, source) {
+    const locked = ids.filter(uid => s.hand.includes(uid));
+    for (const uid of locked) remove(s.hand, uid);
+    for (const uid of locked) exhaustCard(s, uid, source);
+    return locked.length;
+  }
+
+  function move(s, uid, from, to, source, discount = 0) {
+    if (to === 'hand' && s.hand.length >= LIMIT) return false;
+    remove(s[from], uid);
+    if (to === 'draw') s.draw.unshift(uid);
+    else s[to].push(uid);
+    if (typeof base(s, uid) === 'number') s.cards[uid].discount += discount;
+    const verb = { draw: '放到抽牌堆顶', hand: '加入手牌', discard: '移入弃牌堆' }[to];
+    note(s, source + ' · ' + name(s, uid) + verb + '。');
+    if (from === 'discard' && has(s, 'L06') && once(s, 'L06')) addEnergy(s, 1, '逆水梭');
+    return true;
+  }
+
+  function retainChoice(ctx, count, source, attackOnly = false) {
+    const { s } = ctx;
+    const available = s.hand.filter(uid => !keeps(s, uid) && !ethereal(s, uid) && (!attackOnly || info(s, uid).type === ATTACK));
+    const choice = ask(ctx, source + ' · 选择保留的手牌', available, 0, count);
+    for (const uid of choice) {
+      s.cards[uid].keep = true;
+      note(s, source + ' · 本轮保留' + name(s, uid) + '。');
+    }
+    return choice;
+  }
+
+  function peek(s, count, source) {
+    const ids = s.draw.slice(0, count);
+    if (ids.length) note(s, source + ' · 牌顶依次为' + ids.map(x => name(s, x)).join('、') + '。');
+    return ids;
+  }
+
+  function potion(ctx, index) {
+    const s = ctx.s;
+    integer(index, '药水位置', 0, s.potions.length - 1);
+    const id = s.potions[index];
+    const reason = reasonPotion(s, id);
+    requireThat(!reason, reason);
+    let choice;
+    if (id === 'P02') choice = ask(ctx, '倒流沙 · 选一张弃牌回手并减费', s.discard, 1, 1)[0];
+    s.potions.splice(index, 1);
+    note(s, '饮用' + ITEM_NAMES[id] + '。');
+    event(s, 'potion', { id });
+    if (id === 'P01') scales(s, 2, '鳞光露', true);
+    if (id === 'P02') move(s, choice, 'discard', 'hand', '倒流沙', 1);
+    if (id === 'P03') {
+      s.next.retain.push({ source: '明日酿', count: 3 });
+      s.next.energy += 2;
+    }
+  }
+
+  function followUp(ctx, target) {
+    const s = ctx.s;
+    requireThat(s.ally && !s.ally.acted, '当前没有可以追击的伙伴。');
+    const e = s.enemies[aim(ctx, target)];
+    s.ally.acted = true;
+    if (e.mark) {
+      const marks = e.marks.splice(0);
+      e.mark = 0;
+      for (const layers of marks) debuff(s, e, 'vulnerable', layers, '指路');
+    }
+    damage(s, e, e.vulnerable ? 9 : 6, '伙伴追击');
+  }
+
+  function respond(s, frame) {
+    const { response, oldKnot, target } = frame;
+    if (!response || !active(s)) return;
+    if (response === '续写') {
+      if (oldKnot === '爪') {
+        if (has(s, 'L03') && !s.once.L03) {
+          s.once.L03 = true;
+          fixedAll(s, 4, '蜕下的尾尖');
+        } else {
+          const e = target == null ? lowest(s) : s.enemies[target];
+          if (e && e.hp) damage(s, e, 4, '爪结尾击');
+          else note(s, '原目标已倒下，尾击停止。');
+        }
+      } else block(s, 4, '翼结续写');
+      if (has(s, 'L02')) scales(s, 1, '双生龙结');
+    } else {
+      draw(s, 1, '转意');
+      if (has(s, 'L02')) addEnergy(s, 1, '双生龙结');
+      if (has(s, 'L04') && !s.once.L04) {
+        s.once.L04 = true;
+        addEnergy(s, 1, '褪色书签');
+      }
+      block(s, power(s, 'R20', 6, 9), '长夜将尽');
+    }
+    if (active(s) && frame.dragon.hit) {
+      if (response === '续写') fixedAll(s, frame.dragon.hit, '白龙形态');
+      else block(s, frame.dragon.block, '白龙形态');
+    }
+  }
+
+  function playTriggers(s, frame) {
+    const { uid, type, attackNo, skillNo, value, twoEach } = frame;
+    // 仅用于指定木偶。计实际打出的技能，手牌被消耗不会激怒。
+    if (type === SKILL) for (const e of live(s)) if (e.rage) {
+      e.strength += e.rage;
+      note(s, e.name + ' · 激怒，力量增加' + e.rage + '。');
+    }
+    if (type === ATTACK && attackNo === 2) increase(s, 'strength', power(s, 'U31', 1, 2), '晨练');
+    if (type === SKILL && skillNo % 3 === 0 && has(s, '开信刀')) fixedAll(s, 5, '开信刀');
+    if (type === SKILL && skillNo === 3 && power(s, 'R24')) {
+      fixedAll(s, power(s, 'R24', 9, 13), '吞云吐雾');
+      addEnergy(s, power(s, 'R24'), '吞云吐雾');
+    }
+    const fee = base(s, uid);
+    if (typeof fee === 'number' && fee >= 2) {
+      const draft = power(s, 'U33', 1, 2, uid);
+      const weight = power(s, 'R19', 2, 3, uid);
+      if (draft && once(s, 'U33')) draw(s, draft, '腹稿');
+      if (weight && once(s, 'R19')) increase(s, 'strength', weight, '一字千钧');
+    }
+    if (value === 0 && power(s, 'R22') && once(s, 'R22')) draw(s, power(s, 'R22', 1, 2), '风眼');
+    if (twoEach) draw(s, 2, '两面印');
+    respond(s, frame);
+  }
+
+  function registerPlay(s, uid, target, mode, value, x) {
+    const { id, name, type } = info(s, uid);
+    const manual = mode === 'manual';
+    const frame = {
+      uid, id, type, mode, target, value, x, playNo: counted(s, 'plays'),
+      attackNo: type === ATTACK ? counted(s, 'attacks') : 0,
+      skillNo: type === SKILL ? counted(s, 'skills') : 0,
+      zeroBefore: !!s.flags.zero, response: null, oldKnot: null, twoEach: false, melt: []
+    };
+    if (value === 0) s.flags.zero = true;
+    if (type === ATTACK) {
+      frame.melt = s.flags.meltCasts || [];
+      s.flags.meltCasts = [];
+      s.flags.melt = 0;
+    }
+    const action = { manual: '打出', auto: '自动打出', replay: '重放' }[mode];
+    event(s, 'play', { uid, id, name, mode, target, value, paid: manual ? (value === 'X' ? x : value) : 0 });
+    note(s, action + name + (target == null ? '' : ' → ' + s.enemies[target].name) + '。');
+    if (manual && qualifying(type)) {
+      s.flags.topAttack = false;
+      s.finishUid = uid;
+      if (value !== 'X' && !s.cards[uid].echo) s.bookUid = uid;
+      if (s.knot) {
+        frame.dragon = dragonForecast(s);
+        ++s.opened;
+        frame.oldKnot = s.knot;
+        frame.response = s.knot === (type === ATTACK ? '爪' : '翼') ? '续写' : '转意';
+        if (frame.response === '续写') ++s.continues; else ++s.pivots;
+        s.response = frame.response;
+        s.responseKnot = frame.oldKnot;
+        s.knot = null;
+        note(s, frame.oldKnot + '结 · ' + s.response + '。');
+        event(s, 'response', { name: s.response, knot: frame.oldKnot });
+      }
+      const key = type === ATTACK ? 'manualA' : 'manualS';
+      s.flags[key] = (s.flags[key] || 0) + 1;
+      frame.twoEach = has(s, 'L07') && s.flags.manualA >= 2 && s.flags.manualS >= 2 && once(s, 'L07');
+    }
+    return frame;
+  }
+
+  // 本体只管牌文。主动/重放、次数、遗物和出牌区移动由外层统一处理。
+  function cardBody(ctx, f) {
+    const { s } = ctx;
+    const { uid, id, target, response } = f;
+    const row = info(s, uid), source = row.name, enemy = s.enemies[target];
+    const n = (plain, plus) => row.plus ? plus : plain;
+    const guard = amount => block(s, amount, source, true);
+    const take = count => draw(s, count, source);
+    const addScales = count => scales(s, count, source);
+    const seen = new Set();
+    function prime(e) {
+      if (!e || seen.has(e.id)) return;
+      seen.add(e.id);
+      for (const layers of f.melt) debuff(s, e, 'vulnerable', layers, '化雪');
+    }
+    function strike(amount, e = enemy) {
+      if (!e || !e.hp || !active(s)) return;
+      prime(e);
+      const raw = Math.max(0, amount + s.strength);
+      damage(s, e, Math.floor(raw * (e.vulnerable ? 1.5 : 1)), source);
+    }
+    function all(amount) { for (const e of live(s)) strike(amount, e); }
+    function askCards(title, ids, min = 1, max = 1, top = []) {
+      return ask(ctx, source + ' · ' + title, ids, min, max, top);
+    }
+    function hand(title, min = 1, max = 1) { return askCards(title, s.hand, min, max); }
+    function putOnTop(min) {
+      const id = hand('手牌置于抽牌堆顶', min)[0];
+      return id && move(s, id, 'hand', 'draw', source) ? id : null;
+    }
+    function discardOne(min = 1) {
+      const id = hand('丢弃一张手牌', min)[0];
+      if (id) discardCard(s, id, source);
+      return id;
+    }
+    function recoverTop(type, min) {
+      const ids = s.discard.filter(x => info(s, x).type === type);
+      const id = askCards('从弃牌堆选一张' + type + '置顶', ids, min)[0];
+      return id && move(s, id, 'discard', 'draw', source);
+    }
+    function burn(max, min = 0) { return consume(s, hand('选择消耗的手牌', min, max), source); }
+    function weaken(n) { for (const e of live(s)) debuff(s, e, 'weak', n, source); }
+
+    switch (id) {
+      case 'B01': strike(n(6, 9)); break;
+      case 'B02': guard(n(5, 8)); break;
+      case 'B03': strike(n(8, 11)); break;
+      case 'B04': guard(n(7, 10)); break;
+      case 'C01':
+        strike(n(7, 10));
+        if (response === '续写') strike(n(5, 8));
+        break;
+      case 'C02': all(n(6, 9) + (s.response ? 3 : 0)); break;
+      case 'C03':
+        strike(n(3, 5));
+        if (response === '转意') debuff(s, enemy, 'vulnerable', n(1, 2), source);
+        break;
+      case 'C04':
+        strike(n(12, 16));
+        debuff(s, enemy, 'vulnerable', n(2, 3), source);
+        break;
+      case 'C05':
+        for (let i = 0; i < (s.stats.skills ? 3 : 2); ++i) strike(n(4, 6));
+        break;
+      case 'C06': strike(n(8, 11)); take(response === '续写' ? 2 : 1); break;
+      case 'C07': strike(n(6, 9)); addScales(1); break;
+      case 'C08': strike(n(14, 18) + (s.block ? 5 : 0)); break;
+      case 'C09': strike(n(10, 13)); if (recoverTop(SKILL, 0)) ++s.next.draw; break;
+      case 'C10':
+        strike(n(8, 10));
+        debuff(s, enemy, 'weak', n(1, 2), source);
+        break;
+      case 'C11': guard(n(6, 9)); retainChoice(ctx, 1, source); break;
+      case 'C12': debuff(s, enemy, 'weak', n(2, 3), source); take(1); break;
+      case 'C13': {
+        take(n(1, 2));
+        const placed = putOnTop(0);
+        if (f.mode === 'manual') s.flags.topAttack = !!placed && info(s, placed).type === ATTACK;
+        break;
+      }
+      case 'C14': guard(n(5, 8)); if (burn(1)) addScales(1); break;
+      case 'C15': take(n(2, 3)); discardOne(); break;
+      case 'C16': guard(n(4, 7) + (response === '续写' ? 3 : 0)); break;
+      case 'C17': take(n(1, 2)); break;
+      case 'C18': addScales(n(2, 3)); break;
+      case 'C19': guard(n(14, 18)); break;
+      case 'C20':
+        guard(n(6, 9));
+        if (s.stats.attacks > 0) guard(4);
+        break;
+      case 'U01':
+        strike(n(9, 12));
+        if (enemy.weak) debuff(s, enemy, 'vulnerable', n(2, 3), source);
+        break;
+      case 'U02':
+        all(n(6, 9));
+        if (s.stats.exhausts) all(n(6, 9));
+        break;
+      case 'U03': strike(n(5, 7) * (1 + (s.flags.blockGains || 0))); break;
+      case 'U04':
+        strike(n(18, 23));
+        if (f.attackNo === 1) take(2);
+        break;
+      case 'U05': {
+        strike(n(4, 6));
+        const pick = discardOne(0);
+        if (pick && info(s, pick).type === SKILL) strike(4);
+        break;
+      }
+      case 'U06': all(n(11, 15)); weaken(n(1, 2)); break;
+      case 'U07': strike(n(8, 11) + s.cards[uid].growth); break;
+      case 'U08': strike(n(7, 10)); if (f.zeroBefore) take(2); break;
+      case 'U09': {
+        strike(n(8, 11));
+        const top = peek(s, n(2, 4), source);
+        const pick = askCards('可拿取一张，余牌原序放回', top, 0, Math.min(1, LIMIT - s.hand.length), top)[0];
+        if (pick) move(s, pick, 'draw', 'hand', source);
+        break;
+      }
+      case 'U10': strike(n(24, 31)); break;
+      case 'U11': strike(n(12, 16)); addScales(n(1, 2)); break;
+      case 'U12': {
+        strike(n(8, 11));
+        const ids = s.discard.filter(x => info(s, x).type === SKILL && base(s, x) === 0);
+        const pick = askCards('回收一张原费为0的技能', ids, 0, Math.min(1, LIMIT - s.hand.length))[0];
+        if (pick) move(s, pick, 'discard', 'hand', source);
+        break;
+      }
+      case 'U13':
+        for (let i = 0; i < 3 && active(s); i++) {
+          const targets = live(s);
+          strike(n(3, 4), targets[rand(s, targets.length)]);
+        }
+        if (seen.size) guard(n(2, 3) * seen.size);
+        break;
+      case 'U14': {
+        const count = burn(2);
+        for (let i = 0; i < count; ++i) guard(n(4, 6));
+        break;
+      }
+      case 'U15':
+        addEnergy(s, 1, source);
+        if (putOnTop(0)) s.next.draw += n(1, 2);
+        break;
+      case 'U16': guard(n(8, 11)); break;
+      case 'U17': guard(n(7, 9)); take(s.response === '转意' ? n(2, 3) : 1); break;
+      case 'U18': {
+        take(n(2, 3));
+        const kept = retainChoice(ctx, 1, source);
+        if (kept.length && info(s, kept[0]).type === ATTACK) guard(7);
+        break;
+      }
+      case 'U19':
+        weaken(n(1, 2));
+        guard(n(4, 5) * live(s).filter(e => e.weak > 0).length);
+        break;
+      case 'U20': {
+        const top = peek(s, n(3, 5), source);
+        const choice = askCards('任选牌顶的牌移入弃牌堆', top, 0, top.length, top);
+        for (const pick of choice) move(s, pick, 'draw', 'discard', source);
+        break;
+      }
+      case 'U21': guard(n(6, 9)); recoverTop(ATTACK, 1); break;
+      case 'U22': take(n(3, 4)); --s.next.draw; break;
+      case 'U23': take(n(3, 4)); burn(1, 1); break;
+      case 'U24': {
+        const ids = s.draw.filter(x => info(s, x).type === ATTACK);
+        const pick = askCards('检索一张攻击并减费', ids, 1, Math.min(1, LIMIT - s.hand.length))[0];
+        if (pick) move(s, pick, 'draw', 'hand', source, n(1, 2));
+        break;
+      }
+      case 'U25':
+        guard(n(5, 8));
+        (s.flags.meltCasts ||= []).push(n(1, 2));
+        s.flags.melt = (s.flags.melt || 0) + n(1, 2);
+        break;
+      case 'U26': take(2); discardOne(); addScales(n(1, 2)); break;
+      case 'U27': debuff(s, enemy, 'temporary', n(7, 10), source); guard(n(6, 9)); break;
+      case 'R01':
+        strike(n(14, 18));
+        if (s.response === '转意') { strike(n(14, 18)); guard(n(8, 12)); }
+        break;
+      case 'R02': {
+        prime(enemy);
+        const times = 3 + Math.min(enemy.vulnerable, 4);
+        for (let i = 0; i < times; ++i) strike(n(5, 6));
+        break;
+      }
+      case 'R03':
+        for (let i = 0; i < f.x && active(s); ++i) all(n(5, 6) + Math.min(5, s.opened) * n(1, 2));
+        break;
+      case 'R04':
+        all(n(9, 13));
+        all(s.block);
+        if (s.flags.blockGains >= 3) all(Math.floor(s.block / 2));
+        break;
+      case 'R05': --s.next.energy; strike(n(19, 25)); break;
+      case 'R06': {
+        strike(n(9, 12));
+        const count = burn(3);
+        for (let i = 0; i < count; ++i) strike(n(6, 8));
+        break;
+      }
+      case 'R07':
+        all(n(14, 18));
+        for (const e of live(s)) if (e.weak) debuff(s, e, 'strength', n(2, 3), source);
+        break;
+      case 'R08': {
+        const times = 1 + Math.min(4, Math.floor(s.exhaust.length / 2));
+        for (let i = 0; i < times && enemy.hp && active(s); ++i) strike(n(6, 8));
+        break;
+      }
+      case 'R09': {
+        const count = consume(s, s.hand.slice(), source);
+        for (let i = 0; i < count; ++i) {
+          take(1);
+          guard(n(3, 4));
+        }
+        break;
+      }
+      case 'R10': {
+        ++s.next.energy;
+        addEnergy(s, n(2, 3), source);
+        const pos = rand(s, s.draw.length + 1);
+        s.draw.splice(pos, 0, instance(s, 'DAZED'));
+        note(s, '登云梯 · 一张晕眩洗入抽牌堆。');
+        break;
+      }
+      case 'R11': guard(n(14, 19)); s.next.block += s.block; break;
+      case 'R12': {
+        const ids = askCards('选择回手的弃牌', s.discard, 0, Math.min(n(2, 3), LIMIT - s.hand.length));
+        for (const pick of ids) move(s, pick, 'discard', 'hand', source, 1);
+        break;
+      }
+      case 'R13':
+        s.next.retain.push({ source, count: 3 });
+        ++s.next.energy;
+        s.next.draw += 2;
+        break;
+      case 'R14': {
+        const top = peek(s, n(4, 6), source);
+        const ids = top.filter(x => qualifying(info(s, x).type) && base(s, x) !== 'X' && !reasonCard(s, x, true));
+        const picks = askCards('至多两张非X攻技，按牌堆顺序免费自动打出', ids, 0, 2, top);
+        for (const pick of top) {
+          if (!picks.includes(pick) || !active(s)) continue;
+          if (s.draw.includes(pick) && !reasonCard(s, pick, true)) play(ctx, pick, null, true);
+          else note(s, source + ' · 跳过已移走或无法打出的' + name(s, pick) + '。');
+        }
+        break;
+      }
+      case 'R15':
+        weaken(n(1, 2));
+        for (const e of live(s)) debuff(s, e, 'vulnerable', n(1, 2), source);
+        break;
+      case 'R16': take(n(3, 4)); if (putOnTop(0)) addScales(1); break;
+      case 'R17': guard(10 + 3 * s.stats.exhausts); s.next.keepBlock = true; break;
+      case 'A01': guard(n(16, 22)); take(2); ++s.next.energy; break;
+      case 'M01':
+        guard(n(6, 8));
+        allyBlock(s, n(6, 8), source);
+        break;
+      case 'M02':
+        s.ally.draw += n(2, 3);
+        note(s, source + ' · 伙伴额外抽 ' + n(2, 3) + ' 张。');
+        addScales(1);
+        break;
+      case 'M03':
+        strike(n(8, 11));
+        if (enemy.hp) { enemy.mark += n(1, 2); enemy.marks.push(n(1, 2)); }
+        break;
+      case 'M05':
+        s.ally.nextDraw += 2;
+        ++s.ally.nextEnergy;
+        take(2);
+        note(s, source + ' · 伙伴下回合额外抽 2 张并获得 1 点能量。');
+        break;
+      case 'T01': guard(n(3, 5)); break;
+      case 'SHRUG': guard(n(8, 11)); take(1); break;
+      // 这些能力只有持续效果，由出牌、弃耗、起手或收笔节点读取。
+      case 'U30': case 'U31': case 'U34': case 'R20': case 'R21': case 'R23':
+      case 'U28': case 'U29': case 'U32': case 'U33': case 'U35':
+      case 'R18': case 'R19': case 'R22': case 'R24': case 'R25': case 'R26':
+      case 'A02': case 'M04': break;
+      default: throw new Error('这张牌还没有训练场结算规则：' + id);
+    }
+  }
+
+  function play(ctx, uid, suppliedTarget, auto = false) {
+    const { s } = ctx;
+    const zone = auto ? s.draw : s.hand;
+    requireThat(zone.includes(uid), auto ? '牌顶已变化。' : '请从当前手牌选择一张牌。');
+    const reason = reasonCard(s, uid, auto);
+    requireThat(!reason, reason);
+    const row = info(s, uid);
+    const target = row.target === 'enemy' ? aim(ctx, suppliedTarget) : null;
+    const value = cost(s, uid);
+    const x = value === 'X' ? s.energy : 0;
+    if (!auto) s.energy -= value === 'X' ? x : value;
+    remove(zone, uid);
+    s.resolving.push(uid);
+    let replays = 0;
+    if (!auto && row.type === ATTACK && s.cards[uid].carried && power(s, 'R23') && once(s, 'R23')) {
+      replays = power(s, 'R23');
+    }
+    for (let i = 0; i <= replays && active(s); ++i) {
+      if (i && target != null && s.enemies[target].hp <= 0) {
+        note(s, '原目标已经倒下，重读停止。');
+        break;
+      }
+      if (i && s.maxPlays && s.stats.plays >= s.maxPlays) {
+        note(s, '达到出牌上限，重读停止。');
+        break;
+      }
+      const mode = i ? 'replay' : (auto ? 'auto' : 'manual');
+      const frame = registerPlay(s, uid, target, mode, value, x);
+      cardBody(ctx, frame);
+      if (active(s)) playTriggers(s, frame);
+    }
+    remove(s.resolving, uid);
+    if (row.type === POWER) {
+      enterPower(s, uid);
+      note(s, row.name + ' · 能力生效。');
+    } else if (selfExhaust(s, uid)) exhaustCard(s, uid, row.name);
+    else s.discard.push(uid);
+  }
+
+  function beginTurn(s, record) {
+    const start = s.next;
+    ++s.turn;
+    s.stats = counters();
+    s.flags = {};
+    s.response = null;
+    s.responseKnot = null;
+    s.finishUid = null;
+    s.bookUid = null;
+    s.next = nextTurn();
+    if (s.turn > 1 && !start.keepBlock) s.block = 0;
+    s.energy = Math.max(0, s.baseEnergy + start.energy);
+    if (s.ally) {
+      s.ally = {
+        block: 0, draw: s.ally.nextDraw, energy: s.ally.nextEnergy,
+        nextDraw: 0, nextEnergy: 0, acted: false
+      };
+    }
+    event(s, 'turn', { turn: s.turn });
+    note(s, '第 ' + s.turn + ' 回合 · ' + s.energy + ' 点能量，' + (s.knot ? s.knot + '结待解' : '空结') + '。');
+    block(s, start.block, '预存格挡');
+    block(s, Math.min(12, s.exhaust.length) * power(s, 'R18'), '龙骨长城');
+    if (record) for (let i = 0; i < power(s, 'A02'); ++i) {
+      generate(s, record.key, '未完之书', { echo: true, growth: record.growth });
+    }
+    scales(s, power(s, 'U34', 1, 2), '掉书袋');
+    // 第一手摆局的弃牌应仍在弃牌区，不能为了凑足五张提前洗进手牌。
+    const amount = Math.max(0, s.baseDraw + start.draw);
+    draw(s, s.turn === 1 ? Math.min(s.draw.length, amount) : amount, '回合开始', true);
+  }
+
+  function endTurn(ctx) {
+    const { s } = ctx;
+    const last = s.finishUid ? info(s, s.finishUid) : null;
+    const nextKnot = finishKnot(s);
+    if (last) {
+      note(s, last.name + '收笔' + (nextKnot ? ' · 留下' + nextKnot + '结。' : '。'));
+      increase(s, 'strength', s.response === '续写' ? power(s, 'R20', 2, 3) : power(s, 'R20'), '长夜将尽');
+      if (last.type === ATTACK && power(s, 'U35')) damage(s, lowest(s), power(s, 'U35', 5, 7), '偏锋');
+      if (last.type === SKILL) block(s, power(s, 'U35', 4, 6), '偏锋');
+    } else if (nextKnot) note(s, '白龙形态 · 本轮没有收笔，自动留下爪结。');
+    else if (s.knot) note(s, s.knot + '结未启用，随本轮消散。');
+    if (!active(s)) return;
+    const record = s.bookUid && power(s, 'A02') ? s.cards[s.bookUid] : null;
+    if (record) note(s, '未完之书 · 记下' + name(s, record.uid) + '。');
+    for (const { count, source } of s.next.retain) retainChoice(ctx, count, source);
+    if (s.response === '转意' && power(s, 'R23')) retainChoice(ctx, power(s, 'R23'), '重读', true);
+    if (has(s, 'L09') && s.turn === 1) retainChoice(ctx, 2, '压信石');
+    if (last) {
+      if (last.id === 'R05' || last.id === 'C17') ++s.next.energy;
+      if (last.id === 'C15') ++s.next.draw;
+      if (last.id === 'C19') s.next.draw += last.plus ? 2 : 1;
+      if (last.id === 'U16') s.next.block += last.plus ? 11 : 8;
+    }
+
+    for (const uid of s.hand) {
+      if (info(s, uid).id === 'DECAY') hurt(s, 2, '腐朽');
+    }
+    if (!active(s)) return;
+    const kept = [];
+    for (const c of Object.values(s.cards)) {
+      c.carried = false;
+      c.discount = 0;
+    }
+    for (const uid of s.hand.splice(0)) {
+      if (ethereal(s, uid)) exhaustCard(s, uid, '回合末虚无', false);
+      else if (keeps(s, uid)) {
+        kept.push(uid);
+        s.cards[uid].carried = true;
+        if (info(s, uid).id === 'U07') {
+          const gain = info(s, uid).plus ? 7 : 5;
+          s.cards[uid].growth += gain;
+          note(s, '藏锋不露 · 保留后本场伤害增加 ' + gain + '。');
+        }
+      } else s.discard.push(uid);
+    }
+    s.hand.push(...kept);
+    for (const c of Object.values(s.cards)) c.keep = false;
+    if (kept.length) s.next.block += power(s, 'U32', 5, 8);
+
+    for (const enemy of live(s)) {
+      const { damage, hits } = intent(s, enemy);
+      enemy.block = 0;
+      for (let i = 0; i < hits && active(s); ++i) {
+        if (damage > 0) hurt(s, damage, enemy.name);
+      }
+      if (!active(s)) return;
+      enemy.weak = Math.max(0, enemy.weak - 1);
+      enemy.vulnerable = Math.max(0, enemy.vulnerable - 1);
+      enemy.temporary = 0;
+      enemy.mark = 0;
+      enemy.marks = [];
+    }
+    s.knot = nextKnot;
+    beginTurn(s, record);
+  }
+
+  function run(ctx, cmd) {
+    const { s } = ctx;
+    if (cmd.type === 'rest') {
+      requireThat(s.status === 'won' && has(s, 'L10') && !s.ticketFlipped, '需要胜利和一张尚未翻面的半张船票。');
+      const amount = Math.min(8, s.maxHp - s.hp);
+      s.hp += amount;
+      s.ticketFlipped = true;
+      note(s, '进入休息处 · 半张船票回复 ' + amount + ' 点生命，翻到背面。');
+      event(s, 'rest', { amount });
+      return;
+    }
+    requireThat(active(s), '这场训练已经结束。');
+    switch (cmd.type) {
+      case 'play': play(ctx, cmd.uid, cmd.target); break;
+      case 'potion': potion(ctx, cmd.index); break;
+      case 'ally': followUp(ctx, cmd.target); break;
+      case 'end': endTurn(ctx); break;
+      default: throw new Error('不支持的训练指令。');
+    }
+    settle(s);
+  }
+
+  function step(state, cmd) {
+    requireThat(state && state.version === 1, '请先建立训练状态。');
+    requireThat(cmd && typeof cmd.type === 'string', '请提供训练指令。');
+    let base = state, action = cmd, answers = [], sent = 0;
+    if (state.pending) {
+      requireThat(cmd.type === 'choose' && Array.isArray(cmd.uids), '请先提交当前选择。');
+      const resume = state.resume;
+      base = resume.base;
+      action = resume.action;
+      answers = [...resume.answers, cmd.uids];
+      sent = resume.sent;
+    } else requireThat(cmd.type !== 'choose', '当前没有待选对象。');
+    const s = copy(base);
+    s.events = [];
+    const ctx = { s, answers, cursor: 0 };
+    try {
+      run(ctx, action);
+    } catch (err) {
+      if (!(err instanceof Choice)) throw err;
+      s.pending = err.data;
+      s.resume = { base: copy(base), action: copy(action), answers: copy(answers), sent: s.events.length };
+    }
+    // 已在上一次选择前展示的打击、抽牌和解结动画不能重复播放。
+    if (sent) s.events = s.events.slice(sent);
+    return s;
+  }
+
+  globalThis.LiuEngine = Object.freeze({ create, step, view, dragonForecast });
+})();
+</script>
+<script data-lesson="lesson.js">
+// 小练习与训练场共用结算。UI 按牌名操作，同名同级选最左一张。
+const drawTop=['B01','B04','C01','C16','B03','B02','C03','B01','B02','C05'];
+const lab=globalThis.LiuEngine;
+const labId=card=>card.id+(card.plus?'+':'');
+function present(raw,setup,history){
+ const v=lab.view(raw),target=v.enemies[0],other=v.enemies[1];
+ return {raw,...setup,history,hand:v.hand.map(labId),energy:v.energy,block:v.block,
+   last:v.finish||'',answer:v.response||'',skill:v.stats.skills,exhaust:v.stats.exhausts,
+   drawn:drawTop.length-v.draw.length,weak:target.weak,rough:target.vulnerable,artifact:target.artifact,
+   primed:v.melt,damage:target.maxHp-target.hp,splash:other?other.maxHp-other.hp:0};
+}
+function initial(i,old='',double=false,lock=false,extra=i===3){
+ const setup={i,old,double,lock,extra};
+ const relics=[double?'L02':'L01'];
+ if(i===3&&extra)relics.push('开信刀');
+ const raw=lab.create(cards,{deck:[...scenes[i].cards,...drawTop],relics,shuffle:false,
+   noDraw:lock,knot:old||null,potions:[],enemyHp:1000,enemies:i===3?3:1,
+   artifact:Number(i===2&&extra),powers:i===3?['U28','R24']:[]});
+ return present(raw,setup,[]);
+}
+function available(s,key){
+ const card=lab.view(s.raw).hand.find(c=>labId(c)===key);
+ return card?(card.reason||''):'不在手牌';
+}
+function preview(s,key){
+ const card=lab.view(s.raw).hand.find(c=>labId(c)===key);
+ if(!card?.playable)throw Error('不能执行 '+key);
+ return lab.step(s.raw,{type:'play',uid:card.uid,target:0});
+}
+function resolve(prior,cmd){
+ const [key,feed]=cmd.split(':');
+ let raw=preview(prior,key);
+ const pending=lab.view(raw).pending;
+ if(pending){
+   const payment=pending.options.find(c=>labId(c)===feed);
+   if(!payment)throw Error('缺少消耗牌');
+   raw=lab.step(raw,{type:'choose',uids:[payment.uid]});
+ }
+ const v=lab.view(raw),{i,old,double,lock,extra}=prior;
+ const note=v.log.slice(prior.raw.log.length).join(' ');
+ const history=[...prior.history,{key,note,last:v.finish||''}];
+ return present(raw,{i,old,double,lock,extra},history);
+}
+</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('design').textContent);
+const {cards,ports,items,decks,events,integration,traces,rules,talk,story}=data;
+const $=s=>document.querySelector(s);
+const list=s=>[...document.querySelectorAll(s)];
+const by=Object.fromEntries(cards.map(c=>[c.id,c]));
+const effect=i=>by[i.slice(0,3)];
+const name=i=>effect(i).name+(i.endsWith('+')?'+':'');
+const cost=i=>i.endsWith('+')?effect(i).costPlus:effect(i).cost;
+const desc=i=>i.endsWith('+')?effect(i).plus:effect(i).text;
+const names=ids=>ids.map(name).join('、');
+const unique=xs=>[...new Set(xs)];
+const escapeText=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const painting=(i,cls='painting')=>data.painted.includes(i.slice(0,3))?'<img class="'+cls+'" src="art/cards/'+i.slice(0,3)+'.png" alt="" width="150" height="114" decoding="async" onerror="this.remove()">':'';
+const kind={攻击:'attack',技能:'skill',能力:'power'};
+const option=(s,v=s)=>'<option value="'+escapeText(v)+'">'+escapeText(s)+'</option>';
+const setOptions=(q,label,arr)=>$(q).innerHTML=option(label,'')+arr.map(x=>option(x)).join('');
+const mobile=()=>matchMedia('(max-width:670px)').matches;
+function navigate(section,scroll=true){
+  ['lab','pool','book'].forEach(id=>$('#'+id).hidden=section!==id);
+  list('nav button').forEach(el=>el.dataset.go===section?el.setAttribute('aria-current','page'):el.removeAttribute('aria-current'));
+  if(scroll)window.scrollTo(0,0);
+  if(section==='pool'){const box=$('#results'),pick=$('#results .selected');if(pick&&box){const diff=pick.getBoundingClientRect().bottom-box.getBoundingClientRect().bottom;if(diff>0)box.scrollTop+=diff+16}}
+}
+list('nav button').forEach(btn=>btn.onclick=()=>navigate(btn.dataset.go));
+
+const scenes=[
+ {label:'一片鳞，两种用法',title:'这片落鳞，挡掉还是吃掉？',challenge:'同一手 3 费牌。先试着打出 25 伤害，再想办法挡住 10，顺便抽 3 张。',cards:['C07','C08','U23','C20','B02'],goal:10,
+  choices:[['先抢伤害',['C07','T01','C08']],['挡住再过牌',['C07','U23:T01','C20']]],
+  why:'削鳞给的落鳞可以打出去，让掠雪多打 5。也能交给细嚼慢咽，保住其他牌。无论选哪条，削鳞打过的那一下都能让侧身多挡 4。'},
+ {label:'最后一张牌',title:'都挡 10，明天差多少？',challenge:'分别把落鳞放在翼下藏锋前后。看看收笔改变后，下一回合的追问会怎样。',cards:['C07','B04','C03','C08','B03'],goal:10,
+  choices:[['先落鳞，留爪',['C07','T01','B04']],['后落鳞，留翼',['C07','B04','T01']]],
+  why:'两种顺序都花 2 费、打 6、挡 10。如果下一回合追问起手，爪结给爆发，翼结给过牌。再打一张免费的抢白也会改写收笔。'},
+ {label:'虚弱转易伤',title:'少了一层虚弱，少打多少？',challenge:'比较三张过渡牌和一张稀有攻击。再给目标加一层人工制品，看看每段伤害。',cards:['C10','U01','C05','U25','R02+'],goal:8,
+  toggle:'目标有 1 层人工制品',choices:[['霜牙接裂冰',['C10','U01','C05']],['化雪接白虹+',['U25','R02+']]],
+  why:'霜牙既能减伤，又能把裂冰变成易伤来源。化雪在命中前给易伤，白虹才会打出第四段。人工制品能挡住关键一步。'},
+ {label:'一费打群怪',title:'一张鳞雨，能响几次？',challenge:'已铺逆鳞和吞云吐雾。试着只花 1 费打出三张技能，再把一片鳞改作抽牌材料。',cards:['C18','U02','U23','C16','C08'],goal:6,
+  toggle:'装备开信刀',active:true,choices:[['两片都打出去',['C18','T01','T01']],['留一片换牌',['C18','T01','U02','U23:T01']]],
+  why:'逆鳞看第一次获得格挡，吞云吐雾看第 3 张技能，开信刀看每 3 张技能。若把落鳞交给细嚼慢咽，绕梁仍能打两轮，却少一次技能计数。'}
+];
+let turns=[];
+const current=()=>turns[turns.length-1];
+function refreshScene(reset){
+ const i=Number($('#scenario').value),d=scenes[i];
+ if(reset){$('#old').value='';$('#double').checked=false;$('#lock').checked=false;$('#conditional').checked=i===3}
+ $('#caseRule').hidden=!d.toggle;
+ $('#caseRule span').textContent=d.toggle||'';
+ $('#scenarioTitle').textContent=d.title;$('#challenge').textContent=d.challenge;
+ $('#sceneSetup').textContent=(i===3?'逆鳞和吞云吐雾已生效。':'没有预先铺好的能力。')+'改条件会重开本手。';
+ $('#lesson').innerHTML='<b>看哪一步？</b>'+d.why;
+ $('#examples').innerHTML='<span class="meta">试一种顺序</span>'+d.choices.map(([label],index)=>'<button data-path="'+index+'">'+label+'</button>').join('');
+ turns=[initial(i,$('#old').value,$('#double').checked,$('#lock').checked,$('#conditional').checked)];
+ showTurn()
+}
+function play(key){
+ turns.push(resolve(current(),key));showTurn()
+}
+function showTurn(){
+ const s=current(),d=scenes[s.i],m=s.history.length,hit=d.goal,loss=Math.max(0,hit-s.block);
+ const values=[['剩余能量',s.energy,''],['总伤害',s.damage,''],['格挡',s.block,'aqua'],['已抽牌',s.drawn,''],['收笔',s.last?s.last+'结':'未定','text']];
+ let tags=[s.answer||(!s.old?'空结开场':s.old+'结待解'),'要挡 '+hit+'，'+(loss?'还差 '+loss:'已挡住')];
+ if(s.i===3)tags.push('其他每敌 '+s.splash+' 伤','技能 '+s.skill+' 张');
+ if(s.weak)tags.push('虚弱 '+s.weak);
+ if(s.rough)tags.push('易伤 '+s.rough);
+ if(s.artifact)tags.push('人工制品 '+s.artifact);
+ if(s.primed)tags.push('化雪待触发');
+ if(s.exhaust)tags.push('消耗 '+s.exhaust+' 张');
+ $('#meter').innerHTML='<div class="values">'+values.map(([label,n,style])=>'<div class="value"><span>'+label+'</span><b class="'+style+'">'+n+'</b></div>').join('')+'</div><div class="status">'+tags.map(t=>'<span>'+t+'</span>').join('')+'</div>';
+ $('#rewind').disabled=!m;
+ $('#handLabel').textContent=s.hand.some(k=>!available(s,k))?'点一张牌打出':'没有可出的牌，可以撤回或重来';
+ $('#hand').innerHTML=s.hand.map((k,index)=>{
+   const why=available(s,k),c=effect(k);
+   return '<button class="slip '+kind[c.type]+'" data-play="'+k+'" '+(why?'disabled':'')+' aria-label="'+name(k)+'，'+cost(k)+'费"><span class="price"><b>'+cost(k)+'</b>'+c.type+'</span>'+painting(k)+'<strong>'+name(k)+'</strong><span class="desc">'+desc(k)+'</span><span class="why">'+(why||(k==='U23'?'先抽再选消耗目标':'收笔留'+(c.end||(c.type==='攻击'?'爪':'翼'))+'结'))+'</span></button>'
+ }).join('')||'<p class="empty">手牌已空。</p>';
+ $('#history').textContent=m?s.history.map(h=>name(h.key)).join(' → '):'手牌是固定的。先试试'+name(d.cards[0])+'，或直接看示范。';
+ $('#lines').innerHTML=m?s.history.map((a,i)=>'<div class="act"><b class="index">'+(i+1)+'</b><div><b>'+name(a.key)+'</b>　'+cost(a.key)+' 费 · 留'+a.last+'结<small>'+a.note+'</small></div></div>').join(''):'<p class="empty">出牌后，这里会列出每一段伤害和触发原因。</p>';
+ $('#lines').scrollTop=$('#lines').scrollHeight;
+ $('#plays').textContent='已出 '+m+' 张';
+ $('#future').innerHTML='<b>如果现在收手</b>'+(s.last==='爪'?'下回合首张打追问，7 + 5 + 尾击 4，共 16 伤。'+(s.double?'再拿一张落鳞。':''):s.last==='翼'?'下回合首张打追问，7 伤，转意抽 1。'+(s.double?'再回 1 费。':''):'没有留下结。下回合首张打追问，只打 7。')+'<div class="meta" style="margin-top:7px">假设下回合有追问，目标无易伤，允许抽牌。</div>';
+ $('#deckTop').textContent='预设抽牌顺序为'+names(drawTop)+'。'
+}
+$('#scenario').innerHTML=scenes.map((d,i)=>option((i+1)+'　'+d.label,i)).join('');
+$('#scenario').onchange=()=>refreshScene(true);
+['old','double','lock','conditional'].forEach(id=>$('#'+id).onchange=()=>refreshScene(false));
+$('#hand').onclick=e=>{
+ const btn=e.target.closest('[data-play]');if(!btn||btn.disabled)return;
+ if(btn.dataset.play!=='U23')return play(btn.dataset.play);
+ const next=lab.view(preview(current(),'U23'));
+ if(!next.pending)return play('U23');
+ const hand=next.pending.options.map(labId);
+ const count=current().raw.draw.length-next.draw.length;
+ $('#materials p').textContent='本次抽到 '+count+' 张。从抽完后的手牌中消耗 1 张。消耗落鳞不会额外获得格挡。';
+ $('#materialList').innerHTML=unique(hand).map(k=>'<button data-feed="'+k+'">'+name(k)+'</button>').join('');$('#materials').showModal()
+};
+$('#materialList').onclick=e=>{const b=e.target.closest('[data-feed]');if(b){$('#materials').close();play('U23:'+b.dataset.feed)}};
+$('#cancelMeal').onclick=()=>$('#materials').close();
+$('#rewind').onclick=()=>{if(turns.length>1)turns.pop();showTurn()};
+$('#again').onclick=()=>refreshScene(false);
+$('#examples').onclick=e=>{
+ const b=e.target.closest('[data-path]');if(!b)return;
+ const steps=scenes[current().i].choices[Number(b.dataset.path)][1];turns=turns.slice(0,1);
+ for(const k of steps)turns.push(resolve(current(),k));showTurn()
+};
+
+const first={id:'start',facing:'起始十张',cards:cards.flatMap(c=>Array(c.count||0).fill(c.id)),relic:'六瓣结'};
+const presets=[first,...decks,{id:'empty',facing:'从空牌组开始',cards:[]}];
+let group=first,pack=first.cards.slice(),backup=null,selected='C07',up=false,changed=false;
+const qty=(i)=>pack.filter(v=>v.slice(0,3)===i).length;
+const sig=(s)=>s.toLowerCase().replace(/\s+/g,'');
+const has=(value,q)=>sig(value).includes(sig(q));
+const entry=(i)=>'<span class="fee '+kind[by[i].type]+'">'+by[i].cost+'</span>';
+const relate=(id)=>'<button data-open="'+id+'" class="'+(qty(id)?'in':'')+'">'+name(id)+(qty(id)?' ×'+qty(id):'')+'</button>';
+const linked=(ids)=>'<div class="wrap pills">'+ids.map(relate).join('')+'</div>';
+const allRoles=unique(cards.flatMap(c=>c.roles));
+const howMany=(r)=>pack.filter(k=>effect(k).roles.includes(r)).length;
+$('#preset').innerHTML=presets.map((d,i)=>option((i&&i<8?d.id+' · ':'')+d.facing,d.id)).join('');
+setOptions('#from','全部来源',['初始','常规','先古','联机','衍生']);
+setOptions('#typ','全部牌型',['攻击','技能','能力']);
+setOptions('#fee','基础费',['0','1','2','3','X']);
+setOptions('#rare','稀有度',['普通','罕见','稀有','基础','先古','衍生']);
+setOptions('#role','所有功能',allRoles);
+const filters=['from','role','typ','fee','rare','search'];
+function matches(c){
+ return (!$('#from').value||c.pool===$('#from').value)&&(!$('#typ').value||c.type===$('#typ').value)&&
+ (!$('#fee').value||String(c.cost)===$('#fee').value)&&(!$('#rare').value||c.rarity===$('#rare').value)&&
+ (!$('#role').value||c.roles.includes($('#role').value))&&
+ (!$('#search').value||has([c.id,c.name,c.text,c.plus,c.tags,c.inputs,c.outputs,c.roles,c.line,c.pass].join(' '),$('#search').value))
+}
+function clearFilters(){filters.forEach(f=>$('#'+f).value='')}
+function renderCatalog(init=false){
+ const r=cards.filter(matches),box=$('#results');
+ if(init&&r.length&&!r.some(c=>c.id===selected)){selected=r[0].id;up=false}
+ $('#hits').textContent='找到 '+r.length+' / '+cards.length+' 种';
+ const oldScroll=box.scrollTop;
+ box.innerHTML=r.map(c=>'<button data-show="'+c.id+'" class="pick '+(c.id===selected?'selected':'')+'">'+entry(c.id)+'<span class="grow"><b>'+c.name+'</b><small>'+c.rarity+' '+c.type+' · '+c.roles.join(' / ')+'</small></span>'+(qty(c.id)?'<span class="badge">×'+qty(c.id)+'</span>':'')+'</button>').join('')||'<p class="empty">没有符合的牌。试试放宽费用或来源限制。</p>';
+ box.scrollTop=init?0:oldScroll;
+ if(init)renderChosen()
+}
+function focusCard(id,plus=false,scroll=false){
+ const old=selected;
+ selected=id;up=plus;
+ if(!matches(by[id]))clearFilters();
+ renderCatalog();renderChosen();
+ const item=$('[data-show="'+id+'"]'),box=$('#results');
+ if(item&&(old!==id||scroll)){
+   const top=item.getBoundingClientRect().top-box.getBoundingClientRect().top;
+   if(top<0||top+item.offsetHeight>box.clientHeight)box.scrollTop+=top-10
+ }
+ if(scroll&&mobile())$('#chosen').scrollIntoView({block:'start'})
+}
+function renderChosen(){
+ if(!cards.some(matches)){$('#chosen').innerHTML='<h2>暂时没有匹配的牌</h2><p>减少一项筛选条件，或用右边试组里的牌重新定位。</p>';return}
+ const c=by[selected],i=selected+(up?'+':''),n=pack.filter(x=>x===i).length;
+ const relevant=ports.filter(p=>p.feed.includes(selected)||p.use.includes(selected));
+ const held=unique(relevant.flatMap(p=>p.feed.includes(selected)?p.use:p.feed)).filter(k=>qty(k)&&k!==selected);
+ const input=c.inputs.length?c.inputs.join('、'):'无须特定搭档';
+ let out=c.outputs.filter(t=>!up||(t!=='高费'||cost(i)>=2));
+ if(up&&c.cost!==0&&cost(i)===0)out.push('零费');
+ const forecast=c.pool==='衍生'?'<p class="sheetnote">只在战斗中生成，不能加入主牌组。</p>':
+ '<div class="wrap controls"><button data-mod="minus" '+(!n?'disabled':'')+'>减 1</button><b class="counter">'+n+'</b><button class="primary" data-mod="plus">加入 1 张'+(up?'升级牌':'')+'</button></div><small>当前版本 '+n+' 张，同名合计 '+qty(selected)+' 张</small>';
+ $('#chosen').innerHTML='<div class="line headerline"><span class="meta">'+c.id+'　'+c.pool+' · '+c.rarity+' · '+c.type+'</span><button data-mod="upgrade" class="tiny '+(up?'on':'')+'" aria-pressed="'+up+'">'+(up?'看基础版':'看升级版')+'</button></div>'+
+ painting(i,'panel-painting')+'<div class="row"><span class="fee '+kind[c.type]+'">'+cost(i)+'</span><h2 class="'+(up?'teal':'')+'">'+name(i)+'</h2></div>'+
+ '<p class="effect">'+desc(i)+'</p>'+forecast+
+ '<div class="role separate"><h3>能补什么</h3><div class="wrap pills">'+c.roles.map(r=>'<button data-role="'+r+'">'+r+'</button>').join('')+'</div>可利用　'+input+'<br>可提供　'+out.join('、')+(c.gainsBlock?'<br>牌面直接提供格挡':'')+(c.tags.length?'<br>原版标签　'+c.tags.join('、'):'')+'</div>'+
+ '<div class="role"><h3>搭档示例</h3>'+linked([c.partner])+'<p>'+c.line+'</p></div>'+
+ '<div class="role warn"><h3>什么时候要再想想？</h3>'+c.pass+'</div>'+
+ '<div class="role"><h3>同一战况下，试组里还能看哪些牌？</h3>'+(held.length?linked(held):'<p>目前没有同组的另一侧示例。点击下方战况看替代手段。</p>')+'</div>'+
+ '<div class="role"><h3>查看拿牌判断</h3><div class="wrap pills">'+relevant.map(p=>'<button data-ask="'+p.id+'">'+p.title+' ↗</button>').join('')+'</div></div>'
+}
+function battleLink(ids,caption,at=null,opts={}){
+ if(!ids.length)return '';
+ const extras=({D4:['INJURY'],D6:['SHRUG']})[group.id]||[];
+ const relics=(group.relic||'六瓣结').split('、').map(n=>items.find(i=>i.name===n)?.id||n);
+ if(at?.ticket)relics.push('L10');
+ const q=new URLSearchParams({deck:ids.concat(extras).join(','),relics:relics.join(','),...opts});
+ if(at){q.set('hp',at.hp);q.set('limit',at.max)}
+ if(['D1','D2'].includes(group.id))q.set('enemies','3');
+ return '<a class="battle-link" target="_blank" rel="noopener" href="留白-战斗演练.html#'+escapeText(q.toString())+'">'+caption+' <span>↗</span></a>'
+}
+function renderDeck(){
+ const box=$('#deck'),wasOpen=box.querySelector('details')?.open;
+ const sorted=unique(pack).sort(),stat=[['总张数',pack.length],...['攻击','技能','能力'].map(t=>[t,pack.filter(k=>effect(k).type===t).length])];
+ const feeInfo=[0,1,2,3,'X'].map(k=>k+' 费 '+pack.filter(i=>cost(i)===k).length).join('　');
+ const row=k=>'<div class="deck-item"><button class="name '+(k.endsWith('+')?'added':'')+'" data-deck-show="'+k+'">'+name(k)+'</button><button class="tiny crown" data-flip="'+k+'" aria-label="'+(k.endsWith('+')?'降级':'升级')+name(k)+'">'+(k.endsWith('+')?'降级':'升级')+'</button><button class="tiny" data-sub="'+k+'" aria-label="移除一张'+name(k)+'">−</button><span class="counter">'+pack.filter(i=>i===k).length+'</span><button class="tiny" data-inc="'+k+'" aria-label="增加一张'+name(k)+'">+</button></div>';
+ const memo=group.choice?'<details '+(wasOpen??true?'open':'')+'><summary>原样例的取舍</summary><p>'+group.choice+'</p><p>'+group.pass+'</p><p class="teal">'+group.switch+'</p></details>':'';
+ box.innerHTML='<div class="line headerline"><h3>'+group.facing+(changed?' · 已改':'')+'</h3>'+battleLink(pack,'带去训练场')+'</div>'+
+ '<div class="stats">'+stat.map(([a,v])=>'<div><b>'+v+'</b>'+a+'</div>').join('')+'</div><p class="meta">'+feeInfo+'</p>'+
+ (group.relic?'<p class="role">样例遗物　'+group.relic+'</p>':'')+
+ (group.extra?'<p class="tiny violet">场景另有 '+group.extra+'，不计入试组统计。</p>':'')+memo+
+ '<div class="role separate"><h3>按功能查看已有张数</h3><div class="wrap pills">'+allRoles.map(r=>'<button class="'+(howMany(r)?'in':'')+'" data-role="'+r+'">'+r+' '+howMany(r)+'</button>').join('')+'</div><small>含条件收益和同一张牌的多项用途。</small></div>'+
+ '<div class="line separate"><h3>试组清单</h3><div class="wrap"><button id="backDeck" class="flat" '+(!backup?'disabled':'')+'>撤销</button><button id="saveText" class="tiny" '+(!pack.length?'disabled':'')+'>导出文本</button></div></div>'+
+ (sorted.map(row).join('')||'<p class="empty">在卡牌详情里加入第一张牌。</p>')
+}
+function stash(){backup={group,pack:pack.slice(),changed}}
+function updatePack(mod,k){
+ if(!by[k.slice(0,3)]||effect(k).pool==='衍生')return;
+ if(mod!=='inc'&&!pack.includes(k))return;
+ stash();changed=true;
+ if(mod==='inc')pack.push(k);
+ if(mod==='sub')pack.splice(pack.indexOf(k),1);
+ if(mod==='flip')pack[pack.indexOf(k)]=k.endsWith('+')?k.slice(0,3):k+'+';
+ renderDeck();renderChosen();renderCatalog()
+}
+function preset(){
+ stash();group=presets.find(p=>p.id===$('#preset').value);
+ pack=group.cards.map(k=>k+((group.plus||[]).includes(k)?'+':''));
+ changed=false;renderDeck();renderChosen();renderCatalog();
+ if(mobile())$('#deck').scrollIntoView({block:'start'})
+}
+function saveText(){
+ const text=['留白 · '+group.facing+(changed?'（调整后）':''),'合计 '+pack.length+' 张','样例遗物　'+(group.relic||'未指定'),...(group.extra?['另计　'+group.extra]:[]),'',...unique(pack).sort().map(k=>name(k)+' × '+pack.filter(i=>i===k).length),'','按功能覆盖，允许重叠',...allRoles.map(r=>r+' '+howMany(r))].join('\r\n');
+ const u=URL.createObjectURL(new Blob(['\ufeff',text],{type:'text/plain;charset=utf-8'}));
+ const a=document.createElement('a');a.href=u;a.download='留白-试组清单.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),5000);
+}
+
+for(const f of filters)$('#'+f).addEventListener(f==='search'?'input':'change',()=>renderCatalog(true));
+$('#clearSearch').onclick=()=>{clearFilters();renderCatalog(true)};
+$('#loadDeck').onclick=preset;
+$('#pool').addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b||b.disabled)return;
+ const a=b.dataset;
+ if(a.show)focusCard(a.show,false,true);
+ if(a.deckShow)focusCard(a.deckShow.slice(0,3),a.deckShow.endsWith('+'),true);
+ if(a.role){
+  clearFilters();$('#role').value=a.role;renderCatalog(true);
+  $('#catalog').scrollIntoView({block:'nearest'})
+ }
+ if(a.mod==='upgrade'){up=!up;renderChosen()}
+ if(a.mod==='plus'||a.mod==='minus')updatePack(a.mod==='plus'?'inc':'sub',selected+(up?'+':''));
+ for(const mod of ['sub','inc','flip'])if(a[mod])updatePack(mod,a[mod]);
+ if(b.id==='saveText')saveText();
+ if(b.id==='backDeck'&&backup){
+  ({group,changed,pack}=backup);backup=null;$('#preset').value=group.id;
+  renderDeck();renderCatalog();renderChosen()
+ }
+ if(a.ask){
+  navigate('book');openShelf(0,ports.findIndex(p=>p.id===a.ask));if(mobile())$('#bookInfo').scrollIntoView({block:'start'})
+ }
+});
+const chapter=(title,content)=>'<h3>'+escapeText(title)+'</h3><p>'+escapeText(content)+'</p>';
+const display=(meta,title,body)=>'<div class="plate story"><div class="meta titleExtra">'+escapeText(meta)+'</div><h2>'+escapeText(title)+'</h2>'+body+'</div>';
+const trials=[
+ {key:'swarm',goal:'三名敌人各 6 血',why:'扫尾一张就能打够三人。也允许三张不同的攻击分头解决三个目标。伤害溢出不能转移。'},
+ {key:'kill',goal:'单体打出 19 伤',why:'先给格挡，再打掠雪，正好是 19。哪怕格挡来自削鳞送的落鳞，掠雪也能拿满。'},
+ {key:'cover',goal:'同时打 10、挡 10',why:'同一种出牌顺序必须同时满足两项要求。侧身需要先打攻击，贴地少花的一费能多打一张牌。'},
+ {key:'guard',goal:'本回合先挡住 12',why:'只看能否获得 12 点格挡。任何一张新牌都会把牌组从 14 张变到 15 张，哪怕这张是零费，也要占手牌位置。'},
+ {key:'pressure',goal:'起始牌组能选收笔吗？',why:'开局 10 张共 252 种五张起手。先看能不能全部挡住，再问打出当下最高伤害后，是否还能任选爪结或翼结。'}
+];
+function trialPage(p){
+ const fixed=p.key==='pressure';
+ const body=fixed?'<div class="separate">'+data.opening.pressure.map(r=>
+ '<div class="line"><b>要挡 '+r.intent+'</b><span class="meta">挡满 '+r.full+' 手　任选收笔 '+r.both+' 手</span></div><div class="bar"><i style="width:'+100*r.optimal/r.hands+'%"></i></div><div class="tiny teal">还能打到挡满前提下的最高伤害　'+r.optimal+' / '+r.hands+'</div><br>').join('')+'</div>':
+ data.opening.rewards.map(r=>{
+   const rate=r[p.key]/r.hands,champ=r[p.key]/r.hands===Math.max(...data.opening.rewards.map(s=>s[p.key]/s.hands));
+   return '<div class="separate"><div class="line"><b>'+(r.add==='skip'?'跳过':'拿'+r.name)+'</b><span class="meta">'+r[p.key]+' / '+r.hands+' 手</span><b class="'+(champ?'teal':'')+'">'+(100*rate).toFixed(1)+'%</b></div><div class="bar"><i class="'+(champ?'win':'')+'" style="width:'+(100*rate)+'%"></i></div></div>'
+ }).join('');
+ return display(fixed?'初始 10 张 · 第一回合':'D1 · 同一副 14 张牌，拿一张或跳过',p.goal,
+ '<div class="sheetnote">'+p.why+'</div>'+body+
+ '<p><a class="battle-link" href="留白-战斗演练.html#pick=D2" target="_blank" rel="noopener">亲手换第五张　D2 和 D4 各 96 手 <span>↗</span></a></p>'+
+ '<p class="meta separate">3 费，空结，无升级或额外触发。枚举每张实体牌组成的五张起手及合法出牌顺序。有一条可行顺序就计这一手成功，各题分开计算。没有模拟整场战斗。</p>'+
+ chapter('用的哪副牌？',names(fixed?first.cards:decks[0].cards))+(fixed?'':linked(['C02','C08','C16'])))
+}
+function atWall(deck,max=72,hp=55){
+ const limit=Math.max(1,Math.min(999,Math.floor(Number(max)||72)));
+ return {deck:deck.slice(),max:limit,hp:Math.min(limit,Math.max(1,Math.floor(Number(hp)||1))),step:'wall',picked:'',result:'',ticket:false}
+}
+function letterTargets(a,which){
+ return a.deck.map((k,i)=>({i,k})).filter(o=>which==='S01'?a.max>4:which==='S02'?['B01','B02'].includes(o.k.slice(0,3)):false)
+}
+function letterGo(a,cmd,n=null){
+ const s={...a,deck:a.deck.slice()};
+ if(s.step==='wall'&&['S01','S02'].includes(cmd)&&letterTargets(s,cmd).length){
+    s.picked=cmd;s.step='pick';return s
+ }
+ if(s.step==='wall'&&cmd==='S03'){
+    s.picked=cmd;s.step='end';s.result='获得「半张船票」。';s.ticket=true;return s
+ }
+ if(s.step==='pick'&&cmd==='back'){s.picked='';s.step='wall';return s}
+ if(s.step==='pick'&&cmd==='choose'&&letterTargets(s,s.picked).some(o=>o.i===n)){
+    const k=s.deck[n];
+    if(s.picked==='S01'){
+      s.deck.splice(n,1);s.max-=4;s.hp=Math.min(s.hp,s.max);s.result='移除了《'+name(k)+'》，最大生命降低 4 点。'
+    }else{
+      const newer=(k.startsWith('B01')?'B03':'B04')+(k.endsWith('+')?'+':'');
+      s.deck[n]=newer;s.result='《'+name(k)+'》变成《'+name(newer)+'》。'
+    }
+    s.step='end';return s
+ }
+ if(s.step==='end'&&s.ticket&&['camp','ending'].includes(cmd)){
+    const heal=cmd==='camp'?Math.min(8,s.max-s.hp):0;
+    s.hp+=heal;s.ticket=false;s.step='back';
+    s.result=cmd==='camp'?'进了休息处，回复 '+heal+' 点生命。还可以做一次营火行动。':'走到终点时才想起这半张船票。只读信，不回血。';
+    return s
+ }
+ return a
+}
+function firstFang(ids){
+ return ids.findIndex(k=>k.startsWith('B04'))
+}
+function afterFang(ids){
+ const k=firstFang(ids),next=ids.slice();
+ if(k>=0)next[k]='A01'+(ids[k].endsWith('+')?'+':'');
+ return next
+}
+let wall=null;
+const storyImage=id=>data.scenes.includes(id)?'<img class="story-image" src="art/story/'+id+'.png" alt="" width="800" height="450" onerror="this.remove()">':'';
+const objectIcon=(id,s='item-icon')=>data.icons.includes(id)?'<img class="'+s+'" src="art/items/'+id+'.png" alt="" width="96" height="96" loading="lazy" onerror="this.remove()">':'';
+function letterPage(p){
+ if(!wall||wall.signature!==JSON.stringify(pack))wall={...atWall(pack),signature:JSON.stringify(pack)};
+ const a=wall,waiting=a.step==='wall',choosing=a.step==='pick',route=p.choices.find(c=>c.id===a.picked);
+ const imageId=waiting||choosing?'E00':a.step==='back'?'E04':'E'+a.picked.slice(1);
+ const acts=(id,body,off=false,cls='')=>'<button class="'+cls+'" data-letter="'+id+'" '+(off?'disabled':'')+'>'+body+'</button>';
+ let body='<div class="row story-status"><span>生命 <b>'+a.hp+' / '+a.max+'</b></span><span>试组副本 <b>'+a.deck.length+' 张</b></span>'+(a.ticket?'<span class="ticket">'+objectIcon('L10','mini-icon')+'半张船票</span>':'')+'</div>'+storyImage(imageId);
+ if(waiting){
+    body+='<blockquote class="narration">'+escapeText(p.text)+'</blockquote><div class="choices">'+p.choices.map(c=>{
+       const off=c.id!=='S03'&&!letterTargets(a,c.id).length;
+       return acts(c.id,'<b>'+c.branch+'</b><span>'+c.effect+'</span>'+(off?'<small>需要'+c.condition+'</small>':''),off,'story-choice')
+    }).join('')+'</div>'+
+    '<details class="separate"><summary>试试满血、低上限或不同牌组</summary><p>默认 55 / 72。上限只有 4 时不能选第一项。试组均按无附魔、可移除处理。换牌请到“挑牌与试组”，再点回这里。</p><div class="wrap"><label>当前生命 <input id="letterHP" type="number" min="1" max="999" value="'+a.hp+'"></label><label>上限 <input id="letterMax" type="number" min="1" max="999" value="'+a.max+'"></label>'+acts('life','更新生命')+'</div><p class="meta">'+p.scope+'</p></details>';
+ }else if(choosing){
+    body+='<h3>'+route.branch+'</h3><p>'+route.effect+' 按牌组中的位置选一张。</p><div class="wrap pills">'+letterTargets(a,a.picked).map(({i,k})=>'<button data-letter="choose" data-order="'+i+'">'+(i+1)+' · '+name(k)+'</button>').join('')+'</div><div class="separate">'+acts('back','先不选，回到墙边')+'</div>';
+ }else{
+    body+='<blockquote class="narration">'+(a.step==='back'?p.back:route.end)+'</blockquote><p class="sheetnote">'+a.result+'</p>';
+    if(a.ticket)body+='<div class="wrap">'+acts('camp','走进下一处休息处',false,'primary')+acts('ending','此后没有经过营火')+'</div>';
+    if(a.picked!=='S03'){
+       const k=firstFang(a.deck);
+       body+='<details class="separate" open><summary>接下来遇到古老牙齿会怎样？</summary><p>'+(k>=0?'第 '+(k+1)+' 张《'+name(a.deck[k])+'》会变为《'+name(afterFang(a.deck)[k])+'》。其他副本保持原样。':'这副牌里没有翼下藏锋，古老牙齿从留白的初始牌里找不到变化目标。')+'</p><p class="meta">这里只试算留白的牌。混色时还要按全牌组顺序看其他角色的映射，奖励能否出现也要看先古的候选池。</p></details>'
+    }
+    body+='<div class="wrap separate">'+acts('reset','重读这封信')+(a.picked!=='S03'?acts('keep','将牌的变化用于试组',false,'primary'):'')+battleLink(a.deck,a.ticket?'带船票去训练场':'带结果去训练场',a)+'</div>'+
+       '<details class="separate"><summary>设计检查</summary><p>'+route.condition+' '+route.verify+'</p>'+(a.picked==='S03'?'<p>'+p.state+'</p>':'')+'</details>'
+ }
+ return display('单人 · 第一幕　仅在手册内演算',p.title,body)
+}
+const facts=[
+ {label:'拿牌判断',rows:ports,title:p=>p.title,sub:p=>p.ask,
+  show:p=>display(p.id+'　拿牌判断',p.title,'<p>'+p.ask+'</p><div class="sheetnote">'+p.why+'</div><h3>已有或先拿</h3>'+linked(p.feed)+'<h3>接着可以看</h3>'+linked(p.use)+'<p class="meta">青色表示试组中已有。两排是可选例子，具体条件以牌面为准。</p>'+chapter('改变判断的因素',p.links)+chapter('什么时候换方案？',p.alt))},
+ {label:'首手比较',rows:trials,title:p=>p.goal,sub:p=>p.key==='pressure'?'起始 10 张':'D1 · 三选一或跳过',show:trialPage},
+ {label:'先古与原版',rows:integration,title:p=>p.item,sub:p=>p.owner,
+  show:p=>display(p.owner+'　原版联动',p.item,chapter('原版入口',p.actual)+chapter('留白的方案',p.plan)+chapter('实机要核对',p.check)+'<div class="separate meta mono">'+p.source+'</div>')},
+ {label:'问号房',rows:events,title:p=>p.title,sub:p=>p.area.join(' · ')+' / '+p.kind,
+  show:p=>display(p.area.join(' · ')+'　'+p.kind,p.title,chapter('原版入口或条件',p.role)+chapter('角色接入后要检查',p.test)+'<div class="separate meta mono">'+p.model+'　'+p.id+'</div>')},
+ {label:'遗物与药水',rows:items,title:p=>p.name,sub:p=>p.rarity+' · '+p.kind,
+  show:p=>display(p.id+'　'+p.rarity+p.kind,p.name,objectIcon(p.id)+'<blockquote>'+p.flavor+'</blockquote>'+chapter('来源',p.source)+chapter('效果',p.effect)+chapter('怎么用',p.example)+chapter('边界',p.limit))},
+ {label:'专属事件',rows:[story],title:p=>p.title,sub:p=>'单人 · 第一幕',
+  show:letterPage},
+ {label:'先古对白',rows:talk,title:p=>p.name+' · 第 '+(p.visit+1)+' 次',sub:p=>p.rep?'可重复对白':'预设访问序号',
+  show:p=>display('设计预设　'+(p.rep?'可重复':'指定访问序号'),p.name+'与留白',p.lines.map(x=>chapter(x.speaker,x.line)+(x.next?'<small>〔'+x.next+'〕</small>':'')).join('')+'<p class="meta separate">具体出现顺序还受游戏的通用对话与进度影响。</p>')},
+ {label:'回合推演',rows:traces,title:p=>p.title,sub:p=>p.result,
+  show:p=>display('纸面推演 · 按题设计算',p.title,chapter('局面',p.state)+chapter('出牌顺序',p.order)+'<div class="sheetnote">'+p.result+'</div>'+chapter('理由',p.why))},
+ {label:'结算规则',rows:rules,title:p=>p.key,sub:()=>'',show:p=>display('设计规则',p.key,chapter('怎么结算',p.rule)+chapter('容易出错的地方',p.veto))}
+];
+let shelf=0,pos=0;
+function openShelf(i,entry=0){
+ shelf=i;pos=entry;$('#find').value='';$('#matches').scrollTop=0;
+ $('#shelves').innerHTML=facts.map((b,j)=>'<button class="'+(shelf===j?'on':'')+'" data-shelf="'+j+'">'+b.label+' '+b.rows.length+'</button>').join('');
+ showBook();const el=$('#matches .selected');if(el)$('#matches').scrollTop=el.offsetTop-$('#matches').firstElementChild.offsetTop-210
+}
+function showBook(){
+ const f=facts[shelf],box=$('#matches'),q=$('#find').value;
+ const result=f.rows.map((p,i)=>({i,p})).filter(({p})=>has(f.title(p)+' '+f.sub(p)+' '+JSON.stringify(p)+(shelf===0?names(p.feed)+names(p.use):''),q));
+ if(!result.some(x=>x.i===pos))pos=result.length?result[0].i:-1;
+ $('#found').textContent='找到 '+result.length+' / '+f.rows.length+' 条';
+ const top=box.scrollTop;
+ box.innerHTML=result.map(({p,i})=>'<button data-item="'+i+'" class="pick bookPick '+(pos===i?'selected':'')+'">'+(f.rows===items?objectIcon(p.id,'mini-icon'):'')+'<span class="grow"><b>'+f.title(p)+'</b><small>'+f.sub(p)+'</small></span></button>').join('')||'<p class="empty">本栏暂时找不到。试试其他关键词。</p>';
+ box.scrollTop=top;
+ $('#bookInfo').innerHTML=pos<0?'<div class="plate">更换关键词或切换栏目继续查看。</div>':f.show(f.rows[pos])
+}
+$('#bookInfo').addEventListener('click',e=>{
+ const b=e.target.closest('button[data-letter]');if(!b||b.disabled)return;
+ const cmd=b.dataset.letter,signature=JSON.stringify(pack);
+ if(cmd==='life'){
+    wall={...atWall(pack,$('#letterMax').value,$('#letterHP').value),signature};
+ }else if(cmd==='reset'){wall=null}
+ else if(cmd==='keep'){
+    if(wall.signature!==signature||wall.step!=='end'||wall.picked==='S03')return;
+    stash();changed=true;pack=wall.deck.slice();wall=null;
+    clearFilters();renderCatalog(true);renderDeck();navigate('pool');
+    if(mobile())$('#deck').scrollIntoView({block:'start'});return
+ }else wall=letterGo(wall,cmd,b.hasAttribute('data-order')?Number(b.dataset.order):null);
+ showBook();$('#bookInfo').scrollIntoView({block:'start'})
+});
+$('#shelves').onclick=e=>{const btn=e.target.closest('[data-shelf]');if(btn)openShelf(Number(btn.dataset.shelf))};
+$('#find').oninput=()=>{pos=-1;showBook();$('#matches').scrollTop=0};
+$('#resetFind').onclick=()=>openShelf(shelf);
+$('#matches').onclick=e=>{
+ const b=e.target.closest('[data-item]');if(!b)return;pos=Number(b.dataset.item);showBook();if(mobile())$('#bookInfo').scrollIntoView({block:'start'})
+};
+document.addEventListener('click',e=>{
+ const btn=e.target.closest('button[data-open]');if(!btn)return;
+ if($('#pool').hidden)navigate('pool');
+ focusCard(btn.dataset.open,false,true)
+});
+list('[data-go="book"]').forEach(b=>b.addEventListener('click',showBook));
+renderCatalog();renderChosen();renderDeck();openShelf(0,3);focusCard('C07',false,false);refreshScene(true);navigate('lab',false);
+function land(){
+ const page=location.hash.slice(1);
+ const at={letter:story,items:items,ancient:integration,trial:trials,decisions:ports,events:events,story:talk,traces:traces,rules:rules};
+ if(page==='pool'){navigate('pool',false);return}
+ if(page==='lab'){navigate('lab',false);return}
+ if(Object.hasOwn(at,page)){
+    navigate('book',false);openShelf(facts.findIndex(t=>t.rows===at[page]||(page==='letter'&&t.rows[0]===story)));
+    if(mobile())$('#bookInfo').scrollIntoView({block:'start'})
+ }
+}
+window.addEventListener('hashchange',land);land();
+</script>
+</body>
+</html>

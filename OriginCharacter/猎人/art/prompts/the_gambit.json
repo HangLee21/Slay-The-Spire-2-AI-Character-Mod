@@ -1,0 +1,18 @@
+{
+  "id": "THE_GAMBIT",
+  "name": "孤注一掷",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "整局棋都押在一枚已经开裂的玻璃兵上，刀尖是它最后的支点。",
+  "alt": "银色刀尖从左边托住一枚向右倾斜的青绿色玻璃兵，底座裂开一道细缝，下方深渊里散落着棋盘碎片。",
+  "refs": [
+    "art/ancient/wraith_form.png",
+    "art/cards/calculated_gamble.png"
+  ],
+  "prompt": "Use case: illustration-story. One new, original, static hand-painted dark fantasy illustration. Entire landscape canvas 25:19 (around 1438 x 1094), full bleed. The supplied paintings are our references ONLY for brushwork and shape language. Invent this entirely new composition.\nThe gambit. A single, almost impossibly precarious moment: a luminous green GLASS CHESS PAWN tipping forward into a pitch-black abyss, with its whole weight balanced on the very last millimetre of a gigantic knife point. A view from just below the edge, dramatic close crop. The long bare steel dagger blade enters from the far LEFT edge, rising very slightly to end in a sharp ivory-white tip just right of center at two thirds height. The handle is off canvas. The single translucent chartreuse pawn rests only by the narrow left corner of its round foot on that tip, leaning to the RIGHT OUT OVER THE VOID. Show a visible wedge of empty black air beneath all the rest of its tilted base. Make the point of contact unmistakable, one pinpoint of buttery gold paint. The pawn is boldly oversized, about half the height of the painting, a simple iconic glass chess piece with spherical top, narrow throat and bell-shaped flared foot. Its glass is expressed in three or four rough vivid planes of deep bottle green, emerald, lime and a pure lemon edge; one hairline fracture starting in the base. Against a deep, almost-black pine-green chasm, a few broad disintegrating strokes of malachite tumbling vertically DOWN at the edges. Some distant dark chunks of a broken stone chessboard falling away low in the abyss, barely suggested in big rough muted green squares, no clutter. A huge dark still void around the glass piece. Deathly silence. No dice, no people, no hands, no other pieces or objects, no decorative details. Above all I want the audacity and roughness of the brushwork in image one, a radically simple silhouette and a terrifying sense of scale. Keep the green craggy and raw, with black underpainting throughout.\nMatch the physical mark-making of the references. Broad loaded flat hog-bristle strokes, torn drybrush edges allowing black underpaint to breathe, scraped thick palette-knife ridges on just the lights. Fierce loose brush economy, massive simple flat silhouettes and negative space, a very few decisive bright marks. Strong read at 250 x 190 pixels. Leave some edges lost to the dark. No tiny details, gold dust, glowing particles, airbrush, graphic outlines, smooth digital shading, 3D or realism. One borderless artwork. Absolutely no text, numerals, signature, markings, symbols, icons, arrows, charts, panels, game interface, decorative framing or corners.",
+  "saved": "art/cards/the_gambit.png",
+  "px": [
+    1455,
+    1081
+  ]
+}

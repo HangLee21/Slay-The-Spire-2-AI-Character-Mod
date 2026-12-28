@@ -1,0 +1,9 @@
+{
+  "id": "M02",
+  "method": "image_gen",
+  "refs": [
+    "art/review/v032/M02-layout.png"
+  ],
+  "prompt": "Edit this original oil painting. Landscape 25:19. Detailed touch up in ONE SMALL PLACE. On the right, please make the one WHITE SCALED dragon tail cross OVER the gold rope visibly. It comes out behind her hip, then up, round to the right, curves DOWN in FRONT OF THE ROPE and DOWN OVER the skirt, then LEFT along the top of the white fabric all the way to curl a tapered tip around the golden knot there. There is an unbroken smooth silver WHITE C-shaped tail loop over the golden rope. The white tail gets thinner towards its tip. It must be visually continuous from the base up, around and down to the knot. The golden rope goes behind the white tail only at a narrow crossing. Keep the visible pointed tail tip below the knot and the continuous GOLD rope as separate materials. Keep her pale gown, both arms, her face, violet hair, wings, and all the rest including the great arcing gold lasso, architecture, and sky from my picture. Landscape 25:19 full bleed image, no framing, no labels, rich expressive oil on panel.",
+  "saved": "art/cards/M02.png"
+}

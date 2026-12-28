@@ -1,0 +1,9 @@
+{
+  "id": "C02",
+  "method": "image_gen",
+  "refs": [
+    "art/review/v032/C02.png"
+  ],
+  "prompt": "Edit the supplied original oil painting only. Keep the exact width, height and landscape framing of this image at 25:19, 1438 by 1093. Do not deviate in character identity, painterly quality, camera, pose outside the edit, palette or lighting. Preserve its delicate broken oil brushwork, rim-lit silhouettes and highlights, shapes and negative spaces. Avoid added spectacle or costume details. No lettering, border or text.\nMicro-correction to lower anatomy. Her rightmost foot reads a little like a detached floating slipper on the extreme right, and the base of the tail is too broad. Preserve her wide bracing stance and the matching high-heeled shoes, but narrow JUST the short section of the tail near its root behind her hips, drawing the near curve a little to the left, to show more of that rightmost calf and ankle CONTINUOUS from under the skirt to the right shoe. Plant that right shoe a bit further inside the frame with a clear shadow, anatomically matched to her other foot, both on the same moonlit planks. Exactly two feet, one continuous single dragon tail. Tail is allowed to mask her thigh. Preserve the spectacular wide sweeping crescent of the ivory tail very close to the camera along the bottom foreground and its fine tip. No change to the pose, facial expression or anatomy of her upper body or two bat wings. Keep the exact perspective, moonlit harbor through door and two small black creatures.",
+  "saved": "art/cards/C02.png"
+}

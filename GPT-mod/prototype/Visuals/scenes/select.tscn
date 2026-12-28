@@ -1,0 +1,54 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Texture2D" path="res://Liubai/art/world/select.png" id="1_harbor"]
+[ext_resource type="Shader" path="res://Liubai/scenes/harbor.gdshader" id="2_fit"]
+
+[ext_resource type="Script" path="res://Liubai/scenes/harbor.gd" id="3_stage"]
+
+[sub_resource type="ShaderMaterial" id="Material_fit"]
+shader = ExtResource("2_fit")
+
+[sub_resource type="Animation" id="Animation_dawn"]
+resource_name = "Dawn"
+length = 0.64
+tracks/0/type = "value"
+tracks/0/path = NodePath("Harbor:modulate")
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.64),
+"transitions": PackedFloat32Array(0.48, 1),
+"update": 0,
+"values": [Color(0.56, 0.52, 0.76, 1), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="Library_dawn"]
+_data = {&"Dawn": SubResource("Animation_dawn")}
+
+[node name="HarborDawn" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+clip_contents = true
+
+[node name="Harbor" type="TextureRect" parent="."]
+material = SubResource("Material_fit")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_harbor")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="PaperWind" type="Node2D" parent="Harbor"]
+script = ExtResource("3_stage")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {&"": SubResource("Library_dawn")}
+autoplay = "Dawn"

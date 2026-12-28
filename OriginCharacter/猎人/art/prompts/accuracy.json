@@ -1,0 +1,18 @@
+{
+  "id": "ACCURACY",
+  "name": "精准",
+  "type": "能力",
+  "tool": "OpenAI image_gen",
+  "brief": "让树桩的年轮充当天然靶环，一刀穿过飘落的叶脉，正中树心。",
+  "alt": "一把墨绿色缠柄的短刀斜插在青黑年轮中心，刀尖压住金色扇形叶片的根部，投下长长的暗影。",
+  "refs": [
+    "art/cards/piercing_wail.png",
+    "art/cards/blade_of_ink.png"
+  ],
+  "prompt": "Use case: stylized-concept. ONE original static, full-bleed, landscape painting in the precise aspect ratio of image 1, 25:19 about 1438 x 1094. Study both images for our coarse sculptural brush marks, simple cut-paper silhouettes and deep reserved darks. New composition. No character, sky, birds, mask, ink swirls or flying knives.\nDesign an emblematic still moment for ACCURACY: a single thrown shiv has pinned ONE falling golden ginkgo leaf exactly through its slender center vein to the very heart of the tree rings on the end of a log. A quiet uncanny feat of precision. We see a close-up almost straight onto the dark circular cut surface of the old tree, tilted slightly. It fills and runs off the edges of this canvas. A few irregular widely spaced broken rings of dull blue-green woodgrain, painted like coarse gestures, converge like a natural bullseye at a knot slightly RIGHT of center. A small brilliant fan-shaped yellow leaf with one notch on its top edge and one slender curled stem is spread across the surface at this knot. The leaf is big enough to read, perhaps one QUARTER of the canvas width. Exactly through the gold leaf's center line and INTO the knot is buried the tip of a short steel throwing dagger. Its stout dark forest-green wrapped handle projects toward us far to the LEFT and slightly UP, out of the wood, a small brass pommel and a broad wedge of silver bevel in severe foreshortening. A single deep diagonal cast shadow falls down the wood beneath the knife, visible enough to show it is firmly stuck. Make contact unmistakable. Hint at two splinters at impact. No other leaves, no second blade. \nKeep all the brightness focused on this one honey-gold leaf and one tiny scraped white blade edge against muted deep teal-black wood. Broad muscular flat-brush gouges and heavy pigment ridges, broken dry edges, bold economical strokes and confident asymmetry, dark gaps, no fine detail, clear at 250 x 190. Avoid a conventional painted target, concentric graphic lines, crosshairs, dots, symbols, text, numbers, borders, panels, UI, signature, motion effects, glints, glow, floating particles or photorealistic finish.",
+  "saved": "art/cards/accuracy.png",
+  "px": [
+    1437,
+    1094
+  ]
+}

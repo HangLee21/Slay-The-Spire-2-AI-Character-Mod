@@ -1,0 +1,9 @@
+{
+  "id": "C05",
+  "file": "art/review/proof-02/C05.png",
+  "via": "built-in image_gen",
+  "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, 25:19 aspect (1438x1093). No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Ref 1 for the paint handling, bold shapes and palette ONLY; no watch, flower or hands. 'Double knock': very close oblique shot of a thick patinated copper lionless ring knocker on deep ultramarine wooden door, one big foreshortened ring hanging from a small bronze hinge and striking its small polished strike plate as the door swings ajar. In the narrow SLANTED warm-lit crack next to the ring a curious black cat peers out with one large round amber eye catching the same double reflection as the brass, triangular ear, lit tips of whiskers. The tactile old ring and cat's eye are a visual pair on a diagonal. Strong diagonal warm sidelight, angular substantial impasto, huge dark simple shapes, decisive painterly economy. No sparkles, writing, humans or decorative clutter.",
+  "referenced_image_paths": [
+    "art/cards/B04.png"
+  ]
+}

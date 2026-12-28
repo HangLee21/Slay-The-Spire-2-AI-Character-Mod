@@ -1,0 +1,20 @@
+{
+  "id": "SNEAKY",
+  "name": "鬼祟",
+  "type": "能力",
+  "tool": "OpenAI image_gen",
+  "brief": "用暗柱藏住猎人，让远处交锋的火光只照亮她面具的一条边。",
+  "alt": "白发猎人戴着鹿角骨面藏在石柱旁，右侧远处两个黑色身影在金光中交剑。",
+  "refs": [
+    "art/cards/the_hunt_v2.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Use case: illustration-story. Paint ONE completely new, borderless, landscape 25:19 (near 4:3) fantasy card illustration. Full bleed to all four edges.\nNew SNEAKY composition. Image 1 is the huntress's mask, green hood, white hair and visual identity. Image 2 is for the heavy brushwork and thin forked antlers only. Use the adult human hunter with her hood up. No poison, drips, exposed teeth, grin or glowing aura. A hushed, tense scene with two depths. Close on the LEFT, the huntress is so still she almost disappears behind the torn vertical edge of an ancient black stone pillar, facing RIGHT, her shoulder hidden in a deep moss green cloak. Just the profile of her long pointed ivory bird skull half-mask over eyes and nose, one tiny yellow glint in the black eye socket, a light tan, stern closed mouth almost in darkness, a streak of long loose white hair and two thin twig antlers with a single fork each. A slice of reflected amber light along the bone beak. Her head is the large focal shape. In a small opening between dark pillars FAR AWAY at right, a tiny black silhouette of a fighter swinging a sword against a bulky adversary, silhouetted against a flat wedge of saffron torchlight, a single white spark where they clash. This is the distraction she is hiding behind. Express the distant duel in a few bold marks with no faces or details, no visual clutter. Blue-black shadows and smoky blue-green stone, saffron in just a small area. More than half the painting in darkness. One contiguous scene, no panels or divider.\nHand-painted physical impasto oils, thick palette-knife ridges and bristly dry paint skipping across coarse ground. Large angular planes, a few emphatic strokes, deep quiet shadow shapes, powerful graphic silhouette and selective hard edges. Very legible at 250 by 190 pixels, with the key action well within the crop. No text, letters, logos, signatures, symbols, UI, frame, typography or collage. No photo, polished CGI, anime, glow bloom or micro-detail.",
+  "saved": "art/cards/sneaky.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "no": "87",
+  "sha256": "01b05cfdb0b5617f1f2ec15e84ce18eadd8224a00ea5ca326d1e7c56ada68447"
+}

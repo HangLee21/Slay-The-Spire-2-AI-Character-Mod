@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <StartupObject>Program</StartupObject>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>12</LangVersion>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <AssemblyName>Liubai.ContractChecks</AssemblyName>
+    <NuGetAudit>false</NuGetAudit>
+    <RestoreSources>$(MSBuildThisFileDirectory)</RestoreSources>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- 直接编译正式逻辑。测试进程不加载模组入口、Godot、游戏或第三方程序集。 -->
+    <Compile Include="*.cs" />
+    <Compile Include="../Visuals/InkMotion.cs;../MotionChecks/Recorder.cs.in" />
+    <Compile Include="../Weave.cs;../Dawn.cs;../Ink.cs;../InkCard.cs;../Models.g.cs;../Powers.cs;../BookCopies.cs" />
+    <Compile Include="../RoundHooks.cs;../PlayHooks.cs;../ReactionHooks.cs;../FirstHit.cs;../DrawDestination.cs" />
+    <Compile Include="../Actions/ResolveAction.cs;../Actions/Choices.cs;../Letters/Potions.cs" />
+    <EmbeddedResource Include="../../design/data/cards.json" LogicalName="cards.json" />
+  </ItemGroup>
+</Project>

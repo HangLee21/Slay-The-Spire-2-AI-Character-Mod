@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>银结双相 · 留白</title><link rel="icon" href="结饰/rest.png"><link rel="stylesheet" href="src/notes.css">
+</head><body>
+<header><a class="mark" href="银结试映.html"><img src="结饰/rest.png" alt="">留白</a><nav><a href="#paper">借来的明天</a><a href="强度笔记.html">强度笔记</a><a href="白龙回环试打.html#weave/silk">去试打 ↗</a></nav></header>
+<main>
+<div class="topline"><h1>银结双相</h1><span>同一枚六瓣结，记住上一笔。</span><a class="subtle" href="银结双相.mp4">看完整短片 ↗</a></div>
+<section class="watch">
+<div class="reel">
+<div class="glass">
+<video preload="auto" id="clip" playsinline muted poster="结饰/起笔.png" aria-label="左侧放大银结的动作，右侧展示留白战斗时的位置和出牌动作"></video>
+<button class="hit" id="hit" aria-label="播放或暂停当前动作"></button>
+</div>
+<div class="tools">
+<button id="play">播放</button><button id="replay">重播</button>
+<input id="seek" type="range" min="0" max="203" step="1" value="0" aria-label="逐帧查看动作"><span id="time">0.00 s</span>
+<select id="speed" aria-label="播放速度"><option value="1">原速</option><option value=".5">半速</option><option value=".25">¼ 速</option></select>
+<button id="expand" aria-label="全屏查看" title="全屏查看">全屏</button>
+</div>
+</div>
+<aside class="choose">
+<div class="prompt"><span>上回合留下</span><b id="mode">01 / 04</b></div>
+<div class="choices" data-group="seal">
+<button data-old="0" aria-pressed="true"><img src="结饰/claw.png" alt="">爪结<small>收拢</small></button>
+<button data-old="1" aria-pressed="false"><img src="结饰/wing.png" alt="">翼结<small>舒展</small></button>
+</div>
+<div class="prompt">这次打出</div>
+<div class="choices" data-group="card">
+<button data-act="0" aria-pressed="true"><img src="画稿/B01.png" alt="">打击</button>
+<button data-act="1" aria-pressed="false"><img src="画稿/B02.png" alt="">防御</button>
+</div>
+<div class="readout" aria-live="polite">
+<h2 id="answer">续写</h2><strong id="gain">尾击追加 4 点伤害</strong>
+<p id="reason">三道光顺着银绦掠下，跟着尾尖向外挑起。</p>
+</div>
+<div class="quick"><button id="at">停在解结</button><button id="next">下个动作 →</button></div>
+</aside>
+</section>
+<p class="meta">四段动作取自独立战斗测试场，每秒 60 帧。大结记上回合，小结预告下一回合。白龙连解的试案另见<a href="白龙回环试打.html#weave/silk">试牌桌</a>。</p>
+<details class="gallery" id="scale"><summary>看战斗原尺寸、深浅背景与悬停说明</summary>
+<div class="plates"><a href="结饰/courtyard.png"><img loading="lazy" alt="左边放大，右边原尺寸" src="结饰/courtyard.png"></a><a href="结饰/states.png"><img loading="lazy" alt="八种结状态在不同战斗背景的表现" src="结饰/states.png"></a></div>
+<a href="结饰/hover.png">放大查看悬停说明 ↗</a></details>
+<section id="paper" class="paper">
+<div class="topline"><h2>借来的明天</h2><span>1 费稀有攻击 · 构图修订</span><a class="subtle" href="画稿/借来的明天.png">背面修稿原图 ↗</a></div>
+<div class="compare">
+<figure><a href="画稿/原稿.png" id="leftLink"><img loading="lazy" id="leftArt" src="画稿/原稿.png" alt="原稿，尾根被手臂和头发遮住"></a><figcaption id="leftTitle">原稿</figcaption></figure>
+<figure><a href="画稿/借来的明天.png"><img loading="lazy" src="画稿/借来的明天.png" alt="修订后，尾巴从后腰接出，两翼分接在肩胛后侧"></a><figcaption>背面修稿</figcaption></figure>
+</div>
+<div class="comparisons"><button data-art="原稿" aria-pressed="true">原稿</button><button data-art="修耳稿" aria-pressed="false">上次修耳</button><button data-art="背面初稿" aria-pressed="false">背面初稿</button><a href="白龙回环试打.html#moon/silk">试打这张牌 ↗</a><a href="画稿/三视图.png">三视图 ↗</a></div>
+<div class="arttext"><img loading="lazy" src="画稿/借来的明天.png" alt="缩小到手牌里的观感">
+<p>镜头绕到背后。腰带下方能看到尾根，尾巴从裙后绕过石台，尾尖仍托着从月亮借来的一角。左右翼根落在肩胛后侧，和挂在上臂的袖子错开。<br><small>这次重画也调整了回眸角度、双角和衣饰。点图放大，可逐版对照。</small></p></div>
+</section>
+</main>
+<footer><span>留白 · 本地试映　/　尚未定稿</span><a href="画稿/修画记录.json">查看修画记录</a><a href="#">回到银结 ↑</a></footer>
+<script src="src/film.js"></script></body></html>

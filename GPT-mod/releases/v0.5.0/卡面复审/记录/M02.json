@@ -1,0 +1,12 @@
+{
+  "id": "M02",
+  "prompt": "Revise the FIRST artwork, a user-provided original illustration of the white dragon lady Liubai for her card deck. One finished landscape full-bleed painting, exactly the first image’s wide 25:19 aspect, no border, text, symbols, logos, marks, or split views. Preserve its handmade oil painting language and visual simplicity. Broad confident directional bristle strokes and solid planes of broken color, soft lavender-violet shadows, pearl-white and buttery warm light, strong silhouette at tiny card size. Only a few crisp edges at focus. No glossy digital polish, noise filter, busy sparkles or hard black outlines. Repaint this action with the same soft oil painting style and actual two adult women from reference two. Change the viewpoint: from BEHIND WAN YIN at the lower LEFT we see her auburn flowing hair tied with her navy bow, orange flower and pearl tassel, a little of her navy cape with ivory trim. She looks across a narrow gap at silver-haired Liubai above on the RIGHT stone parapet. Liubai has just tossed down a thick ochre-gold rescue rope. A SINGLE broad, clearly readable arc of rope descends diagonally across the intervening purple air, ending in a compact secure rescue bowline loop, with a tiny ivory scale tied beside the knot, in front of Wan Yin. It must not loop around either woman's neck. One end anchored around a stone bollard, never wrapped around wings or tail. Liubai leans safely over the parapet smiling, both sleeves billowing, one hand rests on stone, the throwing hand hidden behind sleeve edge. Crop below the waist. Express their friendship. Dawn mist, warm side light on her horns and a sunlit bridge in the distance. No yellow hood, no round cartoon characters or extra figures. Make the curving rope the hero of the composition and the only warm gold line. Match the painted softness of reference 2. Use image 3 for Wan Yin's appearance, image 4 for Liubai. Additional images are ONLY reference for the identity, costume or brushwork as specified. Do not copy their scene or layout.",
+  "paths": [
+    "../../GPT-mod/art/cards/M02.png",
+    "../../GPT-mod/art/cards/D01.png",
+    "../../../../../Claude-mod/art/cards/D01.png",
+    "../../GPT-mod/reference/gpt.png"
+  ],
+  "label": "M02",
+  "source": "exec-bc56b78e-1c4a-49a0-bd3f-70958203fe99.png"
+}

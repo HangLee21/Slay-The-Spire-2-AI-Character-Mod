@@ -1,0 +1,13 @@
+{
+  "id": "select",
+  "stage": "定稿",
+  "method": "内置图像生成",
+  "saved": "art/world/select.png",
+  "prompt": "Use case: identity-preserve. This is a precise revision of one existing full-width oil-painted fantasy game illustration, an original adult white dragon woman named Liubai.\nIMAGE 1 (sunset harbor) is the exact edit target. IMAGE 2 is her own character-select portrait and the definitive FACE identity. IMAGE 3 (balancing a star) is the definitive grown-up eye shape, cheeks, and subtle smile in our card art. IMAGE 4 is the character model reference only. Replicate these references' facial identity in the very small face in image 1. Do not paste a separate head or insert the other backgrounds.\nReturn ONE full-bleed 16:9 landscape illustration with EXACTLY the same canvas, crop, scale, pose and painted composition as image 1, about 1672x941. Make a SMALL LOCAL EDIT, only the face below her fringe at about 68% across, 18% down in image 1. Keep the total size of the head and its tilt and the current two eye centers at the same locations. She looks back over her shoulder to meet our gaze. Change the round little doll face into her true elegant expressive adult anime face seen in image 2: a slightly longer and more graceful lower face, slimmer cheek contours sweeping into a delicate softly tapered chin. No sharp exaggerated V. Refined almond-shaped lilac eyes, a little less vertically round, elegant sweeping upper lashes and subtle slender brows with the same mischievous glint as IMAGE 2; small light plane of nose, a touch of warm cheek color. A gentle self-assured affectionate CLOSED-LIP smile with faintly upturned corners like image 2; keep her inviting warmth. Both eyes open, pupils focused on us. Preserve the finely brushed warm rim-light on her face. Keep the oil-paint brushwork, contrast and luminous warm-to-violet color harmony.\nNo changes at all to the pose, head position or tilt, fringe and silver bangs, size of the hair, both horns, both ear positions, knotted flower and tassel, silhouette, sleeves, white high collar, wings, dress, tail, paper boat, ships, stones, dark quiet left side or sunset. This art is already rigged for animation, so every silhouette must remain registered to image 1. No zooming, no shifting. No UI, text, watermark, framing, layout sheet, figures or additions. Output the full original 16:9 scene with the corrected facial structure.",
+  "refs": [
+    "art/review/v034/harbor-before.png",
+    "art/special/select.png",
+    "art/cards/U09.png",
+    "reference/gpt.png"
+  ]
+}

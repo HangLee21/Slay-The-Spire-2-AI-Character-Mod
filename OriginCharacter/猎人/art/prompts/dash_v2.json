@@ -1,0 +1,19 @@
+{
+  "id": "DASH",
+  "name": "冲刺",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "压低视线，让面具的尖喙和匕首并排冲出，身后的黄光还没追上。",
+  "alt": "猎人贴地向右突进，白发和绿披风向左展开，刀尖探在骨面之前。",
+  "refs": [
+    "art/cards/the_hunt.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Use case: style-transfer. Make ONE original horizontal landscape illustration in our established small card painting series. Full bleed to all four edges, landscape 25:19, 1438 by 1094. Use the supplied paintings for the quality of the paint and character continuity only. Design for a tiny 250 x 190 viewing size. Large blocky shadows, sharp stylized silhouettes cut from fields of directional brushwork. A real loaded broad flat brush, thick raised palette-knife streaks, dry bristle breaks, scratched negative edges like woodcut, two or three rich colors against almost black. Bold brushstrokes can lose whole contours. Very few small accents, almost unfinished in the shadows. No text, borders, UI, frames, typography, logos, signatures or symbols. No photographic anatomy, 3D, airbrush, photorealism, digital glows, clutter, sparkles, particle effects or smooth generic fantasy art.\nDASH. Attack and defense in one furious burst. New composition different from both refs: terrifying SPEED, extremely low camera racing beside her. She drives to the RIGHT, almost into us, the huntress lunging so far forward her beaked skull and leading shoulder are LOW in the right half of the canvas at a knife's width from the ground and her hips are much higher, trailing into darkness to upper left. Weight compressed over one knee below the ribs, silhouette a long fast wedge. One wrapped forearm guarding diagonally in front of her, with a single short silver knife held by her fist like a guard, its sharpened point leading the sudden charge to the RIGHT, with space ahead of the point. The far arm and far leg lost to paint in the background. No body part spotlit except the speed-sharpened, bone-white mask locked under the hood, drawn very forcefully in profile with two slender swept antlers. A tiny fierce yellow slash for the eye. A large hard torn mass of billowing viridian cloak and three flying strokes of white hair snapping backwards almost horizontally to left, edges dry-dragged straight off the canvas. Close action crop from head to bent knee. No isolated foot, no portrait. Brush drag is the motion. A few thin flecks of black turf cutting against one long raw streak of brilliant sulfur-yellow paint tearing out behind her, gouged along a tilted ground all the way from the lower left. Empty night cobalt sky above the razoring movement. Her shape and trailing cloak must be as flat and black and FAST as a diving hawk. A jolt of light, no moon, no background detail, no arc, no birds or arrows or opponents. Iconic harsh shapes. Do not make a polished fantasy scene. Ref 1 for character mask, ref 2 for dramatic savage black shapes and the torn energy of the marks. No green liquid or drips in this painting.\nThe adult lean woman huntress: very dark ragged moss-green hood and short cloak, a long sharp ivory bird-skull mask fitting under the hood over her eyes and nose and two short swept-back forked antlers, a cut of white windblown hair. Human face lost in black shadow completely. No smile. Matte near-black loose pants and a few old ivory linen wraps on the forearms and shins only. Any skin glimpsed is a small flat shape of honey wheat tan. All visible feet are BARE in dark silhouette and in natural proportion; absolutely no footwear.\n",
+  "saved": "art/cards/dash_v2.png",
+  "px": [
+    1438,
+    1094
+  ],
+  "previous": "art/cards/dash.png"
+}

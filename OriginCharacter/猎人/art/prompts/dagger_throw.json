@@ -1,0 +1,18 @@
+{
+  "id": "DAGGER_THROW",
+  "name": "投掷匕首",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "只留下甩腕后的指尖和一把冲向画外的匕首，用两者之间的一线暗色定格离手的瞬间。",
+  "alt": "缠着亚麻布的前臂从右下探出，黑手套的指尖刚松开，一柄带金属尾环的银紫匕首飞向左上。",
+  "refs": [
+    "art/cards/footwork.png",
+    "art/cards/grand_finale.png"
+  ],
+  "prompt": "Use case: stylized-concept. Create ONE wholly new full-bleed horizontal 25:19 painting, around 1438 x 1094. The two attached paintings establish only our heavy impasto brushwork, economy of shape, and the huntress's costume materials. Invent an entirely different close-up composition. No full character.\nDAGGER THROW. An abrupt sidearm flick caught a split second AFTER release. Only one slim charcoal-gloved throwing hand and its linen-bound forearm sweep in from the bottom right, a loose strip of warm ivory linen flies back off the right edge. The wrist is snapped and the index and middle fingertips extend gracefully together in follow-through, the other fingers naturally curving under, anatomically clear. Leave a distinct gap of dark air between those fingertips and the receding hilt. A single big, fully visible airborne throwing dagger has just left the hand and lunges tip first toward the upper LEFT. Exaggerated perspective: a very bold broad leaf-shaped steel blade, the near point almost touching the left edge, abbreviated dark wrapped handle with a brass ring pommel trailing toward center. One ragged pale lilac drybrush streak behind its edge suggests speed. Absolutely no other knives. Concentrate the drama in that sliver of air at release.\nBackground is abstract near-black plum with two sweeping blocky strokes of saturated violet cutting across it. Bone-white and ice-lavender impasto on the steel, muted wheat-tan sliver of skin at the wrist, black glove and warm bandages, one small chartreuse green cloth accent. Keep a lot of untouched dark shape. Match the rough, simple painted silhouettes and sharply carved highlights of the references. Bristle-loaded flat brush with broken edges, raised knife-scraped ridges, a handful of broad angular color planes. Legible at 250 x 190. Omit face, torso and scenery. No lettering, border, symbols, panel, signature, UI, sparkle, glowing effect, splatter, particles, photorealism or smooth digital rendering.",
+  "saved": "art/cards/dagger_throw.png",
+  "px": [
+    1438,
+    1093
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "CORROSIVE_WAVE",
+  "name": "腐蚀波",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "让硫黄色巨浪向残兵器卷去，借浪沿被蚀穿的金属表现腐蚀的速度。",
+  "alt": "墨绿巨浪从左向右卷起，黄绿色浪尖滴下黏液，右下角的剑和圆盾已被蚀出多个孔洞。",
+  "refs": [
+    "art/ancient/wraith_form.png",
+    "art/cards/deadly_poison.png"
+  ],
+  "prompt": "Use case: stylized-concept. A single NEW landscape painting, 25:19 ratio around 1438 by 1094, unframed full bleed. Both references come from our own illustration series. Match the extremely rough forceful bristle work of the first, and the bold economy of the second. Do not repeat their subjects or layouts. No skulls, figures, bottles, faces or smoke.\nCORROSIVE WAVE. Put the viewer at the very foot of one monstrous breaking wave of acid. On the LEFT the thick black-green wall of liquid rises and curls all the way over the center toward the RIGHT, engulfing the image. A huge claw-like crest of sulphur yellow, sour lime and a few bone white strokes hangs down over a hollow of nearly pitch-black viridian. This wave is thick and deadly like molten wax, with long fingerlike drips tearing off its lip instead of ordinary seafoam. From the lower-right foreground an abandoned iron sword, hilt high, sticks diagonally out of the liquid. It reads as a bold dark crossguard and grip with a short bare blade catching a silver highlight. The part that touches the acid is dissolving, its edge eaten away by deep round bite-shaped holes. Just behind it part of a tilted battered round shield protrudes from the flood, its rim half eaten too. Make them legible and small compared with the roaring wave. Little wedge of dim bruised umber sky at upper right. No landscape detail or people.\nOne imposing curling silhouette and brutally simple dark shapes. Sweep of big stiff flat brushes, torn dry edges, ridged clots of thick oil worked fast with a palette knife over near-black ground. Wild, angry, graphic. Minimal detail, bold shapes even at 250 x 190. No fine spray or confetti, no intricate foam, distant mountains, decorative patterns or sparkles. No realism, glossy gradients, digital effects, glowing particles. No text, UI, watermark, signature, panels or border. Just the painting.",
+  "saved": "art/cards/corrosive_wave.png",
+  "px": [
+    1438,
+    1094
+  ]
+}

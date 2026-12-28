@@ -1,0 +1,18 @@
+{
+  "id": "ACROBATICS",
+  "name": "杂技",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "把翻身腾挪定格成单掌借力的倒立，飞矢从两腿之间穿过。",
+  "alt": "猎人单手撑在断柱顶端，双腿在紫色背景前凌空分开，一支箭横穿其间。",
+  "refs": [
+    "art/cards/piercing_wail.png",
+    "art/cards/backflip.png"
+  ],
+  "prompt": "Paint an original scene of ACROBATICS. The two references show the same adult masked huntress. Borrow only her costume, stylization and oil paint handling. Invent a different composition with her whole body seen at some distance, dynamic broadside silhouette. She is in the middle of a ONE-HANDED CARTWHEEL balanced on the flat top of one narrow, broken black column at bottom center. One strong straight arm planted palm down, her other arm extending freely out to the left. Her hips are up high, her head BELOW her hips but clearly off the ground. Two slender trousered legs scissored wide above her, one stretching to upper left and one to upper right, feet pointed and both completely barefoot, warm light wheat skin. Simple shapes, natural acrobatic balance. A single very slim gold arrow with dark shaft flies horizontally through the negative space between her spread legs, missing her. The whole figure reads immediately as an inverted asymmetric star. Ragged short pine-green shoulder cape falling by gravity, small green hood with the long pointed ivory bird skull over her face, two slim forked bone antlers, white hair hanging down and pale linen on the forearms, simple dark trousers. Face fully hidden, no human features. Isolate the dark silhouette against a single broad slash of lilac and dusky violet on a very dark purple ground. Quiet empty space. No scenery or other figures, no birds, no bright rings, no card objects, no footwear, no tucked somersault.\nStandalone original hand-painted dark fantasy card illustration, landscape aspect 25:19, 1438 x 1094, one uninterrupted full-bleed canvas. Match the supplied works' physical oil paint, their bold flat shape design and emotional restraint. Broad flat stiff brush, dry scumbled pigment exposing dark ground, a few thick knife-loaded impasto cuts, expressive unfinished contours, big unlit areas. Minimal and stylized, dramatic graphic read even 250px wide. No realism, fine surface detail, digital polish, smooth shading, airbrush gradients, glow, glitter, confetti, frame, text, logo, UI, numbers, signature or panels.",
+  "saved": "art/cards/acrobatics.png",
+  "px": [
+    1439,
+    1093
+  ]
+}

@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>留白 · 收集半句话的白龙</title>
+<style>
+:root{--base:#171428;--serif:"STZhongsong","Songti SC","Noto Serif SC","SimSun",serif;--cream:#fee6bb;--dim:#c8bbd8;--pale:#efe6f8;--line:#dec8f334;--tea:#aee4da;--ui:"Microsoft YaHei UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;background:var(--base);color:#fbf7fc;font:16px/1.72 var(--ui)}
+*{box-sizing:border-box}
+body,figure,h1,h2,p,dl,dd{margin:0}
+a,button{font:inherit;text-decoration:none;color:inherit;-webkit-tap-highlight-color:transparent}
+a{transition:color .18s}a:hover{color:var(--cream)}
+a:focus-visible,button:focus-visible{outline:3px solid #ffe194;outline-offset:5px}
+button{cursor:pointer}h1,h2{font-family:var(--serif);font-weight:500;line-height:1.2}img{display:block;max-width:100%;height:auto}
+.hero{position:relative;isolation:isolate;max-width:1760px;margin:auto;background:#251c3a;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#20173491,transparent 52%),linear-gradient(180deg,#170f2c8c,transparent 16%,transparent 81%,#17142888 94%,var(--base));z-index:-1;pointer-events:none}
+.poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:65% center;z-index:-2}
+header,nav,.brand,.actions,.floors,.inside,.facts,.knot,.past,.scene-body,.end-links,.foot,.links,.pledge,.bottom,.card .pick{display:flex;align-items:center}
+header{padding:clamp(18px,2.1vw,36px) 5%;justify-content:space-between;font-size:15px;gap:18px;text-shadow:0 1px 6px #130c22;z-index:2}
+.brand{gap:12px;font-family:var(--serif);font-size:19px;letter-spacing:.08em;color:var(--cream);white-space:nowrap}
+.brand img{width:37px;filter:drop-shadow(0 2px 7px #27133866)}.brand span{font:13px var(--ui);letter-spacing:0;color:#e8d8f7;border-left:1px solid #ddcaef75;padding-left:13px}
+nav{gap:clamp(16px,1.45vw,23px);color:#fff9fe;text-shadow:0 1px 4px #1e1435,0 1px 14px #170c28}
+nav a{position:relative}nav a:hover:after{content:"";position:absolute;border-bottom:1px solid;bottom:-6px;left:1px;right:1px}
+.floors{flex-direction:column;align-items:stretch;min-height:min(56.28vw,990px)}
+.inside{flex:auto;align-items:center;padding:2% 8.5% 4%}
+.copy{max-width:50%;text-shadow:0 2px 18px #160d2e63}
+.eyebrow{font-family:var(--serif);font-size:clamp(16px,1.48vw,26px);color:#ffeac9;letter-spacing:.25em}
+h1{font-size:clamp(90px,9.8vw,168px);line-height:1.25;letter-spacing:.18em;margin:7px 0 5px -.05em;text-shadow:0 4px 22px #4e2a5066}
+.line{height:1px;width:min(92%,318px);margin:18px 0 21px;background:linear-gradient(to right,#ffdcab95,transparent);position:relative}
+.line:before{content:"";position:absolute;left:0;top:-3px;width:7px;height:7px;transform:rotate(45deg);background:var(--cream)}
+.quote{font:clamp(19px,1.58vw,27px)/1.87 var(--serif);color:#fff4fa;letter-spacing:.02em;margin-left:-.45em}
+.actions{gap:14px;margin-top:clamp(27px,3vw,47px);flex-wrap:wrap}
+.primary,.glass{display:inline-flex;align-items:center;justify-content:center;gap:25px;padding:12px 26px;border-radius:7px;font-size:16px;font-weight:600;letter-spacing:.04em;line-height:1.6;transition:background .16s,transform .16s;text-shadow:none}
+.primary{color:#33233c;background:linear-gradient(140deg,#ffedc9,#efbb8c);border:1px solid #ffddb2;box-shadow:0 4px 15px #2614294d,inset 0 0 0 3px #ffe6ab47}
+.glass{background:#24183285;border:1px solid #ffebfe96;color:white}
+.primary:hover,.glass:hover{transform:translateY(-2px)}
+.primary:hover{background:#fff0d1;color:#342137}.glass:hover{background:#443255db;color:#fff5fe}
+.primary i,.scene-body i,.links i,.end-links i{font:23px Georgia,serif}
+.facts{color:#ede0f7;margin-top:21px;gap:0;font-size:14px;line-height:1.3}
+.facts span+span{border-left:1px solid #f9ddff5c;padding-left:15px;margin-left:15px}.facts b{font:19px Georgia,serif;color:var(--cream);margin-right:3px}
+.bottom{justify-content:space-between;padding:0 5% 2.7%;font-size:13px;letter-spacing:.12em;color:#dfcfe6}
+.bottom a{display:inline-flex;gap:11px;align-items:center;color:#fce3bf}
+.bottom a:hover{color:white}.arrow{display:inline-block;border:solid currentColor;border-width:0 1.5px 1.5px 0;width:8px;height:8px;transform:rotate(45deg);margin-bottom:5px}
+main{max-width:1440px;width:85%;margin:auto}
+.knot{gap:7%;padding:clamp(48px,6vw,92px) 0;scroll-margin-top:30px}
+.story{text-wrap:pretty;flex:1}.story h2,.side-title{font-size:clamp(29px,2.83vw,43px);color:#fff1d9;letter-spacing:.04em}.story p{font-size:16px;color:#ddd3e9;line-height:1.95;margin:17px 0}
+.pledge{gap:13px;color:#eee5fa;font-size:15px}.pledge img{width:54px}.pledge span{font-size:14px;color:var(--dim)}
+.past{gap:7px;flex-wrap:wrap;margin:25px 0 13px}
+.past span{font-size:14px;margin-right:6px}
+.past button{background:transparent;color:#e9def5;line-height:1.6;border:1px solid #cdb4eb55;padding:6px 18px;border-radius:7px;font-size:15px}
+.past button[aria-pressed="true"]{background:#504066;border-color:#ded1f7;color:#fff}.past button:hover{border-color:#fbdfa7}.note{color:#bfb3ce;font-size:14px}
+.pair{display:grid;width:50%;grid-template-columns:repeat(2,minmax(0,1fr));gap:5.2%}
+.card{min-width:0;position:relative}.card img{border:1px solid #e9ceff50;border-radius:9px;width:100%;transition:filter .18s}
+.card:hover img{filter:brightness(1.10)}.card .pick{justify-content:space-between;gap:10px;margin-top:16px;font-size:14px}.card b{font:600 22px var(--serif)}.card em{font-style:normal;color:var(--cream)}.card p{margin-top:9px;font-size:15px;color:#dbd2e7}.card .below{color:var(--tea);font-size:14px;margin-top:5px}
+.paths{border-top:1px solid var(--line);padding:clamp(46px,5vw,80px) 0}
+.side-title{margin-bottom:32px;line-height:1.4}.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5%}
+.scenic{display:block;min-width:0}.scenic img{border-radius:9px;aspect-ratio:1672/941;object-fit:cover;width:100%;transition:opacity .2s}
+.scenic:hover img{opacity:.84}.scene-body{margin-top:17px;font-size:21px;justify-content:space-between}.scene-body b{font:600 22px/1.4 var(--serif)}.scene-body i,.end-links i{color:#d0b5ed}
+.scenic p{font-size:15px;color:var(--dim);margin-top:5px}
+.footer{border-top:1px solid var(--line);max-width:1500px;width:90%;margin:auto;color:var(--dim)}.end-links,.links{gap:clamp(19px,3vw,42px);flex-wrap:wrap;line-height:1.8}
+.end-links{padding:29px 0;color:var(--pale);gap:18px 43px}.foot{justify-content:space-between;padding:0 0 33px;gap:20px;font-size:13px}
+@media(min-width:711px) and (max-width:1300px){.hide{display:none}header nav{font-size:14px;gap:16px}}
+@media(max-width:1110px){.inside{padding-left:7%;padding-top:1%}.copy{max-width:56%}.primary,.glass{gap:14px;padding:10px 18px}.actions{gap:10px;margin-top:22px}.facts{margin-top:14px}.line{margin:12px 0 15px}h1{margin:2px 0 0;font-size:clamp(72px,8.8vw,105px)}.quote{font-size:19px;line-height:1.8}.bottom{padding-top:3px}.knot{gap:5%}main{width:89%}.card .pick{margin-top:9px}.card b{font-size:19px}.card .pick em{font-size:13px}.story p{font-size:15px;margin:12px 0;line-height:1.8}.scene-body b{font-size:20px}.scenic p{font-size:14px}.past{margin-top:15px}.past button{padding:5px 13px}}
+@media(max-width:875px){.brand span{display:none}nav{gap:20px;font-size:14px}.copy{max-width:58%}.primary,.glass{font-size:15px;padding:9px 15px}.quote{font-size:17px}.knot{flex-direction:column;align-items:stretch;gap:25px}.pair{width:100%;gap:3.5%}.card img{max-width:100%}.story{max-width:670px}.story p{font-size:16px}.past{margin-top:25px}.foot{align-items:flex-start;flex-wrap:wrap;gap:10px}.end-links{font-size:15px;gap:11px 24px}.brand{font-size:16px}.facts{font-size:13px}}
+@media(max-width:710px){
+ .hero{background:#171428}
+ .floors{min-height:0}
+ .hero:after{display:none}
+ header{padding:12px 5%;justify-content:space-between;gap:12px;background:#221b36;flex-wrap:wrap}
+ .brand{font-size:16px;gap:6px}.brand img{width:28px}nav{gap:16px}nav a{font-size:13px}nav .hide{display:none}
+ .poster{position:static;aspect-ratio:1.3;width:100%;height:auto;object-position:90% 50%;z-index:auto;mask-image:linear-gradient(180deg,black 86%,transparent)}
+ .inside{padding:0 6% 0;margin-top:-8vw;position:relative}
+ .copy{max-width:none;width:100%}.copy .eyebrow{font-size:15px;letter-spacing:.15em}
+ .line{display:none}.quote{font-size:16px;line-height:1.75;margin-left:0}
+ .title-row{display:flex;align-items:center;gap:5%;justify-content:flex-start;margin:8px 0}
+ h1{font-size:clamp(54px,12vw,73px);letter-spacing:.08em;margin:0}
+ .facts{font-size:13px;gap:0;justify-content:flex-start;margin:18px 0 0}.facts span+span{padding-left:13px;margin-left:13px}
+ .facts b{font-size:17px}.actions{display:grid;grid-template-columns:auto auto;gap:10px;margin-top:18px}.primary,.glass{padding:11px 14px;gap:15px}
+ .bottom{display:none}
+ main,.footer{width:88%}.knot{padding-top:49px;gap:20px}.story h2,.side-title{font-size:27px}
+ .story p,.card p{font-size:15px}.story p{margin:10px 0 16px}.pledge{font-size:14px;gap:9px}.pledge img{width:43px}.pledge span{font-size:13px}
+ .past{margin:18px 0 0}.past span,.past button{font-size:14px}.past button{padding:6px 11px}
+ .note{display:block;font-size:13px}.pair{gap:14px}.card .pick{gap:4px;flex-wrap:wrap}.card b{font-size:19px}.card .below,.card p{font-size:13px}
+ .tiles{grid-template-columns:1fr;gap:32px}.side-title{margin-bottom:18px}.scene-body{margin-top:11px}
+ .end-links,.links{font-size:14px;gap:8px 21px}.links{font-size:13px}.end-links{padding:21px 0}.foot{font-size:12px}
+}
+@media(max-width:405px){.brand{font-size:14px}.brand img{width:25px}header{gap:8px}nav{gap:11px}nav a{font-size:13px}
+ .title-row{gap:4.5%}h1{font-size:48px}.quote{font-size:15px}
+ .primary,.glass{font-size:15px;padding:10px 13px}.past span{margin-right:3px}.past{gap:6px}
+}
+@media(max-width:350px){h1{font-size:42px}.quote{font-size:14px}.primary,.glass{padding:9px 6px;gap:6px}.brand img{display:none}.brand{font-size:14px}.facts span+span{padding-left:9px;margin-left:9px}.past span{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.past button{display:inline-flex;gap:5px;align-items:center;padding-inline:12px}.past img{width:25px;height:25px}
+@media(max-width:1080px){.past button{padding-inline:9px}}
+@media(max-width:450px){.past img{width:21px;height:21px}.past button{gap:3px;padding-inline:7px}}
+@media(max-width:370px){.past span{flex-basis:100%}}
+.glass span{font:15px Georgia,serif;opacity:.84}.glass{gap:9px;display:inline-flex;align-items:center}.triangle{width:0;height:0;border-left:9px solid #f4d299;border-top:6px solid transparent;border-bottom:6px solid transparent}#tryFirst{margin-left:.5em;font-weight:600;color:#fbd994;white-space:nowrap}#tryFirst:hover{text-decoration:underline}
+@media(max-width:1050px){nav{gap:20px}.glass span{display:none}}
+@media(max-width:620px){.glass{justify-content:center}.glass span{display:inline}}
+@media(max-width:372px){.glass span{display:none}#tryFirst{display:block;margin:6px 0 0}}
+
+#take{border-top:1px solid var(--line);gap:4.3%}
+#take .story{min-width:0}
+#take .story h2{font-size:clamp(27px,2.3vw,39px)}
+#take .story p{max-width:32em;margin:12px 0 20px}
+#take .past{margin:13px 0 8px}
+#take .past button{padding-inline:13px}
+#take .note a{font-size:15px}
+#take .note span{display:block;min-height:26px;color:#e7d9ec;line-height:1.9}
+#take .note a{display:inline-block;margin:8px 0 0}
+.offers{width:55%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3%;align-self:stretch;align-items:center}
+.offer{display:block;padding-bottom:8px;border-bottom:1px solid var(--line);transition:translate .16s,border-color .16s}
+.offer:hover{translate:0 -5px;border-color:var(--cream)}
+.offer img{display:block;width:100%;height:auto;aspect-ratio:25/19;border-radius:6px;box-shadow:0 5px 12px #0b081a47}
+.offer b{font:600 22px/1.5 var(--serif)}
+.offer em{font:500 14px/1.3 var(--ui);color:var(--tea);font-style:normal;white-space:nowrap}
+.offer div{display:flex;justify-content:space-between;align-items:center;margin:13px 0 5px}
+.offer p{color:var(--dim);font-size:14px;line-height:1.7;margin:0;min-height:5.1em}
+@media(max-width:1110px){.offer b{font-size:19px}.offer em{font-size:13px}.offer p{min-height:6.8em}}
+@media(max-width:875px){#take{gap:23px}.offers{width:100%;max-width:670px}.offer p{min-height:5.1em}}
+@media(max-width:560px){#take .story h2{font-size:26px}#take .past button{font-size:13px;padding-inline:11px}.offer b{font-size:18px}.offer div{flex-direction:column;align-items:start;margin:8px 0 6px;gap:2px}.offer em,.offer p{font-size:13px}.offer p{min-height:7em;line-height:1.65}.offers{align-items:stretch}.offer img{border-radius:3px}.offer{border:0}}
+</style>
+</head>
+<body>
+<div class="hero">
+ <div class="floors">
+  <header>
+    <div class="brand"><img src="art/items/L01.png" alt="">杀戮尖塔 2<span>角色设计　0.3.3</span></div>
+    <nav aria-label="快速访问">
+      <a href="留白-全池复盘.html">全池复盘</a>
+      <a href="留白-旅行画册.html" class="hide">旅行画册</a>
+      <a href="留白-卡面集.html">卡面集</a>
+      <a class="hide" href="留白-状态与诅咒.html">状态与诅咒</a>
+      <a href="留白-试牌手册.html#pool">试牌手册</a>
+      <a href="留白-战斗演练.html" class="hide">自由练习</a>
+      <a href="留白-战斗演练.html#motion" class="hide">动作预演</a>
+      <a href="reference/gpt.png" class="hide" target="_blank" rel="noopener">三视图</a>
+    </nav>
+  </header>
+  <img class="poster" src="art/world/select.png" width="1672" height="941" fetchpriority="high" alt="夕阳落在暗港，白发的龙娘捧着一只发光的纸船，回过头来等你。">
+  <div class="inside">
+   <div class="copy">
+    <div class="eyebrow">收集半句话的白龙</div>
+    <div class="title-row">
+     <h1>留白</h1>
+     <div class="line"></div>
+     <p class="quote">「等我们出去以后……」<br>「嗯。这回我听着呢。」</p>
+    </div>
+    <div class="actions"><a class="primary" href="留白-战斗演练.html#trip">纸船试航 <i aria-hidden="true">→</i></a><a class="glass" href="留白-战斗演练.html#watch" title="可暂停、倒回或自己接手"><i class="triangle" aria-hidden="true"></i>看一局 <span>2′21″</span></a></div>
+    <div class="facts"><span><b>72</b> 生命</span><span><b>3</b> 能量</span><span>每回合抽 <b>5</b> 张</span></div>
+   </div>
+  </div>
+  <div class="bottom"><a href="#knot"><span class="arrow" aria-hidden="true"></span> 六瓣结的用法</a><span>离线试玩　·　独立设计稿</span></div>
+ </div>
+</div>
+<main>
+ <section class="knot" id="knot">
+  <div class="story">
+   <h2>上回合，你怎么收笔？</h2>
+   <p>每次醒来，她只记得同行者最后说的半句话。她在腰间打了个结，好等下一次见到你，把话接下去。</p>
+   <a class="pledge" href="留白-试牌手册.html#items"><img src="art/items/L01.png" width="54" height="54" alt="">六瓣结 <span>初始遗物　·　攻击留爪，技能留翼</span></a>
+   <p>上回合最后主动打出的攻击或技能留下一个结。这回合第一张攻击或技能解结。同类叫续写，换一类叫转意。每回合只解一次。</p>
+   <div class="past" role="group" aria-label="选上回合留下的结"><span>上轮留下</span><button data-k="爪" aria-pressed="true"><img src="art/ui/claw.png" alt="">爪结</button><button data-k="翼" aria-pressed="false"><img src="art/ui/wing.png" alt="">翼结</button><button data-k="" aria-pressed="false"><img src="art/items/L01.png" alt="">空结</button></div>
+   <div class="note">切换看看，两张牌先打哪一张划算。<a id="tryFirst" href="留白-战斗演练.html#preset=knot&amp;last=claw">试打这手 ↗</a></div>
+  </div>
+  <div class="pair" aria-live="polite">
+   <a class="card" href="留白-卡面集.html#B01">
+    <img src="art/cards/B01.png" width="500" height="380" loading="lazy" alt="留白伸手打击">
+    <div class="pick"><b>先打击</b><em id="aLabel">爪结续写</em></div>
+    <p id="aText">打出 6 点伤害，尾巴再补 4 点。</p>
+    <div class="below">就此收笔，留爪结</div>
+   </a>
+   <a class="card" href="留白-卡面集.html#B02">
+    <img src="art/cards/B02.png" width="500" height="380" loading="lazy" alt="龙翼挡住一支飞箭">
+    <div class="pick"><b>先防御</b><em id="sLabel">爪结转意</em></div>
+    <p id="sText">获得 5 点格挡，再抽 1 张牌。</p>
+    <div class="below">就此收笔，留翼结</div>
+   </a>
+  </div>
+ </section>
+ <section class="knot" id="take">
+  <div class="story">
+   <h2>这一张，你会拿什么？</h2>
+   <p>木偶要打 12。你有 3 费，最多打四张牌。想一滴血都不掉，同时打出 10 点伤害。换一副牌，刚才的选择还管用吗？</p>
+   <div class="past" role="group" aria-label="挑一副牌试手">
+     <button data-pack="D2" aria-pressed="true">有开信刀</button>
+     <button data-pack="D4" aria-pressed="false"><img src="art/items/L05.png" alt="">有小银秤和受伤</button>
+   </div>
+   <div class="note" aria-live="polite"><span id="fixedHand">前四张　照夜、翼下藏锋、鳞雨、吹雪</span>点一张牌，或<a id="leaveIt" href="留白-战斗演练.html#pick=D2&amp;take=skip">跳过，保留防御 ↗</a></div>
+  </div>
+  <div class="offers">
+   <a class="offer" data-take="C07" href="留白-战斗演练.html#pick=D2&amp;take=C07">
+     <img src="art/cards/C07.png" width="500" height="380" loading="lazy" alt="擦过刃口的尾巴掉下一片鳞">
+     <div><b>削鳞</b><em>1 费攻击</em></div><p>打 6。手里多一张 0 费的落鳞。</p>
+   </a>
+   <a class="offer" data-take="U03" href="留白-战斗演练.html#pick=D2&amp;take=U03">
+     <img src="art/cards/U03.png" width="500" height="380" loading="lazy" alt="借势">
+     <div><b>借势</b><em>1 费攻击</em></div><p>打 5。本回合每获得过一次格挡，再加 5。</p>
+   </a>
+   <a class="offer" data-take="C16" href="留白-战斗演练.html#pick=D2&amp;take=C16">
+     <img src="art/cards/C16.png" width="500" height="380" loading="lazy" alt="贴地">
+     <div><b>贴地</b><em>0 费技能</em></div><p>挡 4。用它续写再加 3。</p>
+   </a>
+  </div>
+ </section>
+ <section class="paths">
+   <h2 class="side-title">和她在塔里走走</h2>
+   <div class="tiles">
+    <a class="scenic" href="留白-试牌手册.html#letter">
+     <img src="art/story/E00.png" alt="从袖子里掉出来的一叠信纸" width="835" height="470" loading="lazy">
+     <div class="scene-body"><b>墙缝里的信</b><i aria-hidden="true">→</i></div>
+     <p>一封署名是你的信。把后半句写完，或是把笔递给她。</p>
+    </a>
+    <a class="scenic" href="留白-试牌手册.html#items">
+     <img src="art/world/shop.png" alt="留白拿尾巴卷起放大镜，趴在柜台上端详药水" width="835" height="470" loading="lazy">
+     <div class="scene-body"><b>商店柜台</b><i aria-hidden="true">→</i></div>
+     <p>十件遗物，三瓶药水。有一片蜕下来的尾尖还会动。</p>
+    </a>
+    <a class="scenic" href="留白-试牌手册.html#story">
+     <img src="art/world/camp.png" alt="篝火边，留白小心地吹着烤焦的点心" width="835" height="470" loading="lazy">
+     <div class="scene-body"><b>篝火边的闲话</b><i aria-hidden="true">→</i></div>
+     <p>她跟涅奥聊过一枚扣子。再见面时，她还记得多少？</p>
+    </a>
+   </div>
+ </section>
+</main>
+<footer class="footer">
+ <div class="end-links">
+  <a href="留白-旅行画册.html">翻旅行画册</a>
+  <a href="留白-卡面集.html">93 张角色卡面</a>
+  <a href="留白-状态与诅咒.html">状态与诅咒 · 38 幅</a>
+  <a href="留白-全池复盘.html">白龙形态与全池复盘</a>
+  <a href="留白-战斗演练.html">自由练习</a>
+  <a href="留白-试牌手册.html#lab">演算一手牌</a>
+  <a href="留白-战斗演练.html#preset=fork">同手换序</a>
+  <a href="留白-战斗演练.html#pick=D2">这张要拿吗</a>
+  <a href="留白-战斗演练.html#motion">动作预演</a>
+  <a href="留白-试牌手册.html#decisions">遇到什么局面拿什么牌</a>
+  <a href="留白-试牌手册.html#ancient">先古礼物</a>
+  <a href="留白-试牌手册.html#events">原版问号房</a>
+  <a href="留白-试牌手册.html#trial">首手比较</a>
+ </div>
+ <div class="foot"><span>留白　·　《杀戮尖塔 2》非官方角色设计 0.3.3　·　离线原型，未连接游戏或存档。</span><div class="links"><a href="reference/gpt.png" target="_blank" rel="noopener">三视图</a><a href="留白-试牌手册.html#rules">结算约定</a><a href="留白-试牌手册.html#traces">回合推演</a><a href="#">回到顶部 ↑</a></div></div>
+</footer>
+<script>
+'use strict';
+const knotText={
+ '爪':['爪结续写','打出 6 点伤害，尾巴再补 4 点。','爪结转意','获得 5 点格挡，再抽 1 张牌。'],
+ '翼':['翼结转意','打出 6 点伤害，再抽 1 张牌。','翼结续写','先挡 5 点，双翼再挡 4 点。'],
+ '':['首回合','打出 6 点伤害。','首回合','获得 5 点格挡。']
+};
+const knots=[...document.querySelectorAll('[data-k]')];
+for(const k of knots)k.onclick=()=>{
+ knots.forEach(b=>b.setAttribute('aria-pressed',b===k?'true':'false'));
+ document.getElementById('tryFirst').href='留白-战斗演练.html#preset=knot&last='+({'爪':'claw','翼':'wing','':'none'})[k.dataset.k];
+ ['aLabel','aText','sLabel','sText'].forEach((id,i)=>document.getElementById(id).textContent=knotText[k.dataset.k][i])
+};
+const groups=[...document.querySelectorAll('[data-pack]')];
+for(const b of groups)b.onclick=()=>{
+ const group=b.dataset.pack,knife=group==='D2';
+ groups.forEach(el=>el.setAttribute('aria-pressed',String(el===b)));
+ document.getElementById('fixedHand').textContent=knife?'前四张　照夜、翼下藏锋、鳞雨、吹雪':'前四张　防御、翼下藏锋、振翼、龙骨长城';
+ document.getElementById('leaveIt').textContent=knife?'跳过，保留防御 ↗':'跳过，保留越冬 ↗';
+ document.getElementById('leaveIt').href='留白-战斗演练.html#pick='+group+'&take=skip';
+ for(const a of document.querySelectorAll('[data-take]'))a.href='留白-战斗演练.html#pick='+group+'&take='+a.dataset.take;
+};
+</script>
+</body>
+</html>

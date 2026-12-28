@@ -1,0 +1,8 @@
+{
+  "id": "rock",
+  "refs": [
+    "art/hands/point.png"
+  ],
+  "prompt": "Edit the supplied arm sprite to make ONE new gesture. Same 743 by 2116 vertical format, TRUE transparency. Change ONLY the bare hand in the top 30% of the image, keep the wrist, knotted silk cord, forearm, sleeve, position, size, clothing and bottom 70% exactly where they are. DO NOT enlarge hand. Maintain original OIL PAINT texture and the same lighting. Keep the BACK of the RIGHT hand facing us. No other objects or effects. Replace the pointing pose ENTIRELY. Gesture: ROCK, a gentle closed fist. All fingers folded inward forming a fist. Back of hand facing us. Four rounded, separate aligned knuckles form a low arc along the top silhouette of the fist, index, middle, ring, pinky in order from left to right. The thumb wraps OUTSIDE the fist, mostly hidden in front of the folded fingers, leaving just its side visible on the viewer's left. No raised digits. Hand remains the same scale as original, wrist stays exactly in place, thus there will naturally be some extra transparent space above the fist.",
+  "saved": "art/hands/rock.png"
+}

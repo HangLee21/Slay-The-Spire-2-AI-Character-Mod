@@ -1,0 +1,18 @@
+{
+  "id": "SHADOWMELD",
+  "name": "融入暗影",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "把《幽魂形态》里向外撕开的浓黑往回收，像披风一样合在交臂的猎人身上。",
+  "alt": "猎人交臂低头，兜帽的右半和一支角消失在深黑色笔触里，骨面下留下两道黄绿眼光。",
+  "refs": [
+    "art/cards/the_hunt.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Use case: style-transfer. Make ONE original horizontal landscape illustration in our established small card painting series. Full bleed to all four edges, landscape 25:19, 1438 by 1094. Use the supplied paintings for the quality of the paint and character continuity only. Design for a tiny 250 x 190 viewing size. Large blocky shadows, sharp stylized silhouettes cut from fields of directional brushwork. A real loaded broad flat brush, thick raised palette-knife streaks, dry bristle breaks, scratched negative edges like woodcut, two or three rich colors against almost black. Bold brushstrokes can lose whole contours. Very few small accents, almost unfinished in the shadows. No text, borders, UI, frames, typography, logos, signatures or symbols. No photographic anatomy, 3D, airbrush, photorealism, digital glows, clutter, sparkles, particle effects or smooth generic fantasy art.\nSHADOWMELD. The defense of vanishing. A quiet, frightening guardian image. The last figure of a series disappears into her own shadow. Nearly frontal, seen a little from above; a small, bowed, green hood and the pointed beak of its bone-white animal skull mask, two slender short forked antlers and a sliver of white hair, placed slightly left of the center high in the image. Two narrow poisonous lime eyes, slashes in deep black eye sockets, the sharpest accents. Her two forearms wrapped in a FEW strips of faded olive and flax linen cross high in a shielding gesture just below the beak, each hand hidden inside the opposite shoulder of the cloak. We only see half of one arm; the other is becoming shadow. Compact, absolutely still. No human features.\nThe WHOLE RIGHT HALF OF HER, one antler, the edge of her mask, her hair and her cloak, disappears into one huge tidal wing of solid dry-brushed lamp black coming up from the LOWER RIGHT, curving up, around and closing over her. The shadow folds back like two black wings closing; not literal feathers. The doubling of her guard. Paint out almost all of the hunter. Allow us to lose her silhouette. Just enough warm ivory at the ridges of bone, one thin broken crescent of acidic green underpainting behind the remaining LEFT contour, black-green-lilac scumbles scraped into an almost black midnight aubergine ground. Strong haunting negative spaces. About 75 percent of this painting almost black. A touch of chartreuse reflected on her wraps. Charcoal violence in the quiet. No literal bird, no weapon, no duplicate face, no corpses, no open mouth, no magic runes. No potion drops. No portrait beauty or glossy render. Ref 1 for shape of beak and green cowl, ref 2 for darkness, torn impasto and expressiveness. Invent a new enveloping composition.",
+  "saved": "art/cards/shadowmeld.png",
+  "px": [
+    1437,
+    1095
+  ]
+}

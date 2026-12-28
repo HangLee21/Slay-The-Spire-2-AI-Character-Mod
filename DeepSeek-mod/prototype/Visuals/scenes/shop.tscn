@@ -1,0 +1,58 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Texture2D" path="res://DeepSeekFish/art/motion/ready.png" id="1_lady"]
+
+[sub_resource type="Animation" id="Animation_idle"]
+resource_name = "Idle"
+length = 4.8
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/path = NodePath("Visuals:texture")
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.25, 2.96, 3.14, 3.47),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("1_lady"), ExtResource("1_lady"), ExtResource("1_lady"), ExtResource("1_lady"), ExtResource("1_lady")]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Visuals:modulate")
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 2.4, 4.8),
+"transitions": PackedFloat32Array(-2, -2, -2),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1.07, 0.96, 0.9, 1), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_die"]
+resource_name = "Die"
+length = 0.52
+tracks/0/type = "value"
+tracks/0/path = NodePath("Visuals:modulate")
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.09, 0.49),
+"transitions": PackedFloat32Array(1, -2, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1.4, 0.38, 0.29, 1), Color(0.41, 0.27, 0.24, 0.19)]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Visuals:texture")
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("1_lady")]
+}
+
+[sub_resource type="AnimationLibrary" id="Library_shop"]
+_data = {&"Die": SubResource("Animation_die"), &"Idle": SubResource("Animation_idle")}
+
+[node name="ShenshenShop" type="Node2D"]
+
+[node name="Visuals" type="Sprite2D" parent="."]
+position = Vector2(0,-168)
+texture = ExtResource("1_lady")
+scale = Vector2(0.23, 0.23)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {&"": SubResource("Library_shop")}
+autoplay = "Idle"

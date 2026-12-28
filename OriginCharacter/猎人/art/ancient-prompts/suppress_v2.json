@@ -1,0 +1,22 @@
+{
+  "id": "SUPPRESS",
+  "no": "10",
+  "name": "压制",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "feedback": "不够凶狠 还没有原版好",
+  "brief": "拉近草怪和骨面的距离，收紧拳头，把整幅画的力量压到一处。",
+  "alt": "猎人俯身一拳压住草怪，骨面下的黄眼斜挑，金色草屑从指节两旁迸开。",
+  "refs": [
+    "art/ancient/wraith_form.png",
+    "art/ancient/suppress.png"
+  ],
+  "prompt": "Use case: style-transfer. One new full bleed VERTICAL 606:852 impasto painted panel (about 1058x1487). A savage original interpretation of 'Suppress'. Image 1 is our approved benchmark for force, charcoal blacks, angular thick gestural paint, and stylized skull. Image 2 is the OLD timid pose to replace; use ONLY to identify the small straw creature and green hood. Discard its human face, inert horizontal arm and dangling-toy pose.\nDesign an explosive close shot from BELOW the beaten creature. The hooded hunter bears DOWN like a bird of prey from upper right, her masked head very large, tipped down to the left. One extremely narrow acid yellow slash in the deep black eye socket, horned ivory beaked bone skull fitted over face, two slim forked antlers swept back, white hair and torn green hood cutting diagonally up and out. No human features, no mouth. Bring the skull's point almost into contact with her prey. Her one foreshortened ash-black gloved fist, attached to a linen-wrapped muscular forearm, SLAMS the oversized straw creature face-first DOWN at the bottom left of the canvas, crushing its bundled crown in her grip. The creature is a dented conical wicker bale with two terrified pinprick eyes in the black gap and two thin black twig claws thrown UP, straw fibers and a few broad broken ochre shards burst sideways. No rope leash. One fist, clearly connecting forcefully with the prey. The rest of her body a great mass of diagonal green-black cloak behind, crop off the lower body. Tight wedge of burnt vermilion sky between dark figures, a scrape of saffron along the impact, tremendous black negative space. Graphic, sharp, ugly-beautiful, stripped to a few bold shapes, the rough broken brushwork and scraped tooth of Image 1. Strongly asymmetric composition that reads instantly even very small. No fine detail, no cute villain, no realistic skin, no glow or particles, no text, no frame, no watermark, no blood.",
+  "saved": "art/ancient/suppress_v2.png",
+  "px": [
+    1055,
+    1490
+  ],
+  "previous": "art/ancient/suppress.png",
+  "sha256": "5278b295d2f18ca81e617392f6a3ad4b68c894426c7a71036128a5ac93ce872d"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "R20",
+  "method": "image_gen",
+  "refs": [
+    "art/review/v032/R20.png"
+  ],
+  "prompt": "Edit the supplied original oil painting only. Keep the exact width, height and landscape framing of this image at 25:19, 1438 by 1093. Do not deviate in character identity, painterly quality, camera, pose outside the edit, palette or lighting. Preserve its delicate broken oil brushwork, soft celadon shadows, rim-lit silhouettes and highlights, shapes and negative spaces. Avoid added spectacle or costume details. No lettering, border or text.\nOne tiny anatomy correction ONLY, at the very bottom center at her feet. Seen from directly behind, she is bracing herself in front of the huge doors. Show TWO matching dainty white high heels and their ankles clearly, slightly apart at about hip width with one foot a little ahead of the other, planted on the floor under the hem of the skirt, pointed away from us toward sunrise. Right now the two feet are superimposed into one. Shift her existing left shoe and ankle a little to the left under that hem, let us see the matching right shoe just right of center. Her one pearly tail is a SEPARATE appendage, slopes outward from higher up beneath her cloak down towards the RIGHT of the two shoes, with its beautiful original curl. Just enough skirt drape adjustment to show those two feet. Absolutely preserve scale and position, the original tiny character from the knees up, light column, gloss on floor, silhouettes of foreboding immense dark wooden doors, sky and castle exactly where they are.",
+  "saved": "art/cards/R20.png"
+}

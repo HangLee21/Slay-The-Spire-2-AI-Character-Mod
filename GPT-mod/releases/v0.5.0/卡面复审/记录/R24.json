@@ -1,0 +1,11 @@
+{
+  "id": "R24",
+  "prompt": "Revise the FIRST artwork, a user-provided original illustration of the white dragon lady Liubai for her card deck. One finished landscape full-bleed painting, exactly the first image’s wide 25:19 aspect, no border, text, symbols, logos, marks, or split views. Preserve its handmade oil painting language and visual simplicity. Broad confident directional bristle strokes and solid planes of broken color, soft lavender-violet shadows, pearl-white and buttery warm light, strong silhouette at tiny card size. Only a few crisp edges at focus. No glossy digital polish, noise filter, busy sparkles or hard black outlines. A very localized face correction. Keep image 1 composition, colors, silhouette, rocky violet chasm, distant bridge, and that EXACT translucent winged white miniature mist dragon with a long smoke trail exhaled from her lips into the open space to the right. Repaint the adult silver haired woman's head and face at left to look exactly like the same Liubai in references 2 and 3: fine East Asian anime features, small delicate upturned nose indicated with just a fleck of warm light, small chin and delicate lightly pursed lips, eyelids peacefully shut with a distinct tapered lash, softly rouged cheek, no prominent nose bridge, no sculpted lips or heavy makeup. Graceful ears, two ridged horns and pale braided knot at her left temple. Slightly more tender than before. Crucial clear connection from just in front of the lips to the smoke trail. Use broad oil paint planes, no western realism. No hands. No other creatures. Additional images are ONLY reference for the identity, costume or brushwork as specified. Do not copy their scene or layout.",
+  "paths": [
+    "../../GPT-mod/art/cards/R24.png",
+    "../../GPT-mod/art/cards/C17.png",
+    "../../GPT-mod/art/cards/D01.png"
+  ],
+  "label": "R24",
+  "source": "exec-dcea6394-ce43-4011-bf9e-a0fc85c5ec78.png"
+}

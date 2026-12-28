@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';img-src data: blob:">
+<link rel="icon" href="data:,"><title>留白 · 换气与换鳞</title><style>{{css}}</style>
+</head>
+<body>
+<header><a class="brand" href="#table"><img data-pic="knot" alt=""><b>留白</b><span>回能牌试打</span></a>
+<nav><a href="#table">出牌</a><a href="#paint">新旧画稿</a><a href="#rules">换牌记录</a></nav></header>
+<main>
+<div class="featured">
+<article><button class="face" data-zoom="C17" aria-label="放大换气插画"><img data-pic="C17" alt="留白在水下吐出一颗气泡"></button>
+<div><h1>换气 <span>普通技能 · 0 费</span></h1><p>失去 <strong id="price">4</strong> 点格挡，获得 <strong>1</strong> 点能量。</p><small>升级后只花 3 挡。格挡不足时无法打出。</small></div></article>
+<article><button class="face" data-zoom="U26" aria-label="放大换鳞插画"><img data-pic="U26" alt="一片正要脱落的珍珠色龙鳞"></button>
+<div><h1>换鳞 <span class="rare">罕见技能 · 0 费</span></h1><p>消耗 1 张其他手牌，获得 <strong>1</strong> 点能量。消耗落鳞则得 <strong>2</strong> 点。</p><small>升级后获得保留。可以把它留到有鳞的回合。</small></div></article>
+</div>
+<div class="rule"><b>两张都可跨回合复用</b><span>同一张牌每回合只能主动打出一次。手里有两张就能各用一次。</span><span class="version">92 张角色牌　·　1 张衍生牌</span></div>
+<section id="table">
+<div class="setting"><label><select id="case" aria-label="试打局面"></select></label>
+<label><input type="checkbox" id="plus"> 升级两张回能牌</label><label><input type="checkbox" id="twin"> 双生龙结</label>
+<label id="formChoice">白龙<select id="form" aria-label="白龙形态版本"><option value="game">游戏候选</option><option value="breath">双结吐息试案</option></select></label>
+<span class="space"></span><button id="undo" title="快捷键 Z">撤回</button><button id="reset">重来</button></div>
+<div class="challenge"><p id="ask"></p><div class="moves" id="demoPaths"><button id="pathA"></button><button id="pathB"></button></div></div>
+<div id="match" hidden>
+<div class="tabs" role="group" aria-label="同一牌序下的进度">
+<button id="newRun" aria-pressed="true">回能版<small id="newStat"></small></button>
+<button id="oldRun" aria-pressed="false">原效果<small id="oldStat"></small></button>
+</div>
+<div class="shuffle"><span id="roundSeed"></span><button id="shuffle">换一组牌序</button></div>
+</div>
+<div class="fight">
+<div class="stats">
+<div class="resource"><b id="energy">3</b><div><small id="turn">第 1 回合</small><strong id="knot">待解</strong></div><img id="mark" alt=""></div>
+<div class="guard"><small>我的格挡</small><strong id="block"></strong></div>
+<div><small>敌人攻击</small><strong id="intent"></strong></div>
+<div class="damage"><small>已造成伤害</small><strong id="dmg"></strong></div>
+<div><small>预计失血</small><strong id="risk"></strong></div>
+<button class="finish" id="end">结束回合</button>
+</div>
+<div class="answer" id="answer" hidden></div>
+<div id="hand" aria-label="当前手牌"></div>
+<div id="steps"><div id="flow"></div><div role="status" aria-live="polite" id="notice"></div></div>
+<div class="tray"><span id="hp"></span><span id="relic"></span><span id="kNext"></span><span id="total"></span>
+<button id="stacks" aria-expanded="false" aria-controls="stackInfo">看牌堆</button></div>
+<div id="stackInfo" hidden></div>
+</div></section>
+<div class="help"><button id="duel" class="subtle">试试 18 张牌新旧对局 →</button>点击手牌或按数字键出牌，按 Z 撤回一步。上方两个示例按钮从同一起手演示两种选择。切换局面、升级、遗物或形态将重新发牌。</div>
+<section id="paint">
+<div class="eyebrow">起始牌　/　初始牌组里各有 4 张</div>
+<div class="sectionTitle"><h2>打击与防御</h2><div class="tabs" role="group" aria-label="插画尺寸"><button id="thumb" aria-pressed="true">手牌大小</button><button id="large" aria-pressed="false">并排看画</button></div></div>
+<p>打击看拳头往哪走，防御看箭被挡在哪里。点任一张画可放大。基础牌的费用、数值和标签都保留。</p>
+<div id="paintGrid" class="thumb"></div>
+<details id="handcheck" open>
+<summary>打击 · 手部修正</summary>
+<div id="fistPair" aria-label="打击修正前后对照"></div>
+<p>拇指压在弯曲的四指外面。石壁上的亮点对准拳峰，和指甲之间留出距离。</p></details>
+<div class="neighbours"><span>放回同一手看</span><div id="nearby"></div><button id="cover" aria-pressed="false">隐藏牌名</button></div>
+</section>
+<section id="rules">
+<div class="eyebrow">候选 v0.3.4　/　普通 20　·　罕见 35　·　稀有 26</div>
+<h2>为什么动这两个位置</h2>
+<div class="choices">
+<article><h3>换气 <small>从下回合挪到眼前</small></h3><p>原来抽 1 张、收笔给下轮 1 费，打完就消耗。现在可以把已经挡够的部分用掉。打完防御再换气，适合凑齐大牌的最后一费。别把敌人马上会打掉的格挡也算成余量。</p></article>
+<article><h3>换鳞 <small>让落鳞多一种用法</small></h3><p>原来和振翼一样先抽 2 弃 1，再补落鳞。保留振翼的弃牌用途，换鳞改为把鳞片变成费用。也可以消耗伤口，少拿 1 费，换来下轮更干净的牌堆。</p></article>
+<article><h3>为什么限一次 <small>两副四张牌</small></h3><p>换气与两张霜镜可以反复拆挡、抽回。换鳞与两张回信可以反复造鳞、加费。两手都能在上方的局面菜单里试。洗回来的同一张本回合变灰，新的一轮恢复。</p></article>
+<article><h3>与白龙的配合 <small>手动支付</small></h3><p>两张回能牌正常解结、系结。倒悬不会代付格挡或挑一张手牌烧掉。离线试案的吐息只认点亮旧结时实付的费用。零费先点亮仍有解结奖励，这一侧的吐息记 0。</p></article>
+</div>
+{{study}}
+<details><summary>牌池范围与试打条件</summary>
+<p>92 张包括 4 张初始、81 张常规、2 张先古和 5 张联机牌。落鳞单独计入衍生池。没有新增奖励位。普通和升级版均沿用原编号。</p>
+<p>9 个示例局面有固定抽牌顺序，使用 1 名木偶。新旧对局把 8 张牌放入原来的 10 张初始牌组，木偶有 150 生命。新旧两边最初的牌序完全相同，之后会随出牌分开。对局只对照两张牌的效果，均使用新版插画。部分局面为了复现资源不足从 1 费、指定旧结或指定格挡起步。格挡先支付，再结算出牌后的翼结奖励。消耗手牌触发的奖励与主动丢弃分开计算。换鳞本身不会因为消耗了材料而离开牌组。</p>
+<p>「游戏候选」沿用 v0.3.3 的累计形态。前次讨论的「双结吐息」只在本页可选，预置白龙的局面默认选用它。训练桌用离线规则计算，不连接 Steam，不读写存档。该页不会安装任何模组。</p></details>
+</section>
+</main>
+<footer><span>留白　·　双结与回能　/　离线训练桌</span><a href="#table">回到牌桌 ↑</a></footer>
+<dialog id="lightbox"><form method="dialog"><button aria-label="关闭大图">关闭 ×</button></form><img alt="" id="inspect"><p id="caption"></p></dialog>
+<script>{{core}}</script><script>const PICS=Object.fromEntries(Object.entries({{pics}}).map(([id,code])=>{
+ const bin=atob(code),bytes=new Uint8Array(bin.length);
+ for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+ return [id,URL.createObjectURL(new Blob([bytes],{type:'image/png'}))];
+}));</script><script>{{ui}}</script>
+</body></html>

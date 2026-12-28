@@ -1,0 +1,22 @@
+{
+  "id": "GRAND_FINALE",
+  "no": "25",
+  "name": "华丽收场",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "feedback": "感觉还没有原版好看",
+  "brief": "撤去脚下的巨刃，在散落的甲壳和残盔之间，向倒下的敌人行礼。",
+  "alt": "猎人一手按胸，一手展刃，披风在琥珀色逆光前扬起，红花瓣从破碎甲壳上方落下。",
+  "refs": [
+    "art/cards/grand_finale.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Use case: style-transfer. New standalone HORIZONTAL 25:19 full bleed oil painting, a radical redesign titled Grand Finale, no words. Image 1 supplies ONLY the hunter's costume and the idea of a bow. Image 2 supplies beautiful violent brushwork, large expressive silhouettes and simplicity, not its palette. Replace the static side view and giant knife platform completely.\nIt is one silent instant AFTER the final attack. A bloodlessly dramatic, almost theatrical curtain call. From the audience's low frontal viewpoint the antlered hunter BOWS deeply toward us, centered, head down and sweeping forward, one black gloved hand crossing her chest in an elegant flourish, her other arm sweeping out high to frame right with the last narrow silver dagger extending her gesture. Beautiful coherent anatomy. Her long, loose, rich dark malachite cloak opens in a great ragged wing like one side of a stage curtain. Bone-white long beaked skull mask with empty shadow sockets and two slim forked antlers, short white locks pouring down either side; utterly unreadable face. No exposed facial features. A thin golden rim on hood and shoulders. She rises tall in the composition from the dark foreground, lower legs disappear into shadows. Beneath her along the bottom, the remains of beaten fantasy enemies form a low black jagged proscenium: a huge fallen cracked plum beetle shell, a split horned helmet, a limp ochre straw claw. Only simplified silhouettes along the very bottom, no gore. Against a velvety black cherry ground, a bold off-center disk of warm apricot stage light applied with a broad square brush, cut by her dark silhouette. Echo the sweeping arc of her final slash with a handful of widely spaced distinct vermilion rose petals in different sizes circling her, a couple large in the near foreground. The tragic beauty of taking a bow when no audience is left. Striking shapes with dark resting space and an unmistakable full gesture, unforgettable at thumbnail scale. Real rough oil impasto ridges with decisive palette-knife planes, flat, angular, weathered. Not glossy digital art. No giant sword platform, no geometric scenery, no sparkle specks, no text, no border, no logo.",
+  "saved": "art/cards/grand_finale_v2.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "previous": "art/cards/grand_finale.png",
+  "sha256": "7b13547f65be71937ca21df64eba96d285aa4715809bc00cc81dc6ab66addadc"
+}

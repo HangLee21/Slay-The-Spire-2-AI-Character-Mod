@@ -1,0 +1,18 @@
+{
+  "id": "PIERCING_WAIL",
+  "name": "尖啸",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "把猎人侧脸前的声浪画成一群撕开暗处的飞鸟，表现尖啸同时扑向多个敌人。",
+  "refs": [
+    "art/cards/blade_dance.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Paint a single NEW dramatic HORIZONTAL landscape illustration in physical impasto oils, aspect ratio 25:19 (1438 x 1093), full bleed. First reference is the woman's precise visual identity and painterly treatment. Second reference is only for paint handling, silhouette and gestural movement. Change framing, subject action and palette.\nA piercing wail bursts into birds. Extreme close-up of just the head and a trace of the collar of this dark-brown-skinned adult huntress, in strict side profile on the RIGHT looking LEFT and slightly upward, cropped across her hood at the top and right. Moss-green hood, chalky slender little deer's skull worn askew over her brow and upper face, narrow bony snout tilted out over her nose, two short forked antlers emerging through her hood, only a few white hair strands whisk back to the right. One visible eye clenched tightly shut with tension, a furrowed brow. Scarf slipped BELOW her chin. Mouth thrown open in a fierce, anguished cry. Her dark open mouth should be the absolute focal point. Accurate human lips and jaw and a sliver of pale upper teeth, no smile or fangs. \nA single forceful expanding wedge of rough pale buttery-yellow paint begins exactly at her lips and rakes to the LEFT edge across a field of inky deep petrol blue. The wail takes the form of a few pale birds: the edge of that very swathe of cream paint splits into three torn bird silhouettes swept to the left as if the sound itself has grown sharp wings, one large in the foreground. Keep them as rough spare bristle gestures, connecting to the wave, exclude individual feathers or eyes. Cold turquoise cuts of paint between those bright wings. Powerful use of negative space. The up-light from the cry catches the planes of her lips and cheek in warm ochre. \nGraphic simplicity. Thick, opaque, directional hog-bristle marks, ridged knife-painted highlights, broken dry edges over raw undertones, broad unblended masses. No scenery, symbols, weapons, particles, VFX, neon glow, sparkles, digital portrait smoothing, text, frame, UI, logos or signature.",
+  "alt": "猎人闭眼仰起戴着兽骨面具的脸，口中迸出的浅金色声浪化作三只向左飞去的鸟。",
+  "saved": "art/cards/piercing_wail.png",
+  "px": [
+    1439,
+    1093
+  ]
+}

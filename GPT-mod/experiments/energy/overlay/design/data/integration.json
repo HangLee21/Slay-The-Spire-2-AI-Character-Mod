@@ -1,0 +1,338 @@
+[
+  {
+    "owner": "欧洛巴斯",
+    "item": "古老牙齿",
+    "actual": "在牌组顺序中找首张已登记的初始牌，复制升级状态和附魔后变化。",
+    "plan": "仅翼下藏锋登记 ITranscendenceCard，目标一翼遮天。1费技能的定位保留。",
+    "check": "删光后无其他合格牌则不进候选。两张时只变第一张。混色按全局顺序。附魔需复测实际兼容性。",
+    "source": "ArchaicTooth.GetTranscendenceStarterCard / ITranscendenceCard"
+  },
+  {
+    "owner": "欧洛巴斯",
+    "item": "欧洛巴斯之触",
+    "actual": "取第一个初始稀有度遗物，换成对应的先古版本。",
+    "plan": "六瓣结的 GetUpgradeReplacement 返回双生龙结。只由后者结算原奖励和附加奖励。",
+    "check": "替换后主动打两攻只响应一次。与牙齿共用第三个抽选位，常规流程不会同屏给二者。",
+    "source": "TouchOfOrobas.SetupForPlayer / StarterUpgradePatches"
+  },
+  {
+    "owner": "达弗",
+    "item": "尘封魔典",
+    "actual": "默认取可用先古牌并排除牙齿目标。入组时升级。",
+    "plan": "未完之书为另一张先古牌，明确实现 ITomeCard 并绑定留白。魔典正常给予2费的未完之书+。",
+    "check": "删掉翼下藏锋也能给书，绝不把一翼遮天混进来。魔典给牌，不改造已有牌。",
+    "source": "DustyTome.SetupForPlayer / ITomeCard"
+  },
+  {
+    "owner": "欧洛巴斯",
+    "item": "海玻璃",
+    "actual": "按被抽到的角色命名，普通、罕见、稀有各5张，允许选零张。",
+    "plan": "外人抽到留白时显示霜鳞玻璃。所有常规牌脱离六瓣结仍有基础效果。",
+    "check": "以其他角色生成5加5加5。留白本人正常抽别人的牌池。检查单人排除联机牌。",
+    "source": "SeaGlass.Title / AfterObtained"
+  },
+  {
+    "owner": "欧洛巴斯",
+    "item": "棱彩宝石与玻璃眼珠",
+    "actual": "前者可混入外色奖励，后者分档取本色牌。",
+    "plan": "留白主动打出的跨色攻击、技能均可解结和收笔。外人拿留白牌不能凭空获得六瓣结。",
+    "check": "非留白使用换气也要先有足够的格挡，支付后本回合立即得到1点能量。换鳞可以消耗其他手牌，只有落鳞能换2点能量。",
+    "source": "PrismaticGem / GlassEye"
+  },
+  {
+    "owner": "涅奥",
+    "item": "涅奥的护符与树叶药膏",
+    "actual": "分别处理基础打击和基础防御的升级或变化。",
+    "plan": "只匹配 B01 与 B02，保留 B03 与 B04。",
+    "check": "护符核对各一张升级。药膏去掉一对后，牙齿目标仍在。",
+    "source": "NeowsTalisman / LeafyPoultice"
+  },
+  {
+    "owner": "涅奥",
+    "item": "巨大扭蛋",
+    "actual": "从角色池中各找第一张基础打击、防御。",
+    "plan": "各登记唯一 Basic + Strike 与 Basic + Defend。",
+    "check": "增加的一对是打击和防御。不能因叩门打击排在前面而错选。",
+    "source": "LargeCapsule.GetStrikeForCharacter"
+  },
+  {
+    "owner": "涅奥",
+    "item": "卷轴箱",
+    "actual": "需要至少4种普通与2种罕见，组成两个卡包。",
+    "plan": "完整常规池覆盖。早期做小样时也要满足入口条件再测。",
+    "check": "两个包各2普通与1罕见，核对不跨包重复。",
+    "source": "ScrollBoxes.IsAllowedAtNeow"
+  },
+  {
+    "owner": "涅奥",
+    "item": "奥术卷轴与沉重石板",
+    "actual": "一个随机发稀有，一个从稀有候选选牌并带来受伤。",
+    "plan": "常规稀有可以落地使用，受伤为蜕衣或细嚼慢咽提供素材。",
+    "check": "无联机、先古、落鳞。不能把受伤变成本角色专属衍生牌。",
+    "source": "ArcaneScroll / HeftyTablet"
+  },
+  {
+    "owner": "涅奥",
+    "item": "万花筒",
+    "actual": "从其他角色池给奖励。",
+    "plan": "跨色卡只读取持有者的本回合记录。",
+    "check": "任意外来技能可留翼结。留白进入他人候选时不附送改色遗物。",
+    "source": "Kaleidoscope"
+  },
+  {
+    "owner": "达弗",
+    "item": "潘多拉魔盒",
+    "actual": "变化可移除的基础打击和防御。",
+    "plan": "满初始组应命中8张，留下佯攻与翼下藏锋。",
+    "check": "若1张打击已永恒，则仅变化7张。普通和罕见的打击不在范围。",
+    "source": "PandorasBox / CardModel.IsBasicStrikeOrDefend"
+  },
+  {
+    "owner": "达弗",
+    "item": "符文金字塔",
+    "actual": "禁用手牌自动清空。",
+    "plan": "枕书与重读要求显式保留，单纯跨回合留在手上不计。",
+    "check": "分别测试只拿金字塔、折返主动保留、藏锋不露自带保留。满手时遵守原版。",
+    "source": "RunicPyramid.ShouldFlush"
+  },
+  {
+    "owner": "达弗",
+    "item": "异蛇之眼与天鹅绒颈圈",
+    "actual": "变动现费或限制每回合打出张数。",
+    "plan": "零费看锁定的本次费用，高费看永久原费。落鳞会占一张，尾击不占。",
+    "check": "裂谷降到0可接余响打击且仍可触发腹稿。颈圈下执行第六张后禁止第七张。",
+    "source": "SneckoEye / VelvetChoker"
+  },
+  {
+    "owner": "达弗",
+    "item": "添水",
+    "actual": "禁止正常获得药水。",
+    "plan": "专属药水同样调用原生获取流程。",
+    "check": "禁止获得时不能把药水强塞进槽。事件和商店不得绕过限制。",
+    "source": "Sozu.ShouldProcurePotion"
+  },
+  {
+    "owner": "佩尔",
+    "item": "佩尔之爪",
+    "actual": "黏糊附魔按防御标签匹配，使牌获得消耗并成长。",
+    "plan": "只有防御带 Defend。附魔后的防御可接旧誓和旧伤成甲。",
+    "check": "原始4张可附魔防御全部入选，落鳞和翼下藏锋无此标签。",
+    "source": "PaelsClaw / Goopy.CanEnchant"
+  },
+  {
+    "owner": "佩尔",
+    "item": "佩尔之眼",
+    "actual": "判断未主动出牌的回合并处理额外回合。",
+    "plan": "没有有效收笔时旧结自然到期，额外回合独立计数。",
+    "check": "只打能力不留结但算主动出牌。与低语耳环同持时尊重原版首轮例外。",
+    "source": "PaelsEye.AnyCardsPlayedThisTurn"
+  },
+  {
+    "owner": "佩尔",
+    "item": "佩尔之泪",
+    "actual": "剩余能量可换下一回合能量。",
+    "plan": "换气只增加当前能量。回合结束时，由佩尔之泪按实际剩余能量计算。",
+    "check": "比较换气后花完费用和留有费用的两次收笔，换气本身不得再给下回合加费。",
+    "source": "PaelsTears"
+  },
+  {
+    "owner": "佩尔",
+    "item": "佩尔的士兵",
+    "actual": "只放大符合原规则的卡牌格挡。",
+    "plan": "能放大落鳞本体。翼结固定4格挡按遗物处理。",
+    "check": "用普通防御测试卡牌来源与遗物来源分开，不能把合计再翻倍。",
+    "source": "PaelsLegion.ModifyBlockMultiplicative"
+  },
+  {
+    "owner": "佩尔",
+    "item": "佩尔之牙",
+    "actual": "暂时移除牌，后续战斗陆续升级返还。",
+    "plan": "只看当前主牌组，不把被吞掉的牌当可选择目标。",
+    "check": "验证返还时恢复实体、升级和可用性。与古老牙齿分别处理。",
+    "source": "PaelsTooth"
+  },
+  {
+    "owner": "特兹卡塔拉",
+    "item": "营养汤",
+    "actual": "基础打击附魔余烬，变为0费并获得永恒。",
+    "plan": "只匹配打击。可接风眼、余响打击和晨练。",
+    "check": "检查永恒不能被熔合者和魔盒当作可移除材料。",
+    "source": "NutritiousSoup / TezcatarasEmber"
+  },
+  {
+    "owner": "特兹卡塔拉",
+    "item": "美味饼干",
+    "actual": "升级4张牌。外观随角色而变。",
+    "plan": "沿用原版升级逻辑，用 CustomYummyCookie 换成短角被咬了一口的龙形小饼。大小图独立导入。",
+    "check": "升级候选不足4张走原版。图片制作前保留回退，不交付空资源。",
+    "source": "YummyCookie / CustomCharacterModel"
+  },
+  {
+    "owner": "特兹卡塔拉",
+    "item": "大～抱抱",
+    "actual": "移除4张牌，重洗时加入煤灰。",
+    "plan": "给薄牌组提供新的清理负担。",
+    "check": "用蜕衣处理煤灰后再洗牌，检查循环仍会受污染。",
+    "source": "BiiigHug"
+  },
+  {
+    "owner": "特兹卡塔拉",
+    "item": "玩具盒",
+    "actual": "蜡制遗物可融化。",
+    "plan": "蜡制副本失效时必须停止其触发，不能靠全局常驻状态继续给奖励。",
+    "check": "测褪色书签和逆水梭各融化一次。",
+    "source": "ToyBox"
+  },
+  {
+    "owner": "诺奴佩普",
+    "item": "钻石头冠",
+    "actual": "开局格挡可带到第二回合。",
+    "plan": "为借势、掠雪、溃堤提供现成格挡。",
+    "check": "失去的格挡不参与换算，按打出时当前数值计算。",
+    "source": "DiamondDiadem"
+  },
+  {
+    "owner": "诺奴佩普",
+    "item": "华美手镯",
+    "actual": "部分牌第一次打出会额外抽牌。",
+    "plan": "与转意、余响打击各自按原条件发牌。",
+    "check": "手牌接近上限时逐次检查，不能把额外抽牌算作主动出牌。",
+    "source": "BeautifulBracelet / Swift"
+  },
+  {
+    "owner": "坦克斯",
+    "item": "十字弓",
+    "actual": "本色随机攻击，本回合免费。",
+    "plan": "生成后主动打出可解结。原费和花费分开，X费依原版。",
+    "check": "自动生成不等于自动打出。核对首张牌、零费、重放三项。",
+    "source": "Crossbow"
+  },
+  {
+    "owner": "坦克斯",
+    "item": "利爪",
+    "actual": "把若干卡牌变化为撕咬。",
+    "plan": "变化后的攻击按原牌型解结，与旧实体登记彻底分开。",
+    "check": "不继承佯攻留翼结的规则。",
+    "source": "Claws"
+  },
+  {
+    "owner": "瓦库",
+    "item": "小提琴",
+    "actual": "每回合起手多抽2张，回合中不能再抽牌。",
+    "plan": "转意仍成立，抽不到牌时不补发。褪色书签与双生龙结照常回费。",
+    "check": "区分抽牌、直接从弃牌堆取回、生成落鳞，禁止把后两者写成抽牌。",
+    "source": "Fiddle.ShouldDraw"
+  },
+  {
+    "owner": "瓦库",
+    "item": "低语耳环",
+    "actual": "首回合由瓦库自动操作。",
+    "plan": "自动打出的牌不解结、不记收笔、不录入未完之书。",
+    "check": "次回合第一张主动牌不能凭空触发续写。自动选牌用游戏的选择上下文。",
+    "source": "WhisperingEarring / CardPlay.IsAutoPlay"
+  },
+  {
+    "owner": "瓦库",
+    "item": "音乐盒",
+    "actual": "本回合第一张攻击生成一张虚无复制品。",
+    "plan": "复制进手不触发。亲手打出的复制品是新的一次主动出牌。",
+    "check": "区别于原地重放。若复制的是书的临时回声，要继承防重录标记。",
+    "source": "MusicBox"
+  },
+  {
+    "owner": "瓦库",
+    "item": "选择悖论与宝石面具",
+    "actual": "战前拿保留牌或从抽牌堆取一张能力免费打出。",
+    "plan": "主动使用能力不解结也不改写收笔，仍占真实出牌次序。",
+    "check": "打能力后破晓不再算本回合第一张，追问仍可解爪结。",
+    "source": "ChoicesParadox / JeweledMask"
+  },
+  {
+    "owner": "通用",
+    "item": "打击木偶与士兵炖汤",
+    "actual": "按 Strike 标签加伤或重放。",
+    "plan": "打击、叩门打击、余响打击有标签，佯攻没有。",
+    "check": "士兵炖汤重放只解一次结，叩门打击本体抽牌按重放次数执行。",
+    "source": "StrikeDummy / SoldiersStew"
+  },
+  {
+    "owner": "通用",
+    "item": "开信刀",
+    "actual": "同回合每3张技能对全体造成5点伤害。",
+    "plan": "鳞雨和手动打出的两张落鳞正好触发一轮。",
+    "check": "附加吞云吐雾时是两笔伤害。打出三次，消耗两次，解结至多一次。",
+    "source": "LetterOpener"
+  },
+  {
+    "owner": "通用",
+    "item": "手里剑、苦无与精致折扇",
+    "actual": "同回合打出3张攻击分别带来力量、敏捷或格挡。",
+    "plan": "多段仍是一次打牌。保留原版对重放的判断，额外尾击不算攻击牌。",
+    "check": "回雪打三段只有一次打牌计数。第三张攻击后检查折扇能否引发逆鳞。",
+    "source": "Shuriken / Kunai / OrnamentalFan"
+  },
+  {
+    "owner": "通用",
+    "item": "大帽子与幽灵种子",
+    "actual": "大帽子寻找虚无牌，幽灵种子改变基础攻防。",
+    "plan": "本色池提供掀帘与袖中风两种天然虚无。幽灵种子不改变改结牌。",
+    "check": "虚无在回合末未打出时消耗，不计入主动消耗奖励。",
+    "source": "BigHat / GhostSeed"
+  },
+  {
+    "owner": "通用",
+    "item": "攻击、技能、能力药水与欧洛巴斯之酸",
+    "actual": "按类型从可生成牌中取战斗实例。",
+    "plan": "保证三型都有独立可用牌，按原版过滤，不主动把先古牌注入随机生成。",
+    "check": "每种普通类型药水能给3种选项。欧洛巴斯之酸按三类各取1。",
+    "source": "AttackPotion / SkillPotion / PowerPotion / OrobicAcid"
+  },
+  {
+    "owner": "通用",
+    "item": "骇人头盔与象牙麻将牌",
+    "actual": "前者在本次费用值至少为2的牌结算前给4格挡。后者在至少为3的牌结算后返1能量。",
+    "plan": "空格挡时，2费掠雪会先拿到4格挡，随后打出19。付0的裂谷仍能触发腹稿。",
+    "check": "分别按费用值0、2、3测试。不能把牌的永久原费或实际扣款直接当作本次费用值。",
+    "source": "IntimidatingHelmet / IvoryTile"
+  },
+  {
+    "owner": "通用",
+    "item": "拇指夹",
+    "actual": "同一次攻击指令的命中次数大于1时增加一次。",
+    "plan": "飞剪和白虹贯日用多段指令。追问额外的一段与掠雪的加伤区分，尾击属于遗物。",
+    "check": "飞剪从两段到三段。单段攻击触发尾击不能冒充多段。普通化雪加白虹+对无人工制品目标打四段，化雪+对应五段。",
+    "source": "Thumbscrew.ModifyAttackHitCount"
+  },
+  {
+    "owner": "通用",
+    "item": "怀表",
+    "actual": "上回合出牌至多3张时，多抽3张起手。",
+    "plan": "手中多余的落鳞即使免费也未必要打。保持第3张收笔与多打一次各有收益。",
+    "check": "出三张后停手，再用相同起手多打一张落鳞。核对下回合结与抽牌数。",
+    "source": "Pocketwatch.ModifyHandDraw"
+  },
+  {
+    "owner": "通用",
+    "item": "菲涅耳透镜与灵巧",
+    "actual": "透镜会为合格的新牌附加灵巧，灵巧另查直接获得格挡的标志。",
+    "plan": "区分原版GainsBlock与设计用途“格挡”。侧身直接给格挡。鳞雨、削鳞只生成衍生牌。",
+    "check": "核对新增卡和奖励预览一致。禁止给只间接产鳞的牌错误标记，比较直接给格挡的落鳞本身。",
+    "source": "FresnelLens / Nimble.CanEnchant"
+  },
+  {
+    "owner": "通用",
+    "item": "发光水与苦痛项圈",
+    "actual": "发光水先消耗手牌，再抽10。苦痛项圈在精英战开场给全体2层虚弱。",
+    "plan": "分别接旧伤成甲与白龙过隙、裂冰与雪盲，原版就可以提供关键条件。",
+    "check": "消耗五张时，格挡奖励最多三次，伤害奖励最多四次。精英与普通战分别测试开局虚弱。",
+    "source": "GlowwaterPotion / TormentousCollar"
+  },
+  {
+    "owner": "建筑师",
+    "item": "终局对话与攻击演出",
+    "actual": "终局不允许通用角色对话兜底，读取角色的攻击特效列表。",
+    "plan": "给建筑师4组全行带重复后缀的专属对白。实现时返回非空、可加载的攻击特效列表。",
+    "check": "检查初见、再见和多次通关。跳过动画也能正常结束。",
+    "source": "TheArchitect / GetArchitectAttackVfx"
+  }
+]

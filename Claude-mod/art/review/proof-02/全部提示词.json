@@ -1,0 +1,490 @@
+[
+  {
+    "id": "C02",
+    "name": "回旋托盘",
+    "steps": [
+      {
+        "id": "C02",
+        "file": "art/review/proof-02/C02.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, 25:19 aspect (1438x1093). No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Ref 1 is a painting technique and color sample ONLY, do not include its watch or hand. A spinning serving tray. Dramatic foreshortened three quarter view from above of ONE round low-rimmed silver tray with a thin warm copper edge, pitched diagonally like a discus as it skims just above a dark oak banquet table. Caught at the instant the leading rim knocks a row of little pewter goblets over like dominoes. ONE goblet visibly touching the rim tips away to the right, another already rolling on its side. A short trailing arc of spilled orange tea droplets. The rigid tray has a SINGLE geometrically consistent broad ellipse with a concentric rim, engraved orange blossom at its center; clean reading, weight, sharp directional contact, cast shadow close beneath. No stuck cutlery, no knives, hands, people, flying ribbons or magic. Broad cool shadows, warm low side light. ",
+        "referenced_image_paths": [
+          "art/cards/B04.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C05",
+    "name": "双响",
+    "steps": [
+      {
+        "id": "C05",
+        "file": "art/review/proof-02/C05.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, 25:19 aspect (1438x1093). No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Ref 1 for the paint handling, bold shapes and palette ONLY; no watch, flower or hands. 'Double knock': very close oblique shot of a thick patinated copper lionless ring knocker on deep ultramarine wooden door, one big foreshortened ring hanging from a small bronze hinge and striking its small polished strike plate as the door swings ajar. In the narrow SLANTED warm-lit crack next to the ring a curious black cat peers out with one large round amber eye catching the same double reflection as the brass, triangular ear, lit tips of whiskers. The tactile old ring and cat's eye are a visual pair on a diagonal. Strong diagonal warm sidelight, angular substantial impasto, huge dark simple shapes, decisive painterly economy. No sparkles, writing, humans or decorative clutter.",
+        "referenced_image_paths": [
+          "art/cards/B04.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C08",
+    "name": "倒数第二块糖",
+    "steps": [
+      {
+        "id": "C08",
+        "file": "art/review/proof-02/C08.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, 25:19 aspect (1438x1093). No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Reference for oil medium and lighting only; do not paint the watch. 'The second last sugar cube'. A cozy macro still life on a midnight-blue cloth. A small round open dark petrol-blue porcelain sugar bowl with a single tiny copper blossom motif and plain gold rim, NO LID anywhere. Clear overhead three-quarter angle so the bottom of the bowl is fully visible. EXACTLY TWO ivory sugar cubes. One rests alone at the bottom casting a warm small contact shadow. The second is suspended just above the rim, firmly clamped by the scalloped tips of one slender pair of silver sugar tongs entering from upper right; two tips pinch the opposite faces. Simple clear forms. A little crystalline impasto picks out the cube edges in warm window light. No humans or hand, NO lid, spills or additional tableware.",
+        "referenced_image_paths": [
+          "art/cards/B04.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C09",
+    "name": "换壶",
+    "steps": [
+      {
+        "id": "C09",
+        "file": "art/review/proof-02/C09.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, 25:19 aspect (1438x1093). No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Match the adult noblewoman Wanyin in the reference, copper waves, amber eyes, ivory ruffled high collar, orange flower, black ribbon. Hand-painted anime facial design, subtle reserved emotion. Camera pulled back enough to place entire hair crown, eyes and chin safely INSIDE y=19%-67%, never obscured by props, text or hair; leave breathing room overhead. Convincing anatomy, joints and gravity. EDIT image 1. Keep her EXACT adorable bashful downward glance, blush, little mouth and outfit, the warm backlight and wintry window. Pull the camera back and lower her face to 40% canvas height. Recompose lower half completely for a very clear TEAPOT EXCHANGE at the tea table. She is sliding a hot steaming ivory and orange pot forward on its runner toward us with one hand pushing the tray at the base. Her other hand grasps the big side handle of the old dark green pot, lifting it off the table and drawing it back to her other side. Both ceramic pots upright, one higher than the other, spouts pointing apart, neither pouring, clearly supported at two different depths; no cups, no floating objects, no arrows. A pale circular damp mark is left behind.",
+        "referenced_image_paths": [
+          "art/cards/C09.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C10",
+    "name": "披肩",
+    "steps": [
+      {
+        "id": "C10",
+        "file": "art/review/proof-02/C10.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, 25:19 aspect (1438x1093). No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Match the adult noblewoman Wanyin in the reference, copper waves, amber eyes, ivory ruffled high collar, orange flower, black ribbon. Hand-painted anime facial design, subtle reserved emotion. Camera pulled back enough to place entire hair crown, eyes and chin safely INSIDE y=19%-67%, never obscured by props, text or hair; leave breathing room overhead. Convincing anatomy, joints and gravity. Use ref 1 for her identity and luminous impasto only, no envelope. 'Shawl'. A strong three-quarter bust from behind on a snowy winter balcony. Wanyin turns her head to glance shyly toward us, cheeks pink with cold, actually WEARING a real short thick woven triangular tartan SHAWL around her shoulders. The weight of the tartan follows the contour of her upper back around the shoulders, clear V point and short wool fringe; simple wide burnt orange, navy and cream checks following folds, a few snowy flecks caught on it. Her heavy copper hair swept over one shoulder so the plaid reads instantly. Hands hidden under wrap. Backlit profile and cozy knitted texture, cool loose winter spires behind. No curtains, stage, fabric raised overhead, window frame or wall.",
+        "referenced_image_paths": [
+          "art/cards/B03.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C11",
+    "name": "明早见",
+    "steps": [
+      {
+        "id": "C11",
+        "file": "art/review/proof-02/C11.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Match the adult noblewoman Wanyin in the reference, copper waves, amber eyes, ivory ruffled high collar, orange flower, black ribbon. Hand-painted anime facial design, subtle reserved emotion. Camera pulled back enough to place entire hair crown, eyes and chin safely INSIDE y=19%-67%, never obscured by props, text or hair; leave breathing room overhead. Convincing anatomy, joints and gravity. Use the lady and brushwork ONLY. No envelope. 'See you tomorrow.' Heartfelt moment in dark blue doorway, evening, single figure. She had nearly shut a heavy painted door but opens it a little to peek out and say goodnight, barely parted lips, looking back fondly, the tiniest hint of a smile and blush. One small friendly wave: elbow down tucked naturally, forearm vertical ending in a relaxed graceful palm facing us beside her cheek at shoulder height. Four adjacent fingers gently together, thumb on the anatomically correct side, clear ivory cuff and wrist. Her other arm entirely behind door. A round brass door knocker resting untouched on the door in the foreground, warm orange afternoon light leaking through, flowing copper waves.",
+        "referenced_image_paths": [
+          "art/cards/B03.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C12",
+    "name": "白手套",
+    "steps": [
+      {
+        "id": "C12",
+        "file": "art/review/proof-02/C12.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Ref 1 is only the hand-painted medium, dramatic light and palette, no watch. 'White glove'. One anatomically perfect elegant adult woman's hand wearing a fitted warm white kid leather glove in relaxed three-quarter side view, outstretched slightly cupped palm UP with a tiny single drop of dark indigo ink pooling in its center. The ivory laced cuff enters lower left diagonally, wrist in a straight line with forearm, fingers go toward upper right. Show four softly grouped slender fingers with a gentle natural flex and one separated opposed thumb. Thin gold stitching at the hem. Ink drop caught falling from an almost offscreen fountain pen nib above. A few large deep teal shadow masses behind, orange sunset rim and cool lavender reflected fill make the glove dimensional. No other hand, extra digits, ring, elaborate lace, characters, text.",
+        "referenced_image_paths": [
+          "art/cards/B04.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C19",
+    "name": "撤碟",
+    "steps": [
+      {
+        "id": "C19",
+        "file": "art/review/proof-02/C19.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Ref 1 supplies only painterly handling and highlights. No watch. 'Clearing the saucers.' A lively close up of correctly handled dishes. Two thin EMPTY ivory saucers stacked snugly together with concentric gilt rims, only tiny orange blossom motif, a few crumbs, being lifted a finger's breadth above dark blue tablecloth. SINGLE adult woman's bare hand from right in ivory ruffled cuff. Classic server's grip from side: thumb pad lies lightly on TOP of the rim, joined fingers UNDERNEATH the lower saucer carrying all the weight, forearm horizontal and wrist almost straight. Camera just above table so the stack forms two parallel narrow ellipses, top face visible. A small folded orange place card previously covered by the stack is revealed behind it on cloth. Clear dark cast shadow. Strong brushwork, no lettering, no other limbs, no steam or cups.",
+        "referenced_image_paths": [
+          "art/cards/B04.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C20",
+    "name": "侧身让路",
+    "steps": [
+      {
+        "id": "C20",
+        "file": "art/review/proof-02/C20.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Match the adult noblewoman Wanyin in the reference, copper waves, amber eyes, ivory ruffled high collar, orange flower, black ribbon. Hand-painted anime facial design, subtle reserved emotion. Camera pulled back enough to place entire hair crown, eyes and chin safely INSIDE y=19%-67%, never obscured by props, text or hair; leave breathing room overhead. Convincing anatomy, joints and gravity. Use image 1 as EXACT identity and wardrobe reference for both of our adult heroines, not its pose or setting. Liubai the playful white dragon lady has waist-length silvery hair, tapered ears, two small curved ridged ivory horns, cream knot and white tassel, amethyst eyes, ivory off-shoulder draping dress and lilac wing. She is just a touch taller than the copper-haired lady. Keep their separate silhouettes and anatomically natural proportions. 'After you.' Two equally tall women meet in a narrow blue arched doorway, waist-up medium shot. Both have tried to step aside in the SAME direction, their shoulders have just bumped together and they have frozen nearly nose to nose, both leaning back in mirrored surprise. Left Wanyin with little blush, right Liubai grinning with one tiny fang. SHOW BOTH ENTIRE FACES at y=41%, eyes level, no hidden faces. Hands out of view. Narrow pool of orange light behind them, dark receding arcade, a strong diagonal of orange and silver hair. No fan, no men, no anonymous silhouettes.",
+        "referenced_image_paths": [
+          "art/cards/M03.png",
+          "art/cards/B03.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U02",
+    "name": "钟摆扫堂",
+    "steps": [
+      {
+        "id": "U02",
+        "file": "art/review/proof-02/U02.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Reference brushwork only. A giant pendulum sweeping across a gothic banquet hall right above the blue stone tiles. Dramatic low angle. A massive thick patinated round copper disk hanging from a rigid dark brass rod that exits the upper left, heavy foreshortened bottom edge nearly touches the floor at center. The sunset gleam catches the underside of the carved sunburst. Three tiny wind-up brass sparrows with key-shaped winders have hopped together in panic to avoid being swept away. One lively sculpted silhouette with tucked up feet and open beak on right. Soft reflections, slanting arches receding in cool shade, one powerful action. NOT a watch, clocks, digits, people, strings, cartoon or game effects.",
+        "referenced_image_paths": [
+          "art/cards/B04.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U03",
+    "name": "请帖夹层",
+    "steps": [
+      {
+        "id": "U03",
+        "file": "art/review/proof-02/U03.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Style sample only; no watch. 'Hidden layer'. Close-up of a wonderful, tactile PAPER surprise. A partially opened large midnight blue laid-paper envelope with a visibly lifted inner golden lining; from the secret slit between lining and envelope a much smaller folded saffron-gold invitation is sliding halfway out. Its two pointed little side folds are opening like a bird's paper wings. Clear layered construction, short cast shadows, warm ivory cut edges, torn vermilion orange-blossom wax seal below. Rich buttery slashes of honey light diagonal across dark desk. Sparse shapes. No letters or symbols, real feathers, hands, people or glitter effects.",
+        "referenced_image_paths": [
+          "art/cards/B04.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U04",
+    "name": "掷签",
+    "steps": [
+      {
+        "id": "U04",
+        "file": "art/review/proof-02/U04.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Use ref solely for oil paint and colors. No watch. 'Toss the cocktail pick'. Freeze-frame after the throw: an elegant, straight slim golden bamboo cocktail pick with a tiny orange blossom knot at its blunt tail has just pierced a single ripe bright red cherry in mid air, its sharp point visibly exiting the OTHER side on the SAME diagonal line. One green stem curls up. A little bright fruit juice flies off. Through the space behind, a blurred bowl of cherries at a dark Edwardian tea table, deep blue shadows. Focal point dead center. Full scene of physical impact, no human, NO hands or fingers anywhere, no arrow or fantasy motion lines.",
+        "referenced_image_paths": [
+          "art/cards/B04.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U05",
+    "name": "剪烛",
+    "steps": [
+      {
+        "id": "U05",
+        "file": "art/review/proof-02/U05.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Ref oil technique only. 'Snuff the candle'. One exquisite antique pair of small golden STORK embroidery scissors with graceful filigreed oval twin loop handles at left, single bird-eye pivot, its two tapering steel blades make a long elegant beak enclosing the charred black wick of a thick ivory candle at right just as the wick is snipped. A single small orange flame bends to one side. Silhouette of a puppy with pointed ears on the muted teal wall behind. Strong close hero product profile, blade edges reflecting firelight. No hands visible, no malformed scissors, no disjointed blades, no other objects. Thick rough impasto at the flame. Do not include watch.",
+        "referenced_image_paths": [
+          "art/cards/B04.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U09",
+    "name": "各取所需",
+    "steps": [
+      {
+        "id": "U09",
+        "file": "art/review/proof-02/U09.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, 25:19 aspect (1438x1093). No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Match the adult noblewoman Wanyin in the reference, copper waves, amber eyes, ivory ruffled high collar, orange flower, black ribbon. Hand-painted anime facial design, subtle reserved emotion. Camera pulled back enough to place entire hair crown, eyes and chin safely INSIDE y=19%-67%, never obscured by props, text or hair; leave breathing room overhead. Convincing anatomy, joints and gravity. Edit reference 1 'To each her own'. KEEP EXACTLY her drowsy slightly exasperated beautiful tilted head, blush, parted lips, downcast amber eyes and costume. Zoom out 27% and add space overhead for crop. Replace BOTH meaningless mechanical claws entirely. Wanyin is seated before a low dark wood table. On the table center a shiny silver platter with two tiny cream pastries, and on either side tiny side characters in the form of two whimsical Slay the Spire slime encounters eyeing their own treat. Left small translucent acid green slime with beady eyes, right tiny charcoal violet slime with a few stubby spikes. A dollop of ivory cream is on each of their heads, her expression says it all. No claws, robots or arms anywhere in foreground, her hands are in her lap. Sun on cream and hair, simple grouping in center.",
+        "referenced_image_paths": [
+          "art/cards/U09.png"
+        ]
+      },
+      {
+        "id": "U09b",
+        "file": "art/review/proof-02/U09b.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Match the adult noblewoman Wanyin in the reference, copper waves, amber eyes, ivory ruffled high collar, orange flower, black ribbon. Hand-painted anime facial design, subtle reserved emotion. Camera pulled back enough to place entire hair crown, eyes and chin safely INSIDE y=19%-67%, never obscured by props, text or hair; leave breathing room overhead. Convincing anatomy, joints and gravity. Precise edit first reference. KEEP Wanyin's face, exact expression and both cute little slimes with cream, silver platter and cakes. The bottom 22% and top 18% of the canvas are hidden when shown. CRITICAL RECOMPOSE to move the slimes and cakes UP considerably, raising the entire tabletop so the slimes' EYES and tarts are at y=62% instead of 87%; make them twice as big. Her chin is just above the cakes, she has leaned forward between the two slimes. Make all three facial expressions clearly visible in the central horizontal strip and keep the cream swirls. Only dark foreground table and the bottom rim of silver platter near bottom 20%. No hands or mechanical claws.",
+        "referenced_image_paths": [
+          "art/review/proof-02/U09.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U10",
+    "name": "留座",
+    "steps": [
+      {
+        "id": "U10",
+        "file": "art/review/proof-02/U10.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Reference for paint only. Winter. An inviting vacant high-backed blue velvet and walnut chair on a snow-covered terrace, turned towards us, with an unmistakable big burnt-orange satin BOW tied around the backrest to reserve it. Two short tails blow sideways. The top rail capped with weighty fresh fallen snow, SOFT drifts building up on seat and ledge, thick cream knife strokes on top, blue-lavender cool planes underneath, little warm reflected light from a nearby window. Luminous dusk and muted distant snowy roofs. A few irregular near falling flakes, lots of quiet negative air, avoid dots, noise, hard white circles or glitter. No watch, figures, gifts, dining table or text.",
+        "referenced_image_paths": [
+          "art/cards/B04.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U11",
+    "name": "碎瓷舞",
+    "steps": [
+      {
+        "id": "U11",
+        "file": "art/review/proof-02/U11.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Match the adult noblewoman Wanyin in the reference, copper waves, amber eyes, ivory ruffled high collar, orange flower, black ribbon. Hand-painted anime facial design, subtle reserved emotion. Camera pulled back enough to place entire hair crown, eyes and chin safely INSIDE y=19%-67%, never obscured by props, text or hair; leave breathing room overhead. Convincing anatomy, joints and gravity. Use the reference for identity ONLY. No envelope. 'Porcelain Waltz'. Pull back: her entire head with orange flower, torso, waist and much of a flaring ivory and navy skirt visible in one low spinning curtsy in a cobalt ballroom. HER FACE IS THE FOCUS and is exactly 43% down the canvas, clear dark space above, both amber eyes visible, expression of quiet delight. She looks back over her shoulder straight at us. Copper hair and the hem of her sweeping ballgown describe two different wide arcs, a crescent of a few unmistakable large blue and white curved porcelain fragments echo the arc below her waist, NEVER crossing her face. Hidden hands behind dress. Orange candlelight against luminous blue shadows.",
+        "referenced_image_paths": [
+          "art/cards/B03.png"
+        ]
+      },
+      {
+        "id": "U11b",
+        "file": "art/review/proof-02/U11b.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Match the adult noblewoman Wanyin in the reference, copper waves, amber eyes, ivory ruffled high collar, orange flower, black ribbon. Hand-painted anime facial design, subtle reserved emotion. Camera pulled back enough to place entire hair crown, eyes and chin safely INSIDE y=19%-67%, never obscured by props, text or hair; leave breathing room overhead. Convincing anatomy, joints and gravity. Edit image 1. Her arms were missing. Anatomically complete this beautiful image by painting TWO clearly visible long arms in full ivory blouse sleeves coming from beneath the shoulder capelet, one outstretched balletically toward the left with relaxed natural hand, one holding the side of the skirt towards the lower right, attached to her shoulders, long slim forearms and natural elbow bend, total exactly two arms. Show the pale gray-blue shadings on sleeves. Keep same canvas and framing, joyous dance, face position below top 20 percent, her face and costume and sweeping copper hair, the shards orbiting her blue and white dress and ballroom lighting. Image 2 for character and brush style.",
+        "referenced_image_paths": [
+          "art/review/proof-02/U11.png",
+          "art/cards/B03.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U12",
+    "name": "续杯",
+    "steps": [
+      {
+        "id": "U12",
+        "file": "art/review/proof-02/U12.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Ref 1 for painterly medium only. No watch. 'Refill'. Intimate evening, a golden amber stream descends from a cropped-out copper teapot spout at upper left into one generously sized ivory teacup with one dainty gold handle on the right, lower center. Bold stroke of reflected orange window within the dark tea trembles in expanding ripples at the contact. Seen slightly from above: clean parallel elliptical rim, tea level horizontal, gently tapering porcelain sides resting on saucer, all perspective consistent. Background a broad soft shadow with one little glowing amber window across the canal, echoed on the glaze. Suggest steam with two rough lost strokes. No people or hands, no words, no liquid spilling.",
+        "referenced_image_paths": [
+          "art/cards/B04.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U16",
+    "name": "门后的人",
+    "steps": [
+      {
+        "id": "U16",
+        "file": "art/review/proof-02/U16.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Match the adult noblewoman Wanyin in the reference, copper waves, amber eyes, ivory ruffled high collar, orange flower, black ribbon. Hand-painted anime facial design, subtle reserved emotion. Camera pulled back enough to place entire hair crown, eyes and chin safely INSIDE y=19%-67%, never obscured by props, text or hair; leave breathing room overhead. Convincing anatomy, joints and gravity. Reference for the lady and paint. No envelope, 'Who is behind the door?' A midnight blue wooden door is only open a crack. Intimate eye-level portrait of our reserved lady peering curiously from the warm interior, looking at a very tall surprising visitor. On left foreground, rear three-quarter closeup of a tall hooded stranger in dark blue plumage with a distinctive long-beak ivory bird mask and feathered cowl evoking the tower's Cultist. The visitor is on the SAME ground, taller than her so his beak points ever so slightly downwards; both faces in upper middle at y=40%. Large clear brass door latch between them below. No extra person, no disembodied arms, NO hands in view. Inky indigo dusk with a stripe of warm orange light across the lady's eyes.",
+        "referenced_image_paths": [
+          "art/cards/B03.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U17",
+    "name": "下马威",
+    "steps": [
+      {
+        "id": "U17",
+        "file": "art/review/proof-02/U17.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Match the adult noblewoman Wanyin in the reference, copper waves, amber eyes, ivory ruffled high collar, orange flower, black ribbon. Hand-painted anime facial design, subtle reserved emotion. Camera pulled back enough to place entire hair crown, eyes and chin safely INSIDE y=19%-67%, never obscured by props, text or hair; leave breathing room overhead. Convincing anatomy, joints and gravity. Ref for adult lady and paint only. 'A show of force'. Comic politeness. A dramatic low angle in a broken ballroom doorway. Copper haired Wanyin on the right, unfazed and eyes smiling, giving a cool little hostess bow with hands folded BEHIND HER BACK. A blasted teal oak door now in fragments against the far wall. A single surprised small round bronze shelled red louse beetle with big staring cream eyes and curled antennae, like an early dungeon enemy, has rolled up defensively on the sill to the left of her instead of a human attacker. A fallen brass doorknob by its stubby feet. Make the contrast funny and instantly readable. Focal triangle lady's face at 42% height, warm rim of her hair, bug at 67%. No visible hands, fists, men or knights.",
+        "referenced_image_paths": [
+          "art/cards/B03.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U19",
+    "name": "无声逐客",
+    "steps": [
+      {
+        "id": "U19",
+        "file": "art/review/proof-02/U19.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Use palette and mark-making only. No watch. 'Silent Expulsion'. A gust through the flung open dark teal doors blows three empty hats out of the manor down a sunny stone terrace. One large black top hat with orange ribbon turning almost upside down, a warm cream wide brimmed hat and a small burgundy bowler further along in the same curve, each distinct. A copper braid of loose silk trails from the ribbon. Strong diagonals, patch of amber late afternoon sky, long dark shadows, huge planes of bold copper-lit impasto. Only a sliver of dark blue and cream embroidered skirt visible behind the edge of door at left. No people, heads or disembodied limbs.",
+        "referenced_image_paths": [
+          "art/cards/B04.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U21",
+    "name": "一言不发",
+    "steps": [
+      {
+        "id": "U21",
+        "file": "art/review/proof-02/U21.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Ref only for material and oils, no watch. 'Not a single word.' Diagonal composition of a CLOSED black folding fan with gold ribs and a small orange tassel, tip lightly tapping the upper lip of a single elegant EMPTY ivory tea cup with gilt rim on a dark polished walnut table at dusk. The fan runs from out of frame upper left to cup at center, a tiny copper blossom on lacquered guard. Readable physical point of contact. One correctly attached handle and saucer; rim and saucer parallel ellipses. Far out of focus at table's end a small copper teapot partly peeking from behind a stack of books. Still air, dusk window reflections, no stars, no hand, no person or letters. Thick rich orange and blue strokes.",
+        "referenced_image_paths": [
+          "art/cards/B04.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U24",
+    "name": "错开一步",
+    "steps": [
+      {
+        "id": "U24",
+        "file": "art/review/proof-02/U24.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Match the adult noblewoman Wanyin in the reference, copper waves, amber eyes, ivory ruffled high collar, orange flower, black ribbon. Hand-painted anime facial design, subtle reserved emotion. Camera pulled back enough to place entire hair crown, eyes and chin safely INSIDE y=19%-67%, never obscured by props, text or hair; leave breathing room overhead. Convincing anatomy, joints and gravity. Use image 1 as EXACT identity and wardrobe reference for both of our adult heroines, not its pose or setting. Liubai the playful white dragon lady has waist-length silvery hair, tapered ears, two small curved ridged ivory horns, cream knot and white tassel, amethyst eyes, ivory off-shoulder draping dress and lilac wing. She is just a touch taller than the copper-haired lady. Keep their separate silhouettes and anatomically natural proportions. 'Out of step'. One bold dynamic diagonal side view. In a sunset colonnade Wanyin pivots one dance step sideways to dodge a single slim blue arrow passing through the space she just occupied; Liubai, already a half-step ahead in the opposite direction, flashes a grin back over her shoulder. Their backs just brush in passing. Waist-up action shot, Wanyin closer LEFT in warm bright copper, Liubai facing RIGHT in cool wisteria highlights just behind, readable ivory horns and silver hair. Both heads turned out, NOT facing one another. Keep faces clear at image center, hands out of shot, one strong light slant across night-blue stone, no anonymous silhouette or man, no balcony, no fan.",
+        "referenced_image_paths": [
+          "art/cards/M03.png",
+          "art/cards/B03.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U25",
+    "name": "把话咽回去",
+    "steps": [
+      {
+        "id": "U25",
+        "file": "art/review/proof-02/U25.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Match the adult noblewoman Wanyin in the reference, copper waves, amber eyes, ivory ruffled high collar, orange flower, black ribbon. Hand-painted anime facial design, subtle reserved emotion. Camera pulled back enough to place entire hair crown, eyes and chin safely INSIDE y=19%-67%, never obscured by props, text or hair; leave breathing room overhead. Convincing anatomy, joints and gravity. Edit reference; keep her lovely flustered expression and flushed cheek, copper hair and luminous rainy blue window. Repaint composition from table level, step back 25%. Move her head down toward the middle behind a normal upright china teacup, eyes fixed on it and lips parted as words fail. She is leaning over the table. One dainty floral ivory teacup resting firmly on a saucer in the lower right at y=66%, side view with a shallow horizontal gold elliptical rim and visible ceramic foot centered below. One curved handle on the right attached at both ends. Saucer is a wider concentric ellipse lying on horizontal table. No tipped cup, no face-on view of inside, no hands visible.",
+        "referenced_image_paths": [
+          "art/cards/U25.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U26",
+    "name": "寄存处",
+    "steps": [
+      {
+        "id": "U26",
+        "file": "art/review/proof-02/U26.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Ref for the oil style ONLY. 'Cloakroom'. Still life in intimate oblique perspective. Two heavy rounded RECTANGULAR brass cloakroom tags, close, slightly overlapping and clinking like a pair of bells. Each hangs under gravity from its own leather loop on the plain copper coat hooks of a walnut rail. A simple die-cut shape through each metal tag: one flower and one little crescent. Warm satin-bronze worn edges, cool muted violet reflections and richly dabbed strokes of honey light; deep midnight blue wool coats with copper piping loose and unfocused behind. Very graphic large shapes, not a straight inventory display; one tag seen edge-tilted as it swings. No digits, engravings, lettering, people, watch or text.",
+        "referenced_image_paths": [
+          "art/cards/B04.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U29",
+    "name": "银匙搅月",
+    "steps": [
+      {
+        "id": "U29",
+        "file": "art/review/proof-02/U29.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. EDIT first image. KEEP the entire original concept and composition: direct straight-down round cup filling the frame, handle left, glowing full moon reflected in dark blue tea upper center, silver teaspoon entering diagonally from the upper right, its tip stirring that single reflection into an S-shaped eddy lower right. Change the MEDIUM only, entirely repaint with image TWO's sumptuous heavy impasto, blocky unblended directional strokes, strong simple shadow shapes. Copper rim, ivory hot moon, silver glints, ultramarine tea. Tactile ridges; simplify everything around the cup. No smooth glow, tiny stars, effects, clock, fingers or text.",
+        "referenced_image_paths": [
+          "art/cards/U29.png",
+          "art/cards/B04.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U30",
+    "name": "悄悄话",
+    "steps": [
+      {
+        "id": "U30",
+        "file": "art/review/proof-02/U30.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Match the adult noblewoman Wanyin in the reference, copper waves, amber eyes, ivory ruffled high collar, orange flower, black ribbon. Hand-painted anime facial design, subtle reserved emotion. Camera pulled back enough to place entire hair crown, eyes and chin safely INSIDE y=19%-67%, never obscured by props, text or hair; leave breathing room overhead. Convincing anatomy, joints and gravity. Use image 1 as EXACT identity and wardrobe reference for both of our adult heroines, not its pose or setting. Liubai the playful white dragon lady has waist-length silvery hair, tapered ears, two small curved ridged ivory horns, cream knot and white tassel, amethyst eyes, ivory off-shoulder draping dress and lilac wing. She is just a touch taller than the copper-haired lady. Keep their separate silhouettes and anatomically natural proportions. 'Whisper'. A secret moment in a softly candlelit banquet hall; close bust of just the two women, Liubai on left with her long pointed ear near the center and a knowing mischievous sideways smile, Wanyin on right leaning in from behind, shyly whispering to that ear, almost touching it with parted lips. Crimson tip to the elf ear. Their cheeks blush, eyes and mouths legible in the central crop. A narrow strip of open black and gold fan along bottom foreground BELOW both chins. No hands, no others, no outside sky, no balcony. Heavy dark Prussian blue background, a few blurred amber свечевые lights and golden rim on their hair.",
+        "referenced_image_paths": [
+          "art/cards/M03.png",
+          "art/cards/B03.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U34",
+    "name": "折痕",
+    "steps": [
+      {
+        "id": "U34",
+        "file": "art/review/proof-02/U34.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Ref for brush handling, no watch. 'Creases'. A SINGLE square sheet of thick warm ivory laid paper with two clean perpendicular old creases forming four equal quarters, seen obliquely in perspective on dark blue velvet. Recently unfolded. One continuous central ridge like a very shallow pitched roof, one transverse impressed straight crease. The outer contour and shadow MUST follow those same folds, four flat quadrilateral facets joined along unbroken edges, absolutely no crumple. Two faces catch amber sunset and two turn into mauve shade. Top right a tiny stamped orange blossom. A sharp slim contact shadow underneath, warm grazing light, air between edge and table. Paper is the hero, no overlapping envelope flaps, impossible knots, extra sheets, writing or objects.",
+        "referenced_image_paths": [
+          "art/cards/B04.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U35",
+    "name": "目不斜视",
+    "steps": [
+      {
+        "id": "U35",
+        "file": "art/review/proof-02/U35.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Match the adult noblewoman Wanyin in the reference, copper waves, amber eyes, ivory ruffled high collar, orange flower, black ribbon. Hand-painted anime facial design, subtle reserved emotion. Camera pulled back enough to place entire hair crown, eyes and chin safely INSIDE y=19%-67%, never obscured by props, text or hair; leave breathing room overhead. Convincing anatomy, joints and gravity. Image 1 for identity and strokes only, no letter. 'Eyes straight ahead'. A charmingly prim, determined and slightly embarrassed expression. Extreme care with composition: landscape medium shot, Wanyin walks to the LEFT in clean elegant near-profile with chin held level, looking firmly straight ahead. ENTIRE head in middle, eyes halfway down canvas at dead center, hair flowing behind. No hair over eyes, no rim cropping face. The soft impulse to turn back shows only in her red ear. A curious little brass mechanical nightingale perched on a low orange flowering stone planter behind her tries to catch her attention. No other people, hands or fan. Loose masses of cool cloister shadow and amber afternoon sun.",
+        "referenced_image_paths": [
+          "art/cards/B03.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R01",
+    "name": "钟楼谢幕",
+    "steps": [
+      {
+        "id": "R01",
+        "file": "art/review/proof-02/R01.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Ref 1 only for brushstrokes and palette. 'Curtain call at the bell tower'. A massive ancient bronze CHURCH BELL, with a broad flared lip and dark clapper, torn free and tumbling out of a ruined copper roofed clocktower, broken timber yoke overhead. Focus on one HUGE foreshortened copper bell tilted diagonally in the center. Spiralling white doves scatter in the wake. Glancing afternoon sun strikes the curved metal edge with a few thick blazing impasto strokes; far far below, snowy blue turret rooftops recede into dusky violet. Heroic vertical depth on a landscape canvas, high contrast. Simplify stone and city into broad masses; deep Prussian blue shadow. No watch, clock digits, characters or magical lines.",
+        "referenced_image_paths": [
+          "art/cards/B04.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R04",
+    "name": "赠你一分钟",
+    "steps": [
+      {
+        "id": "R04",
+        "file": "art/review/proof-02/R04.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Use reference for painterly style only. Do not include the watch. 'One minute, for you'. A SINGLE elegant adult woman's bare hand with an ivory ruffled cuff enters from lower RIGHT, wrist straight, palm up, offering a delicate palm-sized glowing brass and clear glass hourglass balanced UPRIGHT standing on the FLAT CENTER of palm. Seen in PROFILE. The near edge of hand makes one simple continuous silhouette under base, four fingers grouped and extended gently together toward the LEFT, thumb resting behind along far side, softly bent. The hourglass has two parallel elliptical brass end caps, two vertical posts, warm orange sand climbing in a thin stream. Strong contact shadow between base and palm, no gripping. Focus the sparkling glass and gold at center. Deep indigo shadow, orange rim, cool reflected shadows in fingers. No face, second hand, no lettering or stray fingers.",
+        "referenced_image_paths": [
+          "art/cards/B04.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R05",
+    "name": "把表拨回去",
+    "steps": [
+      {
+        "id": "R05",
+        "file": "art/review/proof-02/R05.png",
+        "via": "built-in image_gen",
+        "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Use image 1 for pocket watch identity and broad buttery paint. 'Wind time back'. A close-up low three quarter view of a dark polished indigo tabletop with a single BROKEN ivory china teacup with a gilded rim and orange flower pattern. Several large matching curved fragments lifting from the table just beginning to reassemble around the cup. Directly underneath in the glossy tabletop its REFLECTION shows the matching single INTACT cup upside-down instead. Beside it in foreground left the familiar gold pocket watch from the reference lies open casting warm copper light towards the shards. Heroic diagonal, large brush marks, quiet negative darks. No second physical cup. No hands, people, magic rings, motion lines, text or numbers.",
+        "referenced_image_paths": [
+          "art/cards/B04.png"
+        ]
+      }
+    ]
+  }
+]

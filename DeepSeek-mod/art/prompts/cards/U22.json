@@ -1,0 +1,12 @@
+{
+  "id": "U22",
+  "file": "art/cards/U22.png",
+  "via": "image_gen.imagegen",
+  "refs": [
+    "reference/deepseek.png",
+    "art/等一下，我在松了.png",
+    "art/那，鱼能进来吗.png"
+  ],
+  "scene": "揉掉前一张纸，落下的第一滴蓝墨竟化成两头小鲸，带着干净的纸页一起跃离桌面。",
+  "prompt": "Use case: illustration-story. Paint one completely new full-bleed fantasy card illustration, landscape aspect 1.313:1, very close to 4:3 (1344×1024). One unified view. All important silhouettes and the action within central 80%, edge-to-edge environment. Absolutely no lettering, calligraphy, glyphs, captions, border, UI, logo, watermark, panel layout or artificial margins.\nImage 1 is the user's original adult whale maid Shenshen design reference ONLY. Images 2 and 3 are approved paintings, authoritative for her face, outfit, acting and oil brushwork, NOT poses or setting. Only two hands in fitted navy sleeves with gold-star cuffs and white ruffles are visible; NO human face or body, no tail other than the ink whales. Emphasize tactile painterly materials and magical gesture.\nNEW SCENE AND CAMERA: Straight overhead intimate magical still life. A weatherbeaten dark cherry writing desk next to a rainy sea window. In the center one perfectly clean ivory sheet lies slightly askew over another; a freshly laid droplet of thick ultramarine ink unfurls into TWO delightful palm-sized blue ink whales leaping into three dimensions off the page, following each other in one curling crest of dark blue liquid ink, with pale turquoise edges. That is the single visual event. Bottom right, one adult hand in the recognizable dark navy star cuff has paused in midair holding a calligraphy brush dripping blue ink. Bottom left her other hand is throwing aside a tightly crumpled old white sheet. A few previous failures are wadded up in the shadows and a square open blue ink bottle sits up top. One narrow band of golden sunlight catches the airborne white paper curl and whale backs. Very restrained background, large gestural blue and ivory shapes. NO drawing lines or writing at all on paper, no runes, no screens, no logos or user interface. Paint whimsically alive whales, not a graphic emblem.\nMaintain the distinct painterly anime oil look of images 2–3. Sculpt with thick, broad, directional bristle brush strokes and broken dry edges, warm high impasto ridges at the contact point, strong masses of luminous light and rich shadow, simplified atmospheric backdrop. Clear one-glance silhouette at tiny card size. No flat cel shading, plastic 3D, shiny airbrush, photographic realism, uniform grit or confetti."
+}

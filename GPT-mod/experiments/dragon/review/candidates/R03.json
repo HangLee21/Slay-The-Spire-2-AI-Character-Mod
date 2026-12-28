@@ -1,0 +1,9 @@
+{
+  "id": "R03",
+  "method": "image_gen",
+  "refs": [
+    "art/cards/R03.png"
+  ],
+  "prompt": "Surgical single-detail edit to my original finished oil painting of an adult silver-haired woman with two ivory horns and elf ears. Keep her identically on model. This artwork is approved, and the only edit is this anatomical correction. Move just the tiny single pointed ear of the laughing lady on the upper-right UP about 25–30 pixels, about three quarters of an ear height. Follow her tilted head. Currently the ear is hidden behind the TASSEL itself and is too low. The pointed tip should now aim slightly UP to our RIGHT, just BELOW the bottom of the flower-shaped silver hair knot, on the line of her eyes. The ear root should be behind the round pearl beads under the flower, and the hanging tassel lies freely OVER HAIR below the ear. Keep her exact exuberant expression with her little tooth, iris direction, nose, the pearl and flower jewelry, silver curls, two horns, both hands gripping the giant bucket rim, playful posture, the wood grain of the railing, the huge surge of water in the foreground, distant towers and the brushy rosy clouds. Exact landscape composition. No other changes.\nKeep the original framing EXACTLY, the pose, rest of face and gaze unless specifically mentioned, smile, eyebrows, clothes and silver hair, accessories, light, palette, background shapes. No general reinterpretation or changes anywhere else. Match original scumbled edges, crisp impasto highlights, large opaque angular paint planes, and hand-painted textures with no additional detail. No digital smoothing. Restore the surrounding brushwork in the tiny area affected. No text, watermark, graphic overlay, border, comparison, close-up or inset. Return ONE complete horizontal image with the original 25:19 aspect, about 1438 by 1093 pixels.",
+  "source": "exec-d1a0668a-7b82-4899-91d4-c37f0f1c4e3d.png"
+}

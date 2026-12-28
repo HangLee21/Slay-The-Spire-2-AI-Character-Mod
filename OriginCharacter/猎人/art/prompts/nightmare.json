@@ -1,0 +1,18 @@
+{
+  "id": "NIGHTMARE",
+  "name": "夜魇",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "让一只熟睡的绿泥怪投出三道同形爪影，把梦里的恐惧和三张复制牌画在一起。",
+  "refs": [
+    "art/cards/deadly_poison.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "A new single full-bleed landscape painting, horizontal 25:19 ratio (1438 x 1093). Use the two attached samples solely as guidance for the physical brushwork, elegant silhouettes and graphic economy. Invent a different image. \nA strange little sleeper casts THREE great grasping shadows. One sleeping forest slime is pooled on the ground at the bottom center, occupying about the lower third and almost half of the width. An asymmetrical low mound of luminous spring-green and yellow-green jelly, two short forked broken brown twigs growing from its back. Two closed drooping lids the color of orange seeds, a tiny tense frown, asleep and vulnerable, no other features. Its green form is the only lit thing in a stark nightmare. Three enormous deep violet-black SHADOWS all spring from the single small pool of shadow beneath that creature. The shadows rise up the wall in a three-part fan, one left, one in the middle, one right, each curving into the exact same silhouette of a disembodied clawed human hand with long crooked fingers extending up and then curling in, as though about to snatch a dream. Each of these three claw-shadows should be very distinct with an unbroken swath of scarlet visible between them. Shadow-only, flat dark silhouettes with irregular drybrush edges. They are the biggest, most menacing forms. A compact composition, no separate panels. A low angled pool of angry burnt orange and hot vermilion on the bare wall behind silhouettes the hands, drying into oxblood and brown-black near the edges. No other scenery.\nLike a grim folklore illustration, uncanny, tragic, no cute mascot styling. Big, decisive opaque impasto oil strokes, shapes cut out of each other in thick paint with a flat-ended stiff brush, bristle trails and scumbled passages, sparingly knifed highlights only on the slime. Avoid busy embellishment, glitter, bloom, gradient effects, 3D, outlines, humans, skulls, faces on the shadows, scenery, captions, lettering, interface, border, signature.",
+  "alt": "背上长着两截枯枝的绿泥怪闭眼伏在地上，身后三道黑色爪影沿猩红的墙向上伸展。",
+  "saved": "art/cards/nightmare.png",
+  "px": [
+    1439,
+    1093
+  ]
+}

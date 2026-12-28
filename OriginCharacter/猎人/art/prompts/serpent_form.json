@@ -1,0 +1,18 @@
+{
+  "id": "SERPENT_FORM",
+  "name": "群蛇形态",
+  "type": "能力",
+  "tool": "OpenAI image_gen",
+  "brief": "让猎人的披风化成三条同时扑向不同方向的蛇，衬出她出手时目光里的冷静。",
+  "alt": "朱红色背景前，戴鹿角骨面的猎人露出一只绿眼，披风间探出三条青黑毒蛇，最近的一条在左下张开大口。",
+  "refs": [
+    "art/ancient/wraith_form.png",
+    "art/cards/blade_dance.png"
+  ],
+  "prompt": "Paint ONE new standalone illustration using the same fierce economy of shapes and rough, physical oil brushwork as image 1. It must be a HORIZONTAL, LANDSCAPE 25:19 full bleed canvas (1438 x 1093 pixels). Use image 1 for its striking almost abstract black silhouette and thick jagged impasto, image 2 for the hunter's identity ONLY. Invent a different pose, composition, colors and mythical transformation.\nSERPENT METAMORPHOSIS. A silent hooded huntress becomes a storm of striking vipers. Her nearly black shoulders ARE writhing coils, her dark green cowl splitting into three great living serpents which whip out around her toward three different directions. A tightly cropped low-angle waist-up image. A compact bowed head just above center, turned nearly toward us under a tilted ivory deer-skull half mask with two short branching antlers. One unblinking pale green eye in deep shadow. Only a few jagged chalk-white locks escaping her dark green hood. Lower face swallowed in shadow. Expression merciless and still. Her body merges into the serpents so you cannot tell where cloth ends and scales begin. No hands visible.\nThe main silhouette reads as a coiled spring released. ONE enormous turquoise-black viper lashes into the lower left foreground, foreshortened, jaws wide, two broken-white hooked fangs against a black and wine-red mouth. Another sweeps up to the right, the third darts behind at the far left. Make the three heads unmistakably triangular snake heads, each a different size and facing direction, not dragons. Each neck is a bold continuous stroke joined to the central dark mass. Powerful negative spaces between heads. Less detail, broader strokes. Suggest the form of scales with a handful of overlapping flat scumbled jade and turquoise planes on black, no individual scale pattern.\nBacklight this in a raging field of solid burnt vermilion, coral and scorched tangerine, no scenery. Emphasize the near-black twisting silhouette, the oxidized blue-green coils, the one white bone mask. Visceral, grim and savage, not pretty. Use the direct paint of the first reference: great square bristle strokes pulled along the forms, exposed dark underpainting, sharp loaded knife strokes, torn dry edges. Graphic clarity at thumbnail size. Avoid glossy digital rendering, games UI, text, extra details, jewelry, embroidery, ornaments, sparkles, fire particles, magical effects or glow, extra faces, weapons, frame or signature. One landscape painting.",
+  "saved": "art/cards/serpent_form.png",
+  "px": [
+    1486,
+    1059
+  ]
+}

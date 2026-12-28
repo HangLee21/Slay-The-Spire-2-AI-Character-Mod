@@ -1,0 +1,9 @@
+{
+  "id": "C15-step",
+  "method": "image_gen",
+  "refs": [
+    "art/review/v032/C15.png"
+  ],
+  "prompt": "Edit the supplied original oil painting only. Keep the exact width, height and landscape framing of this image at 25:19, 1438 by 1093. Do not deviate in character identity, painterly quality, camera, pose outside the edit, palette or lighting. Preserve its delicate broken oil brushwork, soft celadon shadows, rim-lit silhouettes and highlights, shapes and negative spaces. Avoid added spectacle or costume details. No lettering, border or text.\nOnly fix the flying lower body in the lower right quadrant. Her nearer extended white-shod leg is visibly too long at present and it has no clear knee. Shorten it by about one shoe length, reducing both the excessive thigh and shin, with the kneecap midway, narrowing the ankle softly, graceful and natural anatomy in a suspended flight. Shift its high-heeled white shoe slightly toward the center leaving a safe gap from the bottom. The far leg is behind, less lit, softly bent at the knee and the far shoe is slightly smaller. Exactly two legs and two elegant matching shoes. Draw a single tapering pearly white scaly dragon tail trailing along the top of the billowing skirt behind her pelvis and toward the right, balanced and much narrower than her waist, flowing with the hem, the far tip plainly separate against the bookcases. Not too massive. The wings, flying pages, face, entire upper body and library must stay exactly as in the reference.",
+  "saved": "art/review/v032/C15-step.png"
+}

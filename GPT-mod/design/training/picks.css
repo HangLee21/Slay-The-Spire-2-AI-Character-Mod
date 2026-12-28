@@ -1,0 +1,62 @@
+/* 同手换牌只显示在 #pick。保持卡面占比，桌面第一屏能看见整只手。 */
+#pickBar{padding:0 0 9px}
+#pickCells,#pickOptions,.pick-numbers,.pick-stat>span{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#pickBar button,#pickBar select,.pick-numbers select{font-size:14px;line-height:1.35;padding:6px 11px;min-height:34px}
+#pickCells,#pickOptions{justify-content:center}
+#pickOptions{margin-top:7px}
+#pickOptions>span{font:600 15px var(--serif);color:var(--cream)}
+#pickOptions button{display:inline-flex;align-items:center;gap:9px;background:#302640}
+#pickOptions button img{width:39px;height:30px;object-fit:cover;border-radius:4px;margin:-5px 0 -5px -8px}
+#pickBar button[aria-pressed=true]{background:#ffe1af;color:#38243c;border-color:#ffe9bb}
+#pickBar button:hover{border-color:#f3cbff}
+#pickBar .pick-numbers{gap:0;flex-wrap:nowrap}
+.pick-numbers>*{border-radius:0}
+.pick-numbers>:first-child{border-radius:9px 0 0 9px}
+.pick-numbers>:last-child{border-radius:0 9px 9px 0}
+#pickClue{margin-top:7px;text-align:center;color:var(--blue);font-size:15px}
+.pick-comment{margin:14px 0;color:#ffdfa4}
+.pick-grid{display:grid;gap:5px;margin:10px 0}
+.pick-stat,.pick-legend{display:grid;grid-template-columns:1.35fr .55fr 1.15fr .9fr;gap:10px;padding:7px 12px;align-items:center;text-align:left}
+.pick-legend{color:var(--dim);font-size:13px}
+.pick-stat>span{flex-wrap:nowrap}
+.pick-stat img{width:44px;aspect-ratio:25/19;border-radius:4px}
+.pick-stat[aria-pressed=true]{border-color:#ffda99;background:#594460}
+.pick-stat i{height:7px;border-radius:4px;display:block}
+.pick-stat span>i{width:68%;background:#150f2a6e}
+.pick-stat i>i{background:linear-gradient(90deg,#9575d1,#cab4ec)}
+.pick-stat[aria-pressed=true] i>i{background:#f6cd8a}
+.pick-about{margin:9px 0 12px;color:#d6c8e7;font-size:14px}
+.pick-about+.buttons{flex-wrap:wrap}
+#pickReply{margin-top:7px}
+@media(min-width:901px){
+ .picking #arena{height:clamp(249px,min(calc(100vh - 645px),41vh),452px)}
+ .picking #guide{font-size:14px}
+ .picking .active{min-height:37px}
+}
+@media(max-width:1000px){#pickBar button,#pickBar select{font-size:13px;padding:5px 9px}#pickOptions button img{width:31px;height:24px;margin-left:-6px}}
+@media(max-width:800px){
+ #pickCells,#pickOptions{gap:6px;justify-content:flex-start}
+ #pickOptions>span{display:none}
+ #pickOptions button img{display:none}
+ #pickCells{display:grid;grid-template-columns:auto 1fr auto auto}
+ #pickCells select[data-key=pack],#pickCells select[data-key=goal]{grid-column:span 2;min-width:0;width:100%}
+ #pickCells .pick-numbers{grid-column:span 2}
+ #pickCells .pick-numbers select{width:100%;min-width:0;text-align:center}
+ #pickClue{font-size:13px;text-align:left}
+ .picking #guide{font-size:13px}
+ .pick-stat,.pick-legend{grid-template-columns:1.2fr .6fr .95fr 1.05fr;gap:4px;font-size:13px;padding:8px 7px}
+ .pick-stat img{display:none}
+ .pick-stat>span{gap:5px}
+ .pick-stat span>i{width:51%}
+ .pick-legend{font-size:12px}
+ .pick-about+.buttons{gap:5px}
+ .pick-about+.buttons button{padding:6px 8px;font-size:13px}
+}
+@media(max-width:410px){
+ #pickBar button,#pickBar select{font-size:12px;padding:5px 7px}
+ #pickOptions{display:grid;grid-template-columns:repeat(4,1fr)}
+ #pickOptions button{display:block;padding:6px 2px;white-space:nowrap}
+ #pickOptions [data-reward=skip]{grid-column:span 2}
+ .pick-stat,.pick-legend{font-size:12px}
+ .pick-stat span>i{width:40%}
+}

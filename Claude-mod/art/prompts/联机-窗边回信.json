@@ -1,0 +1,30 @@
+[
+  {
+    "id": "D01",
+    "file": "art/cards/D01.png",
+    "steps": [
+      {
+        "prompt": "Create a new full-bleed LANDSCAPE game card painting, 25:19 aspect (1438x1093), first half of an original two-card story \"Only You Are Invited\". Reference image one shows both original adult heroines and the exact thick lustrous finely brushed painterly anime style, costumes, skin tones and features. Reference two helps with the orange-haired woman's face and delicate lighting. New close cinematic scene. Sunset violet hour. An open dark teal arched casement window in the stone manor divides a warm candle-lit room on the RIGHT from a cobalt and lilac evening sky on the LEFT. The large main subject is WAN YIN on the right, beautiful adult young woman with flowing deep orange-red wavy hair, amber eyes, orange blossom with midnight navy bow and twin ivory tassels on the right of the picture, ruffled cream sleeve with gold embroidery, blushing furiously, glancing bashfully SIDEWAYS to avoid eye contact. She hides her mouth behind her distinctive dark navy and orange folding fan, and extends her other hand out of the window to the LEFT, giving a precious small ivory envelope with a SINGLE striking raised orange blossom wax seal and a tiny gold corner filigree. Focus on THIS ONE ENVELOPE glowing in the center between them, its seal fully visible, carefully painted anatomy, hands do not overlap. Liubai, the adult silver-white dragon girl, only glimpsed in cropped over-the-shoulder view in the LEFT foreground, long snowy silver hair, ivory curved dragon horn with braided knot and tassel, one pointed ear; her open waiting palm under the envelope. Her back is to the camera, she is hovering outside. Little drifting white citrus petals and amber glints carried between them, wind pulling the orange hair out the window. Fine intentional rich brush marks, jewel lighting, bold clear silhouettes legible at small size. Tight composition, intimate and quietly funny. Keep orange girl's eyes, seal, envelope, and fingertips within central 72% of frame. Artwork only, single illustration, no UI, no border, no letters, no text, no logo, no watermark.",
+        "referenced_image_paths": [
+          "art/cards/M03.png",
+          "art/cards/U30.png"
+        ],
+        "transparent_background": false
+      }
+    ]
+  },
+  {
+    "id": "D02",
+    "file": "art/cards/D02.png",
+    "steps": [
+      {
+        "prompt": "New companion painting \"I came to take you flying\". LANDSCAPE 25:19 (1438x1093), full-bleed original anime fantasy RPG card art. Follow the FIRST image's identical setting, painterly brushwork, palette and costumes, and use the SECOND to identify the smiling adult white dragon woman Liubai. A genuine REVERSE camera angle, from inside looking OUT across the same open teal window into luminous twilight a few minutes later. Heroine Liubai, the adult dragon woman from the left of image one, now the main subject in front view on the center LEFT, hovering outside at the window, her silver-white hair streaming away into airy curls, exactly two elegant ivory ridged curved horns, silver knot and tassel at the base of nearer horn, long pointed ears, luminous amethyst eyes, one eye closed in a wink, joyous open smile with one tiny fang, bright and bold. Cream silver off-shoulder sleeves and silver filigree necklace. Her outstretched hand, gently open palm up, reaches toward the viewer inviting the orange-haired woman out to fly. HERO OBJECT centered between them: a single little airborne origami DRAGON folded from the previous ivory envelope with the SAME unmistakable little vermilion flower wax seal on its ivory paper side. Clear readable folded paper dragon silhouette with angular snout two triangular ears, two swept-back origami wings, little tail and tiny gold corner scrollwork. Hovering just beyond her open hand toward her friend. Foreground at FAR RIGHT a close cropped three-quarter BACK view of orange-haired adult Wan Yin who is inside the room, orange blossom navy bow and pearl tassels in her deep copper hair, lowered navy and sun folding fan at the bottom edge as she peeks out. Inky indigo velvet night sky turning peach near a distant bridge and lit city towers, small early moon, luminous pinprick stars, warm amber light from room on faces, curling glimmering trail and few petals in the wind around paper dragon. Keep main face and paper dragon within central 70% of canvas. Same bespoke detailed thick oil brushwork as examples. Romantic visual storytelling, easy to read at small size, careful anatomy. No real creature or extra envelope, the tiny dragon is unmistakably folded PAPER. Artwork ONLY. No borders, card frame, writing, words or watermarks.",
+        "referenced_image_paths": [
+          "art/cards/D01.png",
+          "art/cards/M03.png"
+        ],
+        "transparent_background": false
+      }
+    ]
+  }
+]

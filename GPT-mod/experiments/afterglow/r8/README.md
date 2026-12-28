@@ -1,0 +1,28 @@
+# 行云 · 白龙环游
+
+与[照掌](../r7/README.md)保持相同的角色、指尖接触和出牌时刻。改动集中在两个文件。
+
+- `scenes/place_dragon.gd` 用六段三次曲线定姿。龙吻跟随原有手部动作，远处的弧线左右开合，补偿突进时颈部的位移。按弧长采样 152 段，以 826 个局部单位为目标总长，允许少量投影变化。第 73 至 95 段之间从后景渐入前景，门板不会在龙身上截出硬边。尾穗从不同位置长出，按脊线末端的切向和各自的相位继续转弯。
+- `scenes/ink_place.gdshader` 根据累计长度排布鳞片，沿截面弧度交错。以背部朝向改变冷影和暖光。颈部减淡鳞片，龙吻与鬃毛保留一部分原画笔触。
+
+近景每幕 240 帧。第二幕第 95 帧从待机切到攻击，第三幕第 96 帧格挡，第 157 帧追击。验证脚本另测四种帧率、三种打断时机及七种动作。`max_gap` 是龙吻到指尖锚点的距离，含刻意保留的间隙。`front_gap` 是前后层在同一脊线截面的中心距离。`spine` 从离线全景中白龙可见的采样帧统计投影总长、相邻采样点距离及连续帧之间总长最大变化，单位均为角色本地坐标。
+
+## 复演
+
+使用[照影](../README.md)的工具链。在本目录执行，$old 指向照掌的构建目录，$baseline 指向含照掌近景.mp4 的上版试演目录，$build 和 $film 是新目录，$dest 是独立输出目录。
+
+~~~powershell
+$ErrorActionPreference='Stop'
+$env:PYTHONUTF8='1'
+./prepare.ps1 -MoonwakeSource $src38 -MoonwakeBuild $pack38 -Work $build -GameDir $game -BaseLibDll $baseLib -GodotConsole $console
+foreach ($task in 'test','interrupt','frames','album','film') {
+    ./record.ps1 -BuildWork $build -FilmWork $film -PreviousWork $old -Godot $godot -FFmpeg $ffmpeg -Driver vulkan -Task $task
+}
+python -B ./compare.py "$film" "$dest"
+if ($LASTEXITCODE){throw 'Compare failed'}
+python -B ./package.py "$old" "$build" "$film" "$dest" "$ffmpeg"
+if ($LASTEXITCODE){throw 'Package failed'}
+python -B ./motion.py "$baseline" "$dest"
+if ($LASTEXITCODE){throw 'Player failed'}
+Copy-Item -LiteralPath ./试用说明.md -Destination $dest
+~~~

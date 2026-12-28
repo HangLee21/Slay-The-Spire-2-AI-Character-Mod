@@ -1,0 +1,8 @@
+{
+  "file": "art/ready.png",
+  "via": "image_gen.imagegen",
+  "refs": [
+    "art/ready_rice.png"
+  ],
+  "prompt": "Remove all rice grains, crumbs and their shadows from her cheek. Preserve rosy blush, expression, outfit, framing, painterly detail and transparent background."
+}

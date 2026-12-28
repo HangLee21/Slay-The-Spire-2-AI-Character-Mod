@@ -1,0 +1,18 @@
+{
+  "id": "NEUTRALIZE",
+  "name": "中和",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "金秤居中，横梁放平，两边空盘等高。用一侧的厚金色交代亮面，背景留紫红暗部。",
+  "refs": [
+    "本机游戏内 neutralize 卡图（构图与色块参考，未收录原图）",
+    "art/ancient/wraith_form.png",
+    "../../GPT-mod/art/cards/R08.png"
+  ],
+  "prompt": "One landscape 25:19 full-bleed oil illustration, no text, signature, UI, margin, logos, border or card frame. A painting that reads instantly when only 100 pixels wide.\nRef 1 is the subject, big shapes and placement guide. Re-illustrate it from blank ground. Ref 2 is strictly a sample of our paint handling, the physicality of heavy oils on a dark panel. Don't borrow its scene, figure, props or green palette. Ref 3 demonstrates how to paint a solid object in our series, only for brushwork and light.\nA scale, at the exact instant it comes to rest. Nothing else. Stately little front-on still life. One worn golden apothecary's balance isolated against deep mulberry. Dark triangular foot on a field of wine color, a tapered bold central standard topped by one hollow brass lozenge, one arched beam spanning left and right in a continuous shape. Its two tips hook upwards with a hand-forged angular turn. Exactly TWO shallow gold weighing pans hang dead level, both empty, each suspended from its own end by a pair of dark taut cords with clear triangular air between. No loose cords. A single solid, legible silhouette, the full balance centered, height about 80 percent of the canvas. The simple, very stable symmetry is the point.\nPaint the actual weight of the metal. A warm low light from the RIGHT catches the edge of the brass, in a handful of abrupt strokes of thick ochre, honey yellow and a little butter white scraped across the high ridges. The lit pan has the sharpest rim. Deep burnt umber undersides. One large, soft lost cast-shadow going left. The background is a few broad passes of black cherry, muted garnet and aubergine, with a little red ground showing through. Let it stay plain. No pedestal setting, no character, no added story. Omit the cartoon star flares and outlines from ref 1, no ornate jewelry, gem or coins. Old, practical, slightly off-square from hammering; the two pans are exactly balanced. \nNo digital contour or general texture filter. Build the image with a few large dark shapes and opaque planes of pigment. Thick ridges where a loaded flat brush lifts. Let dry bristles leave broken edges. Work into wet paint with a knife in just a few places; let an edge disappear. Quiet areas matter. Resist the temptation to finish everything. No airbrush, cel shading, 3D, sparks, particles, decorative patterns or fantasy backdrop.",
+  "saved": "art/review/studies/neutralize.png",
+  "px": [
+    1438,
+    1093
+  ]
+}

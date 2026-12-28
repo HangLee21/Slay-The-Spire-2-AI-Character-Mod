@@ -1,0 +1,18 @@
+{
+  "id": "ECHOING_SLASH",
+  "name": "回响斩击",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "以三口逐渐远去的铜钟承受同一道刀势，让层层变细的弧线成为看得见的回响。",
+  "alt": "近处的青铜钟被一道象牙白弧线横向斩开，右上方另外两口悬钟的断口间各掠过一道青色细弧。",
+  "refs": [
+    "art/cards/footwork.png",
+    "art/cards/afterimage.png"
+  ],
+  "prompt": "Create a new independent physical oil illustration of a single blade sweep repeating itself into the distance like a dying sound. Reference image one supplies ONLY the sweeping rhythm of brush marks. Reference two supplies ONLY its economy of forms and receding colour. Entirely new subject. Absolutely no human figure, no feet, no apparel. \n\nAn enormous haunted BRONZE BELL is sliced clean through its waist in mid-swing. A low angle looking up at three ancient bells dangling on ropes in blackness, receding in an oblique row from foreground LEFT to far UPPER RIGHT. Nearest bell fills the left half of the image. Strong, readable, flared mouth, dark inside, heavy round clapper, a battered unadorned body painted in cold green verdigris darks and a few broad hot copper planes. Two more bells much smaller, further away to the right. The nearest bell's lower half is already leaping off to one side, tilted away from its crown, a bold strip of open black air between the two sliced parts. Expose a sliver of raw gold where the cut is fresh.\nOne enormous bone-white curved blade stroke whips from bottom left through this gap and lashes up toward the right side. A second, smaller pale-turquoise cutting crescent shears the middle bell, a distant blue-green echo reaches the far bell. Make these three sweeping crescent cuts very clear and rhythmic, like a slash traveling outwards in waves, fading with distance. The crescents are dramatic tapering dry-brush sweeps of solid paint with a sharp point. Let the great broken bell and the big blade stroke dominate, two distant echoes abbreviated with a few quick marks. Vast pockets of inky green-black around them, no architecture or other objects, no patterns, no etched designs, no musical symbols, no decorative magic. Restrained, haunting, violent simplicity. Physical, abbreviated impasto oil sketch on black gesso. Very broad loaded square hog-bristle drag marks, broken dry edges, knife ridges of raised light paint only at the focal point. Leave half the picture in bold nearly black masses with visible directional brushwork. Very few large shapes, emphatic and legible at 250 by 190 pixels. No photorealism, soft blending, 3D gloss, gradients, light effects, gold dust, scattered flecks, tiny details or outlines. Edge-to-edge single landscape painting in 25:19 aspect ratio (approximately 1438 by 1094), opaque. No frame, writing, numbers, UI, emblem, signature or panels.",
+  "saved": "art/cards/echoing_slash.png",
+  "px": [
+    1438,
+    1093
+  ]
+}

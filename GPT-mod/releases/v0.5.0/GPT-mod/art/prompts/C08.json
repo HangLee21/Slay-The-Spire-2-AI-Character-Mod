@@ -1,0 +1,9 @@
+{
+  "id": "C08",
+  "method": "image_gen",
+  "refs": [
+    "art/review/v032/C08.png"
+  ],
+  "prompt": "One small local edit to our original 25:19 landscape fantasy card oil painting. The distal third of the single pale scaled dragon tail on the gliding woman looks like a blunt cut-off stump right now, just to the left of her shoes. Continue that EXACT tail in a slim sweeping arc down and back toward the LEFT, ending in an elegant curved point just below the hem, clearly outlined against the cool purple snow. The smooth continuous taper extends out of the skirt JUST a little, about one shoe-length, and curls left, behind the direction of flight. Distinguish the pearl scales from the softer white silk on either side by a thin lavender occlusion shadow. No second tail. Keep both shoes, both wings, the woman, her outfit, the snow spray, the castle, the trail, camera position and all other brushwork completely intact. 25:19, same canvas. No text, no framing.",
+  "saved": "art/cards/C08.png"
+}

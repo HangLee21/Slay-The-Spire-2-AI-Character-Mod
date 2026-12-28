@@ -1,0 +1,18 @@
+{
+  "id": "BLADE_DANCE",
+  "name": "刀刃之舞",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "紫底黄弧。近处银刃最大，中景几把金刃向外飞，猎人的身形退到远处。",
+  "refs": [
+    "本机游戏内 blade_dance 卡图（构图与色块参考，未收录原图）",
+    "art/ancient/wraith_form.png",
+    "art/review/v02/cards/blade_dance.png"
+  ],
+  "prompt": "One landscape 25:19 full-bleed oil illustration, no text, signature, UI, margin, logos, border or card frame. A painting that reads instantly when only 100 pixels wide.\nBLADE DANCE. An oil painting of the instant half a dozen hooked shivs leave a hunter's hand, seen FROM THE TARGET. \nRef 1 for the unusual, extreme forced perspective, color masses and arrangement of the airborne shivs. Ref 2 for the vigorous, ragged texture of oil paint only. Ref 3 ONLY for the identity of our small distant hunter. Drop the scenery, pose and palette of ref 3 entirely. No forge, floor, flames, city or horizon.\nThe viewer sees THE BLADE FIRST. A single enormous cold silver, broad, curved, hand-forged throwing knife is flying straight at the viewer and slightly to the right, lower middle of the picture, in front of everything. Dark squat disc-shaped hilt in the middle of the canvas, the curved piece of steel turns away from it, the tip reaches low toward the bottom edge. Let the bright knifelike strip of blue white scrape along its edge. Preserve the very solid mass and dramatic foreshortening of the silver knife in ref 1. Smaller golden, slightly hooked knives splay out in depth to BOTH sides: a large one leaving lower-left; a mid-size blade on the right; and then two, three tiny glinting slivers trailing off along the upper right. Tilt their blades to the turn. Each receding knife is smaller. A single tremendous scythe-like band of thick hot cadmium-YELLOW paint sweeps across the middle with them from the lower left, behind the silver knife and in front of the woman, curving up sharply at the right. Paint this crescent as one raw, ragged dragged STROKE, broken and split by speed.\nThe artist's little hunter is caught a beat AFTER release, smaller, darker and far back in the UPPER middle slightly LEFT of center. A sliver of her outstretched empty gloved hand at left, green cowl, hood with tilted ivory long-beaked skull, short antlers, flying streaks of white hair and one hard eye. Face very small in shadow. No smile. Her dark cloak disappears into the dense purple. No need to see legs. She is the origin of the movement, NOT the focus. Field of dark, saturated aubergine with unexpected sweeps of clear amethyst. One cold steel blade, the hot yellow slash, deep purple. Above all use irregular marks of actual, thick pigment, angular edges and strong, simple value cuts. Keep the strange scale, air and speed of this image. No sparkle symbols. Just one sharp palette knife daub of white at the turn of the nearest blade.\nNo digital contour or general texture filter. Build the image with a few large dark shapes and opaque planes of pigment. Thick ridges where a loaded flat brush lifts. Let dry bristles leave broken edges. Work into wet paint with a knife in just a few places; let an edge disappear. Quiet areas matter. Resist the temptation to finish everything. No airbrush, cel shading, 3D, sparks, particles, decorative patterns or fantasy backdrop.",
+  "saved": "art/review/studies/blade_dance.png",
+  "px": [
+    1439,
+    1093
+  ]
+}

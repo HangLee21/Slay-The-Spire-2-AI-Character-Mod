@@ -1,0 +1,18 @@
+{
+  "id": "ACCELERANT",
+  "name": "触媒",
+  "type": "能力",
+  "tool": "OpenAI image_gen",
+  "brief": "俯视炼药钵，一滴金色触媒刚落入紫色毒液，接触点便生出两簇分岔的金色纹路。",
+  "alt": "玻璃滴管从右上方伸下，金色液滴触到铜钵中的紫色液面，两道金纹向左右延伸分岔。",
+  "refs": [
+    "art/cards/footwork.png",
+    "art/cards/bouncing_flask.png"
+  ],
+  "prompt": "Use case: stylized-concept. Paint one new standalone dark fantasy landscape illustration, 25:19 aspect ratio, about 1438 by 1094 pixels, full bleed. Images 1 and 2 are from our own series. Borrow their technique only, especially the sweeping brush speed of 1 and the sharp painted planes of glass in 2. No people, feet or flying flasks.\nACCELERANT, the instant a drop starts a chain reaction. An intimate view from steeply above. A wide blackened bronze alchemist's bowl of deep ultramarine and violet liquid fills the lower two thirds and continues off the bottom of the canvas. Only a few broad strokes describe its elliptical antique-brass lip. From the top right, a narrow long tapered hollow glass pipette filled with honey amber liquid descends on a diagonal, its top cropped off. Directly beneath its delicately open tip, a single large intensely golden falling teardrop JUST touches the indigo poison off center. From that one point of contact two spectacular, razor-edged yellow-gold stains run to either side, branching out along the purple surface like twin thorny ferns of liquid gold. The gesture is unmistakable, a tiny intervention sets off a huge multiplying reaction. The drop, amber column inside the tube, and forked gold streaks are the ONLY hot highlights. Behind, inky blue-black nothingness. No foam or bubbles, no sparkles or floating shards, no magic glow, no lightning in the sky, no other props.\nUse a few enormous strokes of bright opaque impasto scraped across blue-black. Fierce, imperfect, stiff broad flat-bristle tracks filled with pigment, rough skipped paint on the edges, angular planes, exposed dark ground. No gradients or glossy digital rendering. Strong single silhouette legible at a tiny 250 by 190. Deliberately sparse and gestural, no realism, no detailing. No letters, numbers, labels, text, decorations, logos, signatures, UI, panels, or framing. Only the painting.",
+  "saved": "art/cards/accelerant.png",
+  "px": [
+    1438,
+    1093
+  ]
+}

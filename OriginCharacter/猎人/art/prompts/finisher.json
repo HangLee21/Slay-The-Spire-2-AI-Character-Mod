@@ -1,0 +1,20 @@
+{
+  "id": "FINISHER",
+  "name": "终结技",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "三道旧刀痕汇入收势的一击，近到能看清骨面具下抿紧的嘴。",
+  "alt": "白发猎人反握弯刀，明亮的刀锋划过画面前景，身后有三道金色弧光。",
+  "refs": [
+    "art/cards/the_hunt_v2.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Create one original full-bleed landscape illustration for a small fantasy card, aspect ratio 25:19 (approximately 4:3 horizontal). Paint edge to edge. The supplied images are our own paintings and serve as medium and design references. Make an entirely new composition.\n\nThe finisher, an assassin's last blow after a relentless combo. An extremely forceful low view UP into the path of a descending huntress, just before contact, with strong foreshortening. Her hooded head is at the upper LEFT of center, turned three-quarters to the viewer and pitched forward, the white hair flying back in broad sweeping ribbons. Her linen-bound arm flows across the upper right to ONE anatomically clear clenched fist holding a dark hooked shiv in a downward reverse grip. The blade is huge in the near foreground with a blazing warm bone-white cutting edge curving to a sharp tip at lower center. Three shorter old golden slash trails raked into the darkness behind it build up to this one broad, blinding knife. Let her dark cape and torso merge into one diagonal mass against an abstract ground of burnt amber, yellow ochre and charcoal. No opponent in view, no wounds or blood.\nUse image one for the character's ivory long pointed bird-beast bone mask covering nose and eyes, two slender branching antlers emerging through a moss green hood, tiny slits of yellow eyes, tan lower face, quiet tight mouth with NO smile. The bone is clean and dry. Use image two only for the ferocity of the diagonals and loaded paint. One living athletic adult woman, not a ghost. The weapon and mask are the two clear focal points.\n\nArt direction: an actual thick oil painting with tactile ridges and sharp loaded palette-knife cuts, scumbled bristle marks and planes of opaque color built to describe form. Simplify with confidence: a few large connected shapes, fierce silhouette, dark quiet passages between the lights, deliberate edge variation. Make this legible at 250 by 190 pixels. Keep the crucial forms clear of the outermost 10 percent. No glossy digital rendering, photo realism, anime, 3D, VFX bloom, confetti, particle noise or dense filigree. No writing, signature, typography, frame, border, UI or collage. Only the painting.",
+  "saved": "art/cards/finisher.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "no": "75",
+  "sha256": "6c55793652ccb33bb3b08019f1be43b42123dbb040839bb0291b71c379198c05"
+}

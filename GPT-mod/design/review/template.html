@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>留白 · 0.2 版改稿对照</title>
+<style>/* STYLE */</style>
+</head>
+<body>
+<svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <symbol id="pair" viewBox="0 0 24 24"><rect x="2" y="5" width="8" height="14" rx="2"/><rect x="14" y="5" width="8" height="14" rx="2"/></symbol>
+    <symbol id="portrait" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="m5 17 5-5 3 3 2-2 4 4M13 8h2m-1-1v2"/></symbol>
+    <symbol id="eye" viewBox="0 0 24 24"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3.5"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M13 4h7v7M9 15 20 4M9 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="zoom" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+    <symbol id="left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="swap" viewBox="0 0 24 24"><path d="m6 4-4 4 4 4M2 8h18M18 12l4 4-4 4m4-4H4"/></symbol>
+    <symbol id="shuffle-icon" viewBox="0 0 24 24"><path d="M3 6h2c6 0 7 12 12 12h4m-3-3 3 3-3 3M3 18h2c2 0 3-1 5-3M14 9c1-2 2-3 4-3h3m-3-3 3 3-3 3"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V4m-7 7 7-7 7 7"/></symbol>
+  </defs>
+</svg>
+<header>
+  <div class="shell mast">
+    <h1>
+      <a class="home" href="留白-初见.html" aria-label="留白，返回主页" title="返回留白主页">
+        <svg class="crest" viewBox="0 0 64 54" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round">
+          <path d="M22 14q-10 0-17-11 0 19 15 24m22-13Q52 14 59 3q0 19-15 24" fill="#ece4f9"/>
+          <path d="M10 13q3 3 7 4m37-4q-3 3-7 4" stroke-width="1.6"/>
+          <g transform="translate(32 25)" stroke-width="2.7" stroke-linecap="round">
+            <ellipse rx="7.8" ry="19.2" transform="rotate(-30)"/>
+            <ellipse rx="7.8" ry="19.2" transform="rotate(30)"/>
+            <ellipse rx="7.8" ry="19.2" transform="rotate(90)"/>
+            <path d="M-7 14q-2 8-9 10m23-10q2 8 9 10"/>
+            <path d="M0-6 5 0 0 6-5 0Z" fill="#cdbcee" stroke-width="1.7"/>
+          </g>
+        </svg>
+        留白
+      </a>
+      <span>改稿对照</span>
+    </h1>
+    <nav aria-label="浏览方式">
+      <button data-tab="sheets" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#pair"/></svg>逐张对照</button>
+      <button data-tab="small"><svg class="icon" aria-hidden="true"><use href="#eye"/></svg>小图辨认</button>
+    </nav>
+    <a class="gallery" href="留白-卡面集.html">查看卡面集<svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+  </div>
+</header>
+<main class="shell">
+  <section class="tools" aria-label="筛选画稿">
+    <div class="rail" id="facets">
+      <div class="switch" id="groups" role="group" aria-label="改稿类别"></div>
+      <select id="mobileGroup" aria-label="改稿类别"></select>
+      <div class="grow"></div>
+      <select id="kind" aria-label="牌型"><option value="">全部牌型</option><option>攻击</option><option>技能</option><option>能力</option></select>
+      <input id="query" type="search" aria-label="查牌名或编号" placeholder="查牌名或编号" autocomplete="off" spellcheck="false">
+    </div>
+    <div class="rail" id="subset" hidden>
+      <button id="exitSubset"><svg class="icon" aria-hidden="true"><use href="#left"/></svg>返回列表</button>
+      <strong>易混牌对照</strong>
+    </div>
+    <div class="rail" id="blind" hidden>
+      <div class="switch" role="group" aria-label="整组版本">
+        <button data-edition="old">旧稿</button><button data-edition="now">定稿</button>
+      </div>
+      <select id="size" aria-label="小图宽度">
+        <option value="64">64 像素</option><option value="96" selected>96 像素</option><option value="128">128 像素</option>
+      </select>
+      <button id="shuffle"><svg class="icon" aria-hidden="true"><use href="#shuffle-icon"/></svg>打乱</button>
+      <label class="show"><input type="checkbox" id="names"><span></span>显示牌名</label>
+    </div>
+  </section>
+  <div class="summary">
+    <div class="counts">
+      <p id="counter" role="status"></p>
+      <button id="tallJump" hidden><svg class="icon" aria-hidden="true"><use href="#portrait"/></svg><span id="tallCount"></span><svg class="icon" aria-hidden="true"><use href="#right"/></svg></button>
+    </div>
+    <p id="help"></p>
+  </div>
+  <section id="list" aria-label="画稿列表"></section>
+  <noscript>启用本地 JavaScript 后即可比较画稿。</noscript>
+  <footer><span id="total"></span><button id="top">回到页首 <svg class="icon" aria-hidden="true"><use href="#up"/></svg></button></footer>
+</main>
+<button id="floatTop" title="回到页首" aria-label="回到页首" hidden><svg class="icon" aria-hidden="true"><use href="#up"/></svg></button>
+<dialog id="detail" aria-labelledby="detailTitle"></dialog>
+<script type="application/json" id="artData">__REVIEW_DATA__</script>
+<script>/* APP */</script>
+</body>
+</html>

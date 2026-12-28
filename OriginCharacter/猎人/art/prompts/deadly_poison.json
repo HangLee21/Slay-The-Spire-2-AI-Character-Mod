@@ -1,0 +1,17 @@
+{
+  "id": "DEADLY_POISON",
+  "name": "致命毒药",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "瓶子压在正下边，毒雾向两侧展开。骷髅由暗色烟气组成，眼窝露出亮绿。",
+  "refs": [
+    "本机游戏内 deadly_poison 卡图（构图与色块参考，未收录原图）",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "One landscape 25:19 full-bleed oil illustration, no text, signature, UI, margin, logos, border or card frame. A painting that reads instantly when only 100 pixels wide.\nUse the first reference only for the basic arrangement and visual idea of the poison bottle and skull cloud. Use the second reference only for the actual painter's hand, shadow, aggressive dry strokes, powerful black against green. No hunter or other figure, no antlers. Design a fresh interpretation in oil.\nA small uncorked poison flask at the EXACT bottom center. Just the deep teal glass shoulders, dark mouth and stubby neck of the squat faceted flask visible, cut off by the bottom edge; a small stroke of amber on the lip. From its neck one luminous yellow wisp of poison makes a sharp kink, then OPENS OUT into a single massive chartreuse rolling cloud that fills the upper two thirds and runs right off the top. A shape like a jet-black human SKULL emerges from the smoke itself, centered in the upper third, facing us. The skull should be immediately visible when small. Sunken angled holes luminous with yellow-green fumes, a small inverted triangular nasal opening, torn-off teeth implied with a few strokes. Bottomless, irregular and ominous. The skull has no material substance. It is a dense pool of dark olive-black vapor INSIDE the cloud, a negative shape eaten into it. Fragments of its cheek or the top of its head evaporate into the luminous mass. Drag the wet bristles through that boundary. NO hard outline or stroke around it, no solid bone, icon, logo, cute skull or crossbones. No second skull. \nA very particular simple color harmony: sickly sulfur yellow on the underside of the plume, bright grass greens against moss darks, bruised plum-black gaps to either side of the bottle, a cold green-blue facet on the glass. A dense, poisonous pressure. Five or six big interlocking curls pushed around with loaded brushes, some squashed almost flat, one or two violent scraping marks on the light edge of the gas. Keep the rest broad, dark, still. No furniture, scenery, hands, little props, wispy rendered fog, bubbles or sparkles. Pigment rather than digital bloom. \nNo digital contour or general texture filter. Build the image with a few large dark shapes and opaque planes of pigment. Thick ridges where a loaded flat brush lifts. Let dry bristles leave broken edges. Work into wet paint with a knife in just a few places; let an edge disappear. Quiet areas matter. Resist the temptation to finish everything. No airbrush, cel shading, 3D, sparks, particles, decorative patterns or fantasy backdrop.",
+  "saved": "art/cards/deadly_poison.png",
+  "px": [
+    1438,
+    1093
+  ]
+}

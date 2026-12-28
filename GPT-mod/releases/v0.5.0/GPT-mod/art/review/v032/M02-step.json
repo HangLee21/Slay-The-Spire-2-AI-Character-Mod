@@ -1,0 +1,9 @@
+{
+  "id": "M02-step",
+  "method": "image_gen",
+  "refs": [
+    "art/review/v032/M02.png"
+  ],
+  "prompt": "Use case: stylized-concept. Edit the provided original fantasy oil painting surgically on the same exact landscape 25:19 canvas. Keep the whole painting intact: her face, two ridged horns, white hair, wings, hands, outstretched arm hooked over the ledge, one giant golden rope loop, moon and ruined citadel, violet lighting and painterly impasto. Correct the disconnected silver dragon tail on the RIGHT ONLY. Remove both broken segments. Instead paint ONE SINGLE CONTINUOUS uninterrupted tapering pearl-scaled tail coming from the visible BACK of the sleeping white skirt at her hip on the right. It makes a neat return loop INSIDE the frame on the right: rise slightly from her lower back, arch to the right, curl DOWN, turn back to the left, rest the pointed tip gently on the near gold rope knot. Make the entire C-shaped arc and the very tip visible with some night sky all the way around it, no portion of the tail cut off at the right edge. Give it a thick broad scaled base and a narrow point. No tail growing from the rope or from her hair, extra appendages, or extra loops of rope. Maintain the composition and fluid brushwork of the original. No letters or border. Horizontal 25:19.",
+  "saved": "art/review/v032/M02-step.png"
+}

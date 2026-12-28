@@ -1,0 +1,9 @@
+{
+  "id": "R10",
+  "method": "image_gen",
+  "refs": [
+    "art/review/v032/R10-step.png"
+  ],
+  "prompt": "Use case: stylized-concept. Edit this original painting of a graceful silver dragon woman climbing cloud stairs. Make ONLY one small local edit: drape the hem of the white dress a few more inches over her REAR knee (left in the picture) so that the knee is inside the dress and only the calf and ankle are visible below, pointing gracefully toward her raised trailing heel. Keep the rear leg's natural diagonal from the ankle towards her hip. The TOP of the near thigh at that knee is protruding from the wrong angle in the original, conceal that with a fold of skirt. Leave BOTH SHOES and clouds in exactly the same locations and maintain same character, stance, foreleg, upper body, tail behind, arms in sleeves, background, and spacing from the original. Match this delicate expressive warm and lavender oil impasto brushwork on the edited part. Horizontal 25:19 full bleed. No text or frame.",
+  "saved": "art/cards/R10.png"
+}

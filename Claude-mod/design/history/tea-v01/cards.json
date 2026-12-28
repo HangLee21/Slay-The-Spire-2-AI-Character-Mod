@@ -1,0 +1,961 @@
+[
+  {
+    "id": "B01",
+    "name": "打击",
+    "en": "Strike",
+    "rarity": "初始",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        6,
+        9
+      ]
+    ],
+    "template": "造成 {0} 点伤害。",
+    "enTemplate": "Deal {0} damage.",
+    "route": "先手",
+    "flavor": "这是扇子。刚才那一下才叫打击。",
+    "scene": "她用合扇轻敲发条鸟的喙。鸟头歪了，喙里还叼着半块方糖。"
+  },
+  {
+    "id": "B02",
+    "name": "防御",
+    "en": "Defend",
+    "rarity": "初始",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "block",
+        5,
+        8
+      ]
+    ],
+    "template": "获得 {0} 点格挡。",
+    "enTemplate": "Gain {0} Block.",
+    "route": "留座",
+    "flavor": "“我没有在笑。”",
+    "scene": "扇面挡下迎面飞来的银茶匙，黑扇上方一双弯起来的眼睛出卖了她。"
+  },
+  {
+    "id": "B03",
+    "name": "请柬奉还",
+    "en": "Return to Sender",
+    "rarity": "初始",
+    "type": "攻击",
+    "cost": 2,
+    "plusCost": 2,
+    "effects": [
+      [
+        "hit",
+        13,
+        17
+      ],
+      [
+        "hit",
+        4,
+        5,
+        "date"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。若赴约，再造成 {1} 点伤害。",
+    "enTemplate": "Deal {0} damage. If On Time, deal {1} damage again.",
+    "route": "先手",
+    "flavor": "“您把地址写错了。就在隔壁。”",
+    "scene": "朱红信封贴着她侧脸飞回去，蜡封还在，折过一道弯的飞行轨迹留在半空。"
+  },
+  {
+    "id": "B04",
+    "name": "借一刻",
+    "en": "Borrow a Tick",
+    "rarity": "初始",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "block",
+        6,
+        9
+      ],
+      [
+        "tick",
+        1,
+        1,
+        "early"
+      ]
+    ],
+    "template": "获得 {0} 点格挡。若未赴约，拨快 {1} 刻。",
+    "enTemplate": "Gain {0} Block. If not On Time, advance by {1}.",
+    "route": "先手",
+    "flavor": "只借一刻。归还的时候，连那声滴答也一并还您。",
+    "scene": "金色表冠被指尖拨动，针的影子偷偷快了一格，蓝窗只在表壳上留一点反光。"
+  },
+  {
+    "id": "C01",
+    "name": "先斩后奏",
+    "en": "Without Leave",
+    "rarity": "普通",
+    "type": "攻击",
+    "cost": 0,
+    "plusCost": 0,
+    "effects": [
+      [
+        "hit",
+        3,
+        5
+      ],
+      [
+        "hit",
+        2,
+        2,
+        "early"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。若未赴约，再造成 {1} 点伤害。",
+    "enTemplate": "Deal {0} damage. If not On Time, deal {1} damage again.",
+    "route": "先手",
+    "flavor": "“我能动手了吗？”她问地上的帽子。",
+    "scene": "低机位仰拍，一顶高礼帽刚挨过第二记，大小姐还在一本正经地行礼。"
+  },
+  {
+    "id": "C02",
+    "name": "回旋托盘",
+    "en": "Spinning Tray",
+    "rarity": "普通",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "all",
+        6,
+        9
+      ]
+    ],
+    "template": "对所有敌人造成 {0} 点伤害。",
+    "enTemplate": "Deal {0} damage to ALL enemies.",
+    "route": "先手",
+    "flavor": "银盘兜了一圈，顺手收走了每个人的刀。",
+    "scene": "巨大的银盘贴着长桌横扫，三把餐刀被吸在盘底。"
+  },
+  {
+    "id": "C03",
+    "name": "裙边藏针",
+    "en": "A Pin in the Hem",
+    "rarity": "普通",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        5,
+        7
+      ],
+      [
+        "weak",
+        1,
+        2
+      ]
+    ],
+    "template": "造成 {0} 点伤害。给予 {1} 层虚弱。",
+    "enTemplate": "Deal {0} damage. Apply {1} Weak.",
+    "route": "留座",
+    "flavor": "她自己缝的。哪根是活线，自然也只有她知道。",
+    "scene": "手指挑起一截白裙边，橙色刺绣间露出一枚带线的银针。"
+  },
+  {
+    "id": "C04",
+    "name": "失礼了",
+    "en": "Pardon Me",
+    "rarity": "普通",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        8,
+        11
+      ],
+      [
+        "vuln",
+        2,
+        2,
+        "date"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。若赴约，给予 {1} 层易伤。",
+    "enTemplate": "Deal {0} damage. If On Time, apply {1} Vulnerable.",
+    "route": "先手",
+    "flavor": "“劳驾，把下巴再抬高一点。”",
+    "scene": "她行礼时，扇尖轻轻挑开了铁面甲的搭扣。"
+  },
+  {
+    "id": "C05",
+    "name": "双响",
+    "en": "Double Knock",
+    "rarity": "普通",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        4,
+        5
+      ],
+      [
+        "hit",
+        4,
+        5
+      ],
+      [
+        "tick",
+        1,
+        1,
+        "date"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。再造成 {1} 点伤害。若赴约，拨快 {2} 刻。",
+    "enTemplate": "Deal {0} damage. Deal {1} damage again. If On Time, advance by {2}.",
+    "route": "先手",
+    "flavor": "敲两下门，是家里人的暗号。",
+    "scene": "黄铜门环在门上留下两圈颤音。门后有一只圆溜溜的眼睛。"
+  },
+  {
+    "id": "C06",
+    "name": "抢钟",
+    "en": "Beat the Bell",
+    "rarity": "普通",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        7,
+        10
+      ],
+      [
+        "tick",
+        1,
+        1,
+        "early"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。若未赴约，拨快 {1} 刻。",
+    "enTemplate": "Deal {0} damage. If not On Time, advance by {1}.",
+    "route": "先手",
+    "flavor": "“最后一阶算我的！”",
+    "scene": "大小姐提起裙子跃过塔内螺旋梯的最后几级，先于铜钟的影子落地。"
+  },
+  {
+    "id": "C07",
+    "name": "空椅子",
+    "en": "Empty Chair",
+    "rarity": "普通",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "block",
+        7,
+        10
+      ]
+    ],
+    "template": "保留。获得 {0} 点格挡。",
+    "enTemplate": "Retain. Gain {0} Block.",
+    "route": "留座",
+    "flavor": "“这里有人。嗯，还没到。”",
+    "scene": "窗边一把空椅的高背挡住流箭。椅垫上一只小小的金色折椅挂件。",
+    "retain": true
+  },
+  {
+    "id": "C08",
+    "name": "倒数第二块糖",
+    "en": "One Lump Left",
+    "rarity": "普通",
+    "type": "技能",
+    "cost": 0,
+    "plusCost": 0,
+    "effects": [
+      [
+        "block",
+        2,
+        4
+      ],
+      [
+        "tick",
+        1,
+        1
+      ]
+    ],
+    "template": "获得 {0} 点格挡。拨快 {1} 刻。消耗。",
+    "enTemplate": "Gain {0} Block. Advance by {1}. Exhaust.",
+    "route": "先手",
+    "flavor": "糖罐盖儿底下还黏着一块。",
+    "scene": "一只银糖夹正从墨绿糖罐里夹出一块糖，盖子底下还粘着一块。",
+    "exhaust": true
+  },
+  {
+    "id": "C09",
+    "name": "换壶",
+    "en": "Fresh Pot",
+    "rarity": "普通",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "draw",
+        2,
+        3
+      ],
+      [
+        "block",
+        4,
+        4,
+        "date"
+      ]
+    ],
+    "template": "抽 {0} 张牌。若赴约，获得 {1} 点格挡。",
+    "enTemplate": "Draw {0}. If On Time, gain {1} Block.",
+    "route": "续杯",
+    "flavor": "“同一壶水，怎么喝出了三个年份？”",
+    "scene": "大小姐左顾右盼，黑壶嘴和白壶嘴同时对准她的空杯。"
+  },
+  {
+    "id": "C10",
+    "name": "披肩",
+    "en": "Cashmere",
+    "rarity": "普通",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "block",
+        6,
+        9
+      ],
+      [
+        "nextDraw",
+        1,
+        1
+      ]
+    ],
+    "template": "获得 {0} 点格挡。下回合多抽 {1} 张牌。",
+    "enTemplate": "Gain {0} Block. Draw {1} extra next turn.",
+    "route": "留座",
+    "flavor": "那晚风大。她把另一半也推给了你。",
+    "scene": "从客人的视角，格纹披肩被扬到头顶，透光的布边卷着一片雪。"
+  },
+  {
+    "id": "C11",
+    "name": "明早见",
+    "en": "Until Morning",
+    "rarity": "普通",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "block",
+        5,
+        8
+      ],
+      [
+        "nextEnergy",
+        1,
+        1
+      ]
+    ],
+    "template": "获得 {0} 点格挡。下回合获得 {1} 点额外能量。",
+    "enTemplate": "Gain {0} Block. Gain {1} extra Energy next turn.",
+    "route": "留座",
+    "flavor": "晚安。要是明天先到，麻烦替我开下门。",
+    "scene": "她掩上两扇高门，最后一道细金光正好落在笑着的侧脸上。"
+  },
+  {
+    "id": "C12",
+    "name": "白手套",
+    "en": "White Gloves",
+    "rarity": "普通",
+    "type": "技能",
+    "cost": 0,
+    "plusCost": 0,
+    "effects": [
+      [
+        "block",
+        3,
+        5
+      ],
+      [
+        "draw",
+        1,
+        1,
+        "date"
+      ]
+    ],
+    "template": "获得 {0} 点格挡。若赴约，抽 {1} 张牌。",
+    "enTemplate": "Gain {0} Block. If On Time, draw {1}.",
+    "route": "续杯",
+    "flavor": "指尖的墨印藏住了，袖口的没藏住。",
+    "scene": "一只戴上白手套的手把扑来的小墨团接住，白袖口染了一粒蓝黑。"
+  },
+  {
+    "id": "U01",
+    "name": "再坐一会儿",
+    "en": "Do Stay",
+    "rarity": "罕见",
+    "type": "攻击",
+    "cost": 2,
+    "plusCost": 2,
+    "effects": [
+      [
+        "hit",
+        9,
+        11
+      ],
+      [
+        "hit",
+        9,
+        11
+      ],
+      [
+        "weak",
+        1,
+        1,
+        "date"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。再造成 {1} 点伤害。若赴约，给予 {2} 层虚弱。",
+    "enTemplate": "Deal {0} damage. Deal {1} damage again. If On Time, apply {2} Weak.",
+    "route": "留座",
+    "flavor": "她轻轻拍了两下椅背。整把椅子就坐进了地砖里。",
+    "scene": "大小姐站在下陷的椅子旁，手搭椅背，两块大理石砖正向两边跷起。"
+  },
+  {
+    "id": "U02",
+    "name": "钟摆扫堂",
+    "en": "Grand Pendulum",
+    "rarity": "罕见",
+    "type": "攻击",
+    "cost": 2,
+    "plusCost": 2,
+    "effects": [
+      [
+        "all",
+        11,
+        15
+      ],
+      [
+        "block",
+        6,
+        6,
+        "date"
+      ]
+    ],
+    "template": "对所有敌人造成 {0} 点伤害。若赴约，获得 {1} 点格挡。",
+    "enTemplate": "Deal {0} damage to ALL enemies. If On Time, gain {1} Block.",
+    "route": "留座",
+    "flavor": "这座钟每天只扫一次地。",
+    "scene": "仰看黄铜钟摆荡过宴会厅，三只小发条鸟齐齐缩起双脚。"
+  },
+  {
+    "id": "U03",
+    "name": "请帖夹层",
+    "en": "Secret Enclosure",
+    "rarity": "罕见",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        6,
+        8
+      ],
+      [
+        "draw",
+        1,
+        1
+      ],
+      [
+        "draw",
+        1,
+        1,
+        "date"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。抽 {1} 张牌。若赴约，再抽 {2} 张牌。",
+    "enTemplate": "Deal {0} damage. Draw {1}. If On Time, draw {2} again.",
+    "route": "续杯",
+    "flavor": "另一张请帖的收件人，住在你的影子里。",
+    "scene": "透过一封刚拆开的蓝信封看进去，第二封微型金信正在展开纸翅膀。"
+  },
+  {
+    "id": "U04",
+    "name": "掷签",
+    "en": "Short Straw",
+    "rarity": "罕见",
+    "type": "攻击",
+    "cost": 0,
+    "plusCost": 0,
+    "effects": [
+      [
+        "hit",
+        6,
+        9
+      ],
+      [
+        "energy",
+        1,
+        1,
+        "date"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。若赴约，获得 {1} 点能量。消耗。",
+    "enTemplate": "Deal {0} damage. If On Time, gain {1} Energy. Exhaust.",
+    "route": "先手",
+    "flavor": "“是您抽短的那根，还是我把长的折断？”",
+    "scene": "一根有花纹的竹签从她指间弹出，正中摆动的红樱桃。",
+    "exhaust": true
+  },
+  {
+    "id": "U05",
+    "name": "剪烛",
+    "en": "Trim the Wick",
+    "rarity": "罕见",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        9,
+        12
+      ],
+      [
+        "str",
+        1,
+        1,
+        "early"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。若未赴约，获得 {1} 点力量。消耗。",
+    "enTemplate": "Deal {0} damage. If not On Time, gain {1} Strength. Exhaust.",
+    "route": "先手",
+    "flavor": "“灯芯太长，瞧着人虚胖。”",
+    "scene": "铜剪刀咔哒剪断细长烛芯，墙上一只巨狼的影子跟着变成小狗。",
+    "exhaust": true
+  },
+  {
+    "id": "U06",
+    "name": "恕不远送",
+    "en": "See Yourself Out",
+    "rarity": "罕见",
+    "type": "技能",
+    "cost": 2,
+    "plusCost": 2,
+    "effects": [
+      [
+        "block",
+        12,
+        16
+      ],
+      [
+        "dex",
+        2,
+        2,
+        "date"
+      ]
+    ],
+    "template": "获得 {0} 点格挡。若赴约，获得 {1} 点敏捷。消耗。",
+    "enTemplate": "Gain {0} Block. If On Time, gain {1} Dexterity. Exhaust.",
+    "route": "留座",
+    "flavor": "“门口结冰。走好。”",
+    "scene": "大小姐隔着结霜的玻璃门挥手，玻璃上留下滑行客人的两道手印。",
+    "exhaust": true
+  },
+  {
+    "id": "U07",
+    "name": "多备一副",
+    "en": "Spare Setting",
+    "rarity": "罕见",
+    "type": "技能",
+    "cost": 0,
+    "plusCost": 0,
+    "effects": [
+      [
+        "nextDraw",
+        2,
+        3
+      ],
+      [
+        "nextEnergy",
+        1,
+        1
+      ]
+    ],
+    "template": "下回合多抽 {0} 张牌。下回合获得 {1} 点额外能量。消耗。",
+    "enTemplate": "Draw {0} extra next turn. Gain {1} extra Energy next turn. Exhaust.",
+    "route": "续杯",
+    "flavor": "袖口够宽，就永远能多请一个人。",
+    "scene": "从蕾丝袖口滑出一副银餐具，稳稳插进餐巾折成的口袋。",
+    "exhaust": true
+  },
+  {
+    "id": "U08",
+    "name": "慢半拍",
+    "en": "A Beat Behind",
+    "rarity": "罕见",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "weak",
+        2,
+        3
+      ],
+      [
+        "vuln",
+        1,
+        2
+      ]
+    ],
+    "template": "保留。给予 {0} 层虚弱。给予 {1} 层易伤。",
+    "enTemplate": "Retain. Apply {0} Weak. Apply {1} Vulnerable.",
+    "route": "留座",
+    "flavor": "“跟我数。一，二……怎么又踩脚了？”",
+    "scene": "俯瞰舞池里白靴轻巧移开，笨重的铁鞋把自己的鞋带踩住了。",
+    "retain": true
+  },
+  {
+    "id": "U09",
+    "name": "各取所需",
+    "en": "As You Please",
+    "rarity": "罕见",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "block",
+        7,
+        10
+      ],
+      [
+        "draw",
+        1,
+        1,
+        "early"
+      ],
+      [
+        "energy",
+        1,
+        1,
+        "date"
+      ]
+    ],
+    "template": "获得 {0} 点格挡。若未赴约，抽 {1} 张牌。若赴约，获得 {2} 点能量。",
+    "enTemplate": "Gain {0} Block. If not On Time, draw {1}. If On Time, gain {2} Energy.",
+    "route": "续杯",
+    "flavor": "“茶还是咖啡？”两位客人都伸手去拿奶油。",
+    "scene": "她端着小圆盘，两只截然不同的机械小爪同时探向正中央的奶油。"
+  },
+  {
+    "id": "U10",
+    "name": "留座",
+    "en": "Reserved",
+    "rarity": "罕见",
+    "type": "能力",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "power",
+        2,
+        3
+      ]
+    ],
+    "template": "每次赴约，获得 {0} 点固定格挡。",
+    "enTemplate": "Whenever you arrive On Time, gain {0} Block (fixed).",
+    "route": "留座",
+    "flavor": "名字早让雨泡花了。她仍旧每天把名签摆回去。",
+    "scene": "一根橙缎带在椅背打成端正的结，飞来的雪被挡在缎带围起的弧面外。",
+    "powerDesc": "每次赴约，获得 {Amount} 点固定格挡。",
+    "enPowerDesc": "Whenever you arrive On Time, gain {Amount} Block (fixed)."
+  },
+  {
+    "id": "U11",
+    "name": "碎瓷舞",
+    "en": "Porcelain Waltz",
+    "rarity": "罕见",
+    "type": "能力",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "power",
+        3,
+        4
+      ]
+    ],
+    "template": "每次赴约，对所有敌人造成 {0} 点固定伤害。",
+    "enTemplate": "Whenever you arrive On Time, deal {0} fixed damage to ALL enemies.",
+    "route": "先手",
+    "flavor": "碎掉的时候，她正好转到第三圈。",
+    "scene": "旋转的大小姐被一圈蓝白碎瓷簇拥，瓷片在空气中拼出另一条裙摆。",
+    "powerDesc": "每次赴约，对所有敌人造成 {Amount} 点固定伤害。",
+    "enPowerDesc": "Whenever you arrive On Time, deal {Amount} fixed damage to ALL enemies."
+  },
+  {
+    "id": "U12",
+    "name": "续杯",
+    "en": "Another Cup",
+    "rarity": "罕见",
+    "type": "能力",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "power",
+        1,
+        2
+      ]
+    ],
+    "template": "每回合首次赴约时，抽 {0} 张牌。",
+    "enTemplate": "The first time you arrive On Time each turn, draw {0}.",
+    "route": "续杯",
+    "flavor": "“再添一点？”半夜了，谁也不肯先把杯子倒扣。",
+    "scene": "一线琥珀茶汤从上方落下，杯中映着一扇本来已经熄灯的窗。",
+    "powerDesc": "每回合首次赴约时，抽 {Amount} 张牌。",
+    "enPowerDesc": "The first time you arrive On Time each turn, draw {Amount}."
+  },
+  {
+    "id": "R01",
+    "name": "钟楼谢幕",
+    "en": "The Last Chime",
+    "rarity": "稀有",
+    "type": "攻击",
+    "cost": 3,
+    "plusCost": 3,
+    "effects": [
+      [
+        "all",
+        22,
+        29
+      ],
+      [
+        "all",
+        9,
+        11,
+        "date"
+      ]
+    ],
+    "template": "对所有敌人造成 {0} 点伤害。若赴约，再对所有敌人造成 {1} 点伤害。",
+    "enTemplate": "Deal {0} damage to ALL enemies. If On Time, deal {1} damage to ALL enemies again.",
+    "route": "先手",
+    "flavor": "钟声落地时，鸽子才想起来飞。",
+    "scene": "极远景。塔顶大铜钟从束带中坠落，石屑、白鸽和金色声浪一层层向外翻。"
+  },
+  {
+    "id": "R02",
+    "name": "第十三响",
+    "en": "The Thirteenth Stroke",
+    "rarity": "稀有",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        13,
+        17
+      ],
+      [
+        "nextEnergy",
+        1,
+        1,
+        "date"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。若赴约，下回合获得 {1} 点额外能量。",
+    "enTemplate": "Deal {0} damage. If On Time, gain {1} extra Energy next turn.",
+    "route": "先手",
+    "flavor": "第十三声，只有迟到的人能听见。",
+    "scene": "少女时代早已过去，她却仍会在报时后踮脚，把耳朵贴到厚重的老钟上。"
+  },
+  {
+    "id": "R03",
+    "name": "长夜未尽",
+    "en": "The Long Night",
+    "rarity": "稀有",
+    "type": "技能",
+    "cost": 2,
+    "plusCost": 2,
+    "effects": [
+      [
+        "block",
+        12,
+        16
+      ],
+      [
+        "str",
+        2,
+        2,
+        "date"
+      ],
+      [
+        "dex",
+        2,
+        2,
+        "date"
+      ]
+    ],
+    "template": "获得 {0} 点格挡。若赴约，获得 {1} 点力量，获得 {2} 点敏捷。消耗。",
+    "enTemplate": "Gain {0} Block. If On Time, gain {1} Strength and gain {2} Dexterity. Exhaust.",
+    "route": "留座",
+    "flavor": "“明天再去找钟匠吧。今天的星星还没看完。”",
+    "scene": "她坐在覆雪的石栏边，两手各托起一颗小星星，映亮她意外的笑脸。",
+    "exhaust": true
+  },
+  {
+    "id": "R04",
+    "name": "赠你一分钟",
+    "en": "A Minute to Spare",
+    "rarity": "稀有",
+    "type": "技能",
+    "cost": 0,
+    "plusCost": 0,
+    "effects": [
+      [
+        "tick",
+        2,
+        2
+      ],
+      [
+        "energy",
+        1,
+        1
+      ],
+      [
+        "draw",
+        1,
+        2
+      ]
+    ],
+    "template": "拨快 {0} 刻。获得 {1} 点能量。抽 {2} 张牌。消耗。",
+    "enTemplate": "Advance by {0}. Gain {1} Energy. Draw {2}. Exhaust.",
+    "route": "续杯",
+    "flavor": "“拿去吧。赶路用，发呆也行。”",
+    "scene": "她摊开掌心，一枚小小的金色沙漏悬在掌心上方，沙子正往上流。",
+    "exhaust": true
+  },
+  {
+    "id": "R05",
+    "name": "把表拨回去",
+    "en": "Turn It Back",
+    "rarity": "稀有",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "block",
+        9,
+        13
+      ],
+      [
+        "tick",
+        2,
+        2,
+        "date"
+      ]
+    ],
+    "template": "保留。获得 {0} 点格挡。若赴约，拨快 {1} 刻。",
+    "enTemplate": "Retain. Gain {0} Block. If On Time, advance by {1}.",
+    "route": "留座",
+    "flavor": "“请再敲一次门。这一回，换我来迟。”",
+    "scene": "倒影里，刚刚碎裂的一只杯子从桌边飞回她手里，茶汤也一滴滴归位。",
+    "retain": true
+  },
+  {
+    "id": "R06",
+    "name": "返场",
+    "en": "Encore",
+    "rarity": "稀有",
+    "type": "能力",
+    "cost": 2,
+    "plusCost": 1,
+    "effects": [
+      [
+        "power",
+        1,
+        1
+      ]
+    ],
+    "template": "每回合首次赴约时，获得 {0} 点能量。",
+    "enTemplate": "The first time you arrive On Time each turn, gain {0} Energy.",
+    "route": "续杯",
+    "flavor": "谢过幕，身后却还有一双手在慢慢地拍。",
+    "scene": "红丝绒帷幕缝里，原本已经退场的她又探出头，裙摆还没跟上来。",
+    "powerDesc": "每回合首次赴约时，获得 {Amount} 点能量。",
+    "enPowerDesc": "The first time you arrive On Time each turn, gain {Amount} Energy."
+  },
+  {
+    "id": "R07",
+    "name": "不肯散席",
+    "en": "No One Goes Home",
+    "rarity": "稀有",
+    "type": "能力",
+    "cost": 2,
+    "plusCost": 2,
+    "effects": [
+      [
+        "power",
+        1,
+        2
+      ]
+    ],
+    "template": "每次赴约，获得 {0} 点力量。",
+    "enTemplate": "Whenever you arrive On Time, gain {0} Strength.",
+    "route": "先手",
+    "flavor": "椅子少一把，她就去搬一把。楼梯少一阶，她就跨两阶。",
+    "scene": "雪夜里，她扛着一把深色木折椅走上破损的楼梯，长辫般的表链朝后摆去。",
+    "powerDesc": "每次赴约，获得 {Amount} 点力量。",
+    "enPowerDesc": "Whenever you arrive On Time, gain {Amount} Strength."
+  },
+  {
+    "id": "R08",
+    "name": "晨钟",
+    "en": "Matins",
+    "rarity": "稀有",
+    "type": "能力",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "power",
+        1,
+        2
+      ]
+    ],
+    "template": "每回合开始时，拨快 {0} 刻。",
+    "enTemplate": "At the start of each turn, Advance by {0}.",
+    "route": "续杯",
+    "flavor": "一夜没睡。她终于等到一个比她先说早安的人。",
+    "scene": "晨光穿过绿色穹顶，巨大的钟舌上停着一只叉腰般挺胸啼鸣的发条鸟。",
+    "powerDesc": "每回合开始时，拨快 {Amount} 刻。",
+    "enPowerDesc": "At the start of each turn, Advance by {Amount}."
+  }
+]

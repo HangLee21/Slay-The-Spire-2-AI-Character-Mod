@@ -1,0 +1,17 @@
+{
+  "LIUBAI-AFTER_THE_SPIRE.title": "等我们出去以后",
+  "LIUBAI-AFTER_THE_SPIRE.pages.INITIAL.description": "墙缝里塞着一封信，署名是你。\n「等我们出去以后，」\n纸在这里整整齐齐地断了。\n你伸手去拿，白龙却从袖子里抖出了另外十七张一模一样的前半页。\n「这次你先想好。纸快用完了。」",
+  "LIUBAI-AFTER_THE_SPIRE.pages.INITIAL.options.S01.title": "我们去海边。",
+  "LIUBAI-AFTER_THE_SPIRE.pages.INITIAL.options.S01.description": "失去4点最大生命，移除1张牌。",
+  "LIUBAI-AFTER_THE_SPIRE.pages.LOCKED.options.S01.title": "我们去海边。",
+  "LIUBAI-AFTER_THE_SPIRE.pages.LOCKED.options.S01.description": "最大生命大于4且至少有1张可移除牌。",
+  "LIUBAI-AFTER_THE_SPIRE.pages.S01.description": "她把十七张信纸折成了十七条小船。最后一条塞进你的手心。",
+  "LIUBAI-AFTER_THE_SPIRE.pages.INITIAL.options.S02.title": "你想去哪？",
+  "LIUBAI-AFTER_THE_SPIRE.pages.INITIAL.options.S02.description": "任选1张。打击变佯攻，防御变翼下藏锋。保留升级。",
+  "LIUBAI-AFTER_THE_SPIRE.pages.LOCKED.options.S02.title": "你想去哪？",
+  "LIUBAI-AFTER_THE_SPIRE.pages.LOCKED.options.S02.description": "有未附魔、可变化的打击或防御。",
+  "LIUBAI-AFTER_THE_SPIRE.pages.S02.description": "“去码头。”她已经把鞋拎在手里了。“这回换我挑船。”",
+  "LIUBAI-AFTER_THE_SPIRE.pages.INITIAL.options.S03.title": "把笔递给她。",
+  "LIUBAI-AFTER_THE_SPIRE.pages.INITIAL.options.S03.description": "获得事件遗物半张船票。进入下一处休息处时回复8点生命，不消耗营火行动。",
+  "LIUBAI-AFTER_THE_SPIRE.pages.S03.description": "她趴在你背上写了好久，折起信纸时还特意吹了吹。"
+}

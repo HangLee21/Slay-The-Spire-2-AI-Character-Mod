@@ -1,0 +1,18 @@
+{
+  "id": "HIDDEN_DAGGERS",
+  "name": "隐秘匕首",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "猎人从腰间深绿布带的暗袋抽出第一柄刀，留在阴影中的第二只刀环泄露了秘密。",
+  "refs": [
+    "art/cards/tracking.png",
+    "art/cards/accuracy.png"
+  ],
+  "prompt": "Use case: stylized-concept. Paint a NEW standalone horizontal, full-bleed dark-fantasy illustration of hidden daggers. Wide aspect ratio 25:19, about 1438x1094. Both supplied original paintings guide only the rough impasto technique. The first also shows the hand costume, the second shows how simply to paint steel. Invent a completely new composition.\nExtreme close crop at the huntress's waist. One black fingerless-gloved hand with warm light tan fingertips and ivory linen-wrapped wrist enters from upper right and secretly draws a little ring-pommel throwing knife from under a tight dark forest-green cloth sash. Her curled hand holds the dark grip firmly. The half-exposed bright, broad, silver knife blade slants steeply down-left into the shadow BETWEEN two folds of the sash at dead center. Low beside it a second tiny brass ring and short wrapped black grip peek from a neighboring hidden slit, the rest utterly concealed. The green sash sweeps up from the bottom RIGHT to left at a shallower opposing angle. A loose end of green cloth curls away at left. A narrow wedge of rich warm ochre light from behind, otherwise very dark. Focus everything on the sudden cold glint of the single revealed blade. No visible face or other hand, no belt hardware, no other gear.\nUse massive decisive dragged strokes of stiff flat bristle and palette knife. A few sculpted planes, very rough gaps down to the nearly black ground, one thick swipe of ivory on steel. Beautifully simple, exaggerated shapes that instantly read at 250 pixels. No photographic realism, no glossy digital finish, no filigree, no stars, special effects, or spray of particles. No leaves, ripples, paw prints, letters, lettering, symbols, logos, border, frame, interface, collage or watermark.",
+  "saved": "art/cards/hidden_daggers.png",
+  "alt": "缠着亚麻布的手从深绿腰带里抽出一柄银色小刀，另一个铜环在左下方的褶皱中露出。",
+  "px": [
+    1438,
+    1093
+  ]
+}

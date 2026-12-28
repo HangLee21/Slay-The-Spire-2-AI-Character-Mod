@@ -1,0 +1,31 @@
+{
+  "id": "LEG_SWEEP",
+  "name": "扫腿",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "沿用上一稿的低位扫腿和贴地金弧，用《灵动步法》的剪影和《幽魂形态》的厚涂笔触收掉写实刻画。",
+  "alt": "猎人压低身形，单手撑地，赤脚贴着金弧扫向左侧。白发和绿披风一同卷起。",
+  "refs": [
+    "art/review/第三轮/过程稿/leg_sweep_28.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Refine ONLY the first illustration. KEEP its wide horizontal 25:19 canvas, composition, rhythm, gesture, very bold simplified near-black silhouette, planted hand and two bare feet, gold semicircle, and the EXACT martial arts pose. Take the second painting strictly as a sample of physical brushwork and graphic vitality. Transform the clean flat surfaces into powerful gusts of thick, lively impasto with irregular palette blade marks cut into the color. Each individual mass is built from just a few rough, loaded directional paint strokes, retain the dark negative space. Give us those scraped edges in the olive green scarf and hood, chisel the bright beaked mask a tiny bit more into an ivory bird skull with a dark eye socket, add a few broken slashes of cool blue slate reflected light to the long dark sleeve and trouser leg, ONE loosened pale linen wrap flicking off the wrist just above her planted hand, scuffs of amber exploding off the leading foot. The clothes are ink-dark flat angular shapes with no realistic rendering, stance athletic and readable, small hands and feet subdued, no fussy anatomical detail. White ponytail a single wild gestural sweep above her, slightly weathered with ivory and gray strokes. Sparse texture on the deep petrol-black ground. Preserve the brilliant ochre arc. No new objects, no borders, no words, no anime outlines. No photorealistic details. No neon. Full bleed landscape. ",
+  "prior_prompts": [
+    "Create a much more ABSTRACT, spare, hand-painted third pass of the first painting, Leg Sweep. Keep that powerful low sweep gesture and its big gold crescent, but paint it in the bold calligraphic graphic shorthand of the second artwork. Wide horizontal 25:19 full bleed. At thumbnail size this should look like a single whiplash of ochre, ink-black, lichen green and ivory against inky petrol. Drastically simplify to large broken tapered swaths of paint, silhouette first: no modeling of muscles, realistic hands or toes, cloth wrinkles, seams or strands. Rough impasto scraping, coarse edges and dry brush, confident, almost a torn-paper shadow play. Her black-clad body is a SINGLE connected angular wedge of deep blue-black with only a few dark cool painted accents separating the forms. Negative space at upper left. \nOn the right half, the solemn adult masked huntress leans deeply forward over her crouch, head just right of center, an olive hood envelops a tiny, sharp ivory long-beak skull mask pointing down left with two small forked twig antlers. One loose broad streak of white ponytail curling high and back like a breaking wave. A wind-torn green scarf echoes the arc. Accurate low martial arts floor sweep: one long dark trouser leg straight to far LEFT, bare pointed foot grazing gold paint on the ground. Other knee bent deeply out to right with its own foot planted just underneath, never floating. A single small dark silhouetted hand planted below her near shoulder for support, opposite arm swept back to the upper right with the cape. Suggest the bare feet and simple hands with dark shapes and thin warm edge highlights only, like the toe in reference two. No boots. Single broad luminous gold drybrush crescent scythes across foreground from her extended foot and thins at right. Dramatic dark shadow, agile and ruthless, emotional economy. No realism, no lights or particles, no textures added on top, no outlines, no type or UI, no frame."
+  ],
+  "prior_refs": [
+    [
+      "art/cards/leg_sweep_v3.png",
+      "art/cards/footwork.png"
+    ]
+  ],
+  "saved": "art/cards/leg_sweep_v4.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "no": "28",
+  "sha256": "1a5a61c3b7c00de22800a54bf19f8d8446283e8533876c49cead136a31286550",
+  "feedback": "感觉写实多了点 可以再改改",
+  "previous": "art/cards/leg_sweep_v3.png"
+}

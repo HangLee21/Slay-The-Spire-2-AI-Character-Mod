@@ -1,0 +1,71 @@
+[
+  {
+    "id": "rehearsal",
+    "file": "art/world/rehearsal.png",
+    "caption": "月光从中间的拱窗落进回廊，两盏灯守着空旷的石地。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/world/rehearsal.png",
+        "prompt": "Use case: illustration-story. Create ONE NEW empty background plate for a side-view 2D fantasy game stage. Full-bleed WIDESCREEN LANDSCAPE 16:9, exact proportions of image 1 at 1671 pixels wide by 941 tall. Image 1 is our reference for the canvas, painterly touch and winter palace architecture, image 2 for blue-hour mood and courtly details. Paint a different setting. A vast EMPTY palace colonnade in blue moonlight. Uninhabited. No characters, figures or props anywhere in the playing field.\nThe composition: a level side-on, horizontal platform. The bottom 35 percent of the entire painting is open, perfectly flat, dark navy flagstone FLOOR across the full width. Its back edge is a calm horizontal line at 65 percent height. The slabs are large, worn and softly reflective, the seams understated. Broken silver-blue reflections running across its middle fade to the deepest midnight blue at the bottom edge. It is stone, a broad uninterrupted surface on which game pieces can stand anywhere. No steps, ledges, objects, railings or high contrast designs in that bottom band. The horizon is level. Camera square to the gallery. No central aisle or foreshortened corridor.\nAbove this long clear stage: an atmospheric series of majestic, blue-black limestone arches with simple gothic tracery across the background. A wide central opening reveals a winter garden with a low balustrade, distant silhouette of a slender clocktower high in the distance, and a pearl moon at the high center casting a silvery path on snow and a restrained pool of blue light on the center floor. Luminous clouds scud across a deep lapis sky. Two or three tiny pools of warm candle amber along the extreme outer bays from antique wall lanterns higher up. Keep both lateral areas around 28 percent and 72 percent of the total picture width especially quiet, dark and low-contrast from mid-height to the floor, with deep blue shadow, so future overlays will be readable. Concentrate strong detail and light in the high arch in the middle. A tranquil, slightly mysterious spacious nocturne, fresh and painterly, with gentle depth. \nPreserve the luminous oil-on-panel quality of image 1. Lively square bristle planes, large grouped masses, broken brushstrokes of moonlit color, little dabs of opaque amber, delicate scumbling in the distance. Palette deep petroleum blue, inky indigo, moonlit cornflower and very sparse orange. No people, animals, birds, performers, enemies, weapons, puppets, furniture, table, chair, food, curtains, floating specks, markers, diagrams, UI, text, lettering, watermarks or border. Edge-to-edge illustration of empty scenery.",
+        "referenced_image_paths": [
+          "art/hero.png",
+          "art/cards/R22.png"
+        ],
+        "transparent_background": false
+      }
+    ]
+  },
+  {
+    "id": "bird",
+    "file": "art/world/bird.png",
+    "caption": "橙胸发条鸟踮起一只脚，双翅高举，喙尖朝左。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/world/bird.png",
+        "prompt": "Use case: stylized-concept. Draw ONE original full-body fantasy opponent sprite for a game rehearsal stage, isolated on a GENUINELY TRANSPARENT PNG ALPHA background, SQUARE 1:1. The tiny clockwork robin in image 1 is our original character design, use its shape and palette. Image 2 gives the eye, beak, cut of the orange wooden cheek and raised brass trim. Image 3 guides the rich oil-painted object finish and clean alpha cutout. NO HUMAN in the result. \nA plump little mechanical ROBIN facing LEFT in an energetic, alert wind-up pose, oblique side view with a single visible glossy black bead eye, warm highlight. Its head is rather large, round, bright orange-red and copper with a gold band around the crown and a little sharp pointed brass bill projecting towards the LEFT edge. Round puffed cambered tangerine breast, bronze armor below, gold collar. Two sturdy little jointed brass bird legs, with three birdlike toes apiece, balancing on tiptoe with one foot slightly lifted as if bracing to peck. Small swept-back dark blue tail. Large unmistakable golden winding key with a double round loop protruding horizontally from its back to the RIGHT just over its tail. TWO wings thrown wide HIGH UP and OUT like a V, far wing rising behind its head towards the upper LEFT and nearer wing rising to the upper RIGHT from a little brass hinge. Wings have a few large overlapping rounded blades of rich peacock and ink-blue enamel with gold seams and bright cool blue edge highlights. Beak silhouette remains clear. Keep the key fully readable below the near wing. Lively, mischievous and quite valiant, an artisan toy, no violence.\nThe bird's complete body and both wings fit inside the transparent square. Body centered, eye near left of center and just above half-height. Keep all toes, wing tips, tail, bill and key well within canvas with clear space on all sides. Hand-painted storybook oil-on-panel, chunky impasto bristle strokes turning with the rounded forms, expressive broad light planes, stylized strong dark umber contour and bright honey-gold edge glints. Crisp small silhouette for in-game scale. No clock, base, supports, arms, people, tabletop, scenery, other birds, sugar cube, fan, extra items, floating sparks or lines, letters, text, UI, frame, ground shadow, backdrop glow, watermark or checkerboard. Genuine alpha zero outside the character and in every corner.",
+        "referenced_image_paths": [
+          "art/cards/B01.png",
+          "art/cards/B01-fan.png",
+          "art/icons/L01.png"
+        ],
+        "transparent_background": true
+      }
+    ]
+  },
+  {
+    "id": "bird-down",
+    "file": "art/world/bird-down.png",
+    "caption": "发条鸟收起蓝金色翅片，依旧踮着脚盯向左边。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/world/bird-down.png",
+        "prompt": "Use case: precise-object-edit. Use this existing isolated bird sprite as the sole edit target for the very next frame of an animation. Preserve the original SQUARE 1254 × 1254 canvas with a genuine TRANSPARENT PNG ALPHA background. Edit ONLY THE TWO WINGS. Exact same camera and registration. \nLower and fold both blue wings against the bird's sides. Remove the entire raised wing silhouette behind the head. Its far wing is now hidden by the body. From the existing circular brass hinge at the center, sweep the nearer wing DOWN and back to the right so that its three overlapping dark blue enamel feather plates outlined in gold rest FOLDED neatly along the flank, tips just above the tail. The round eye, beak, head, brass hinge, orange belly, gold collar, the golden winding key and both raised and planted feet stay EXACTLY STILL. No change in body proportions, pose or location. Keep the key clearly visible at the right of the body. Leave the SAME planted toe just above the bottom edge.\nCRUCIAL REGISTRATION: the top quarter of the image which used to contain the lifted wings is now COMPLETELY EMPTY transparent space. Do NOT recenter the bird vertically, do NOT zoom in or fill the space above the head. Head crown at 24 percent canvas height, black eye at 31 percent width and 35 percent height, brass shoulder pivot at 47 percent width and 52 percent height, one planted toe nearly touching the bottom edge like the original. Only wings move. Identical opaque buttery brushstrokes and colors. No other object, detached parts, letters, lines, graphics, shadow, halo or background. Fully clear alpha zero in every corner, between and around feet, and above head.",
+        "referenced_image_paths": [
+          "art/world/bird.png"
+        ],
+        "transparent_background": true
+      }
+    ]
+  },
+  {
+    "id": "salon",
+    "file": "art/world/salon.png",
+    "caption": "窗外的松树还覆着雪，壁炉旁的灯照着几本书和一小瓶白橙花。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/world/salon.png",
+        "prompt": "Use case: illustration-story. ONE NEW empty landscape background plate for a hand-painted fantasy game stage. Edge-to-edge WIDESCREEN LANDSCAPE canvas 16:9, the exact dimensions of image 1, 1670 × 941. Image 1 supplies canvas scale, painted texture, open floor and stage perspective ONLY. Image 2 supplies the lovely carved stone fireplace design and the color of firelight only. Image 3, the wall sconce. This is a new intimate INDOOR reading room. No characters, people or creatures.\nA warmly lived-in, small Gothic reading salon late at night. View the back wall straight on from across an empty dark rug. Just right of center, centered at 57 percent of the width, a carved limestone fireplace with a graceful trefoil arch and a modest, very inviting fire of two glowing logs. Its stone hearth sits along the back wall, above the clear floor. A single small brass reading lamp with a copper petal cap and amber glass like image 3 on the wall near the mantel. A short stack of old books with NO visible writing and one little vase with three white orange blossoms on the mantel. Light plays up the wood paneling. Behind, deep walnut built-in bookshelves, the occasional loose gilded stroke on binding leather. A small recessed narrow leaded window at the far LEFT sees the indigo snow and a few blue firs outside, restrained, darker than the fire. Deep bottle-green curtains. Warm timber beams recede overhead into velvet shadow. Only a hint of a cushioned window bench far left, all tucked back in shadow. A room where someone would curl up with a story.\nIMPORTANT STAGING. Across the entire lower 38 percent of the image is an expansive quiet EMPTY carpeted floor, level and horizontal, a simple dark midnight-teal and muted wine carpet, a little low contrast antique border near the outside edge only. A narrow copper pool of ember light in front of the fire. No objects at all on the floor. Shadows darken towards the bottom. Both flanks, especially around one third and two thirds of the frame at 80 percent height must remain spacious, dark and free of distracting details for later sprites. Most of the light and detail live near the fireplace and lamp. No foreground furniture or human shadows. \nVisibly hand-painted in the same storybook oil impasto with broad bristle marks, soft broken color, heavy opaque dabs of gold at the fire, luminous deep blue-black and dark brown. Gentle hush, no text, numerals, UI, backdrop frame, marker, character, human figures, cat, bird, blanket, cushions or chairs on the floor.",
+        "referenced_image_paths": [
+          "art/world/rehearsal.png",
+          "art/cards/R18.png",
+          "art/icons/U33.png"
+        ],
+        "transparent_background": false
+      }
+    ]
+  }
+]

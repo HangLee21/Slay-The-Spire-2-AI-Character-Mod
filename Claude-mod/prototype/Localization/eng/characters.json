@@ -1,0 +1,19 @@
+{
+  "CLAUDELADY-LADY_CLAUDE.title": "Lady Claude",
+  "CLAUDELADY-LADY_CLAUDE.shortTitle": "Claude",
+  "CLAUDELADY-LADY_CLAUDE.titleObject": "Lady Claude",
+  "CLAUDELADY-LADY_CLAUDE.description": "A lady who sets her watch a quarter slow.\nEach manual play adds a tick. The third arrives On Time.",
+  "CLAUDELADY-LADY_CLAUDE.possessiveAdjective": "her",
+  "CLAUDELADY-LADY_CLAUDE.pronounObject": "her",
+  "CLAUDELADY-LADY_CLAUDE.pronounPossessive": "hers",
+  "CLAUDELADY-LADY_CLAUDE.pronounSubject": "she",
+  "CLAUDELADY-LADY_CLAUDE.aromaPrinciple": "When the last trace of orange blossom fades, I listen for the knock.",
+  "CLAUDELADY-LADY_CLAUDE.goldMonologue": "Tea, cream, a dozen china cups… I'd better get one more.",
+  "CLAUDELADY-LADY_CLAUDE.eventDeathPrevention": "One moment. My guest hasn't arrived.",
+  "CLAUDELADY-LADY_CLAUDE.bestiaryQuote": "A bow goes right here. It really was wearing one.",
+  "CLAUDELADY-LADY_CLAUDE.banter.alive.endTurnPing": "Take your time. I'll set my watch back.",
+  "CLAUDELADY-LADY_CLAUDE.banter.dead.endTurnPing": "Save me a seat, would you?",
+  "CLAUDELADY-LADY_CLAUDE.cardsModifierDescription": "Lady Claude's cards now appear in rewards and shops.",
+  "CLAUDELADY-LADY_CLAUDE.cardsModifierTitle": "Lady Claude's Cards",
+  "CLAUDELADY-LADY_CLAUDE.unlockText": "Lady Claude is available when the mod is enabled."
+}

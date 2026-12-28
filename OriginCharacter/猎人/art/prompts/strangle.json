@@ -1,0 +1,20 @@
+{
+  "id": "STRANGLE",
+  "name": "紧勒",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "把食人花粗壮的茎当作脖颈，用两端绷紧的金绳画出逐圈收紧的力量。",
+  "alt": "长着獠牙的食人花仰头张开双颚，三圈金色绳索缠紧青绿色茎部，向画面两侧绷直。",
+  "refs": [
+    "art/ancient/wraith_form.png",
+    "art/cards/blade_of_ink.png"
+  ],
+  "prompt": "Use case: illustration-story. Paint ONE completely new, borderless, landscape 25:19 (near 4:3) fantasy card illustration. Full bleed to all four edges.\nBoth reference paintings are brushwork and silhouette references ONLY. No human or hunter in this entirely new picture. STRANGLE, a sinister botanical fable. An enormous predatory carnivorous plant recoils, caught in a tightening snare. Its single recognizable Venus flytrap flower head is a pair of crescent blue-green jaws gaping upward to the left, lined with a few large triangular pale-ivory thorn teeth along the lips, the mouth a mass of near-black purple with a streak of dark mauve inside. Give the jaws the striking silhouette of an open bear trap growing from a stem. The jade stem, thick and bowed like a neck, is visibly pinched in a waist by three tight turns of one continuous brilliant golden rope just below the gaping head. Show the winding rope really crushing inward and its two taut ends yanked out hard to the left and the right edges on a diagonal. Make that central constriction obvious, luminous and large enough to read across the room. A few angular leaves are thrown back. No other tendrils, no gore, no hands. Severe midnight ultramarine field, one swathe of cobalt, bright warm gold against dark turquoise, little detail. Let big rough shapes do the work. No extra flowers or scenery.\nHand-painted physical impasto oils, thick palette-knife ridges and bristly dry paint skipping across coarse ground. Large angular planes, a few emphatic strokes, deep quiet shadow shapes, powerful graphic silhouette and selective hard edges. Very legible at 250 by 190 pixels, with the key action well within the crop. No text, letters, logos, signatures, symbols, UI, frame, typography or collage. No photo, polished CGI, anime, glow bloom or micro-detail.",
+  "saved": "art/cards/strangle.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "no": "89",
+  "sha256": "2cdf90cd10c8e8bb4099c68778bc789e0b1ad4be089d163336756006a74b3a9a"
+}

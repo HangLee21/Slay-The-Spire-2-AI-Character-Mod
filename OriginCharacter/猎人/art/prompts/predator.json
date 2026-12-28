@@ -1,0 +1,18 @@
+{
+  "id": "PREDATOR",
+  "name": "猎杀者",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "让猎人的骨面倒映在猎物瞳孔里，刀尖与面具尖端夹出最后一线距离。",
+  "alt": "一只琥珀色的兽眼中映出戴绿兜帽和象牙骨面的猎人，银色波刃从左下逼近瞳孔。",
+  "refs": [
+    "art/cards/the_hunt.png",
+    "art/cards/strike_silent.png"
+  ],
+  "prompt": "Create a new standalone dark fantasy illustration about a predator glimpsed too late. Reference 1 defines the hunter's skull mask, green hood, swept white hair and coarse brushwork only. Reference 2 defines the wavy knife and how the paint catches at its edge only. Invent this completely different scene and angle.\n\nOne huge startled beast's eye occupies most of the frame, seen in extreme closeup. A tilted almond-shaped opening in dark Prussian blue and ink-black hide, eyelid thick and angular. One striking wide ochre-amber iris slashed in bold radial swipes of pumpkin and yellow around a huge near-black pupil. In that black pupil we see the small but unmistakable REFLECTION of an adult hooded huntress hurtling toward us head down, white hair thrown back in two streaks. Only her green hood, slender paired forked antlers, and long pointed ivory bird-skull mask coming directly head-on out of that darkness. Her face utterly hidden behind the mask. Give this little reflected skull hard black hollows, make its silhouette distinct. A single white scraped catchlight rides across the curve of the eye just to the right. In the near foreground the end of a very large wavy cold silver dagger sweeps up from the lower LEFT border, crossing just the lower lid with its point almost at the gold iris, before contact. This edge catches one stripe of icy blue. Hilt and hands out of frame. Suspense, stillness a fraction before the strike. No injury. No other eyes or faces, no separate figure outside the pupil, no ornament or intricate scales. Physical, abbreviated impasto oil sketch on black gesso. Very broad loaded square hog-bristle drag marks, broken dry edges, knife ridges of raised light paint only at the focal point. Leave half the picture in bold nearly black masses with visible directional brushwork. Very few large shapes, emphatic and legible at 250 by 190 pixels. No photorealism, soft blending, 3D gloss, gradients, light effects, gold dust, scattered flecks, tiny details or outlines. Edge-to-edge single landscape painting in 25:19 aspect ratio (approximately 1438 by 1094), opaque. No frame, writing, numbers, UI, emblem, signature or panels.",
+  "saved": "art/cards/predator.png",
+  "px": [
+    1438,
+    1093
+  ]
+}

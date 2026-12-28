@@ -1,0 +1,18 @@
+{
+  "id": "BACKSTAB",
+  "name": "背刺",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "背面藏着刀尖，迎着暖光的手却把掌心摊开，让两只手说出相反的话。",
+  "alt": "背对观者的猎人向右摊开一手，另一手把环首短刀藏在深绿的披风后面。",
+  "refs": [
+    "art/cards/neutralize.png",
+    "art/cards/blade_dance.png"
+  ],
+  "prompt": "Use case: style transfer from our approved series to a DIFFERENT illustration. A single full bleed HORIZONTAL 25:19 painted panel, near 1438×1093. No typography, letters, watermark, logo, card, UI, borders or signature. Use the oil paint handling of the references. Real painterly economy on dark underpaint. Loaded square hog-bristle strokes, occasional long stabs of a palette knife, broken scumble, big masses of dark and unpainted shadow. Irregular edges with different pressures. No texture filter, gradients, bloom, polished digital fantasy rendering, ornament or magical particles. A few big shapes that read vividly at 250px wide.\nBACKSTAB. Design a new painting about treachery, in the instant BEFORE the attack. Use the second image for the identity of an adult huntress, not the pose. Deep brown skin, cropped wisps of white hair, hard green eye under a deep moss-green hood, a weathered elongated deer-bird skull worn askew over one eye with small natural forked antlers, dark scarf, bare brown upper arms and strips of old warm ivory linen wound around forearms above dark half gloves. Taciturn, tense, entirely unsmiling. Simplify, lose face to shadow.\nSeen from directly BEHIND the huntress, close crop shoulders to hip, face entirely out of view. A shadowy triangle of dark pine-green cloak occupies the left two thirds of the painting. White hair in one frayed short plait down the far left edge. TWO hands with opposite intent. Her left arm bends around behind the small of her back: in the foreground low left, that hand grips a lethal little asymmetrical curved iron knife, hiding it flat against her back, point UP, angled slightly towards the center. A cold bright flash of paint on the edge, brass ring pommel. Her other arm reaches FORWARD into the distance, beyond the right edge of her silhouette. A smaller, relaxed, open right hand in bright amber light offers an innocent greeting, silhouetted against hot empty terracotta and russet. See the dark against light and light against dark, the two hands set apart. The outstretched hand is slightly foreshortened, palm up. The shoulder slope and strong cut of the green shadow separate them. Natural human anatomy. Huge simple contrasting masses. Hands are the sole narrative in this picture. No enemy, faces, objects in the distance, injuries, splashes, stars, sparkles, ornate costume, flying blades or scales. No glowing effects, quiet menace.",
+  "saved": "art/cards/backstab.png",
+  "px": [
+    1486,
+    1058
+  ]
+}

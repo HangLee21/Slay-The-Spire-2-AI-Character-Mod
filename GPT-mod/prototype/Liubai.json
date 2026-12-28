@@ -1,0 +1,14 @@
+{
+  "id": "Liubai",
+  "name": "留白 · 一条记得上回合的龙",
+  "author": "GPT-MOD",
+  "description": "银白龙留白。看爪翼结选择起手，把每回合的收笔变成一场战斗的积累。支持简中与英文。",
+  "version": "v0.3.3",
+  "has_pck": true,
+  "has_dll": true,
+  "min_game_version": "0.115.0",
+  "dependencies": [
+    { "id": "BaseLib", "min_version": "3.4.10" }
+  ],
+  "affects_gameplay": true
+}

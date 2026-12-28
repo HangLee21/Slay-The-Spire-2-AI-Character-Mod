@@ -1,0 +1,9 @@
+{
+  "id": "C08",
+  "file": "art/review/proof-02/C08.png",
+  "via": "built-in image_gen",
+  "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, 25:19 aspect (1438x1093). No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Reference for oil medium and lighting only; do not paint the watch. 'The second last sugar cube'. A cozy macro still life on a midnight-blue cloth. A small round open dark petrol-blue porcelain sugar bowl with a single tiny copper blossom motif and plain gold rim, NO LID anywhere. Clear overhead three-quarter angle so the bottom of the bowl is fully visible. EXACTLY TWO ivory sugar cubes. One rests alone at the bottom casting a warm small contact shadow. The second is suspended just above the rim, firmly clamped by the scalloped tips of one slender pair of silver sugar tongs entering from upper right; two tips pinch the opposite faces. Simple clear forms. A little crystalline impasto picks out the cube edges in warm window light. No humans or hand, NO lid, spills or additional tableware.",
+  "referenced_image_paths": [
+    "art/cards/B04.png"
+  ]
+}

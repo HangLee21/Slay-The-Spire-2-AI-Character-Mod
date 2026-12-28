@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#101522">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Cpath fill=%27%23f4d6a2%27 d=%27M2 22Q8 20 10 12Q12 4 23 2Q20 4 20 9Q15 10 14 15Q9 14 8 19Z%27/%3E%3C/svg%3E">
+<title>照影 · 留白能力图鉴</title>
+<style>
+:root{--ink:#f3f0f2;--gold:#f6d6a2;--soft:#bcc6d8;--ice:#b8e4e6;--line:#394156;--paper:#1a2133;--serif:"STKaiti","KaiTi","Songti SC","STSong","SimSun",serif}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--ink);background:radial-gradient(ellipse at 22% 0,#262938 0,transparent 58%),#101523;font:15px/1.55 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(94%,1284px);margin:auto;padding:24px 0 20px}
+header,.brand,.bar,.tabs,.pick,.part,.focus,.flags,.label,.quick,footer{display:flex;align-items:center}
+header,.bar,.focus,footer{justify-content:space-between}
+header{margin:0 0 21px;gap:8px}
+.brand{gap:13px}.brand>svg{width:51px;color:var(--gold)}
+h1,h2,p{margin:0}h1{font:600 31px/1.2 var(--serif);letter-spacing:.11em;white-space:nowrap}
+.brand span{font:16px/1.65 var(--serif);padding-left:16px;border-left:1px solid #515368;letter-spacing:.13em}
+small,footer{color:var(--soft);font-size:13px}
+a{color:var(--gold);text-underline-offset:6px;text-decoration:none}a:hover{text-decoration:underline}
+a svg{width:18px;vertical-align:middle;margin-left:2px}
+button,input,select{font:inherit;color:inherit;cursor:pointer}
+button,select{border:1px solid transparent;border-radius:9px;min-height:38px;background:none;padding:5px 12px;transition:background-color .13s,color .13s}
+button:hover,summary:hover{color:var(--ink);background:#2a354b}
+:focus-visible{outline:2px solid var(--ice);outline-offset:3px}button:disabled{cursor:default;opacity:.5}
+.layout{display:grid;grid-template-columns:minmax(0,1.16fr) minmax(478px,1fr);gap:clamp(24px,3.5vw,56px);align-items:start}
+.media{width:100%;max-width:min(100%,max(545px,calc((100svh - 224px)*1.146)));margin:0 auto}
+figure{margin:0;position:relative;isolation:isolate;border-radius:15px;overflow:hidden;background:#161f30;box-shadow:0 14px 36px #060a1459,0 0 0 1px #ffffff28}
+video{width:100%;aspect-ratio:784/684;display:block;cursor:pointer}
+#fault{position:absolute;inset:46% 6% auto;text-align:center;color:var(--gold)}
+.bar{gap:14px;margin:14px 0 10px}
+#toggle{min-width:87px;display:flex;justify-content:center;align-items:center;gap:7px;font-weight:600;color:#141a2b;background:var(--gold)}
+#toggle:hover{background:#ffe5bb}
+button svg{height:16px;display:block;fill:currentColor}
+input{appearance:none;height:31px;flex:1;min-width:30px;margin:0;background:linear-gradient(90deg,var(--ice) var(--played,0%),#404c65 var(--played,0%)) center/100% 4px no-repeat}
+input::-webkit-slider-thumb{appearance:none;width:14px;height:14px;background:#deefee;border-radius:50%;box-shadow:0 0 0 4px #94c7ce29}
+input::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#deefee;border:none}
+select{font-size:14px;border-color:var(--line);background:var(--paper);padding:5px 7px;min-width:77px}
+output{font-size:14px;color:var(--soft);font-variant-numeric:tabular-nums;min-width:63px;white-space:nowrap;text-align:center}
+.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+.quick button{color:var(--soft);border-top:2px solid var(--line);border-radius:0;padding:5px 0;letter-spacing:.075em}
+.quick i{font:italic 14px Georgia,serif;margin-right:9px;opacity:.79;letter-spacing:.01em}
+.quick button:hover{background:#e4dfea08;color:var(--ink)}
+.quick [aria-pressed=true]{color:var(--ice);border-top-color:currentColor;background:linear-gradient(#b6e2e716,transparent)}
+.quick button.warm{color:var(--gold)}.quick button.cool{color:var(--ice)}
+aside{min-width:0}
+.label{gap:13px}.label img{width:56px;height:56px;object-fit:contain;filter:drop-shadow(0 4px 8px #070a1766)}
+h2{font:600 32px/1.3 var(--serif);letter-spacing:.055em;color:var(--gold)}
+#mark{letter-spacing:.12em;font-size:13px;color:var(--soft)}
+#page{font:italic 18px Georgia,serif;align-self:flex-start;padding:7px 1px 0;color:#bec8da;letter-spacing:.06em}
+#note{margin:13px 0 9px;color:#e4e7ef;font-size:16px;line-height:1.7;min-height:3.4em}
+details{margin-bottom:19px}summary{color:var(--ice);cursor:pointer;width:fit-content;font-size:14px;letter-spacing:.055em;border-radius:4px}
+#more{font-size:14px;color:var(--soft);margin-top:7px;padding:6px 14px;border-left:2px solid #4c6070}
+#more p+p{margin-top:8px}#more b{color:#f3dbb7;font-weight:500;margin-right:10px}
+.tabs{gap:23px;border-bottom:1px solid var(--line);margin:0 0 13px}
+.tabs button{border-radius:0;border-bottom:2px solid transparent;margin-bottom:-1px;font-size:16px;padding:7px 3px;letter-spacing:.12em;color:var(--soft)}
+.tabs b{font:italic 15px Georgia,serif;letter-spacing:.02em;margin-left:8px}
+.tabs [aria-pressed=true]{color:var(--gold);border-bottom-color:var(--gold)}
+#list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.pick{gap:8px;min-width:0;text-align:left;border:1px solid #373e50;border-radius:8px;font-size:15px;line-height:1.35;white-space:nowrap;color:#d8deea;background:#1d25379c;padding:6px 9px}
+.pick[aria-pressed=true]{color:var(--gold);background:linear-gradient(103deg,#514038ca,#332d33);border-color:#c4a477}
+.pick:hover{background-color:#2b364e;border-color:#778099}
+.pick img{width:32px;height:32px;object-fit:contain}
+.part{height:35px;justify-content:center}
+.part img{width:30px;height:30px;filter:drop-shadow(1px 1px 1px #151826)}
+.part img+img{margin-left:-6px}
+.mix .pick{flex-direction:column;padding:11px 4px;gap:6px}
+footer{margin-top:19px;border-top:1px solid var(--line);padding:13px 0 6px;gap:18px}
+@media(max-height:805px) and (min-width:977px){
+ main{padding-top:13px}header{margin-bottom:13px}.brand>svg{width:43px}
+ #list{gap:5px}.pick{padding:4px 7px}details{margin-bottom:11px}
+ #note{font-size:15px;margin:9px 0 5px}footer{margin-top:9px}
+}
+@media(max-width:1120px){.layout{gap:23px;grid-template-columns:minmax(0,1fr) minmax(450px,1fr)}#list{gap:5px}.pick{padding:5px 6px;gap:6px;font-size:14px}.bar{gap:9px}}
+@media(max-width:976px){main{width:min(93%,720px);padding-top:17px}.layout{display:flex;flex-direction:column;gap:13px}.media{max-width:600px}aside{width:100%}
+.label img{width:45px;height:45px}h2{font-size:26px}
+#note{min-height:0;font-size:15px;margin:6px 0}details{margin-bottom:6px}header{margin-bottom:14px}footer{flex-wrap:wrap;gap:6px}}
+@media(max-width:600px){
+ .brand{gap:8px}.brand>svg{width:36px}h1{font-size:25px}.brand span{padding-left:10px;font-size:14px}a{font-size:14px}.wide{display:none}
+ #page{font-size:15px}#list{grid-template-columns:repeat(3,minmax(0,1fr))}.pick{font-size:13px;gap:3px;justify-content:center}.pick img{width:25px;height:25px}
+ .bar{gap:8px;margin:10px 0 6px}#toggle{min-width:72px;padding:4px 8px;font-size:14px}.quick i{font-size:13px;margin-right:4px}
+ .quick button{font-size:14px}.tabs{margin-bottom:9px}select{min-width:66px;font-size:13px;padding:4px}output{font-size:13px;min-width:56px}footer{margin-top:15px}
+}
+@media(max-width:377px){.brand>svg{display:none}#list{grid-template-columns:repeat(2,minmax(0,1fr))}.quick i{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="brand"><svg aria-hidden="true" viewBox="0 0 58 46" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.55"><path d="M14 25A16 16 0 0 1 44 12L14 25ZM45 18A16 16 0 0 1 16 31L45 18Z" fill="#efd09421"/><path d="M3 36C16 25 31 19 55 9M4 41Q10 39 17 39M34 6L37 2M9 16L6 14"/><path d="M49 29L50 34L54 35L50 36L49 41L48 36L44 35L48 34Z" fill="currentColor" stroke="none"/></svg>
+<h1>照影</h1><span><span class="wide" style="border:0;padding:0">留白　·　</span>能力图鉴</span></div>
+<a href="照影对照.html"><span class="wide">白虹贯日与</span>新旧对照 <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10H17M11 4L17 10L11 16"/></svg></a>
+</header>
+<div class="layout">
+<section class="media" aria-label="四秒近景">
+<figure><video muted loop playsinline preload="auto" aria-label="能力演示"></video><div id="fault" role="status"></div></figure>
+<div class="bar">
+<button id="toggle" title="播放或暂停"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 2L18 10L4 18Z"/></svg><span>播放</span></button>
+<input type="range" aria-label="定位到指定帧" min="0" max="239" step="1" value="0">
+<output aria-live="off">第 1 帧</output>
+<select aria-label="播放速度"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option></select>
+</div>
+<div class="quick" role="group" aria-label="暂停看细节"></div>
+</section>
+<aside aria-label="效果选择">
+<div aria-live="polite">
+<div class="focus">
+<div class="label"><img id="icon" alt=""><div><h2></h2><div id="mark"></div></div></div>
+<span id="page"></span>
+</div>
+<p id="note"></p>
+</div>
+<details><summary>查看牌面效果</summary><div id="more"></div></details>
+<div class="tabs" role="group" aria-label="分别查看单卡与组合"><button aria-pressed="true">单卡<b>19</b></button><button aria-pressed="false">合开<b>9</b></button></div>
+<div id="list" role="group" aria-label="选择要看的能力"></div>
+</aside>
+</div>
+<footer><span>每段 4 秒，结尾演示退场。对局中，能力持续多久，景物就保留多久。</span><span>空格播放或暂停　·　左右键逐帧　·　离线录制 60 帧 / 秒</span></footer>
+</main>
+<script type="application/json" id="data">___PAGES___</script>
+<script>
+"use strict";
+const $=s=>document.querySelector(s);
+const {items,cards}=JSON.parse($("#data").textContent);
+$("#data").remove();
+const vid=$("video"), slider=$("input"), speed=$("select"), playBtn=$("#toggle");
+const tabs=[...document.querySelectorAll(".tabs button")], list=$("#list"), panel=$(".quick");
+const last=[0,19], picture=id=>"data:image/png;base64,"+cards[id].pic;
+const selected=(el,flag)=>el.setAttribute("aria-pressed",String(flag));
+const make=(name,txt)=>{const e=document.createElement(name);if(txt!==undefined)e.textContent=txt;return e};
+const limit=n=>Math.max(0,Math.min(239,Math.floor(n)));
+const current=()=>limit(vid.currentTime*60+.00001);
+let active=-1,frame=0,token=0,loop=0,want=!matchMedia("(prefers-reduced-motion: reduce)").matches;
+vid.muted=true;
+function show(n){
+ frame=limit(n);
+ slider.value=frame;
+ slider.style.setProperty("--played",(frame/239*100)+"%");
+ $("output").value="第 "+(frame+1)+" 帧";
+ slider.setAttribute("aria-valuetext","第 "+(frame+1)+" 帧，共 240 帧");
+ for(const b of panel.children)selected(b,Number(b.dataset.frame)===frame);
+}
+function state(playing){
+ $("#toggle path").setAttribute("d",playing?"M4 2H8V18H4ZM12 2H16V18H12Z":"M4 2L18 10L4 18Z");
+ $("#toggle span").textContent=playing?"暂停":"播放";
+}
+function stop(){
+ token++;cancelAnimationFrame(loop);vid.pause();state(false);
+}
+function go(n){
+ stop();want=false;show(n);
+ if(vid.readyState>=1)vid.currentTime=(frame+.35)/60;
+}
+function refresh(){
+ if(vid.paused)return;
+ const f=current();if(f!==frame)show(f);
+ loop=requestAnimationFrame(refresh);
+}
+async function play(){
+ want=true;
+ if(vid.readyState<1)return;
+ const id=++token;
+ vid.playbackRate=+speed.value;
+ state(true);
+ try{
+  await vid.play();
+  if(id===token){cancelAnimationFrame(loop);refresh()}
+ }catch(e){if(id===token)go(79)}
+}
+function toggle(){if(vid.paused)play();else go(current())}
+function choose(i){
+ const item=items[i],single=item.codes.length===1,first=item.codes[0],card=cards[first];
+ const code=item.codes.includes("R26")?"R26":first;
+ const group=single?0:1;
+ if(active===i){go(0);play();return}
+ stop();last[group]=active=i;
+ $("#fault").textContent="";
+ for(const b of list.children)selected(b,Number(b.dataset.id)===i);
+ $("#icon").src=picture(code);
+ $("h2").textContent=item.title;
+ $("#mark").textContent=single?card.cost+" 费　·　"+card.rarity+"能力"+(first==="M04"?"　·　多人":""):item.codes.length+" 张能力"+(item.index===21?"　·　压力测试":"同时生效");
+ $("#page").textContent=String(i+1).padStart(2,"0")+" / 28";
+ $("#note").textContent=item.note;
+ $("details").open=false;
+ $("summary").textContent=single?"查看牌面效果":"查看组合中的牌";
+ $("#more").replaceChildren(...item.codes.map(id=>{
+  const c=cards[id],p=make("p");p.append(make("b",c.name),c.text);return p;
+ }));
+ const breaks=item.live?[[79,"常驻",""],[106,"续写","warm"],[174,"转意","cool"]]:[[29,"初显",""],[79,"常驻",""],[222,"退场",""]];
+ panel.replaceChildren(...breaks.map(([n,label,color])=>{
+  const b=make("button");b.className=color;
+  b.append(make("i",(n/60).toFixed(2)+"s"),label);
+  b.dataset.frame=n;b.onclick=()=>go(n);return b;
+ }));
+ show(want?0:79);
+ vid.setAttribute("aria-label",item.title+"的近景演示");
+ vid.src=item.source;
+}
+function group(g){
+ tabs.forEach((b,n)=>selected(b,n===g));
+ list.className=g?"mix":"";
+ list.replaceChildren(...items.slice(g?19:0,g?28:19).map((item,j)=>{
+  const idx=j+(g?19:0),b=make("button");
+  b.className="pick";b.dataset.id=idx;
+  b.title=g?item.codes.map(id=>cards[id].name).join("、"):item.note;
+  const row=g?make("span"):b;
+  if(g)row.className="part";
+  const order=item.codes.slice().sort((a,b)=>Number(b==="R26")-Number(a==="R26"));
+  for(const id of order.slice(0,3)){const img=make("img");img.src=picture(id);img.alt="";row.append(img)}
+  if(g)b.append(row);
+  b.append(item.title);
+  b.onclick=()=>{
+   choose(idx);
+   if($("figure").getBoundingClientRect().top<-40)$("figure").scrollIntoView({block:"start"});
+  };
+  return b;
+ }));
+ choose(last[g]);
+}
+vid.addEventListener("loadedmetadata",()=>{
+ if(vid.readyState<1)return;
+ vid.playbackRate=+speed.value;
+ if(want)play();else go(frame);
+});
+vid.addEventListener("error",()=>{
+ if(!vid.error)return;stop();
+ $("#fault").textContent="无法解码近景。请使用支持 H.264 的浏览器打开。";
+});
+speed.onchange=()=>vid.playbackRate=+speed.value;
+slider.oninput=()=>go(+slider.value);
+playBtn.onclick=vid.onclick=toggle;
+tabs.forEach((b,i)=>b.onclick=()=>{if(b.getAttribute("aria-pressed")!=="true")group(i)});
+window.addEventListener("keydown",e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey||e.target.matches("select"))return;
+ if(e.code==="Space"&&!e.target.matches("button,summary")){e.preventDefault();if(!e.repeat)toggle()}
+ else if(e.key==="ArrowLeft"||e.key==="ArrowRight"){
+  e.preventDefault();go((vid.paused?frame:current())+(e.key==="ArrowLeft"?-1:1));
+ }
+});
+document.addEventListener("visibilitychange",()=>{if(document.hidden&&!vid.paused)go(current())});
+group(0);
+</script>
+</body>
+</html>

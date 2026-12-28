@@ -1,0 +1,1170 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>留白 · 卡面集 v0.3.3</title>
+<style>:root {
+  --ink:#342746;
+  --dim:#6f637e;
+  --purple:#664797;
+  --deep:#4c3475;
+  --violet:#8a69b3;
+  --haze:#efe8fa;
+  --snow:#fff;
+  --wash:#fbfafd;
+  --edge:#ddd5e7;
+  --aqua:#186e70;
+  --ice:#dff5f1;
+  --shadow:0 6px 20px rgb(55 32 83 / .055);
+  --song:"STZhongsong","Songti SC","SimSun",serif;
+  --ui:"Microsoft YaHei UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+}
+* {box-sizing:border-box}
+body {margin:0;min-height:100vh;background:linear-gradient(#f3effa 0,#f8f6fc 370px,#f8f6fc);color:var(--ink);font:15px/1.6 var(--ui);font-variant-numeric:tabular-nums;-webkit-text-size-adjust:100%}
+body:has(dialog[open]) {overflow:hidden}
+[hidden] {display:none!important}
+.icons {position:absolute;inset:0 0 auto auto;width:0;height:0;overflow:hidden}
+.ico {width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;flex-shrink:0}
+h1,h2,h3,p,figure {margin:0}
+h1,h2,h3 {line-height:1.35}
+h1,h2 {font-family:var(--song);letter-spacing:.055em}
+h2 {font-size:25px}
+h3 {font-size:17px}
+button,select,input,a {font:inherit;color:inherit;max-width:100%;min-width:0;-webkit-tap-highlight-color:transparent}
+button,select,a,label.switch {cursor:pointer;touch-action:manipulation}
+a {text-decoration:none}
+button,select,input {min-height:39px;padding:7px 14px;border:1px solid var(--edge);border-radius:9px;background:#fff;line-height:1.3}
+button,a {display:inline-flex;align-items:center;justify-content:center;gap:7px;appearance:none;text-align:center}
+button {transition:background .15s,color .15s,border-color .15s}
+button:disabled {cursor:default;opacity:.5}
+button.primary,.group button[aria-pressed="true"] {color:#fff;background:var(--purple);border-color:var(--purple)}
+button.quiet,a.manual {color:var(--purple);background:transparent;border-color:transparent}
+button.secondary {background:var(--haze);border-color:transparent;color:var(--deep)}
+button.soft {min-height:35px;padding:6px 10px;font-size:14px}
+button.icon {width:37px;min-height:37px;padding:6px}
+:focus-visible {outline:3px solid #a187c9;outline-offset:3px}
+:focus:not(:focus-visible) {outline:none}
+small,.subtle {color:var(--dim);font-size:13px}
+b,strong {font-weight:650}
+.grid,.rail,.shell,.stack,.slab,.view-main,.card-main,.pair-column,.quiz,.viewer-side,.artboard,.grid-entry {min-width:0}
+.shell {width:min(1376px,calc(100% - 86px));margin-inline:auto}
+header {background:rgb(255 255 255 / .93);border-bottom:1px solid #e6dfef}
+.top,.identity,nav,.rail,.group,.spring,.switch,.inventory,.meta,.deck-gem,.empty,.table-title,.label,.notes-title {display:flex;align-items:center}
+.top {min-height:82px;justify-content:space-between;gap:24px}
+.identity {gap:13px;color:var(--deep)}
+.home {gap:inherit;border-radius:6px}
+.home .ico {width:16px;height:16px;color:var(--purple);margin-left:-.18em}
+.crest {width:53px;height:45px;color:var(--purple)}
+h1 {font-size:29px;white-space:nowrap}
+h1 span {margin-left:2px;padding-left:14px;border-left:1px solid #cbbdda;vertical-align:.12em;font:500 16px/1 var(--ui);letter-spacing:.16em;color:var(--dim)}
+nav {align-self:stretch;gap:12px}
+nav button {position:relative;align-self:stretch;border:0;border-radius:0;background:none;padding:0 19px;font-weight:600;color:var(--dim);white-space:nowrap}
+nav button[aria-current="page"] {color:var(--purple)}
+nav button[aria-current="page"]::after {content:"";position:absolute;bottom:0;left:12px;right:12px;border-radius:9px;height:3px;background:var(--purple)}
+.library {display:flex;align-items:center;gap:clamp(14px,1.7vw,24px);white-space:nowrap}
+a.manual {padding:8px 0;font-size:14px}
+a.manual .ico {width:16px;height:16px}
+main {padding-top:27px}
+.rail {gap:12px;flex-wrap:wrap}
+.rail > * {min-width:0}
+.rail.end {justify-content:flex-end}
+.rail.split {justify-content:space-between}
+.spring {flex:1 1 0}
+.group {padding:3px;background:#fff;border:1px solid var(--edge);border-radius:11px;gap:2px;max-width:100%}
+.group button {flex:1 0 auto;min-height:33px;padding:6px 14px;background:transparent;border:0;color:var(--dim);font-size:14px;border-radius:8px}
+.group .ico {width:16px;height:16px}
+.find {display:flex;align-items:center;gap:9px;width:clamp(234px,23vw,330px);height:41px;background:#fff;border:1px solid var(--edge);border-radius:11px;padding:0 11px;color:#81748f}
+.find:focus-within {border-color:#9b7cbd;box-shadow:0 0 0 3px #eadff8}
+.find input {flex:1;width:100%;background:none;color:var(--ink);border:0;padding:0;font-size:14px;outline:none}
+.find input::placeholder {color:#82788d}
+#more {padding:7px 12px;min-height:41px;border-radius:11px;font-size:14px}
+#more[aria-expanded="true"] {color:var(--deep);background:#eee8f8;border-color:#bfaad9}
+#activeFilters:empty {display:none}
+#extra {margin-top:13px}
+#extra select {min-width:125px;font-size:14px;background:#fff}
+.results {justify-content:space-between;margin:20px 0 18px}
+.inventory {font-size:14px;color:var(--dim);gap:8px}
+.inventory b {font-family:Georgia,serif;font-size:21px;color:var(--deep);line-height:1}
+.inventory em {font-style:normal;color:#bdb1cf}
+.new-card {margin-left:6px;gap:3px;font-size:13px;color:var(--purple);padding:3px 8px 3px 11px;background:var(--haze);border-radius:14px}
+.new-card:hover {color:var(--deep);background:#e4d9f7}
+.new-card .ico {width:14px;height:14px}
+.switch {gap:7px;font-size:14px;color:var(--dim);white-space:nowrap;position:relative;user-select:none}
+.switch input {appearance:none;position:absolute;z-index:1;inset:0 auto auto 0;width:32px;height:20px;min-height:0;opacity:0;padding:0;margin:0;cursor:pointer}
+.switch span {position:relative;display:block;width:31px;height:18px;border-radius:15px;background:#ccc3da;flex-shrink:0}
+.switch span::after {content:"";position:absolute;width:12px;height:12px;top:3px;left:3px;background:#fff;border-radius:50%;box-shadow:0 1px 3px rgb(53 32 72 / .19);transition:transform .15s}
+.switch input:focus-visible + span {outline:3px solid #a187c9;outline-offset:3px}
+.switch input:checked + span {background:var(--purple)}
+.switch input:checked + span::after {transform:translateX(13px)}
+.switch:has(:checked) {color:var(--deep)}
+.toggles {gap:21px}
+.grid {display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:27px 22px;align-items:stretch}
+.grid.sparse {grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),302px));justify-content:center}
+.grid.sparse:has(>article:only-child) {grid-template-columns:minmax(0,375px)}
+.grid.sparse:has(>article:only-child) .deck-name {font-size:20px}
+.grid.sparse:has(>article:only-child) .deck-gem {width:28px;height:28px;font-size:18px}
+.grid.sparse:has(>article:only-child) .deck-head {min-height:42px;grid-template-columns:30px minmax(0,1fr) 30px}
+.grid.sparse:has(>article:only-child) .effect {font-size:16px}
+.grid-entry {position:relative;display:flex;flex-direction:column}
+.card-main {display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;height:100%;width:100%;padding:0;border:none;border-radius:20px 20px 15px 15px;background:none;text-align:initial;position:relative;transition:transform .16s,box-shadow .16s}
+.card-main:focus-visible {outline-offset:5px}
+.covered .card-main {
+  background:linear-gradient(140deg,#fcfaff 0%,#b7a4d3 35%,#f9f6ff 60%,#b8a1d4);
+  border:1.3px solid #654887;
+  box-shadow:0 4px 0 #c7b8db,0 5px 0 #9985b3,0 11px 16px rgb(65 42 93 / .09);
+  padding:4px 5px 5px;
+}
+.deck-head {display:grid;grid-template-columns:33px minmax(0,1fr) 33px;align-items:center;gap:1px;padding:3px 6px 4px;min-height:45px;background:linear-gradient(104deg,#4f366f 0,#765095 45%,#50346e);border:1px solid #4d326b;border-radius:15px 15px 0 0;position:relative;color:white}
+.deck-head::after {content:"";position:absolute;left:5px;right:5px;bottom:1px;height:1px;background:linear-gradient(90deg,transparent,#ede1fb,transparent)}
+.deck-name {position:relative;text-align:center;font:700 clamp(17px,1.36vw,21px)/1.2 var(--song);letter-spacing:.05em;text-shadow:0 1px 2px #2e1f44;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:4px}
+.deck-name::before,.deck-name::after {content:"";display:block;width:5px;height:5px;transform:rotate(45deg);border:1px solid #ccb8df;flex-shrink:0;margin:0 4px}
+.deck-name.long::before,.deck-name.long::after {display:none}
+.is-up .deck-name {color:#c8fff2}
+.deck-gem {justify-content:center;width:32px;height:32px;position:relative;color:#4d376c;font:700 21px/1 Georgia,serif;background:radial-gradient(ellipse at 38% 20%,#fff 10%,#ebe2f8 48%,#c4b2df 100%);border:1.3px solid #faf4ff;box-shadow:0 0 0 1px #38214e,0 0 0 2px #ad91c9;border-radius:50% 50% 49% 49%}
+.is-up .deck-gem {color:#145d60;background:radial-gradient(ellipse at 38% 20%,#fff,#b8ebe4);box-shadow:0 0 0 1px #35244f,0 0 0 2px #8fbeba}
+.add {position:absolute;top:11px;right:11px;z-index:1;min-height:30px;width:30px;border:1px solid transparent;background:transparent;padding:3px;color:#eee5f9;border-radius:8px}
+.add .ico {width:17px;height:17px}
+.add[aria-pressed="true"] {background:#f2e7ff;color:var(--purple)}
+.art {display:block;position:relative;aspect-ratio:25/19;overflow:hidden;background:#faf9fc;flex:0 0 auto;width:100%}
+.art img {display:block;width:100%;height:100%;object-fit:contain;background:transparent}
+.missing {display:flex;align-items:center;justify-content:center;flex-direction:column;color:#81748e;background:#f4f1f8;gap:4px;min-height:50px;text-align:center;font-size:14px}
+.missing .id {font:500 12px/1.3 Consolas,monospace;letter-spacing:.05em}
+.missing strong {font-weight:600;font-size:15px;letter-spacing:.06em;color:#70617f}
+.sketch-note {padding:1px 13px;font-size:13px;color:#71647e;letter-spacing:.02em;text-wrap:balance;line-height:1.5}
+.missing .id {margin-left:3px}
+.card-text {display:flex;flex-direction:column;align-items:center;flex:1;position:relative;background:linear-gradient(#fff 20%,#fcfafd);box-shadow:inset 0 0 0 1px #c5b6d6;border-radius:0 0 11px 11px;padding:0 14px 15px;min-height:111px}
+.meta {justify-content:center;font-size:13px;color:var(--purple);gap:6px;width:100%;line-height:1.2;font-weight:600;min-height:32px;padding-top:4px}
+.meta .ico {width:15px;height:15px;stroke-width:2;margin-right:-2px}
+.meta::before,.meta::after {content:"";height:1px;max-width:38px;flex:1;background:linear-gradient(90deg,transparent,#bcaccf)}
+.meta::after {transform:rotate(180deg)}
+.meta .rarity {font-size:12px;font-weight:400;padding-left:7px;border-left:1px solid #d6cae2;line-height:1.07}
+.effect {display:block;padding:3px 0 4px;text-align:center;margin:auto 0;color:#342842;font-size:15px;line-height:1.56;overflow-wrap:anywhere;text-wrap:balance}
+.effect.long {font-size:14px}
+.effect b {color:var(--deep)}
+.phrase,.effect b,.textbox b {white-space:nowrap}
+.is-up .effect b,.is-up .meta {color:var(--aqua)}
+.card-tip {height:14px;display:flex;justify-content:center;align-items:center;position:absolute;bottom:0;left:0;width:100%;color:#967eb5}
+.card-tip svg {width:27px;height:12px}
+.unpainted .deck-head {background:linear-gradient(110deg,#76638c,#88739d,#725f8a);border-color:#735c89}
+.unpainted .card-main {box-shadow:0 3px 0 #d4c9e3,0 4px 0 #b8a8ce;border-color:#9886ab}
+.unpainted .card-text {background:#fdfcfe}
+.naked .card-main {border-radius:0;box-shadow:var(--shadow);background:none;overflow:visible}
+.naked .unpainted .card-main {box-shadow:none;background:#efebf4}
+.naked .art.missing {border:1px dashed #c8bcd6}
+.naked .add {display:none}
+.naked .grid-entry,.naked .card-main {align-self:start}
+.naked .grid-entry.is-selected {outline:3px solid var(--purple);outline-offset:3px}
+.empty {grid-column:1/-1;flex-direction:column;justify-content:center;gap:12px;padding:38px 20px;text-align:center;border:1px dashed #cebfdf;border-radius:14px;color:var(--dim)}
+.empty h3 {color:var(--ink)}
+footer {display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--dim);margin:40px 0 22px;border-top:1px solid var(--edge);padding-top:16px}
+body:has(#tray:not([hidden])) footer {margin-bottom:98px}
+#tray {display:flex;align-items:center;justify-content:center;gap:8px;position:fixed;bottom:16px;left:50%;transform:translateX(-50%);z-index:6;width:max-content;max-width:calc(100vw - 30px);padding:9px 11px 9px 16px;border:1px solid #cbb9e2;background:#fffeffff;border-radius:16px;box-shadow:0 6px 32px #2e1a5333;font-size:14px}
+#tray .summary {white-space:nowrap;color:var(--dim)}
+#tray .selected {font-weight:600;color:var(--deep)}
+#notice {position:fixed;bottom:85px;left:50%;transform:translateX(-50%);width:max-content;max-width:90%;z-index:7;padding:8px 18px;background:#48335e;color:#fff;border-radius:12px;box-shadow:var(--shadow);font-size:14px}
+#notice:empty {display:none}
+
+.slab {background:#fff;border:1px solid var(--edge);border-radius:18px;box-shadow:var(--shadow);padding:22px}
+.stack {display:grid;gap:18px}
+.table-title {justify-content:space-between;flex-wrap:wrap;gap:15px;margin:2px 0 22px}
+.table-title p {margin-top:6px;font-size:14px;color:var(--dim)}
+.sizes,.controls {align-items:center;display:flex;gap:12px;flex-wrap:wrap}
+.controls {justify-content:space-between}
+.controls .group {background:var(--wash)}
+.controls button {font-size:14px}
+.sizes .group button {padding:5px 10px;font-size:14px;min-width:51px}
+.mini-grid {display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,var(--sz)),1fr));gap:19px 11px;padding-top:22px}
+.mini-grid button {display:flex;flex-direction:column;align-items:center;justify-content:flex-start;width:var(--sz);max-width:100%;justify-self:center;padding:0;border:0;background:none;gap:5px;border-radius:4px}
+.mini-grid .caption {font-size:13px;max-width:100%;line-height:1.32;padding:3px 0;overflow-wrap:anywhere;color:var(--dim);min-height:1.5em}
+.mini-grid button.show .caption {font-weight:600;color:var(--deep)}
+#small.gray img,#compare.gray img {filter:grayscale(1)}
+.quiz {display:grid;grid-template-columns:minmax(220px,.8fr) minmax(270px,1fr);gap:30px;align-items:center;padding:23px 7px 8px}
+.quizfigure {display:grid;align-content:center;justify-items:center;min-height:305px;border-radius:14px;background:#f6f3f9;gap:18px;padding:24px;border:1px solid #ede8f2}
+.art.pin {width:var(--sz);max-width:100%}
+.answers {display:grid;grid-template-columns:1fr 1fr;gap:11px;margin:16px 0}
+.answers button {min-height:56px;justify-content:flex-start;text-align:left;padding:9px;line-height:1.4;font-size:16px;font-weight:600}
+.letter {font:600 14px/26px Georgia,serif;background:var(--haze);width:26px;border-radius:7px;text-align:center;flex-shrink:0;color:var(--purple)}
+.answers button:disabled {opacity:1;color:#71657f}
+.answers button.correct:disabled {color:#0e5c61;background:#e3f7f2;border-color:#a3d4c9}
+.answers button.correct .letter {color:#fff;background:var(--aqua)}
+.answers button.wrong:disabled {color:#774653;background:#fff0f3;border-color:#ebc3cc}
+.answers button.wrong .letter {color:#fff;background:#9a5a6e}
+.feedback {padding:8px 0;font-weight:600;line-height:1.7;color:var(--deep)}
+.quiz .numbers {font-size:14px;color:var(--dim);margin-bottom:9px}
+.quiz .next {min-width:105px}
+.record {display:grid;grid-template-columns:minmax(170px,1fr) minmax(120px,1fr) max-content;gap:14px;align-items:center;border-top:1px solid var(--edge);padding:14px 0}
+.record:first-child {border-top:none}
+.record .art {width:80px;flex-shrink:0}
+.record strong {font-size:16px}
+.record .col {display:grid;gap:3px}
+.plan {background:#f9f7fb;border-radius:10px;padding:10px 12px;line-height:1.55}
+.plan summary {cursor:pointer;color:var(--deep);font-size:14px;font-weight:600}
+.plan .parts {background:transparent;border-left:0;padding:7px 0 1px}
+.plan .parts h3 {display:none}
+.shy {font-size:14px;color:var(--dim);line-height:1.55}
+.range {font-size:14px}
+.slate {display:grid;grid-template-columns:1fr max-content;align-items:center;gap:8px;margin-top:7px}
+.slate strong {color:var(--deep)}
+.quizfigure:focus-visible {outline:2px solid var(--purple)}
+#small .noticebox {padding:12px 15px;border:1px solid var(--edge);background:var(--wash);border-radius:10px;margin-top:15px;font-size:14px;color:var(--dim)}
+.good {color:var(--aqua)}
+.choose {width:min(100%,380px)}
+.pair-pick {display:grid;grid-template-columns:minmax(0,1fr) 46px minmax(0,1fr);align-items:center;gap:10px;margin:22px 0 16px}
+.pair-pick select {width:100%;background:#fff;min-height:42px}
+.pair-pick button {justify-self:center}
+.pair-row {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:18px 22px}
+.pair-column {display:grid;gap:13px}
+.big-art {padding:0;border:none;width:100%;border-radius:0;display:block;position:relative;background:none}
+.big-art .zoom {display:flex;position:absolute;bottom:8px;right:8px;padding:5px;border-radius:7px;background:rgb(255 255 255/.91);opacity:0;color:var(--deep)}
+.big-art:hover .zoom,.big-art:focus-visible .zoom {opacity:1}
+.pin-panel {display:grid;justify-items:center;gap:8px;background:#f8f6fb;padding:14px;border-radius:9px}
+.pin-panel .art,.pin-panel .big-art {width:var(--sz);max-width:100%}
+.pin-panel small {text-align:center}
+.parts {padding:11px 14px;border-left:2px solid #bca8d7;background:#faf8fd;font-size:14px}
+.parts p {margin-top:6px}
+.parts h3 {font-size:15px;color:var(--deep)}
+.parts b {font-weight:600;color:var(--deep)}
+p.note {font-size:14px;color:var(--dim);margin-top:13px}
+.preset-pairs {margin-top:18px;border-top:1px solid var(--edge);padding-top:18px;gap:9px}
+.preset-pairs .soft {max-width:100%;flex-wrap:wrap}
+dialog {border:1px solid #d7cce6;border-radius:20px;width:min(1180px,calc(100vw - 42px));max-height:calc(100dvh - 38px);padding:0;background:#fff;color:var(--ink);box-shadow:0 20px 100px #26143850;overscroll-behavior:contain}
+dialog::backdrop {background:rgb(35 25 54/.72);backdrop-filter:blur(4px)}
+.viewer-shell {padding:19px 22px 22px}
+.viewer-head {display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-bottom:15px}
+.viewer-head h2 {font-size:23px;display:flex;align-items:center;gap:10px}
+.viewer-head .deck-gem {width:31px;height:31px;font-size:19px}
+.viewer-head .visual-picker button {width:auto;min-height:39px;padding:4px 12px 4px 8px;gap:6px;white-space:nowrap}
+.visual-picker img {width:34px;height:32px;object-fit:contain;border-radius:5px}
+.visual-picker img[data-extra="badge"] {filter:drop-shadow(0 1px 2px #42305740)}
+.viewer-main {display:grid;grid-template-columns:minmax(0,2fr) minmax(278px,.95fr);gap:23px}
+.view-main {display:flex;align-items:center;justify-content:center;border-radius:9px;overflow:hidden;background:#f8f6fb}
+.view-main .art img {object-fit:contain}
+.view-main .big-art {flex-shrink:1}
+.view-main .art.portrait {background:#f8f6fb}
+dialog:not(.solo) .view-main .art.portrait {aspect-ratio:auto;height:clamp(240px,62dvh,640px)}
+.view-main .art.badge {background:radial-gradient(ellipse at center,#fff 20%,#f8f6fb 77%)}
+.view-main .art.badge img {padding:clamp(7px,2vmin,20px);filter:drop-shadow(0 5px 7px #37205325)}
+.viewer-side {display:flex;flex-direction:column;gap:15px;align-self:start;padding:6px 4px}
+.viewer-side .label {gap:7px;flex-wrap:wrap;color:var(--dim);font-size:14px}
+.label .tag {font-size:13px;color:var(--purple);background:var(--haze);padding:3px 9px;border-radius:5px}
+.try-card {gap:5px;margin-left:auto;background:var(--haze);padding:6px 9px;min-height:35px;color:var(--deep);border-radius:9px;font-weight:600}
+.try-card .ico {width:15px;height:15px}
+.textbox {padding:13px 15px;background:#f6f3fb;border-radius:11px}
+.textbox span {color:var(--dim);font-size:13px;display:block;margin-bottom:5px}
+.textbox p {font-size:16px;line-height:1.72}
+.textbox.promo {background:#edf8f6}
+.textbox.promo span,.textbox.promo b {color:var(--aqua)}
+.side-roles {color:var(--purple);font-weight:600;font-size:14px;display:flex;align-items:center;gap:6px}
+.small-link {padding:2px 6px;min-height:auto;border:0;background:none;color:var(--purple);font-size:14px}
+.viewer-side p {overflow-wrap:anywhere}
+.viewer-side .hint {font-size:14px;color:var(--dim)}
+.solo .viewer-side {display:none}
+.solo .viewer-main {display:block}
+.solo .view-main .art {aspect-ratio:auto}
+.solo .view-main .art img {height:auto;max-height:calc(100dvh - 150px)}
+.solo .view-main .big-art {max-width:max-content}
+@media(hover:hover) {
+  button:not(:disabled):hover,select:hover {background:#f1eaf9;border-color:#b39dcd;color:var(--deep)}
+  .group button[aria-pressed="true"]:hover,button.primary:not(:disabled):hover {background:#513475;color:#fff}
+  .covered .card-main:hover {transform:translateY(-4px);background:linear-gradient(120deg,#fff,#d5c4ed 50%,#fff);border-color:var(--deep);box-shadow:0 4px 0 #c0acd9,0 5px 0 #786398,0 13px 24px rgb(66 42 95/.17)}
+  .grid-entry:has(.add:hover) .card-main {transform:none}
+  .naked .card-main:hover,.mini-grid button:hover .art {outline:2px solid #9674be;outline-offset:3px}
+  a.manual:hover {color:var(--deep);text-decoration:underline;text-underline-offset:4px}
+  .home:hover {color:var(--purple);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+  .try-card:hover {background:var(--purple);color:white}
+  .big-art:hover,.mini-grid button:not(:disabled):hover,.card-main:not(:disabled):hover {background-color:transparent}
+}
+@media(max-width:1230px){
+  .shell {width:calc(100% - 56px)}
+  nav {gap:7px}
+  nav button {padding:0 15px}
+  .main-filter {gap:10px}
+  .group button {padding-inline:12px}
+  .grid {grid-template-columns:repeat(auto-fill,minmax(218px,1fr));gap:25px 18px}
+  .deck-name {font-size:18px}
+}
+@media(max-width:1010px){
+  .viewer-head:has(.visual-picker) {display:grid;grid-template-columns:minmax(0,1fr) max-content}
+  .viewer-head .visual-picker {grid-column:1/-1;grid-row:2;width:min(100%,382px);margin-inline:auto}
+  .solo:has(.visual-picker) .view-main .art img {max-height:max(180px,calc(100dvh - 196px))}
+  .shell {width:calc(100% - 40px)}
+  .top {min-height:75px;gap:12px}
+  .identity {gap:9px}
+  h1 {font-size:26px}
+  h1 span {padding-left:9px;font-size:14px}
+  .crest {width:47px}
+  nav {gap:0}
+  nav button {font-size:14px;padding:0 12px}
+  .group button {padding-inline:10px}
+  .type-switch .ico {display:none}
+  .grid {grid-template-columns:repeat(auto-fill,minmax(196px,1fr));gap:24px 15px}
+  .grid.sparse {grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),270px))}
+  .deck-name {font-size:17px}
+  .deck-name::before,.deck-name::after {display:none}
+  .deck-gem {width:28px;height:28px;font-size:19px}
+  .deck-head {grid-template-columns:30px minmax(0,1fr) 30px;padding:4px 5px 5px;min-height:40px}
+  .add {right:10px;top:9px}
+  .card-text {min-height:105px;padding-inline:11px}
+  .effect {font-size:14px}
+  .viewer-main {grid-template-columns:minmax(0,1.65fr) minmax(262px,1fr)}
+  .viewer-shell {padding:16px 18px}
+}
+@media(max-width:800px){
+  .spring {display:none}
+  .main-filter {display:grid;grid-template-columns:1fr max-content}
+  .find {grid-column:1/2;grid-row:1;width:100%}
+  #more {grid-column:2;grid-row:1;justify-self:end}
+  .main-filter .group {overflow:auto}
+  #extra {display:grid;grid-template-columns:1fr 1fr;gap:9px}
+  #extra select {min-width:0}
+  .group button {min-width:0}
+  .top {display:grid;grid-template-columns:1fr auto;gap:3px}
+  .identity {grid-column:1;grid-row:1;padding:8px 0 0}
+  .library {grid-column:2;grid-row:1}
+  nav {grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);min-height:49px}
+  nav button[aria-current="page"]::after {left:15%;right:15%}
+  .type-switch .ico {display:block}
+  .group button {padding-inline:10px}
+  .state-switch {grid-column:2}
+  .viewer-main {display:block}
+  .viewer-side {margin-top:15px}
+  .viewer-head {padding-bottom:11px}
+  .viewer-head h2 {font-size:22px;gap:8px}
+  .viewer-head .deck-gem {width:25px;height:25px;font-size:16px}
+  .quiz {grid-template-columns:1fr;gap:15px;padding:15px 0 4px}
+  .quizfigure {min-height:167px;padding:20px 12px;gap:12px}
+  .pair-row {gap:13px}
+  .pair-pick {grid-template-columns:minmax(0,1fr) 36px minmax(0,1fr);gap:7px}
+  .mini-grid {gap:11px}
+}
+@media(max-width:560px){
+  .viewer-head .visual-picker button {padding:3px 6px;gap:4px;font-size:13px}
+  .visual-picker img {width:30px;height:29px}
+  .solo:has(.visual-picker) .view-main .art img {max-height:max(180px,calc(100dvh - 161px))}
+  .shell {width:calc(100% - 26px)}
+  .top {min-height:0}
+  .crest {width:40px;height:35px}
+  .identity {gap:8px}
+  h1 {font-size:24px}
+  .library {gap:10px}
+  a.manual {font-size:13px}
+  nav {min-height:44px}
+  nav button {padding:0 3px;font-size:14px;gap:5px}
+  nav .ico {width:16px;height:16px}
+  .main-filter {grid-template-columns:minmax(0,1fr) auto;gap:9px 7px}
+  .main-filter .group {padding:2px;gap:0}
+  .main-filter .group button {padding:5px 9px;font-size:13px;min-height:31px}
+  .type-switch .ico {display:none}
+  #more,.find {min-height:39px;height:39px}
+  .find input {font-size:16px}
+  .find input::placeholder {font-size:14px}
+  .find .ico {width:17px;height:17px}
+  main {padding-top:16px}
+  .results {margin:14px 0;gap:11px}
+  .inventory {font-size:13px;gap:6px}
+  .inventory b {font-size:19px}
+  .inventory:has(.new-card) {width:100%}
+  .new-card {margin-left:auto}
+  .toggles {gap:12px}
+  .switch {font-size:13px;gap:5px}
+  .grid,.grid.sparse {grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 11px}
+  .covered .card-main {padding:3px;border-radius:15px 15px 12px 12px}
+  .deck-head {grid-template-columns:23px minmax(0,1fr) 23px;padding:3px 4px 4px;min-height:36px;border-radius:11px 11px 0 0}
+  .deck-gem {width:21px;height:21px;font-size:15px;border-width:1px}
+  .deck-name {font-size:clamp(14px,4vw,18px);letter-spacing:.02em}
+  .deck-name.long {font-size:clamp(13px,3.85vw,17px);letter-spacing:0}
+  .card-text {padding:0 8px 12px;min-height:94px}
+  .effect,.effect.long {font-size:13px;line-height:1.5}
+  .add {min-height:27px;width:26px;top:8px;right:6px;padding:4px}
+  .add .ico {width:15px;height:15px}
+  .meta {font-size:12px;min-height:26px;gap:4px}
+  .meta .rarity {padding-left:5px}
+  .sketch-note {font-size:12px;padding-inline:7px}.missing strong {font-size:13px}
+  .meta .ico {width:13px;height:13px}
+  .card-tip {height:11px}
+  .card-tip svg {width:24px}
+  .table-title {gap:12px;margin-bottom:15px}
+  .table-title p {font-size:13px}
+  .slab {padding:13px}
+  .rail,.controls,.sizes {gap:9px}
+  .controls .group button {font-size:13px;padding-inline:9px;min-width:44px;min-height:30px}
+  h2 {font-size:22px}
+  #tray {padding:8px 10px;bottom:11px;gap:6px;max-width:calc(100vw - 16px)}
+  #tray .summary {display:none}
+  #tray .selected {font-size:13px}
+  #tray button {font-size:13px;padding:5px 9px;flex-shrink:0}
+  .mini-grid {gap:14px 6px}
+  .range {font-size:13px;max-width:100%;min-height:36px;padding:7px 8px}
+  .table-title .rail button {padding-inline:10px;font-size:14px}
+  .mini-grid .caption {font-size:12px}
+  .pin-panel {padding:9px 0}
+  .pair-pick {margin:15px 0 11px;gap:6px;grid-template-columns:minmax(0,1fr) 30px minmax(0,1fr)}
+  .pair-pick button {width:30px;min-height:34px;padding:3px}
+  .pair-pick select {font-size:13px;padding:5px 4px}
+  .pair-row {gap:10px}
+  .pair-column {gap:8px}
+  .pair-column .parts {font-size:13px;padding:8px}
+  .parts h3 {font-size:14px}
+  .answers button {font-size:14px;gap:6px;padding:6px}
+  .answers {gap:8px}
+  .record {grid-template-columns:minmax(0,1fr) minmax(0,.85fr) auto;font-size:13px;gap:9px}
+  .record .art {width:55px}
+  .record strong {font-size:14px}
+  dialog {width:calc(100vw - 16px);max-width:100%;border-radius:15px;max-height:calc(100dvh - 20px)}
+  .viewer-shell {padding:13px 12px}
+  .viewer-head {gap:5px}
+  .viewer-head h2 {font-size:17px;letter-spacing:.01em}
+  .viewer-head .rail {gap:5px}
+  .viewer-head button {min-height:32px;width:32px}
+  .viewer-head small {display:none}
+  .viewer-side {padding:3px 1px;gap:11px}
+  .solo .view-main .art img {max-height:calc(100dvh - 120px)}
+  footer {font-size:12px}
+}
+@media(max-width:430px){
+  .library .ico {display:none}
+  .visual-picker .visual-prefix {display:none}
+}
+@media(max-width:400px){
+  .main-filter .group button {padding-inline:7px}
+  .inventory .extra-count {display:none}
+  .toggles {gap:10px}
+}
+@media(max-width:355px){
+  .home .ico {display:none}
+  .crest {width:32px}
+  a.manual {font-size:12px}
+  nav .ico {display:none}
+  .shell {width:calc(100% - 18px)}
+  .main-filter .group button {padding-inline:5px}
+  .deck-name.long {font-size:12px}
+  .effect,.effect.long {font-size:12px}
+  .grid,.grid.sparse {gap:16px 7px}
+  .results {gap:6px}
+  .switch {font-size:12px}
+  .sizes .group button {padding-inline:6px;min-width:36px}
+  .answers button {font-size:13px}
+  .letter {width:19px;line-height:21px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <symbol id="cards-icon" viewBox="0 0 24 24"><rect x="8.5" y="3.6" width="11.5" height="16.9" rx="2.5"/><path d="M5.4 6.4H5a2.2 2.2 0 0 0-2.1 2.5L4.3 19a2 2 0 0 0 2.2 1.7l.6-.1M14.3 8.5l1.1 2.4 2 1.2-2 1.2-1.1 2.4-1-2.4-2.1-1.2 2-1.2z"/></symbol>
+    <symbol id="eye-icon" viewBox="0 0 24 24"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3.5"/></symbol>
+    <symbol id="pair-icon" viewBox="0 0 24 24"><rect x="2" y="5" width="8" height="14" rx="2"/><rect x="14" y="5" width="8" height="14" rx="2"/></symbol>
+    <symbol id="find-icon" viewBox="0 0 24 24"><circle cx="10.6" cy="10.7" r="6.9"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="out-icon" viewBox="0 0 24 24"><path d="M13 4h7v7M9 15 20 4M9 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="check-icon" viewBox="0 0 24 24"><path d="m4 12 5 5 11-11"/></symbol>
+    <symbol id="x-icon" viewBox="0 0 24 24"><path d="M5.5 5.5 18.5 18.5M18.5 5.5 5.5 18.5"/></symbol>
+    <symbol id="left-icon" viewBox="0 0 24 24"><path d="M15 5 8 12l7 7"/></symbol>
+    <symbol id="right-icon" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="tune-icon" viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="17" r="2"/></symbol>
+    <symbol id="shuffle-icon" viewBox="0 0 24 24"><path d="M3 6h2c6 0 7 12 12 12h4m-3-3 3 3-3 3M3 18h2c2 0 3-1 5-3M14 9c1-2 2-3 4-3h3m-3-3 3 3-3 3"/></symbol>
+    <symbol id="swap-icon" viewBox="0 0 24 24"><path d="m6 4-4 4 4 4M2 8h18M18 12l4 4-4 4m4-4H4"/></symbol>
+    <symbol id="mark-icon" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M12 2C11 9 9 11 2 12c7 1 9 3 10 10 1-7 3-9 10-10-7-1-9-3-10-10Z"/></symbol>
+    <symbol id="attack-icon" viewBox="0 0 24 24"><path d="m4 18 1 1m2-9 7 7M10 9l7-6 4-.5-.6 4-6.3 6.9m-4.7 1.2L5 19m2-7 5 5"/></symbol>
+    <symbol id="skill-icon" viewBox="0 0 24 24"><path d="M12 2.5 20 6v6c0 4.8-4 7.6-8 9.5C8 19.6 4 16.8 4 12V6zM12 6v11"/></symbol>
+    <symbol id="power-icon" viewBox="0 0 24 24"><path d="M12 2 20 12 12 22 4 12zM12 7l3 5-3 5-3-5z"/></symbol>
+    <symbol id="zoom-icon" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+  </defs>
+</svg>
+<header>
+  <div class="shell top">
+    <h1 class="identity" aria-label="留白卡面集">
+      <a class="home" href="留白-初见.html" aria-label="留白，返回主页" title="返回留白主页">
+        <svg class="crest" viewBox="0 0 64 54" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round">
+          <path d="M22 14q-10 0-17-11 0 19 15 24m22-13Q52 14 59 3q0 19-15 24" fill="#ece4f9"/>
+          <path d="M10 13q3 3 7 4m37-4q-3 3-7 4" stroke-width="1.6"/>
+          <g transform="translate(32 25)" stroke-width="2.7" stroke-linecap="round">
+            <ellipse rx="7.8" ry="19.2" transform="rotate(-30)"/>
+            <ellipse rx="7.8" ry="19.2" transform="rotate(30)"/>
+            <ellipse rx="7.8" ry="19.2" transform="rotate(90)"/>
+            <path d="M-7 14q-2 8-9 10m23-10q2 8 9 10"/>
+            <path d="M0-6 5 0 0 6-5 0Z" fill="#cdbcee" stroke-width="1.7"/>
+          </g>
+        </svg>
+        留白
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 11 9-8 9 8M5 10v10h5v-6h4v6h5V10"/></svg>
+      </a>
+      <span>卡面集</span>
+    </h1>
+    <nav aria-label="查看方式">
+      <button data-view="catalog" aria-current="page"><svg class="ico" aria-hidden="true"><use href="#cards-icon"/></svg>卡牌图鉴</button>
+      <button data-view="small"><svg class="ico" aria-hidden="true"><use href="#eye-icon"/></svg>小图辨认</button>
+      <button data-view="compare"><svg class="ico" aria-hidden="true"><use href="#pair-icon"/></svg>并排对比</button>
+    </nav>
+    <div class="library">
+      <a class="manual" href="留白-状态与诅咒.html">状态与诅咒</a>
+      <a id="manual" class="manual" href="留白-试牌手册.html" hidden>试牌手册<svg class="ico" aria-hidden="true"><use href="#out-icon"/></svg></a>
+    </div>
+  </div>
+</header>
+<main class="shell">
+  <section id="catalog" aria-label="卡牌图鉴">
+    <div class="toolbox">
+      <div class="rail main-filter">
+        <label class="find"><svg class="ico" aria-hidden="true"><use href="#find-icon"/></svg><input type="search" id="query" placeholder="查牌名、编号或效果" aria-label="查牌名、编号或效果" autocomplete="off" spellcheck="false"></label>
+        <div class="group type-switch" id="types" aria-label="牌型"></div>
+        <button id="more" aria-expanded="false" aria-controls="extra"><svg class="ico" aria-hidden="true"><use href="#tune-icon"/></svg>筛选<span id="activeFilters"></span></button>
+        <div class="spring"></div>
+        <div class="group state-switch" id="paintFilter" aria-label="绘制进度"></div>
+      </div>
+      <div class="rail" id="extra" hidden>
+        <select id="pool" aria-label="来源"></select>
+        <select id="rarity" aria-label="稀有度"></select>
+        <select id="cost" aria-label="费用"></select>
+        <select id="role" aria-label="卡牌用途"></select>
+        <select id="region" aria-label="分镜地点"></select>
+        <button data-act="reset" class="quiet">清空筛选</button>
+      </div>
+    </div>
+    <div class="rail results">
+      <div class="inventory" id="counts" role="status"></div>
+      <div class="rail toggles">
+        <label class="switch"><input type="checkbox" id="upgrade"><span></span>升级</label>
+        <label class="switch"><input type="checkbox" id="borderless"><span></span>只看画面</label>
+      </div>
+    </div>
+    <div id="grid" class="grid"></div>
+  </section>
+  <section id="small" aria-label="小图辨认" hidden></section>
+  <section id="compare" aria-label="并排对比" hidden></section>
+  <div id="tray" hidden></div>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <noscript>浏览卡面需要启用本地 JavaScript。</noscript>
+  <footer>
+    <span id="footProgress"></span>
+    <span>留白 · 卡面集 v0.3.3</span>
+  </footer>
+</main>
+<dialog id="viewer" aria-label="卡面详情"></dialog>
+<script id="source" type="application/json">{"manual":true,"cards":[{"id":"B01","name":"打击","type":"攻击","pool":"初始","rarity":"基础","text":"造成6点伤害。","plus":"造成9点伤害。","cost":1,"costPlus":1,"roles":["单攻"],"line":"先用裂帛挂易伤，再让基础打击兑现剩余能量。","pass":"有更好的定点输出时优先删，留意打击附魔。","partner":"C04","peers":["C01","B03"],"plan":{"focus":"探到眼前的五指和三道短金痕","silhouette":"左边眨眼的笑脸，右边张开的手，斜袖从中穿过","avoid":"指缝留出深色，拇指朝左下，金痕与指尖分开","group":"爪击","region":"密林","environment":"藤叶下的石桥，右下角露出一顶铜盔"},"art":{"w":1438,"h":1093,"key":"61df48bcdef9"}},{"id":"B02","name":"防御","type":"技能","pool":"初始","rarity":"基础","text":"获得5点格挡。","plus":"获得8点格挡。","cost":1,"costPlus":1,"roles":["格挡"],"line":"防御先给一次格挡，借势就能多打一次加成。格挡留在身上。","pass":"防守有余时可删，已有黏糊时重估。","partner":"U03","peers":["B04","U16","R06"],"plan":{"focus":"拢住膝盖的双翼挡下一箭","silhouette":"左侧屈膝的轮廓外叠着两扇翼，箭从右侧水平刺入","avoid":"翼缝给肩、膝和鞋留出位置","group":"翼幕","region":"暗港","environment":"暗港石廊积着水，薄荷色灯影映在远拱下"},"art":{"w":1438,"h":1093,"key":"12e8fe13a5e3"}},{"id":"B03","name":"佯攻","type":"攻击","pool":"初始","rarity":"基础","text":"造成8点伤害。收笔时留下翼结。","plus":"造成11点伤害。收笔时留下翼结。","cost":1,"costPlus":1,"roles":["单攻","跨回合"],"line":"打伤害留翼结，下回合折返先挡，再留住重牌。","pass":"失去绳结收益且一费攻击拥挤时可换。","partner":"C11","peers":["B01","U03"],"plan":{"focus":"还没碰到翼尖就倒向一边的木偶","silhouette":"背影立在右侧，一片小翼横挑，左边木偶连底座一起歪","avoid":"翼骨接在肩胛，木偶和翼尖之间留一线空隙","group":"翼击","region":"荣耀","environment":"练习场的石拱间露出晚霞，弹簧木偶系着红头带"},"art":{"w":1438,"h":1093,"key":"57c3cfed0424"}},{"id":"B04","name":"翼下藏锋","type":"技能","pool":"初始","rarity":"基础","text":"获得7点格挡。收笔时留下爪结。","plus":"获得10点格挡。收笔时留下爪结。","cost":1,"costPlus":1,"roles":["格挡","跨回合"],"line":"技能收笔留爪结，下回合追问能打出追加段和尾击。","pass":"删它会失去本角色唯一的古老牙齿目标。","partner":"C01","peers":["B02","U07","A01"],"plan":{"focus":"翼下暗处探出的一枚白爪","silhouette":"大斜线压低，底下只留一条三角缝和鞋尖","avoid":"爪尖和靴子留在同一条地面上","group":"翼幕","region":"巢穴","environment":"洞廊石面透出冷光，远处几根石柱缩成窄缝"},"art":{"w":1438,"h":1093,"key":"2354fe4d0073"}},{"id":"C01","name":"追问","type":"攻击","pool":"常规","rarity":"普通","text":"造成7点伤害。若此牌触发续写，再造成5点伤害。","plus":"造成10点伤害。若此牌触发续写，再造成8点伤害。","cost":1,"costPlus":1,"roles":["单攻","爆发"],"line":"追问的第二段也吃力量，固定尾击单独结算。","pass":"常用技能起手，或手里已有足量单攻。","partner":"U31","peers":["B01","U03"],"plan":{"focus":"点亮一圈波纹的食指指腹","silhouette":"右边是微低的脸，左前方只伸一指，指尖两道圆弧","avoid":"拇指压住其余三根蜷指，食指留出近大远小的透视","group":"爪击","region":"荣耀","environment":"高拱石厅，斜照进来的光落在指节和肩头"},"art":{"w":1438,"h":1093,"key":"8f03146003fa"}},{"id":"C02","name":"扫尾","type":"攻击","pool":"常规","rarity":"普通","text":"对所有敌人造成6点伤害。若本回合解过结，额外造成3点伤害。","plus":"对所有敌人造成9点伤害。若本回合解过结，额外造成3点伤害。","cost":1,"costPlus":1,"roles":["群攻"],"line":"化雪先挡，再让扫尾在命中前给全场挂易伤。","pass":"已过群怪密集区，又有稳定清场手段。","partner":"U25","peers":["C09","M03"],"plan":{"focus":"贴着码头横扫过去的白尾巴","silhouette":"一条长钩铺满前景，后面的人分腿站稳","avoid":"旋身时还要能找到两脚和尾根","group":"尾弧","region":"暗港","environment":"月下仓门大开，木板上两团小黑影正要弹起"},"art":{"w":1438,"h":1093,"key":"aeff2f7ea6ed"}},{"id":"C03","name":"抢白","type":"攻击","pool":"常规","rarity":"普通","text":"造成3点伤害。若此牌触发转意，给予目标1层易伤。","plus":"造成5点伤害。若此牌触发转意，给予目标2层易伤。","cost":0,"costPlus":0,"roles":["单攻","易伤"],"line":"翼结起手抢白，转意抽牌并挂易伤，白虹多打一段。","pass":"缺抽牌且起手位置已被更强的牌占用。","partner":"R02","peers":["U27","R16"],"plan":{"focus":"抢先开口惊飞的铜砝码","silhouette":"左边有人探身，中间一横两盘，右上飞起一小块金色","avoid":"砝码要和秤盘分出明显的空隙","group":"抢答","region":"共享","environment":"市集帐篷压住上角，石拱和晚霞露在横梁下方"},"art":{"w":1438,"h":1093,"key":"1d49a1e016e2"}},{"id":"C04","name":"裂帛","type":"攻击","pool":"常规","rarity":"普通","text":"造成12点伤害。给予2层易伤。","plus":"造成16点伤害。给予3层易伤。","cost":2,"costPlus":2,"roles":["单攻","易伤"],"line":"裂帛挂易伤，下一轮多段攻击还能受益。升级后留给白虹贯日的层数更多。","pass":"已有稳定易伤来源，且两费牌太多。","partner":"C05","peers":["C13","U05"],"plan":{"focus":"紫绸中间被扯开的天光","silhouette":"两片暗紫斜面隔着一道亮锯齿","avoid":"两边布料保留卷边和受力方向","group":"裂口","region":"荣耀","environment":"旗角有金环，破口外露出亮天与尖塔"},"art":{"w":1438,"h":1093,"key":"0bf08253ba7d"}},{"id":"C05","name":"飞剪","type":"攻击","pool":"常规","rarity":"普通","text":"造成4点伤害2次。若你本回合打出过技能牌，再攻击1次。","plus":"造成6点伤害2次。若你本回合打出过技能牌，再攻击1次。","cost":1,"costPlus":1,"roles":["单攻","爆发"],"line":"折返先挡，飞剪多剪一下。每段都吃力量，但只算打出一张攻击。","pass":"没有加成，或下场敌人会按受击次数反制。","partner":"U31","peers":["C15","U06"],"plan":{"focus":"在身前相交的两道风刃","silhouette":"身子从右上切进来，两道浅金弧在左侧交叉","avoid":"交叉点离开下巴，颈肩连到胸腰","group":"风势","region":"巢穴","environment":"紫藤垂在崖边，远处高架石桥通向旧塔"},"art":{"w":1438,"h":1093,"key":"1c307338cb4a"}},{"id":"C06","name":"叩门打击","type":"攻击","pool":"常规","rarity":"普通","text":"造成8点伤害。抽1张牌。若此牌触发续写，再抽1张牌。","plus":"造成11点伤害。抽1张牌。若此牌触发续写，再抽1张牌。","cost":1,"costPlus":1,"roles":["单攻","过牌"],"line":"退潮先把叩门打击放到牌顶并留爪结。下回合从它起手，能抽两张。","pass":"一费攻击已经够多，缺的是能量。","partner":"U21","peers":["U08","R08"],"plan":{"focus":"门环敲在铜钉上的一点火星","silhouette":"厚铜环在中间，门缝在右，左下退走一截袖角","avoid":"环心透出门板，火星只出现在接触点","group":"叩响","region":"共享","environment":"紫黑木门开了一指宽，暖光落在后面的石阶上"},"art":{"w":1438,"h":1093,"key":"1c674f2b81cd"}},{"id":"C07","name":"削鳞","type":"攻击","pool":"常规","rarity":"普通","text":"造成6点伤害。将1张落鳞加入手牌。","plus":"造成9点伤害。将1张落鳞加入手牌。","cost":1,"costPlus":1,"roles":["单攻","格挡"],"line":"用削鳞产生的落鳞垫给蜕衣，省掉消耗关键手牌的代价。","pass":"手牌常满，或出牌次数受限。","partner":"C14","peers":["T01","U26"],"plan":{"focus":"弹离尾缘的一枚银鳞","silhouette":"尾巴在下方拐弯，飞出去的鳞停在右上亮处","avoid":"保留鳞与尾巴之间的距离","group":"鳞片","region":"密林","environment":"藤花倒映在池里，左边刃口靠着长苔的石头"},"art":{"w":1438,"h":1093,"key":"01b513cec883"}},{"id":"C08","name":"掠雪","type":"攻击","pool":"常规","rarity":"普通","text":"造成14点伤害。若你拥有格挡，额外造成5点伤害。","plus":"造成18点伤害。若你拥有格挡，额外造成5点伤害。","cost":2,"costPlus":2,"roles":["单攻","爆发"],"line":"贴地零费起盾，掠雪保留整整两费输出。","pass":"两费牌过多，出手前难以先挡。","partner":"C16","peers":["R25","C15"],"plan":{"focus":"一边翼尖在雪上划出长弧","silhouette":"左边雪浪翻起，右边双翼一高一低，弯痕通向近处","avoid":"两脚错开，最低的翼尖准确落在雪痕尽头","group":"风势","region":"荣耀","environment":"覆雪的墙垛顺山转弯，远堡只照亮半面"},"art":{"w":1438,"h":1093,"key":"ffa06c197ef7"}},{"id":"C09","name":"回钩","type":"攻击","pool":"常规","rarity":"普通","text":"造成10点伤害。可将弃牌堆中的1张技能牌置于抽牌堆顶。若如此做，下回合多抽1张牌。","plus":"造成13点伤害。可将弃牌堆中的1张技能牌置于抽牌堆顶。若如此做，下回合多抽1张牌。","cost":1,"costPlus":1,"roles":["单攻","回收","控顶","跨回合"],"line":"回钩找回吹雪。留到下回合抽，不会挤掉原本要抽的牌。","pass":"缺值得回收的技能，重复见到防御反而拖慢输出。","partner":"C12","peers":["C02","U28"],"plan":{"focus":"被尾尖勾回来的粉色纸角","silhouette":"一截大尾巴从右上弯到左下，凹处兜着一张纸","avoid":"纸边从内弯探出，别贴到尾鳞上","group":"尾弧","region":"共享","environment":"矮书架下有光照进来，远处能看见石阶"},"art":{"w":1438,"h":1093,"key":"fe3c0f597dd7"}},{"id":"C10","name":"霜牙","type":"攻击","pool":"常规","rarity":"普通","text":"造成8点伤害。给予1层虚弱。收笔时留下翼结。","plus":"造成10点伤害。给予2层虚弱。收笔时留下翼结。","cost":1,"costPlus":1,"roles":["单攻","减伤"],"line":"升级霜牙留翼结。下一轮用裂冰起手转意时，虚弱还在，裂冰就能挂易伤。","pass":"已有足够虚弱，或需要应付整群敌人。","partner":"U01","peers":["U27","U03","U12"],"plan":{"focus":"咬开盾沿的两颗冰牙","silhouette":"两把下刺的蓝白尖牙切进下方的铜弧","avoid":"盾沿缺口和牙尖对齐，碎片只留在右侧","group":"寒气","region":"巢穴","environment":"结冰山洞的背后还有一段亮拱廊，铜片落向雪地"},"art":{"w":1438,"h":1093,"key":"13b674f90412"}},{"id":"C11","name":"折返","type":"技能","pool":"常规","rarity":"普通","text":"获得6点格挡。可使1张其他手牌在本回合获得保留。","plus":"获得9点格挡。可使1张其他手牌在本回合获得保留。","cost":1,"costPlus":1,"roles":["格挡","跨回合"],"line":"把未到时机的白虹留到易伤窗口，再找能量打出。","pass":"已持符文金字塔，或手牌经常溢出。","partner":"R02","peers":["R16","U11"],"plan":{"focus":"纸燕折回轻点耳尖","silhouette":"左边一条转弯的航迹，燕尾分叉，右边露出微笑的侧脸","avoid":"燕嘴只贴住耳尖，留出领口和肩线","group":"书信","region":"密林","environment":"树荫罩着绕山栈道，枝叶外露出桥和塔"},"art":{"w":1438,"h":1093,"key":"ba2889c22cd5"}},{"id":"C12","name":"吹雪","type":"技能","pool":"常规","rarity":"普通","text":"给予一名敌人2层虚弱。抽1张牌。","plus":"给予一名敌人3层虚弱。抽1张牌。","cost":1,"costPlus":1,"roles":["减伤","过牌"],"line":"吹雪挂虚弱时增长敏捷，顺带抽来的防御立即受益。","pass":"下场需要挡多名敌人，或已有长时虚弱。","partner":"R21","peers":["U27","R24"],"plan":{"focus":"轻轻一口气掀起一整片雪浪","silhouette":"前臂搭在船舷，左侧白浪中亮起一朵青雪花","avoid":"气息、船边的手和雪浪都要有落点","group":"寒气","region":"暗港","environment":"暮色里的帆索与灯塔相对，木船还没靠岸"},"art":{"w":1438,"h":1093,"key":"f180bfcd1ef5"}},{"id":"C13","name":"半句话","type":"技能","pool":"常规","rarity":"普通","text":"抽1张牌。可将1张手牌置于抽牌堆顶。若置顶的是攻击牌，以此牌收笔时留下爪结。消耗。","plus":"抽2张牌。可将1张手牌置于抽牌堆顶。若置顶的是攻击牌，以此牌收笔时留下爪结。消耗。","cost":0,"costPlus":0,"roles":["过牌","控顶","跨回合"],"line":"可以跳过置顶。放回追问并收笔，下轮能直接续写。想在这轮打出重牌，就接倒悬。","pass":"已经有足够抽牌，且牌组想靠保留或弃牌来安排下轮。","partner":"R14","peers":["R13","U35"],"plan":{"focus":"随半张信纸裂开的红封蜡","silhouette":"斜横的浅色纸面下，半圆红印被撕口截断","avoid":"让断口切过封蜡，纸后不再露出人头","group":"书信","region":"共享","environment":"夜营的石桌旁有小堆炭火，拱外透着最后一点晚霞"},"art":{"w":1438,"h":1093,"key":"002332929892"}},{"id":"C14","name":"蜕衣","type":"技能","pool":"常规","rarity":"普通","text":"获得5点格挡。可消耗1张其他手牌。若如此做，获得1张落鳞。","plus":"获得8点格挡。可消耗1张其他手牌。若如此做，获得1张落鳞。","cost":1,"costPlus":1,"roles":["格挡","精简"],"line":"烧掉伤口，旧伤成甲先给格挡。新生的落鳞可以拿来挡，也可以交给剥茧。","pass":"需要留下每张手牌，且已不缺格挡。","partner":"U29","peers":["R06","U22"],"plan":{"focus":"人已经走开，空衣还挂在树上","silhouette":"左边人物回头，右边白衣撑出一个深紫空洞","avoid":"空袖要有挂点，回头时花结藏到远侧","group":"蜕变","region":"密林","environment":"斜阳穿过藤花和树枝，远处石径通向塔门"},"art":{"w":1438,"h":1093,"key":"6df02daad319"}},{"id":"C15","name":"振翼","type":"技能","pool":"常规","rarity":"普通","text":"抽2张牌。丢弃1张牌。收笔时，下回合多抽1张牌。","plus":"抽3张牌。丢弃1张牌。收笔时，下回合多抽1张牌。","cost":1,"costPlus":1,"roles":["过牌","筛牌"],"line":"振翼弃手牌会触发风读。如果不再出攻技，下一手还能多抽一张。","pass":"能量紧，或战斗中禁止抽牌。","partner":"U30","peers":["U06","U31","R09"],"plan":{"focus":"振翅向上时翻起的三页纸","silhouette":"一侧长翼抬高，双脚向下错开，两页上升一页落后","avoid":"腰和腿都有伸展余地，分清纸尖、裙角与鞋","group":"风势","region":"巢穴","environment":"圆形书架一层层向上退，顶窗投下一束金光"},"art":{"w":1439,"h":1093,"key":"5e93de6e1287"}},{"id":"C16","name":"贴地","type":"技能","pool":"常规","rarity":"普通","text":"获得4点格挡。若此牌触发续写，此数值增加3。","plus":"获得7点格挡。若此牌触发续写，此数值增加3。","cost":0,"costPlus":0,"roles":["格挡"],"line":"翼结续写时，贴地本身给7点格挡，翼结另给4点。两次格挡让裂谷少花两费。","pass":"手牌比能量稀缺，或敌人反制大量出牌。","partner":"U10","peers":["U07","C20"],"plan":{"focus":"低过机关线的两只角","silhouette":"一根发亮的直线横过头顶，脸伏在手边，身体贴着地向远处收","avoid":"从肩能找到两条手臂，角尖不能穿过亮线","group":"身法","region":"荣耀","environment":"拱廊的绿灯还亮着，地上有暖色反光"},"art":{"w":1438,"h":1093,"key":"6fe3809cec2a"}},{"id":"C17","name":"换气","type":"技能","pool":"常规","rarity":"普通","text":"抽1张牌。收笔时，下回合获得1点能量。消耗。","plus":"抽2张牌。收笔时，下回合获得1点能量。消耗。","cost":0,"costPlus":0,"roles":["回费","过牌","跨回合"],"line":"换气收笔让下回合多1点能量。全投进倾盆时，每个敌人多吃一段伤害。","pass":"急需当回合回费，或每次都想把抽到的牌直接打掉。","partner":"R03","peers":["C16","R24"],"plan":{"focus":"离开嘴唇往水面浮的气泡","silhouette":"左下仰起的侧脸和右上大泡泡之间隔着两粒小泡","avoid":"气泡与鼻尖分开，保留耳后的颈线","group":"寒气","region":"暗港","environment":"水下能望见沉钟和拱窗，水面漏进几束光"},"art":{"w":1438,"h":1093,"key":"353ce8603679"}},{"id":"C18","name":"鳞雨","type":"技能","pool":"常规","rarity":"普通","text":"将2张落鳞加入手牌。","plus":"将3张落鳞加入手牌。","cost":1,"costPlus":1,"roles":["格挡"],"line":"细嚼慢咽先抽牌，再用一片鳞支付消耗，另一片仍能挡伤害。","pass":"有天鹅绒颈圈，或出牌次数、手牌空间很紧。","partner":"U23","peers":["R09","U14","T01"],"plan":{"focus":"一枚已经落稳，一枚还在空中","silhouette":"左边暗布兜成大方块，一枚在空中，一枚有落影，右侧两臂张开","avoid":"近处给一枚亮鳞，落进兜里的那枚贴住布褶","group":"鳞片","region":"密林","environment":"庭院石砖上晃着树影，布的两角系在绳上"},"art":{"w":1438,"h":1093,"key":"ebd1ed8567c0"}},{"id":"C19","name":"伏山","type":"技能","pool":"常规","rarity":"普通","text":"获得14点格挡。收笔时，下回合多抽1张牌。","plus":"获得18点格挡。收笔时，下回合多抽2张牌。","cost":2,"costPlus":2,"roles":["格挡","过牌","跨回合"],"line":"伏山的原费能触发腹稿，收笔再补下回合抽牌。","pass":"两费防御会挤掉当回合唯一的输出。","partner":"U33","peers":["R21","U16"],"plan":{"focus":"坐成一座小山的留白","silhouette":"屈膝的白裙和远山各构成一个三角，尾巴压住裙边","avoid":"肘落在膝上，下巴和肩膀之间留出空间","group":"翼幕","region":"密林","environment":"紫藤垂落在石崖上，远坡没入云中"},"art":{"w":1438,"h":1093,"key":"c34e6715c39c"}},{"id":"C20","name":"侧身","type":"技能","pool":"常规","rarity":"普通","text":"获得6点格挡。若你本回合打出过攻击牌，再获得4点格挡。","plus":"获得9点格挡。若你本回合打出过攻击牌，再获得4点格挡。","cost":1,"costPlus":1,"roles":["格挡"],"line":"抢白零费满足侧身的攻击条件，省下费用继续输出。","pass":"攻击牌极少，或已能稳定挡满。","partner":"C03","peers":["R16","C16"],"plan":{"focus":"从身边擦过的长矛","silhouette":"长矛斜进来，裙摆转出一条反方向的弧线","avoid":"持裙的手和转动的支撑脚要能连成同一次闪避","group":"身法","region":"共享","environment":"沿着拱廊的明暗方砖转身，矛尖掠过一道窗影"},"art":{"w":1438,"h":1093,"key":"670019c49215"}},{"id":"U01","name":"裂冰","type":"攻击","pool":"常规","rarity":"罕见","text":"造成9点伤害。若目标有虚弱，给予2层易伤。","plus":"造成12点伤害。若目标有虚弱，给予3层易伤。","cost":1,"costPlus":1,"roles":["单攻","易伤"],"line":"压风先给全场虚弱，再挑一个优先目标挂易伤。","pass":"虚弱太少，或本来就能稳定挂易伤。","partner":"U06","peers":["R14","R21"],"plan":{"focus":"角尖戳在冰块裂纹的起点","silhouette":"倒过来的双角在上，裂痕从中间向两侧分岔","avoid":"倒挂时流苏受重力向下，和冰面留出空隙","group":"裂口","region":"暗港","environment":"夜航船舱，圆舷窗外有月亮和码头"},"art":{"w":1438,"h":1093,"key":"4229131f72cc"}},{"id":"U02","name":"绕梁","type":"攻击","pool":"常规","rarity":"罕见","text":"对所有敌人造成6点伤害。若你本回合消耗过牌，再造成一次。","plus":"对所有敌人造成9点伤害。若你本回合消耗过牌，再造成一次。","cost":1,"costPlus":1,"roles":["群攻","爆发"],"line":"先手动打落鳞触发消耗，再用绕梁做两轮群伤。","pass":"打不出廉价消耗，且已有扫尾。","partner":"T01","peers":["R14","M02"],"plan":{"focus":"一近一远两道绕梁的回声","silhouette":"木梁斜穿画面，两条淡青色气流绕到梁后","avoid":"让气流在木梁背后消失一段","group":"风势","region":"荣耀","environment":"高拱石厅，屋梁下方的拱窗逐渐收小"},"art":{"w":1438,"h":1093,"key":"ed15239f15ee"}},{"id":"U03","name":"借势","type":"攻击","pool":"常规","rarity":"罕见","text":"造成5点伤害。本回合每获得过1次格挡，额外造成5点伤害。","plus":"造成7点伤害。本回合每获得过1次格挡，额外造成7点伤害。","cost":1,"costPlus":1,"roles":["单攻","爆发"],"line":"越冬先在回合开始时给一段格挡。再打出两次小格挡，借势就有三份加成。","pass":"只有单次大格挡，或总在借势打出后才开始防守。","partner":"U16","peers":["B01","C01","C10"],"plan":{"focus":"肩头抵住圆盾撞歪木桩","silhouette":"铜边圆盾挡住右下半幅，身子前倾，木桩朝后斜","avoid":"前臂留在盾后，木屑只出现在碰撞处","group":"身法","region":"共享","environment":"训练庭院里垂着旗，木桩顶上绕着粗绳"},"art":{"w":1438,"h":1093,"key":"eefab2b8c5ed"}},{"id":"U04","name":"破晓","type":"攻击","pool":"常规","rarity":"罕见","text":"造成18点伤害。若这是你本回合打出的第一张攻击牌，抽2张牌。","plus":"造成23点伤害。若这是你本回合打出的第一张攻击牌，抽2张牌。","cost":2,"costPlus":2,"roles":["单攻","过牌"],"line":"折返把破晓留到下回合。可以先打技能，再让破晓成为首张攻击。","pass":"必须先用其他攻击挂易伤，或缺稳定防御。","partner":"C11","peers":["R02","R20"],"plan":{"focus":"半轮初阳升过双翼","silhouette":"地平线从中横过，伸懒腰的背影落在日轮中央","avoid":"日轮不能画成完整的圆，袖子别挡掉角尖","group":"天光","region":"荣耀","environment":"高台外一层层云海，左边远塔还没照到日光"},"art":{"w":1438,"h":1093,"key":"115630523d10"}},{"id":"U05","name":"断线","type":"攻击","pool":"常规","rarity":"罕见","text":"造成4点伤害。可丢弃1张其他手牌，若丢弃的是技能牌，再造成4点伤害。","plus":"造成6点伤害。可丢弃1张其他手牌，若丢弃的是技能牌，再造成4点伤害。","cost":0,"costPlus":0,"roles":["单攻","筛牌"],"line":"丢掉一张落鳞，既补伤害又触发风读。","pass":"手牌太少，或没有丢弃收益。","partner":"U30","peers":["R08","M02"],"plan":{"focus":"断在山谷上方的两截绳头","silhouette":"白绳绷向两侧，左边拴着一个结，中间断开","avoid":"断丝之间留一段宽于绳结的暗面","group":"裂口","region":"密林","environment":"瀑布退进深紫山谷，脚下吊桥通向林子"},"art":{"w":1438,"h":1093,"key":"13a2f45b4e04"}},{"id":"U06","name":"压风","type":"攻击","pool":"常规","rarity":"罕见","text":"对所有敌人造成11点伤害。给予所有敌人1层虚弱。","plus":"对所有敌人造成15点伤害。给予所有敌人2层虚弱。","cost":2,"costPlus":2,"roles":["群攻","减伤"],"line":"压风兼顾群攻和减伤，用攻击收笔让偏锋再收残血。","pass":"单体首领临近且有更省费的虚弱。","partner":"U35","peers":["C15","R09","U31"],"plan":{"focus":"下拍的翼尖扫弯一排芦苇","silhouette":"右半幅由一片大翼压住，底下的芦苇向外倒伏","avoid":"两翼从肩后分出，近翼的下沿和芦苇之间留出风路","group":"风势","region":"密林","environment":"暮色映在芦苇穗上，远山脊顶有一座小亭"},"art":{"w":1438,"h":1093,"key":"eb6a3b1643d1"}},{"id":"U07","name":"藏锋不露","type":"攻击","pool":"常规","rarity":"罕见","text":"保留。造成8点伤害。每次保留此牌，本场战斗中此牌伤害增加5。","plus":"保留。造成11点伤害。每次保留此牌，本场战斗中此牌伤害增加7。","cost":1,"costPlus":1,"roles":["单攻","成长","跨回合"],"line":"有重读时，藏锋不露每次保留都能成长。下回合优先打它，才能稳拿重放。","pass":"战斗很短，或满手时容易少抽。","partner":"R23","peers":["C16","B04","U22"],"plan":{"focus":"紫色袖口探出一截金刃","silhouette":"上宽下窄的袖筒兜住暗面，一枚尖角朝外","avoid":"别让金色短刃和白爪都藏在同一种阴影里","group":"爪击","region":"荣耀","environment":"一盏壁灯照亮石阶尽头的拱门"},"art":{"w":1438,"h":1093,"key":"731fba3f6bd1"}},{"id":"U08","name":"余响打击","type":"攻击","pool":"常规","rarity":"罕见","text":"造成7点伤害。若本回合你已打出过另一张0费牌，抽2张牌。","plus":"造成10点伤害。若本回合你已打出过另一张0费牌，抽2张牌。","cost":1,"costPlus":1,"roles":["单攻","过牌"],"line":"先打落鳞，余响打击用零费条件过两张。","pass":"几乎没有零费牌，或常在第一张就用它。","partner":"T01","peers":["R15","C06"],"plan":{"focus":"偏到一侧的钟舌和来不及收回的尾巴","silhouette":"一口斜钟占满画面，白尾从右边碰上钟身","avoid":"钟摆与钟沿要留下能看见的空隙","group":"叩响","region":"共享","environment":"市集帐篷只剩几处尖顶，后面是一排高架拱桥"},"art":{"w":1438,"h":1093,"key":"31ca41514f72"}},{"id":"U09","name":"摘星","type":"攻击","pool":"常规","rarity":"罕见","text":"造成8点伤害。查看抽牌堆顶的2张牌，可将其中1张加入手牌，其余按原顺序放回。","plus":"造成11点伤害。查看抽牌堆顶的4张牌，可将其中1张加入手牌，其余按原顺序放回。","cost":1,"costPlus":1,"roles":["单攻","检索","筛牌","控顶"],"line":"照夜先把牌堆顶的杂牌送走，摘星再找最需要的一张。","pass":"抽牌堆常空，或控制牌顶的价值很低。","partner":"U20","peers":["U23","U33"],"plan":{"focus":"在一只角尖上保持平衡的金星","silhouette":"左下的笑脸托起四芒星，星的右侧整片留暗","avoid":"四芒星的下角只碰一处，旁边不撒碎星","group":"天光","region":"荣耀","environment":"夜色中的城墙延伸到远处几重檐角"},"art":{"w":1438,"h":1093,"key":"331ef29e299e"}},{"id":"U10","name":"裂谷","type":"攻击","pool":"常规","rarity":"罕见","text":"造成24点伤害。每当你在手中持有此牌时获得格挡，此牌本回合少耗1点能量。","plus":"造成31点伤害。每当你在手中持有此牌时获得格挡，此牌本回合少耗1点能量。","cost":3,"costPlus":3,"roles":["单攻","爆发"],"line":"持有裂谷时打出鳞雨产生的两片鳞，三费变一费。","pass":"常在挡完后才抽到它，又没有保留。","partner":"C18","peers":["R21","C19"],"plan":{"focus":"在鞋尖下面突然分开的裂谷","silhouette":"一条几乎占满下半张画的深色尖谷，谷尖贴着前脚","avoid":"后脚应在裙下露出，前脚落在裂口边缘","group":"裂口","region":"巢穴","environment":"大片石板从边缘断下去，下面的桥变成一条细线"},"art":{"w":1438,"h":1093,"key":"043e0039ce2d"}},{"id":"U11","name":"掀帘","type":"攻击","pool":"常规","rarity":"罕见","text":"虚无。造成12点伤害。将1张落鳞加入手牌。","plus":"虚无。造成16点伤害。将2张落鳞加入手牌。","cost":1,"costPlus":1,"roles":["单攻","格挡"],"line":"掀帘产生的落鳞可当抖落的燃料，连杂牌一起消耗。","pass":"抽到关键回合可能因虚无失去主力输出。","partner":"U14","peers":["U17","C11"],"plan":{"focus":"角尖挑起的一角粉帘","silhouette":"斜挂的帘布盖住左侧，右边探进一张笑脸","avoid":"颈肩由门框挡住，布角要压着角尖","group":"翼幕","region":"密林","environment":"木门开向紫藤庭院，石阶和木板地面交接"},"art":{"w":1438,"h":1093,"key":"f001bf46c4b5"}},{"id":"U12","name":"咬尾","type":"攻击","pool":"常规","rarity":"罕见","text":"造成8点伤害。可将弃牌堆中1张原费为0的技能牌加入手牌。消耗。","plus":"造成11点伤害。可将弃牌堆中1张原费为0的技能牌加入手牌。消耗。","cost":1,"costPlus":1,"roles":["单攻","回收"],"line":"贴地用过进弃牌堆后，咬尾能把这张技能牌拿回来。","pass":"所有零费技能都会消耗，弃牌堆里很少有目标。","partner":"C16","peers":["C10","U33"],"plan":{"focus":"从嘴角多露出一截的白尾尖","silhouette":"粗尾从右边绕上桌面，细尖横穿咬合处","avoid":"尾尖在嘴两侧都能找到，不能接到包扣上","group":"尾弧","region":"暗港","environment":"船舷内侧放着搭扣皮包和封好的信，远岸可见塔"},"art":{"w":1438,"h":1093,"key":"8340abe9ab0c"}},{"id":"U13","name":"回雪","type":"攻击","pool":"常规","rarity":"罕见","text":"随机对敌人造成3点伤害3次。获得2点格挡，每多命中1名不同的敌人，此值增加2。收笔时留下翼结。","plus":"随机对敌人造成4点伤害3次。获得3点格挡，每多命中1名不同的敌人，此值增加3。收笔时留下翼结。","cost":1,"costPlus":1,"roles":["爆发","跨回合","格挡"],"line":"三段全中一人给2挡，分中三人给6挡，合并为一次。让随机分散也有回报，收笔还可以安排翼结。","pass":"必须集中火力或敌人有荆棘。","partner":"U31","peers":["R17","R22"],"plan":{"focus":"三道大小不同的雪刃","silhouette":"三笔开口的白弧交错，近处最宽，最远处最短","avoid":"圆弧不要首尾闭合，远近三道分清","group":"风势","region":"荣耀","environment":"深紫岩壁夹着浅色雪路，高架桥下有一层雾"},"art":{"w":1438,"h":1093,"key":"09632ede7f57"}},{"id":"U14","name":"抖落","type":"技能","pool":"常规","rarity":"罕见","text":"可消耗至多2张其他手牌。每消耗1张，获得4点格挡。消耗。","plus":"可消耗至多2张其他手牌。每消耗1张，获得6点格挡。消耗。","cost":0,"costPlus":0,"roles":["格挡","精简"],"line":"抖落消耗两张再消耗自身，至少让旧誓多打一段。","pass":"薄牌组且抽到的牌都不能少。","partner":"R08","peers":["C18","R16"],"plan":{"focus":"从两肩同时抖出去的两封信","silhouette":"银发在正中，两枚深色封蜡向两边飞","avoid":"花结在背影左边，两张纸各自离开肩头","group":"耗牌","region":"巢穴","environment":"石室长凳靠墙，窄窗漏进一道斜阳"},"art":{"w":1438,"h":1093,"key":"de7f2b625679"}},{"id":"U15","name":"偷闲","type":"技能","pool":"常规","rarity":"罕见","text":"获得1点能量。可将1张其他手牌置于抽牌堆顶，若如此做，下回合多抽1张牌。消耗。","plus":"获得1点能量。可将1张其他手牌置于抽牌堆顶，若如此做，下回合多抽2张牌。消耗。","cost":0,"costPlus":0,"roles":["回费","过牌","控顶","跨回合"],"line":"这回合先赚一费，把破晓压到牌顶。只要不再动牌堆，下回合就有机会用它起手。","pass":"缺的是即时过牌，铺垫反而让手里无牌可打。","partner":"U04","peers":["U16","U32"],"plan":{"focus":"热茶杯沿后眯起的一只眼睛","silhouette":"大杯和小碟画成两条横弧，蒸汽在杯把上方拐弯","avoid":"两截袖子压住桌面，脸不能挤进杯子","group":"收存","region":"共享","environment":"旅店窗边的木桌，阳光沿茶面落到袖子上"},"art":{"w":1438,"h":1093,"key":"35f957884d6f"}},{"id":"U16","name":"越冬","type":"技能","pool":"常规","rarity":"罕见","text":"获得8点格挡。收笔时，下回合开始时再获得8点格挡。","plus":"获得11点格挡。收笔时，下回合开始时再获得11点格挡。","cost":1,"costPlus":1,"roles":["格挡","跨回合"],"line":"越冬收笔预存的格挡会在次回合触发逆鳞。","pass":"敌人下回合空过，且眼前要大额格挡。","partner":"U28","peers":["B02","R11"],"plan":{"focus":"裹着尾巴等第一棵嫩芽","silhouette":"树根在雪下撑出暗拱，左边藏着留白，右边一棵小绿芽","avoid":"留出一截翼缘、衣袖和眼睛上方的空隙","group":"收存","region":"密林","environment":"厚雪压在古树上，洞外还能看见一片浅紫林地"},"art":{"w":1438,"h":1093,"key":"f77693685bc5"}},{"id":"U17","name":"霜镜","type":"技能","pool":"常规","rarity":"罕见","text":"获得7点格挡。抽1张牌。若本回合转意过，再抽1张牌。","plus":"获得9点格挡。抽1张牌。若本回合转意过，再抽2张牌。","cost":1,"costPlus":1,"roles":["格挡","过牌"],"line":"抢白触发转意后，霜镜在防守的同时抽两张。","pass":"经常同类起手，已有足够一费防御。","partner":"C03","peers":["R22","U09"],"plan":{"focus":"镜中鼻尖的一点霜","silhouette":"一轮金边圆镜嵌在昏暗屋中，镜缘蒙白，中心是歪头的脸","avoid":"镜中绳结位于画面左边，镜外不要再画一个正脸","group":"寒气","region":"共享","environment":"床边台面和窗框互相垂直，水罐在暗处"},"art":{"w":1438,"h":1093,"key":"f62f7afbc227"}},{"id":"U18","name":"留一手","type":"技能","pool":"常规","rarity":"罕见","text":"抽2张牌。可使1张手牌本回合获得保留。若选中攻击牌，获得7点格挡。","plus":"抽3张牌。可使1张手牌本回合获得保留。若选中攻击牌，获得7点格挡。","cost":1,"costPlus":1,"roles":["过牌","跨回合","格挡"],"line":"把攻击留给重读，先用7点格挡接下这一轮的伤害。","pass":"手牌拥挤，抽到的东西花不出去。","partner":"R05","peers":["U12","M03"],"plan":{"focus":"背后悄悄按住的折角红纸","silhouette":"上方回眸，腰下四根指头搭在一小块红色上","avoid":"从左肩顺到手腕，拇指在纸的另一面","group":"收存","region":"暗港","environment":"港口夜市有一盏暖色壁灯，桌沿放着几枚筹码"},"art":{"w":1438,"h":1093,"key":"29b310b675bf"}},{"id":"U19","name":"逆风","type":"技能","pool":"常规","rarity":"罕见","text":"给予所有敌人1层虚弱。每有一名带虚弱的存活敌人，获得4点格挡。","plus":"给予所有敌人2层虚弱。每有一名带虚弱的存活敌人，获得5点格挡。","cost":1,"costPlus":1,"roles":["减伤","格挡"],"line":"逆风给全场虚弱，再用雪盲让仍带虚弱的敌人失去力量。","pass":"只剩单个敌人且虚弱充足。","partner":"R07","peers":["C12","U27","R24"],"plan":{"focus":"一片迎面贴上额头的叶子","silhouette":"斜身迎风迈步，裙摆向右鼓成一面帆，脚下是一条平直石桥","avoid":"双鞋尖朝同一边，头发、流苏和裙摆跟同一阵风走","group":"风势","region":"巢穴","environment":"深谷间的绳桥被风吹弯，头顶一片冷紫云"},"art":{"w":1438,"h":1093,"key":"d4a912dbb4df"}},{"id":"U20","name":"照夜","type":"技能","pool":"常规","rarity":"罕见","text":"查看抽牌堆顶的3张牌。将其中任意张置入弃牌堆，其余按原顺序放回。","plus":"查看抽牌堆顶的5张牌。将其中任意张置入弃牌堆，其余按原顺序放回。","cost":0,"costPlus":0,"roles":["控顶","筛牌"],"line":"抽牌堆够厚时，照夜把第一张状态送入弃牌堆，摘星再从接下来的两张里选。","pass":"没有后续抽牌且敌人给的压力很大。","partner":"U09","peers":["U25","R19"],"plan":{"focus":"照亮三张纸的方灯","silhouette":"尾梢从左上勾住提梁，方灯投下一块梯形亮面","avoid":"不要把悬灯画成无处受力的亮块","group":"天光","region":"共享","environment":"夜里只有石桌这一角亮着，远柱隐入暗处"},"art":{"w":1438,"h":1093,"key":"83d66066770a"}},{"id":"U21","name":"退潮","type":"技能","pool":"常规","rarity":"罕见","text":"获得6点格挡。将弃牌堆中的1张攻击牌置于抽牌堆顶。收笔时留下爪结。","plus":"获得9点格挡。将弃牌堆中的1张攻击牌置于抽牌堆顶。收笔时留下爪结。","cost":1,"costPlus":1,"roles":["格挡","回收","控顶","跨回合"],"line":"确认弃牌堆有追问后用退潮收笔，下一手同时安排爪结与追问。","pass":"回收低质量攻击会拖延关键能力上手。","partner":"C01","peers":["U13","R17"],"plan":{"focus":"潮水退后留下的三趾印","silhouette":"右上三爪陷入湿沙，左下是一道斜退的白沫","avoid":"爪印的凹面比沙地更暗，泡沫停在印外","group":"海潮","region":"暗港","environment":"沙滩靠着旧石阶，一片纸随浅水漂远"},"art":{"w":1438,"h":1093,"key":"a156094097bf"}},{"id":"U22","name":"袖中风","type":"技能","pool":"常规","rarity":"罕见","text":"虚无。抽3张牌。下回合少抽1张牌。消耗。","plus":"虚无。抽4张牌。下回合少抽1张牌。消耗。","cost":0,"costPlus":0,"roles":["过牌"],"line":"袖中风透支抽牌，若能以伏山收笔，下一回合少抽的牌就能补回来。","pass":"下回合更危险，或缺乏填补手牌的办法。","partner":"C19","peers":["U07","C14"],"plan":{"focus":"两张纸从喇叭形宽袖里卷出来","silhouette":"一圈起伏的浅边围住暗紫空腔，眼睛从后面露出","avoid":"用一枚花结和垂穗交代袖口朝向","group":"风势","region":"荣耀","environment":"旋梯的扶手压在右下角，阶梯拐向石窗"},"art":{"w":1438,"h":1093,"key":"b66752846fbd"}},{"id":"U23","name":"细嚼慢咽","type":"技能","pool":"常规","rarity":"罕见","text":"抽3张牌。消耗1张手牌。","plus":"抽4张牌。消耗1张手牌。","cost":1,"costPlus":1,"roles":["精简","过牌"],"line":"先看看摸来什么，再决定烧哪张。若全想留，用掉书袋给的落鳞支付。","pass":"手牌很薄、牌堆里全是核心，或本回合禁止抽牌。","partner":"U34","peers":["R24","U09"],"plan":{"focus":"被偷咬了一口的鳞片饼干","silhouette":"左边低头偷笑，右边一块金色圆饼缺了个大月牙","avoid":"嘴形放松，缺口必须在饼上读得出来","group":"收存","region":"暗港","environment":"船棚下面支着小桌，后面是入夜的水城"},"art":{"w":1438,"h":1093,"key":"89c7eef5e5de"}},{"id":"U24","name":"抄近路","type":"技能","pool":"常规","rarity":"罕见","text":"从抽牌堆中选择1张攻击牌加入手牌。它本回合少耗1点能量。消耗。","plus":"从抽牌堆中选择1张攻击牌加入手牌。它本回合少耗2点能量。消耗。","cost":1,"costPlus":1,"roles":["检索","回费"],"line":"找到裂谷后再逐次起盾，检索减费和格挡减费可以衔接。","pass":"没有高价值攻击可找，或关键牌常在弃牌堆。","partner":"U10","peers":["C13","R13"],"plan":{"focus":"抄到对岸的一座金桥","silhouette":"纸面折出深谷，底下是绕远的弯路，顶上是横直的小桥","avoid":"桥两端各落在一条山脊上，路的两端回到桥头","group":"身法","region":"巢穴","environment":"山城石室的窗台上放着地图，两座纸山之间有暗影"},"art":{"w":1438,"h":1093,"key":"76491df2202a"}},{"id":"U25","name":"化雪","type":"技能","pool":"常规","rarity":"罕见","text":"获得5点格挡。本回合你的下一张攻击牌在首次命中每个目标前，给予该目标1层易伤。","plus":"获得8点格挡。本回合你的下一张攻击牌在首次命中每个目标前，给予该目标2层易伤。","cost":1,"costPlus":1,"roles":["格挡","易伤"],"line":"化雪先挂易伤，再计算白虹贯日的段数。升级后一次挂两层，也只消耗一层人工制品。","pass":"缺攻击或先后顺序很难满足。","partner":"R02","peers":["U20","U26"],"plan":{"focus":"雪边垂下倒映高塔的水滴","silhouette":"上方厚雪压住细颈，下方水滴圆而透明","avoid":"倒影沿竖轴翻转，水滴底端与水面分开","group":"寒气","region":"荣耀","environment":"积雪盖住柱头，远塔在暗处还有一道细影"},"art":{"w":1438,"h":1093,"key":"98cf2c6405ea"}},{"id":"U26","name":"换鳞","type":"技能","pool":"常规","rarity":"罕见","text":"抽2张牌。将1张手牌丢弃。将1张落鳞加入手牌。","plus":"抽2张牌。将1张手牌丢弃。将2张落鳞加入手牌。","cost":1,"costPlus":1,"roles":["筛牌","格挡","过牌"],"line":"先找两张，丢掉一张触发风读。剩下的落鳞可以防守，也可以给剥茧。","pass":"手牌空间不足，或急需一次性大额格挡。","partner":"U30","peers":["U28","T01"],"plan":{"focus":"一枚新鳞将要嵌回空位","silhouette":"左侧一枚浅色鳞片顺着右边的深色缺口滑入","avoid":"空位只露一半，前后鳞片顺着同一个方向","group":"鳞片","region":"暗港","environment":"桌边放着麻绳，从圆舷窗能看到船桅"},"art":{"w":1438,"h":1093,"key":"371fdd9dd390"}},{"id":"U27","name":"白息","type":"技能","pool":"常规","rarity":"罕见","text":"本回合一名敌人失去7点力量。获得6点格挡。消耗。","plus":"本回合一名敌人失去10点力量。获得9点格挡。消耗。","cost":1,"costPlus":1,"roles":["减伤","格挡"],"line":"白息先压制多段攻击，余下格挡还能被借势利用。","pass":"敌人多为单次重击或伤害来自非攻击效果。","partner":"U03","peers":["C12","R24","R16"],"plan":{"focus":"一缕白气吹弯烛焰","silhouette":"右边侧脸、左边蜡烛，中间隔着长长一段暗色","avoid":"气息很细，靠倾斜的烛火交代方向","group":"寒气","region":"巢穴","environment":"地穴深处只有一只小烛台照亮石桌边缘"},"art":{"w":1438,"h":1093,"key":"7ee990764411"}},{"id":"U28","name":"逆鳞","type":"能力","pool":"常规","rarity":"罕见","text":"每个你的回合首次获得格挡时，对所有敌人造成5点伤害。","plus":"每个你的回合首次获得格挡时，对所有敌人造成7点伤害。","cost":1,"costPlus":1,"roles":["群攻","成长"],"line":"先开逆鳞再贴地，当回合立刻打出群伤。","pass":"战斗只剩一两回合，或很少主动获取格挡。","partner":"C16","peers":["C09","U26","T01"],"plan":{"focus":"一枚倒立的鳞片顶住矛尖","silhouette":"暗色鳞片层层压低，浅色逆鳞向右上立起，与长矛相抵","avoid":"光只停在双尖的接触处，别遮掉鳞片的根","group":"鳞片","region":"密林","environment":"近处鳞根泛一线红，远处石桥退进紫雾"},"art":{"w":1438,"h":1093,"key":"75344f57315a"},"badge":{"w":1254,"h":1254,"key":"74cf0611f547"}},{"id":"U29","name":"旧伤成甲","type":"能力","pool":"常规","rarity":"罕见","text":"在你的回合内，每消耗1张牌，获得4点格挡。每回合最多触发3次。","plus":"在你的回合内，每消耗1张牌，获得5点格挡。每回合最多触发3次。","cost":1,"costPlus":1,"roles":["格挡","成长"],"line":"抖落消耗两张手牌再自耗，正好触发三次。","pass":"牌组没有稳定消耗，或主要在回合末因虚无消耗。","partner":"U14","peers":["U26","U28"],"plan":{"focus":"盖住旧伤的交叉缝线","silhouette":"白尾托住暗色补甲，甲片上交叠两根粗金线","avoid":"缝线穿过甲片四角，补片压住鳞排","group":"鳞片","region":"共享","environment":"铁锤还放在后面的石台上，炉火擦亮锤柄"},"art":{"w":1438,"h":1093,"key":"1a82b27f9892"},"badge":{"w":1254,"h":1254,"key":"d617f4e6e73a"}},{"id":"U30","name":"风读","type":"能力","pool":"常规","rarity":"罕见","text":"每个你的回合首次主动丢弃手牌时，抽2张牌。","plus":"每个你的回合首次主动丢弃手牌时，抽3张牌。","cost":1,"costPlus":1,"roles":["过牌","成长"],"line":"风读铺好后，振翼主动弃一张可多抽两张。回合末清手牌不触发。","pass":"只有牌堆筛选，没有主动丢弃手牌。","partner":"C15","peers":["R23","A02","U32"],"plan":{"focus":"绿叶飘进风掀起的书页","silhouette":"一本摊开的书托住单页竖起的弯弧，叶子卷在半空","avoid":"页脚还接着书脊，别把翻页延长成通道","group":"书信","region":"荣耀","environment":"老书桌靠近敞开的木窗，远处露出塔尖"},"art":{"w":1438,"h":1093,"key":"86e65d9ca9b5"},"badge":{"w":1254,"h":1254,"key":"6276b4ac41e8"}},{"id":"U31","name":"晨练","type":"能力","pool":"常规","rarity":"罕见","text":"每个你的回合打出第2张攻击牌时，获得1点力量。","plus":"每个你的回合打出第2张攻击牌时，获得2点力量。","cost":1,"costPlus":1,"roles":["成长"],"line":"先出抢白，第二张攻击结算后拿力量，再把多段牌接上。","pass":"攻击少且单次伤害为主。","partner":"C03","peers":["C15","U06","R09"],"plan":{"focus":"尾尖提起的黑铁壶铃","silhouette":"左边黑圆壶铃悬起，右边两只白鞋站稳，壶铃下压着椭圆影子","avoid":"尾尖穿过壶铃把手，铁球和地面间留亮缝","group":"成长","region":"密林","environment":"早晨的山脊露出一线日光，光沿着石台和鞋边走"},"art":{"w":1438,"h":1093,"key":"ea1a005c7cf1"},"badge":{"w":1254,"h":1254,"key":"2bdea5deab29"}},{"id":"U32","name":"枕书","type":"能力","pool":"常规","rarity":"罕见","text":"回合结束时，若你保留了至少1张牌，下回合获得5点格挡。","plus":"回合结束时，若你保留了至少1张牌，下回合获得8点格挡。","cost":1,"costPlus":1,"roles":["格挡","成长","跨回合"],"line":"藏锋不露每次成功保留，既增长伤害又预存格挡。","pass":"单靠符文金字塔，未真正保留牌。","partner":"U07","peers":["R11","R23"],"plan":{"focus":"一本厚书临时当枕头","silhouette":"闭眼的脸落在横向书脊上，右侧垂出一角书签","avoid":"发梢散在书外，肩膀和脸不要叠在同一位置","group":"收存","region":"共享","environment":"书房的门只开一线，阳光从门外划过书页侧面"},"art":{"w":1438,"h":1093,"key":"7f0f2fcba771"},"badge":{"w":1254,"h":1254,"key":"3b0dd264bae1"}},{"id":"U33","name":"腹稿","type":"能力","pool":"常规","rarity":"罕见","text":"每个你的回合首次打出其他原费至少为2的牌后，抽1张牌。","plus":"每个你的回合首次打出其他原费至少为2的牌后，抽2张牌。","cost":1,"costPlus":1,"roles":["过牌","成长"],"line":"裂谷即使减到零费，原费仍为三，能引发腹稿。","pass":"高费牌很少或打完就没有后续能量。","partner":"U10","peers":["U09","U32"],"plan":{"focus":"横在两角之间的空卷轴","silhouette":"上方卷轴、下方叼着的笔，两条短横中间是仰看的脸","avoid":"卷纸两端挨着角，笔横在嘴边，脸颊放松","group":"书信","region":"暗港","environment":"舱窗外的晚霞映在海上，暗桌沿留在下边"},"art":{"w":1438,"h":1093,"key":"dc6d7c3e3282"},"badge":{"w":1254,"h":1254,"key":"32d25d696244"}},{"id":"U34","name":"掉书袋","type":"能力","pool":"常规","rarity":"罕见","text":"每个你的回合开始时，将1张落鳞加入手牌。","plus":"每个你的回合开始时，将2张落鳞加入手牌。","cost":1,"costPlus":1,"roles":["格挡","成长"],"line":"从下回合开始，落鳞可以补防，也可以留给剥茧作材料。升级后每回合多一片。","pass":"有出牌上限，或连续回合都会塞满手牌。","partner":"R06","peers":["T01","U07"],"plan":{"focus":"书袋小破口掉出的一片鳞","silhouette":"一只带结的方袋挂在横档上，下面细长的尾尖向上探","avoid":"小鳞片留在破口和尾巴中间","group":"鳞片","region":"巢穴","environment":"旧梯靠在藏书洞壁，远处的门露出天光"},"art":{"w":1438,"h":1093,"key":"74fec99a0f40"},"badge":{"w":1254,"h":1254,"key":"10077272ce05"}},{"id":"U35","name":"偏锋","type":"能力","pool":"常规","rarity":"罕见","text":"以攻击牌收笔时，对生命值最低的敌人造成5点伤害。以技能牌收笔时，获得4点格挡。","plus":"以攻击牌收笔时，对生命值最低的敌人造成7点伤害。以技能牌收笔时，获得6点格挡。","cost":1,"costPlus":1,"roles":["单攻","格挡","成长"],"line":"翼下藏锋按技能取得偏锋格挡，同时把下一回合改成爪结。","pass":"需要点杀指定敌人、战斗很短，或常只打能力和自动牌。","partner":"B04","peers":["R13","U30"],"plan":{"focus":"尾巴运笔留下的一道墨钩","silhouette":"大片亮纸上只有一弯浓墨，笔杆从右上伸入","avoid":"笔毫要碰在墨迹边缘，尾尖只卷住笔杆","group":"书信","region":"荣耀","environment":"画板架在高窗前，靠左只能瞧见一只眼睛"},"art":{"w":1438,"h":1093,"key":"e9e39240e09e"},"badge":{"w":1254,"h":1254,"key":"0a203caa688a"}},{"id":"R01","name":"万籁俱寂","type":"攻击","pool":"常规","rarity":"稀有","text":"造成14点伤害。若本回合转意过，再攻击1次并获得8点格挡。","plus":"造成18点伤害。若本回合转意过，再攻击1次并获得12点格挡。","cost":2,"costPlus":2,"roles":["单攻","格挡"],"line":"用抢白触发转意，挂好易伤。万籁俱寂既能增伤，又能提供格挡。","pass":"缺启动过牌，或需要稳定的一费防御。","partner":"C03","peers":["U12","U33"],"plan":{"focus":"竖在唇前的尾尖","silhouette":"深色拱门正中是一张安静的脸，细白尾从下方垂直伸起","avoid":"尾尖停在唇外，不要露齿","group":"寒气","region":"荣耀","environment":"两边的长廊都隐在暗处，侧门漏进一线蓝光"},"art":{"w":1438,"h":1093,"key":"12fcfb9c46bf"}},{"id":"R02","name":"白虹贯日","type":"攻击","pool":"常规","rarity":"稀有","text":"造成5点伤害3次。目标每有1层易伤，就多攻击1次，最多额外攻击4次。","plus":"造成6点伤害3次。目标每有1层易伤，就多攻击1次，最多额外攻击4次。","cost":2,"costPlus":2,"roles":["单攻","爆发"],"line":"化雪先挂易伤。再叠裂帛，白虹贯日最多能打七段，力量对每段都有效。","pass":"没有力量和易伤，或有多段反制。","partner":"C04","peers":["C15","R10"],"plan":{"focus":"一道白虹贯穿金色日轮","silhouette":"左下是离地的双脚，右上是划过太阳的长斜笔","avoid":"白虹和太阳相交，双腿一伸一屈","group":"天光","region":"荣耀","environment":"醒来的塔尖穿过云海，起跳的石台只露出一角"},"art":{"w":1438,"h":1093,"key":"187a49cdaaa4"}},{"id":"R03","name":"倾盆","type":"攻击","pool":"常规","rarity":"稀有","text":"对所有敌人造成5点伤害X次。本场战斗每解开过1个结，每次伤害增加1点，最多计5个结。","plus":"对所有敌人造成6点伤害X次。本场战斗每解开过1个结，每次伤害增加2点，最多计5个结。","cost":"X","costPlus":"X","roles":["群攻","爆发","成长"],"line":"续写和转意都能蓄雨。第五次解结后，倾盆每段打10，升级后打16。登云梯再给两段。","pass":"还在打短战，没有结或额外能量，又必须先花费能量格挡。","partner":"R10","peers":["R04","U03"],"plan":{"focus":"架上木桶转过来泼出一整桶水","silhouette":"两手压住高处桶沿，宽水带斜向左下","avoid":"桶有转轴支撑，两腕都能从肩头接到桶沿","group":"海潮","region":"暗港","environment":"木台尽头有一根铜轴，帆船从后方经过"},"art":{"w":1438,"h":1093,"key":"bc48ec0bec9c"}},{"id":"R04","name":"溃堤","type":"攻击","pool":"常规","rarity":"稀有","text":"对所有敌人造成9点伤害，再造成等同于你当前格挡的伤害。若本回合获得过至少3次格挡，再造成等同于格挡一半的伤害（向下取整）。","plus":"对所有敌人造成13点伤害，再造成等同于你当前格挡的伤害。若本回合获得过至少3次格挡，再造成等同于格挡一半的伤害（向下取整）。","cost":2,"costPlus":2,"roles":["爆发","群攻"],"line":"越冬先存一份格挡，再打两张落鳞。溃堤能把格挡转成一整段群伤，再补半段。","pass":"只有昂贵的防御，凑不齐同回合的费用。","partner":"U16","peers":["R03","U10"],"plan":{"focus":"从断堤中间冲出来的急流","silhouette":"两片断墙向中间落下，浪从窄处分开，朝前涌来","avoid":"缩小人物以显出水量，浪头从缺口向外展开","group":"海潮","region":"暗港","environment":"远桥横在坝后，右边断堤上坐着小小的白色背影"},"art":{"w":1438,"h":1093,"key":"d39ee50be5b5"}},{"id":"R05","name":"借来的明天","type":"攻击","pool":"常规","rarity":"稀有","text":"造成19点伤害。下回合少获得1点能量。若以此牌收笔，免除此代价。","plus":"造成25点伤害。下回合少获得1点能量。若以此牌收笔，免除此代价。","cost":1,"costPlus":1,"roles":["爆发","单攻"],"line":"用留一手留住这张牌，等其他牌打完再收笔免罚。","pass":"下回合敌人要重击，且无法提前结束战斗。","partner":"U18","peers":["U09","U04"],"plan":{"focus":"尾尖托着从月亮上借来的一角","silhouette":"左上圆月缺一块，尾巴举着一小块会发亮的三角","avoid":"三角对得上缺口，二者留有间距","group":"天光","region":"荣耀","environment":"夜色压低城墙外的屋顶，钟悬在身后的拱顶"},"art":{"w":1438,"h":1093,"key":"979d76fd75d7"}},{"id":"R06","name":"剥茧","type":"攻击","pool":"常规","rarity":"稀有","text":"造成9点伤害。可消耗至多3张其他手牌，每消耗1张再造成6点伤害。","plus":"造成12点伤害。可消耗至多3张其他手牌，每消耗1张再造成8点伤害。","cost":1,"costPlus":1,"roles":["单攻","爆发","精简"],"line":"消耗三张杂牌的同时获得三次格挡，不把出牌数算成四次。","pass":"手牌少且每张都重要，或薄牌组已稳定。","partner":"U29","peers":["B02","U16","C14"],"plan":{"focus":"尾尖正从茧上揭开一条丝","silhouette":"左边吊着纺锤状的亮茧，右侧尾尖水平牵丝","avoid":"拉出的丝要能绕回茧面，裂口保持深色","group":"耗牌","region":"巢穴","environment":"树影下靠着一架小织机，石地接住茧的影子"},"art":{"w":1438,"h":1093,"key":"7b580c19088c"}},{"id":"R07","name":"雪盲","type":"攻击","pool":"常规","rarity":"稀有","text":"对所有敌人造成14点伤害。所有带虚弱的敌人失去2点力量。消耗。","plus":"对所有敌人造成18点伤害。所有带虚弱的敌人失去3点力量。消耗。","cost":2,"costPlus":2,"roles":["群攻","减伤"],"line":"有4费时，同一回合先压风，再用雪盲削力。只有3费就用逆风起手。","pass":"无虚弱且已不缺群伤，或敌人有人工制品。","partner":"U06","peers":["U22","U27"],"plan":{"focus":"右手在额头上搭的一小块阴凉","silhouette":"一臂抬肘，手背横过眉心，宽袖从肘边垂下","avoid":"拇指收到掌后，四指朝右，眼睛在阴影里仍能看清","group":"寒气","region":"荣耀","environment":"雪地反光几乎照白全幅，只剩浅紫色远塔"},"art":{"w":1438,"h":1093,"key":"b8122cc151ac"}},{"id":"R08","name":"旧誓","type":"攻击","pool":"常规","rarity":"稀有","text":"造成6点伤害。消耗堆中每有2张牌，就多攻击1次，最多额外攻击4次。","plus":"造成8点伤害。消耗堆中每有2张牌，就多攻击1次，最多额外攻击4次。","cost":1,"costPlus":1,"roles":["单攻","成长"],"line":"两片落鳞进消耗堆，旧誓就多打一段。力量和易伤会放大每一段。","pass":"没有持续消耗手段，下一战需要立即爆发。","partner":"C18","peers":["U05","C06"],"plan":{"focus":"把旧纸压在台阶上的六瓣结","silhouette":"一条粗绳沿斜线伸进实心花结，再从另一端绕出","avoid":"结要压着纸，不要在正中留孔","group":"绳结","region":"共享","environment":"石阶旁有一只火盆，暖光只碰到绳和纸边"},"art":{"w":1438,"h":1093,"key":"9405d92ae27a"}},{"id":"R09","name":"换骨","type":"技能","pool":"常规","rarity":"稀有","text":"消耗所有其他手牌。然后每成功消耗1张，抽1张牌并获得3点格挡。消耗。","plus":"消耗所有其他手牌。然后每成功消耗1张，抽1张牌并获得4点格挡。消耗。","cost":1,"costPlus":1,"roles":["精简","过牌","格挡"],"line":"用落鳞充实手牌再换骨，让每片鳞变成格挡和新牌。","pass":"有关键牌不能烧，或持有小提琴。","partner":"U34","peers":["C15","U06","U31"],"plan":{"focus":"抓住两边锯齿状的紫色蛋壳","silhouette":"壳口在前景高低错开，一枚小碎壳还挂在角上","avoid":"两手从上面扣住壳沿，小指朝外，拇指留在里面","group":"耗牌","region":"巢穴","environment":"破拱下的晨光越过壳沿，后方只露一小截塔"},"art":{"w":1438,"h":1093,"key":"eb88022b4362"}},{"id":"R10","name":"登云梯","type":"技能","pool":"常规","rarity":"稀有","text":"获得2点能量。下回合获得1点能量。将1张晕眩洗入抽牌堆。消耗。","plus":"获得3点能量。下回合获得1点能量。将1张晕眩洗入抽牌堆。消耗。","cost":0,"costPlus":0,"roles":["回费"],"line":"登云梯分两轮供费。细嚼慢咽先抽后烧，有机会把刚摸到的晕眩直接清掉。","pass":"没有费用出口，小牌组怕状态牌打断循环。","partner":"U23","peers":["R02","C15"],"plan":{"focus":"抬脚踩上下一朵云","silhouette":"左下蹬地，右上抬膝，云朵从脚底一级一级升高","avoid":"前脚压实，后脚蹬起，肘和膝交错摆动","group":"身法","region":"荣耀","environment":"紫色山脊探出云层，右上方的塔里亮着一点绿灯"},"art":{"w":1438,"h":1093,"key":"7dee82308b2f"}},{"id":"R11","name":"龙眠","type":"技能","pool":"常规","rarity":"稀有","text":"保留。获得14点格挡。下回合开始时，再获得等同于你此刻格挡值的格挡。消耗。","plus":"保留。获得19点格挡。下回合开始时，再获得等同于你此刻格挡值的格挡。消耗。","cost":2,"costPlus":2,"roles":["格挡","跨回合"],"line":"格挡叠好后再用龙眠。即使敌人打光这轮格挡，下一轮溃堤还能用上存下的数值。","pass":"必须立刻挡下单次重击，或本回合就要结束战斗。","partner":"R04","peers":["U16","U32"],"plan":{"focus":"尾巴卷成一个刚好睡得下的窝","silhouette":"一圈白尾绕在圆垫上，脸枕在尾巴内侧","avoid":"胯和膝盖藏在裙褶里，别把尾巴从肩下引出来","group":"收存","region":"共享","environment":"炉火照亮石地和垫子，装好的行囊搁在小凳上"},"art":{"w":1438,"h":1093,"key":"aa2367132171"}},{"id":"R12","name":"故纸堆","type":"技能","pool":"常规","rarity":"稀有","text":"从弃牌堆选择至多2张牌加入手牌。它们本回合各少耗1点能量。消耗。","plus":"从弃牌堆选择至多3张牌加入手牌。它们本回合各少耗1点能量。消耗。","cost":1,"costPlus":1,"roles":["回收","检索"],"line":"先回收两张一费牌。它们减到零费，能触发余响打击。","pass":"首轮就要决胜，或弃牌堆大多是零费牌。","partner":"C16","peers":["R13","U33"],"plan":{"focus":"两张长纸竖在角尖上","silhouette":"纸堆围住额头，两条长纸从中间向上分开","avoid":"头以下由厚纸遮住，只需露出两角与一缕发卷","group":"书信","region":"共享","environment":"书架间的纸张堆过桌面，纸边透着斜阳"},"art":{"w":1438,"h":1093,"key":"bbf2369780b4"}},{"id":"R13","name":"留白","type":"技能","pool":"常规","rarity":"稀有","text":"本回合结束时，可保留至多3张手牌。下回合获得1点能量并多抽2张牌。消耗。","plus":"本回合结束时，可保留至多3张手牌。下回合获得1点能量并多抽2张牌。消耗。","cost":1,"costPlus":0,"roles":["跨回合","回费"],"line":"留住重牌，下一轮用两张额外抽牌找易伤或回费。把保留牌和起手一起算，别挤满手牌。","pass":"强敌当回合压血，或手牌很难剩下来。","partner":"R02","peers":["C13","U35"],"plan":{"focus":"墨里没有上色的白龙剪影","silhouette":"双角、呆毛、单翼与卷尾围出一整块纸白","avoid":"外缘要连起来，白色里面不添五官","group":"书信","region":"共享","environment":"墨碟在左上，笔搁在右侧，窗格的影子斜落到纸边"},"art":{"w":1438,"h":1093,"key":"76bb3e7fd3c7"}},{"id":"R14","name":"倒悬","type":"技能","pool":"常规","rarity":"稀有","text":"查看抽牌堆顶的4张牌。选至多2张非X费攻击或技能，按原顺序免费自动打出。跳过已离开抽牌堆的牌。消耗。","plus":"查看抽牌堆顶的6张牌。选至多2张非X费攻击或技能，按原顺序免费自动打出。跳过已离开抽牌堆的牌。消耗。","cost":1,"costPlus":0,"roles":["控顶","检索","回费"],"line":"半句话安排第一张重牌，倒悬接两张。先选抽牌时要小心，它可能把后一张抽走。","pass":"抽牌堆快空了，或者大多是能力、状态和X费牌。","partner":"C13","peers":["U01","U33"],"plan":{"focus":"倒过来看一张飘走的粉纸","silhouette":"上方横着一小段石桥，长发在右边垂到画外，折角纸在左边","avoid":"后颈在桥边自然弯下去，发梢向下，纸不能贴到眼睛","group":"身法","region":"巢穴","environment":"落日照亮山谷里的拱桥，远塔仍旧直立"},"art":{"w":1438,"h":1093,"key":"3974c0107c15"}},{"id":"R15","name":"落雪无声","type":"技能","pool":"常规","rarity":"稀有","text":"给予所有敌人1层虚弱和1层易伤。消耗。","plus":"给予所有敌人2层虚弱和2层易伤。消耗。","cost":0,"costPlus":0,"roles":["减伤","易伤"],"line":"落雪无声自耗并挂全体易伤，绕梁同回合得到第二轮伤害。","pass":"已有稳定双减益且缺少即时伤害。","partner":"U02","peers":["U08","U25"],"plan":{"focus":"搁在铜钟舌旁的一朵大雪花","silhouette":"钟沿压住上角，钟舌垂直，六瓣白雪停在中间","avoid":"钟身不倾斜，钟舌轻挨着雪","group":"寒气","region":"密林","environment":"覆雪的松枝探到钟亭前，远山已暗"},"art":{"w":1438,"h":1093,"key":"94473c96da0f"}},{"id":"R16","name":"回信","type":"技能","pool":"常规","rarity":"稀有","text":"抽3张牌。可将1张其他手牌放在抽牌堆顶，若如此做，获得1张落鳞。","plus":"抽4张牌。可将1张其他手牌放在抽牌堆顶，若如此做，获得1张落鳞。","cost":1,"costPlus":1,"roles":["过牌","控顶","格挡"],"line":"回信给的落鳞可开启余响打击，牌顶安排的牌也能被抽来。","pass":"缺能量多于缺牌，或不允许抽牌。","partner":"U08","peers":["C11","U14","U27"],"plan":{"focus":"迎面飞来的一枚红封蜡","silhouette":"大信封斜冲出打开的邮箱，尾尖从右下接过去","avoid":"另两封压在投递口后面，尾尖下只落一片鳞","group":"书信","region":"暗港","environment":"港湾停着两艘小帆船，壁灯照亮信箱的铜边"},"art":{"w":1438,"h":1093,"key":"5b495334d10c"}},{"id":"R17","name":"避风港","type":"技能","pool":"常规","rarity":"稀有","text":"获得10点格挡。本回合每消耗过1张牌，额外获得3点格挡。你的格挡在下回合开始时不会被移除。消耗。","plus":"获得10点格挡。本回合每消耗过1张牌，额外获得3点格挡。你的格挡在下回合开始时不会被移除。消耗。","cost":2,"costPlus":1,"roles":["格挡","跨回合"],"line":"抖落烧完材料再进避风港，多余的格挡留给下一轮溃堤。","pass":"每回合都被打空格挡，留不下盈余。","partner":"R04","peers":["R22","U13","M04"],"plan":{"focus":"白尾弯成月牙，护住一条小船","silhouette":"暗水里只有一点金色，月牙外面全是白浪","avoid":"月牙留一个开口，小船的倒影落在静水里","group":"海潮","region":"暗港","environment":"海堤石块贴着上角，浪头在尾巴外沿撞碎"},"art":{"w":1438,"h":1093,"key":"816ddd598d86"}},{"id":"R18","name":"龙骨长城","type":"能力","pool":"常规","rarity":"稀有","text":"每个你的回合开始时，获得等同于消耗堆中卡牌数的格挡，最多12点。","plus":"每个你的回合开始时，获得等同于消耗堆中卡牌数的格挡，最多12点。","cost":2,"costPlus":1,"roles":["格挡","成长"],"line":"把状态牌从卡组里烧掉，下一回合开始就能变成格挡。","pass":"战斗短且产鳞少，能力生效太慢。","partner":"C14","peers":["U26","R17"],"plan":{"focus":"白鳞一路铺到长城尽头","silhouette":"左边几枚大鳞挡在城墙前，右边的墙垛缩成细线","avoid":"人和袖子搁在城垛后面，近处鳞片要比脸大","group":"成长","region":"密林","environment":"群山隔着几层雾，最后一座烽火台落在远岭上"},"art":{"w":1438,"h":1093,"key":"a1848379a0ed"},"badge":{"w":1254,"h":1254,"key":"9379431dcc1b"}},{"id":"R19","name":"一字千钧","type":"能力","pool":"常规","rarity":"稀有","text":"每个你的回合首次打出其他原费至少为2的牌后，获得2点力量。","plus":"每个你的回合首次打出其他原费至少为2的牌后，获得3点力量。","cost":2,"costPlus":2,"roles":["成长"],"line":"裂谷即使只付一费也能触发原费检查，先结算伤害后加力量。","pass":"重牌多但攻击频率很低，或首轮费用紧。","partner":"U10","peers":["U35","U25"],"plan":{"focus":"沉得把纸压弯的墨滴","silhouette":"垂直笔尖在上，深紫墨珠居中，整张纸弯成弧","avoid":"纸承重处和墨珠相接，笔尖刚刚离开","group":"书信","region":"荣耀","environment":"高窗照着两座石台，台子中间是空的"},"art":{"w":1438,"h":1093,"key":"c9da4cd9e61c"},"badge":{"w":1254,"h":1254,"key":"c758212329e0"}},{"id":"R20","name":"长夜将尽","type":"能力","pool":"常规","rarity":"稀有","text":"收笔时，获得1点力量。若本回合续写过，改为获得2点力量。转意时，获得6点格挡。","plus":"收笔时，获得1点力量。若本回合续写过，改为获得3点力量。转意时，获得9点格挡。","cost":1,"costPlus":1,"roles":["成长","格挡"],"line":"退潮留爪结。下回合攻击续写，回合末得到更多力量。若需先防，转意也能补挡并在收笔时拿一点力量。","pass":"战斗快要结束，或只靠自动出牌、几乎不主动收笔。","partner":"U21","peers":["U04","R02"],"plan":{"focus":"两扇巨门中漏进一线天光","silhouette":"左右黑门立起，背影正好站在中间那条竖缝里","avoid":"亮缝从上到下贯通，尾巴要落在有倒影的石地上","group":"天光","region":"荣耀","environment":"高大厅堂尚未亮起，门外的紫色城墙已经见光"},"art":{"w":1438,"h":1093,"key":"066ab73ab5bd"},"badge":{"w":1254,"h":1254,"key":"546aa56683c5"}},{"id":"R21","name":"薄冰","type":"能力","pool":"常规","rarity":"稀有","text":"每个你的回合首次给予敌人虚弱时，获得2点敏捷。","plus":"每个你的回合首次给予敌人虚弱时，获得2点敏捷。","cost":2,"costPlus":1,"roles":["成长","格挡"],"line":"霜牙给虚弱顺带叠敏捷，适合一回合多次小额格挡。","pass":"格挡主要来自遗物与能力，敏捷受益少。","partner":"C10","peers":["C19","U01"],"plan":{"focus":"一只鞋尖试探冰面的瞬间","silhouette":"左边足尖斜点，右边足跟站稳，青色裂纹从前脚尖放射","avoid":"裂纹从接触点分开，倒影跟着鞋尖","group":"寒气","region":"暗港","environment":"冰封的暗港像镜子，塔和木桩都能看到倒影"},"art":{"w":1438,"h":1093,"key":"1cd7041b26bd"},"badge":{"w":1254,"h":1254,"key":"ad0b4f91ed82"}},{"id":"R22","name":"风眼","type":"能力","pool":"常规","rarity":"稀有","text":"每个你的回合第一次打出0费牌时，抽1张牌。","plus":"每个你的回合第一次打出0费牌时，抽2张牌。","cost":1,"costPlus":1,"roles":["过牌","成长"],"line":"先打落鳞能抽牌，手里没有零费攻击也能启动。","pass":"零费牌太少，或当前缺少伤害。","partner":"T01","peers":["U17","R17"],"plan":{"focus":"一只眼睛里映出的旋风","silhouette":"一圈紫色虹膜占满画面，金色风柱竖在里面","avoid":"眼睛要留上下眼睑和眼角，金光不能盖住瞳孔","group":"风势","region":"巢穴","environment":"眼中映着塔顶，近处一粒带绒毛的种子悬在睫边"},"art":{"w":1438,"h":1093,"key":"7a2c4cf40505"},"badge":{"w":1254,"h":1254,"key":"4aceb6de12a1"}},{"id":"R23","name":"重读","type":"能力","pool":"常规","rarity":"稀有","text":"若本回合转意过，回合结束时可保留1张攻击牌。每回合主动打出的第一张上回合保留过的攻击牌额外重放1次。","plus":"若本回合转意过，回合结束时可保留1张攻击牌。每回合主动打出的第一张上回合保留过的攻击牌额外重放1次。","cost":2,"costPlus":1,"roles":["成长","爆发"],"line":"转意后可留一张攻击。也能用折返保留，下一轮主动打出的第一张已保留攻击会重放。","pass":"很难把攻击留过一轮，或当回合就要出伤害。","partner":"C11","peers":["U30","U32"],"plan":{"focus":"大书上摊着一本一模一样的小书","silhouette":"两组书页和两条书签一大一小，从中央依次向外展开","avoid":"两本书的书脊各自完整，不能连成同一道褶","group":"书信","region":"共享","environment":"帘外是白色城堡，帘内的大书撑到眼睛下方"},"art":{"w":1438,"h":1093,"key":"eaa11958de44"},"badge":{"w":1254,"h":1254,"key":"c907a45f4196"}},{"id":"R24","name":"吞云吐雾","type":"能力","pool":"常规","rarity":"稀有","text":"每个你的回合，当你打出第3张技能牌时，对所有敌人造成9点伤害，并获得1点能量。","plus":"每个你的回合，当你打出第3张技能牌时，对所有敌人造成13点伤害，并获得1点能量。","cost":2,"costPlus":2,"roles":["群攻","回费","成长"],"line":"鳞雨加两片落鳞刚好三张技能，耗一费再返一费。","pass":"很难在一个回合打出三张技能。","partner":"C18","peers":["U23","U27"],"plan":{"focus":"呼出去的云自己长出龙头","silhouette":"左边合着眼睛轻呼，右边云带拐弯抬起一颗小龙头","avoid":"近侧右耳不戴花结，云的下巴和鼻尖都要留出","group":"风势","region":"巢穴","environment":"晚霞在山脊留下一线亮边，远处断墙归入暗影"},"art":{"w":1438,"h":1093,"key":"b682f902f376"},"badge":{"w":1254,"h":1254,"key":"f8f8615a90b4"}},{"id":"R25","name":"白龙过隙","type":"能力","pool":"常规","rarity":"稀有","text":"每个你的回合前4次消耗牌时，对生命值最低的敌人造成4点伤害。本回合每触发过1次，伤害增加2点。","plus":"每个你的回合前4次消耗牌时，对生命值最低的敌人造成4点伤害。本回合每触发过1次，伤害增加2点。","cost":2,"costPlus":1,"roles":["单攻","成长"],"line":"先用两片落鳞，再抖落杂牌。同一层白龙过隙本轮前四次分别打4、6、8、10。","pass":"需要精确指定目标，或消耗只发生在回合末。","partner":"C14","peers":["C08","C15"],"plan":{"focus":"从两根暗柱间水平掠过的白影","silhouette":"肩、腰、膝拉成长线，两只鞋一高一低，尾巴抬在上面","avoid":"后脚不能并进尾尖，肩和上臂要连得上","group":"身法","region":"荣耀","environment":"两根近柱框住一段石桥，远处城墙从云中露出来"},"art":{"w":1438,"h":1093,"key":"bc0747d3171c"},"badge":{"w":1254,"h":1254,"key":"7fd244527079"}},{"id":"R26","name":"白龙形态","type":"能力","pool":"常规","rarity":"稀有","text":"变身后第N次解结，续写对所有敌人造成3×N点伤害，转意获得2×N点格挡。未收笔时留下爪结。","plus":"变身后第N次解结，续写对所有敌人造成4×N点伤害，转意获得3×N点格挡。未收笔时留下爪结。","cost":3,"costPlus":3,"roles":["成长","群攻","格挡"],"line":"尽早变身，用退潮留下爪结。下回合想打群伤就先攻击，想挡伤就先打技能。两种选择都让下一次解结更强。","pass":"短战来不及回本，或三费铺下去就会吃到致命伤。","partner":"U21","peers":["R17","A01","R24"],"plan":{"focus":"白龙垂下鼻尖，几乎碰到金色纸船","silhouette":"右边银白的长颈弯成大钩，鼻尖对着左下角一只小金船","avoid":"让紫眼和鼻尖一起指向小船。别把远翼提得比龙脸亮，也别在船边添浪花。","group":"蜕变","region":"暗港","environment":"近处的金色倒影横过水纹，远处断桥和塔尖没入紫雾"},"art":{"w":1438,"h":1093,"key":"d998e49418b9"},"badge":{"w":1254,"h":1254,"key":"486325e28e60"}},{"id":"A01","name":"一翼遮天","type":"技能","pool":"先古","rarity":"先古","text":"获得16点格挡。抽2张牌。下回合获得1点能量。收笔时留下爪结。","plus":"获得22点格挡。抽2张牌。下回合获得1点能量。收笔时留下爪结。","cost":1,"costPlus":1,"roles":["格挡","过牌","回费","跨回合"],"line":"藏锋变化后照样能留爪结，后续多出的能量让追问后还能打重牌。","pass":"已有足量防御且当下缺输出时，比较同次先古的其他奖励。","partner":"C01","peers":["B04","M01"],"plan":{"focus":"一扇巨翼只为护住小纸船","silhouette":"翼膜遮住大半天空，右下角的人和船小得刚好能被罩住","avoid":"弯回来的翼骨要接住肩胛，呆毛和双角分开","group":"翼幕","region":"巢穴","environment":"云海上方留着半扇断拱，日光穿过翼膜照到石台"},"art":{"w":1438,"h":1093,"key":"2d8f67985ab1"},"portrait":{"w":1058,"h":1487,"key":"c8272f6b4bc5"}},{"id":"A02","name":"未完之书","type":"能力","pool":"先古","rarity":"先古","text":"回合结束时，记录你本回合最后主动打出的非X费攻击或技能，跳过本书的复制品。下回合开始时获得其0费复制品。它具有虚无与消耗。","plus":"回合结束时，记录你本回合最后主动打出的非X费攻击或技能，跳过本书的复制品。下回合开始时获得其0费复制品。它具有虚无与消耗。","cost":3,"costPlus":2,"roles":["成长","回费","跨回合"],"line":"以压风收笔，下回合得到免费压风，补全体虚弱并留出费用。","pass":"首领战很短，或收尾经常只有一张落鳞。","partner":"U06","peers":["U30","R23"],"plan":{"focus":"最后一页通向拱廊尽头","silhouette":"近处书页是一整片暖白，往后连着几道越来越窄的弯","avoid":"纸路接在书脊上，别把路径画成一缕烟","group":"书信","region":"共享","environment":"石台后拱廊层层退远，最深处只剩一点透亮的门"},"art":{"w":1438,"h":1093,"key":"388ca0a0d45a"},"portrait":{"w":1058,"h":1487,"key":"3c49b161efbb"},"badge":{"w":1254,"h":1254,"key":"bce46523d856"}},{"id":"M01","name":"遮雨","type":"技能","pool":"联机","rarity":"罕见","text":"你和另一名指定队友各获得6点格挡。","plus":"你和另一名指定队友各获得8点格挡。","cost":1,"costPlus":1,"roles":["格挡","支援"],"line":"遮雨给自己的格挡可以触发逆鳞。","pass":"只需保护一人，且手上已有高额单体防御。","partner":"U28","peers":["A01","M04"],"plan":{"focus":"留给黄斗篷同伴的一角干地","silhouette":"一片翼斜罩左边的旅客，右边的留白低头看他","avoid":"翼从肩后伸出，别穿过两个人的脸","group":"联手","region":"密林","environment":"紫藤树洞外落着雨，翼尖下有一颗水珠"},"art":{"w":1438,"h":1093,"key":"b74564d13ca1"}},{"id":"M02","name":"抛绳","type":"技能","pool":"联机","rarity":"罕见","text":"一名其他队友抽2张牌。你获得1张落鳞。消耗。","plus":"一名其他队友抽3张牌。你获得1张落鳞。消耗。","cost":0,"costPlus":0,"roles":["过牌","支援","格挡"],"line":"打出抛绳产生的落鳞，再用余响打击为自己抽牌。","pass":"队友手牌已满或已结束回合。","partner":"U08","peers":["M01","M05"],"plan":{"focus":"飞过断桥的整圈金绳","silhouette":"一根绳圈从右边飞来罩住峡谷，兜帽在左下接近绳缘","avoid":"靠桥的手扣住石沿，尾尖绕过金绳结后向下收细，绳与袖口的边缘保持分明","group":"联手","region":"巢穴","environment":"月下两段石桥之间有一处缺口，山间高塔亮着灯"},"art":{"w":1438,"h":1093,"key":"bcb7607903b8"}},{"id":"M03","name":"指路","type":"攻击","pool":"联机","rarity":"罕见","text":"造成8点伤害。本回合下次有其他队友攻击此敌人时，在命中前给予该敌人1层易伤。","plus":"造成11点伤害。本回合下次有其他队友攻击此敌人时，在命中前给予该敌人2层易伤。","cost":1,"costPlus":1,"roles":["单攻","易伤","支援"],"line":"指路把易伤机会留给队友，裂帛能继续延长同一目标的易伤。","pass":"队友已结束回合，或目标会被这一击击杀。","partner":"C04","peers":["U18","M05"],"plan":{"focus":"白尾巴点中红色靶心","silhouette":"左下是黄兜帽，右侧靶环放大，长尾巴从上方落到正中","avoid":"尾尖收在靶心，环纹和斗篷间留出暗部","group":"联手","region":"共享","environment":"紫藤垂在训练场石拱下，靶后能看见远塔"},"art":{"w":1438,"h":1093,"key":"e95526bd10a3"}},{"id":"M04","name":"同舟","type":"能力","pool":"联机","rarity":"稀有","text":"每个你的回合首次获得格挡时，其他存活队友各获得7点格挡。","plus":"每个你的回合首次获得格挡时，其他存活队友各获得7点格挡。","cost":2,"costPlus":1,"roles":["格挡","成长","支援"],"line":"越冬的次回合格挡会早早给同舟提供机会。","pass":"缺稳定格挡来源或战斗即将结束。","partner":"U16","peers":["M01","R17"],"plan":{"focus":"同乘一只折纸船冲上浪头","silhouette":"左高右低的白色船身顺浪抬起，中间露出两个脑袋","avoid":"两人都在船舷里，尾巴从船尾翻到水面","group":"联手","region":"暗港","environment":"水城下层的拱廊映在水面，青浪翻到高高的船头"},"art":{"w":1438,"h":1093,"key":"d468870f3e59"},"badge":{"w":1254,"h":1254,"key":"768644870480"}},{"id":"M05","name":"接力","type":"技能","pool":"联机","rarity":"稀有","text":"让另一名队友下回合多抽2张牌并获得1点能量。你抽2张牌。消耗。","plus":"让另一名队友下回合多抽2张牌并获得1点能量。你抽2张牌。消耗。","cost":1,"costPlus":0,"roles":["过牌","回费","支援","跨回合"],"line":"半句话安排牌顶，接力抽回它，同时把下回合的资源交给队友。","pass":"队友下一回合无法行动，或战斗必须立即结束。","partner":"C13","peers":["M03","C09"],"plan":{"focus":"尾巴递到金色袖口的一只信筒","silhouette":"白发和黄兜帽分居两侧，紫色筒身横着递入袖口，金色圆盖朝外","avoid":"白尾环过筒身，尾尖不能长在金盖上","group":"联手","region":"荣耀","environment":"石桥通往远处山城，天光落在铜端盖上"},"art":{"w":1438,"h":1093,"key":"d476a684cd50"}},{"id":"T01","name":"落鳞","type":"技能","pool":"衍生","rarity":"衍生","text":"虚无。获得3点格挡。消耗。","plus":"虚无。获得5点格挡。消耗。","cost":0,"costPlus":0,"roles":["格挡"],"line":"落鳞直接挡3还是换抽3张，取决于压力和剩余能量。","pass":"不进入奖励。手动打出会改变收尾，也可以留作弃牌或消耗素材。","partner":"U23","peers":["C07","U26"],"plan":{"focus":"一片落向池边的银鳞","silhouette":"一枚左宽右尖的浅色弯片，下面一小块阴影","avoid":"留出石阶和鳞片之间的空气，不加第二枚","group":"鳞片","region":"密林","environment":"黑水边的石阶，背后拱桥在池水里留下几道光"},"art":{"w":1438,"h":1093,"key":"2ee8929ecfda"}}]}</script>
+<script>'use strict';
+(() => {
+const $ = q => document.querySelector(q);
+const all = q => [...document.querySelectorAll(q)];
+const esc = text => String(text ?? '').replace(/[&<>"']/g, x => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+const icon = key => '<svg aria-hidden="true" class="ico"><use href="#'+key+'-icon"/></svg>';
+const option = (v,s,selected=false) => '<option value="'+esc(v)+'"'+(selected?' selected':'')+'>'+esc(s)+'</option>';
+const uniq = arr => [...new Set(arr)];
+const source = JSON.parse($('#source').textContent);
+const cards = source.cards;
+const card = Object.fromEntries(cards.map(c => [c.id,c]));
+const covers = () => cards.filter(c => c.art);
+const keyOf = c => c.id;
+const my = id => esc(card[id].name);
+const visuals = {
+    art:      {path:'./art/cards/',   label:'卡面横图'},
+    portrait: {path:'./art/ancient/', label:'先古竖画'},
+    badge:    {path:'./art/powers/',  label:'能力徽记'}
+};
+const artSrc = (c,kind='art') => visuals[kind].path+c.id+'.png?v='+c[kind].key;
+const cardIcons = {攻击:'attack',技能:'skill',能力:'power'};
+const ctrls = ['pool','rarity','cost','role','region'];
+const page = {
+    view:'catalog',type:'',status:covers().length?'paint':'all',upgraded:false,bare:false,
+    shown:[], pair:[], small:{order:covers().map(keyOf),open:new Set(),named:false,size:96,gray:false,quiz:null,range:'ten'},
+    compare:{size:96,gray:false}, returning:false, modal:null,
+};
+const viewer = $('#viewer');
+const course = ['catalog','small','compare'];
+const cText = c => page.upgraded ? c.plus : c.text;
+const fee = c => page.upgraded ? c.costPlus : c.cost;
+const norm = s => String(s).normalize('NFKC').toLowerCase().replace(/[\s·，、。]/g,'');
+function drawText(text){
+    return esc(text).split(/(?<=。)/u).map(clause=>{
+        const marked=clause.replace(/\d+(?:×N)?|[XN]|续写|转意|收笔|虚无|保留|消耗(?!堆)/g,s=>'<b>'+s+'</b>');
+        return clause.length<=9?'<span class="phrase">'+marked+'</span>':marked
+    }).join('');
+}
+const svgTip = '<span class="card-tip" aria-hidden="true"><svg viewBox="0 0 32 12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"><path d="M2 2q3.8 0 5.5 4.5L10 5q2 0 4 3M30 2q-3.8 0-5.5 4.5L22 5q-2 0-4 3"/><path d="M16 1 19 5 16 10 13 5Z" fill="#e9def7"/></svg></span>';
+const sampleSets = [
+  ['B01','C01'],['B02','R11'],['C08','R25'],['C15','U06'],['C18','R09'],
+  ['U18','M03'],['C12','R24'],['U01','R14'],['C16','U04'],['B04','U07'],['U07','U23'],
+  ['U09','U20'],['C13','R23'],['U28','R21'],['U03','R03'],['U30','A02'],
+  ['C19','R26'],['R11','R26']
+];
+let messageTimer;
+function notify(message) {
+    clearTimeout(messageTimer);
+    $('#notice').textContent=message;
+    messageTimer=setTimeout(()=>$('#notice').textContent='',2400);
+}
+function shuffle(ids) {
+    const xs=[...ids];
+    for(let i=xs.length-1;i>0;i--){
+        const j=Math.floor(Math.random()*(i+1));
+        [xs[i],xs[j]]=[xs[j],xs[i]];
+    }
+    return xs;
+}
+function replaceCardAddress(url){
+    // 某些本地文件浏览器不允许改地址。继续翻画，只保留进入时的链接。
+    try { history.replaceState(history.state,'',url) } catch {}
+}
+function closeView(clearLink=true){
+    if(clearLink&&page.modal?.linked)replaceCardAddress(location.href.split('#')[0]);
+    if(viewer.open)viewer.close();
+    page.modal=null;
+}
+function selectPage(which,keepScroll=false){
+    closeView();
+    if(which!=='compare'&&/^#[a-z]\d\d-[a-z]\d\d$/i.test(location.hash))
+        replaceCardAddress(location.href.split('#')[0]);
+    page.view=which;
+    course.forEach(x=>$('#'+x).hidden=which!==x);
+    all('[data-view]').forEach(b=>{
+        if (b.dataset.view===which)b.setAttribute('aria-current','page');
+        else b.removeAttribute('aria-current');
+    });
+    if(which!=='compare')page.returning=false;
+    render();
+    if(!keepScroll)window.scrollTo(0,0);
+}
+function render(){
+    if(page.view==='catalog')renderCatalog();
+    if(page.view==='small')renderSmall();
+    if(page.view==='compare')renderCompare();
+    renderTray();
+    $('#footProgress').textContent='已绘 '+covers().length+' 种　·　待绘 '+(cards.length-covers().length)+' 种';
+}
+function imageOf(c,options={}){
+    const {anon=false,pin=false,eager=false}=options;
+    if(!c.art){
+        const text=c.broken?'原图不可用':'待绘';
+        const focus=c.plan?.focus?'<span class="sketch-note">看图 · '+esc(c.plan.focus)+'</span>':'';
+        return '<span class="art missing"><strong>'+text+' <span class="id">'+c.id+'</span></strong>'+focus+'</span>'
+    }
+    const alt=anon?'待辨认的插图':c.name;
+    return '<span class="art'+(pin?' pin':'')+'"><img alt="'+esc(alt)+'" data-art="'+c.id+'" src="'+artSrc(c)+'" width="'+c.art.w+'" height="'+c.art.h+'" loading="'+(eager?'eager':'lazy')+'" decoding="async"></span>';
+}
+function noResults(title,tip,action=''){
+    return '<div class="empty"><h3>'+esc(title)+'</h3><p>'+esc(tip)+'</p>'+action+'</div>';
+}
+function choiceButtons(prop,rows,active){
+    return rows.map(([value,label,svg])=>'<button data-'+prop+'="'+esc(value)+'" aria-pressed="'+(active===value)+'">'+(svg?icon(svg):'')+esc(label)+'</button>').join('');
+}
+function menu(id,defaultLabel,rows){
+    $('#'+id).innerHTML=option('',defaultLabel)+rows.map(row=>Array.isArray(row)?option(...row):option(row,row)).join('');
+}
+function setupCatalog(){
+    $('#manual').hidden=!source.manual;
+    $('#types').innerHTML=choiceButtons('type',[['','全类型'],['攻击','攻击','attack'],['技能','技能','skill'],['能力','能力','power']],page.type);
+    $('#paintFilter').innerHTML=choiceButtons('status',[['paint','已绘'],['all','全部'],['empty','待绘']],page.status);
+    menu('pool','全部来源',uniq(cards.map(c=>c.pool)));
+    menu('rarity','全部稀有度',uniq(cards.map(c=>c.rarity)));
+    menu('cost','全部费用',['0','1','2','3','X'].map(n=>[n,n+' 费']));
+    menu('role','全部用途',uniq(cards.flatMap(c=>c.roles)));
+    const regions=['密林','暗港','巢穴','荣耀','共享'].filter(k=>cards.some(c=>c.plan?.region===k));
+    menu('region','分镜地点',regions);
+    $('#region').hidden=!regions.length;
+    $('#query').addEventListener('input',renderCatalog);
+    ctrls.forEach(id=>$('#'+id).onchange=renderCatalog);
+    $('#more').onclick=()=>{
+        $('#extra').hidden=!$('#extra').hidden;
+        $('#more').setAttribute('aria-expanded',!$('#extra').hidden);
+    };
+    $('#upgrade').onchange=e=>{page.upgraded=e.target.checked;renderCatalog()};
+    $('#borderless').onchange=e=>{page.bare=e.target.checked;renderCatalog()};
+}
+function matches(){
+    const q=norm($('#query').value),[p,r,cost,role,where]=ctrls.map(k=>$('#'+k).value);
+    const painted=page.status==='paint',empty=page.status==='empty';
+    return cards.filter(c=>{
+        if((painted&&!c.art)||(empty&&c.art))return false;
+        if(page.type&&page.type!==c.type)return false;
+        if(where&&where!==c.plan?.region)return false;
+        if(p&&p!==c.pool||r&&r!==c.rarity||cost&&cost!==String(fee(c))||role&&!c.roles.includes(role))return false;
+        return !q||norm([c.name,c.id,c.text,c.plus,c.pool,c.rarity,c.type,c.plan?.focus,c.plan?.region,c.plan?.environment,...c.roles].join(' ')).includes(q);
+    });
+}
+function displayName(c){
+    return my(c.id)+(page.upgraded?'+':'');
+}
+function gem(c){return '<span class="deck-gem" aria-label="'+esc(fee(c))+' 费">'+esc(fee(c))+'</span>'}
+function pairButton(c,style=''){
+    const chosen=page.pair.includes(c.id),label=chosen?'移出对比':'加入对比';
+    return '<button class="'+(style?'soft '+style:'add')+'" data-pin="'+c.id+'" aria-label="'+label+' '+my(c.id)+'" title="'+label+'" aria-pressed="'+chosen+'">'+icon(chosen?'check':'pair')+(style?label:'')+'</button>';
+}
+function tile(c,i){
+    const picked=page.pair.includes(c.id),t=cText(c);
+    let body=imageOf(c,{eager:i<8});
+    if(!page.bare){
+        const long=c.name.length>=5||(page.upgraded&&c.name.length>=4);
+        body='<span class="deck-head">'+gem(c)+'<span class="deck-name'+(long?' long':'')+'">'+displayName(c)+'</span></span>'+body+
+        '<span class="card-text"><span class="meta">'+icon(cardIcons[c.type])+esc(c.type)+'<span class="rarity">'+esc(c.rarity)+'</span></span>'+
+        '<span class="effect'+(t.length>35?' long':'')+'">'+drawText(t)+'</span>'+svgTip+'</span>';
+    }
+    return '<article class="grid-entry'+(picked?' is-selected':'')+(c.art?'':' unpainted')+(page.upgraded?' is-up':'')+'"><button class="card-main" data-open="'+c.id+'" aria-label="查看 '+displayName(c)+(c.art?'':'，待绘')+'">'+body+'</button>'+(c.art&&covers().length>1?pairButton(c):'')+'</article>';
+}
+function resetFilters(){
+    ctrls.forEach(k=>$('#'+k).value='');
+    $('#query').value='';
+    page.type='';
+    page.status='all';
+    renderCatalog();
+}
+function renderCatalog(){
+    const results=matches(),num=results.length,nPaint=covers().length;
+    page.shown=results.map(keyOf);
+    all('[data-type]').forEach(b=>b.setAttribute('aria-pressed',page.type===b.dataset.type));
+    all('[data-status]').forEach(b=>b.setAttribute('aria-pressed',page.status===b.dataset.status));
+    const nFilters=ctrls.filter(k=>$('#'+k).value).length;
+    $('#activeFilters').textContent=nFilters||'';
+    const noun=page.status==='paint'?'已绘':page.status==='empty'?'待绘':'显示';
+    const featured=card.R26?.art&&!page.bare&&num===cards.length;
+    $('#counts').innerHTML='<span>'+noun+'</span><b>'+num+'</b><span>种</span><em>/</em><span>共 '+cards.length+' 种</span>'+
+       (page.upgraded?'<span class="extra-count">· 升级版</span>':'')+
+       (featured?'<a class="new-card" href="#R26">改版 · '+my('R26')+icon('right')+'</a>':'');
+    $('#grid').className='grid '+(page.bare?'naked':'covered')+(num<=4?' sparse':'');
+    if(!num){
+        const message=page.status==='paint'&&!nPaint?'本地暂时没有可用画稿。':page.status==='empty'&&nPaint===cards.length?'所有卡图都已就位。':'换一组筛选条件，或展开全部卡牌。';
+        $('#grid').innerHTML=noResults('没有符合条件的牌',message,'<button class="secondary" data-act="reset">查看全部卡牌</button>');
+    }else $('#grid').innerHTML=results.map(tile).join('');
+}
+function renderTray(){
+    const ok=page.view==='catalog'&&page.pair.length>0&&covers().length>1;
+    const tray=$('#tray');
+    tray.hidden=!ok;
+    if(!ok){tray.innerHTML='';return}
+    const first=page.pair.length===1;
+    tray.innerHTML='<span class="summary">已选</span><span class="selected">'+page.pair.map(my).join(' ・ ')+'</span>'+
+      '<button class="soft quiet" data-act="clearPins">清空</button><button class="soft primary" data-act="openPins">'+(first?'找一张对比':'并排看')+icon('right')+'</button>';
+}
+function togglePin(id){
+    if(!card[id].art)return;
+    if(page.pair.includes(id))page.pair=page.pair.filter(k=>k!==id);
+    else page.pair=[...page.pair,id].slice(-2);
+    if(page.view==='catalog'){
+        all('[data-pin]').forEach(b=>{
+            if(viewer.contains(b))return;
+            const key=b.dataset.pin,article=b.closest('.grid-entry');
+            article?.classList.toggle('is-selected',page.pair.includes(key));
+            b.outerHTML=pairButton(card[key]);
+        });
+    }
+    renderTray();
+    if(viewer.open)renderViewer();
+}
+function peerIds(key,ids){
+    const c=card[key];
+    const suggested=[...(c.peers||[]),...sampleSets.filter(pair=>pair.includes(key)).flat(),...cards.filter(n=>n.peers?.includes(key)).map(keyOf)];
+    return uniq(suggested).filter(k=>k!==key&&ids.includes(k));
+}
+function partner(id){
+    const ids=covers().map(keyOf);
+    return peerIds(id,ids)[0]||ids.find(k=>k!==id&&card[k].type===card[id].type)||ids.find(k=>k!==id);
+}
+function firstPair(){
+    const ids=covers().map(keyOf);
+    if(ids.length<2)return [];
+    if(page.pair.length===1)return [page.pair[0],partner(page.pair[0])];
+    if(page.pair.length===2)return page.pair;
+    const a=ids.find(k=>peerIds(k,ids).length)||ids[0];
+    return [a,partner(a)];
+}
+function openPair(a,b,origin=false){
+    page.pair=[a,b].filter(k=>card[k]?.art);
+    page.returning=origin;
+    selectPage('compare');
+}
+function sizePicker(obj){
+    return '<div class="sizes"><span class="subtle">小图宽度</span><div class="group">'+choiceButtons('width',[64,96,128,160].map(n=>[n,String(n)]),obj.size)+'</div><span class="subtle">像素</span></div>';
+}
+function switchControl(prop,text,active){
+    return '<label class="switch"><input type="checkbox" data-control="'+prop+'"'+(active?' checked':'')+'><span></span>'+text+'</label>';
+}
+function stylePage(view){
+    const s=page[view],el=$('#'+view);
+    el.classList.toggle('gray',s.gray);
+    el.style.setProperty('--sz',s.size+'px');
+}
+function heading(title,text,actions=''){
+    return '<div class="table-title"><div><h2>'+esc(title)+'</h2><p>'+esc(text)+'</p></div><div class="rail">'+actions+'</div></div>';
+}
+function reportPlan(c){
+    const p=c.plan;
+    if(!p||!(p.focus||p.silhouette||p.avoid))return '';
+    return '<div class="parts"><h3>画面细节</h3>'+
+      (p.focus?'<p><b>焦点　</b>'+esc(p.focus)+'</p>':'')+
+      (p.silhouette?'<p><b>轮廓　</b>'+esc(p.silhouette)+'</p>':'')+
+      (p.environment?'<p><b>场景　</b>'+esc(p.environment)+'</p>':'')+
+      (p.avoid?'<p><b>留意　</b>'+esc(p.avoid)+'</p>':'')+'</div>';
+}
+
+function enlarge(id,ids,solo=false,linked=false){
+    page.modal={id,ids:ids?.includes(id)?ids.slice():[id],solo,linked,visual:'art'};
+    renderViewer();
+    if(!viewer.open)viewer.showModal();
+    viewer.querySelector('[data-act="close"]')?.focus({preventScroll:true});
+}
+function followCardLink(){
+    const id=location.hash.slice(1).toUpperCase();
+    if(/^[A-Z]\d\d-[A-Z]\d\d$/.test(id)){
+        const [left,right]=id.split('-');
+        if(left!==right&&card[left]?.art&&card[right]?.art){
+            closeView(false);
+            openPair(left,right);
+            return;
+        }
+    }
+    if(!Object.hasOwn(card,id)){
+        if(page.modal?.linked)closeView(false);
+        return;
+    }
+    const ids=page.view==='compare'?page.pair:page.view==='small'?page.small.order:page.shown;
+    enlarge(id,ids,false,true);
+}
+function trialLink(c){
+    const deck=[c.id+(page.upgraded?'+':''),'B03','B04','C16','C07','B01','B02','C10','C01','U23','C08','B02'];
+    const params=new URLSearchParams({deck:deck.join(','),fixed:'1'});
+    return '<a class="try-card" href="留白-战斗演练.html#'+esc(params)+'" target="_blank" rel="noopener" '+
+        'title="首手试打「'+displayName(c)+'」，在新标签页打开">带这张试打'+icon('out')+'</a>';
+}
+function turnPage(step){
+    const m=page.modal;
+    if(!m)return;
+    const idx=m.ids.indexOf(m.id);
+    m.id=m.ids[(idx+step+m.ids.length)%m.ids.length];
+    renderViewer();
+}
+// 补充图只在详情内载入。对比、盲认、导出始终使用横图。
+function detailImage(c,kind,thumb=false){
+    const {w,h}=c[kind];
+    const mark=kind==='art'?'data-art="'+c.id+'"':'data-extra="'+kind+'" data-owner="'+c.id+'"';
+    const alt=thumb?'':my(c.id)+' · '+visuals[kind].label;
+    return '<img '+mark+' src="'+artSrc(c,kind)+'" alt="'+alt+'" width="'+w+'" height="'+h+'" decoding="async">';
+}
+function visualPicker(c,active){
+    const available=Object.keys(visuals).filter(k=>c[k]);
+    if(!c.art||available.length<2)return '';
+    const choices=available.map(k=>{
+        const label=visuals[k].label;
+        return '<button data-visual="'+k+'" aria-pressed="'+(k===active)+'" aria-label="'+label+'" title="'+label+'">'+
+            detailImage(c,k,true)+'<span><span class="visual-prefix">'+label.slice(0,2)+'</span>'+label.slice(2)+'</span></button>';
+    });
+    return '<div class="group visual-picker" role="group" aria-label="切换画稿">'+choices.join('')+'</div>';
+}
+function renderViewer(){
+    const m=page.modal;
+    if(!m)return;
+    const c=card[m.id],i=m.ids.indexOf(m.id)+1,many=m.ids.length>1;
+    // 只有从牌号直达时才同步地址，翻牌不增加后退次数。
+    if(m.linked&&location.hash.toUpperCase()!=='#'+m.id)replaceCardAddress('#'+m.id);
+    if(!c.art)m.solo=false;
+    if(!c.art||!c[m.visual])m.visual='art';
+    const asset=c[m.visual],picker=visualPicker(c,m.visual);
+    const actions=(many?'<small>'+i+' / '+m.ids.length+'</small>'+
+      '<button class="icon" data-act="prev" aria-label="上一张">'+icon('left')+'</button>'+
+      '<button class="icon" data-act="next" aria-label="下一张">'+icon('right')+'</button>':'')+
+      '<button class="icon" data-act="close" aria-label="关闭详情">'+icon('x')+'</button>';
+    const hasOther=c.art&&covers().length>1&&page.view!=='compare';
+    const picture=m.visual==='art'?imageOf(c,{eager:true}):
+        '<span class="art '+m.visual+'">'+detailImage(c,m.visual)+'</span>';
+    const visual=asset?'<button class="big-art" data-act="zoom" aria-label="'+(m.solo?'返回卡牌详情':'放大'+visuals[m.visual].label)+'">'+picture+'<span class="zoom">'+icon('zoom')+'</span></button>':picture;
+    const coop=card[c.partner];
+    const dimensions=asset?asset.w+' × '+asset.h:'';
+    const caption=m.solo&&asset?'<small>'+dimensions+'</small>':'';
+    const group=hasOther?'<div class="rail">'+pairButton(c,'secondary')+
+      '<button class="soft primary" data-act="suggest">'+(page.pair.length===2&&page.pair.includes(m.id)?'对比已选':'并排对比')+icon('right')+'</button></div>':'';
+    viewer.className=m.solo?'solo':'';
+    const oldFocus=viewer.contains(document.activeElement)?document.activeElement.dataset:{};
+    viewer.innerHTML='<div class="viewer-shell'+(page.upgraded?' is-up':'')+'">'+
+      '<div class="viewer-head"><h2>'+gem(c)+displayName(c)+caption+'</h2>'+picker+'<div class="rail">'+actions+'</div></div>'+
+      '<div class="viewer-main"><div class="view-main">'+visual+'</div><div class="viewer-side">'+
+      '<div class="label"><span class="tag">'+c.id+'</span><span>'+[...new Set([c.pool,c.rarity,c.type])].map(esc).join(' · ')+'</span>'+trialLink(c)+'</div>'+
+      '<div class="textbox"><span>基础　'+esc(c.cost)+' 费</span><p>'+drawText(c.text)+'</p></div>'+
+      '<div class="textbox promo"><span>升级　'+esc(c.costPlus)+' 费</span><p>'+drawText(c.plus)+'</p></div>'+
+      '<div class="side-roles">'+icon('mark')+c.roles.map(esc).join('　')+'</div>'+
+      '<div><span class="subtle">搭档</span><button class="small-link" data-related="'+coop.id+'">'+my(coop.id)+icon('right')+'</button><p class="hint">'+esc(c.line)+'</p></div>'+
+      '<p class="hint"><b>何时跳过　</b>'+esc(c.pass)+'</p>'+group+
+      (c.plan?.focus?'<details class="plan"><summary>画面细节 · '+esc(c.plan.region||c.plan.group)+'</summary>'+reportPlan(c)+'</details>':'')+
+      (asset?'<small>'+dimensions+'　点图可切换大图</small>':'<small>此牌尚无可用插图。</small>')+
+      '</div></div></div>';
+    viewer.scrollTop=0;
+    if(oldFocus.act)viewer.querySelector('[data-act="'+oldFocus.act+'"]')?.focus({preventScroll:true});
+    if(oldFocus.visual)viewer.querySelector('[data-visual="'+m.visual+'"]')?.focus({preventScroll:true});
+}
+function wall(){
+    const s=page.small,n=s.order.length;
+    const available=matches().filter(c=>c.art).length;
+    const batches=[['ten','随机 '+Math.min(10,n)+' 张'],['full','全部 '+n+' 张'],['filtered','图鉴筛选的 '+available+' 张']];
+    if(s.range==='filtered'&&available<1)s.range='ten';
+    const buttons='<button class="quiet" data-act="shuffle">'+icon('shuffle')+'打乱</button>'+
+     '<select class="range" id="batch" aria-label="盲测范围">'+batches.map(([k,label])=>option(k,label,s.range===k)).join('')+'</select>'+
+     '<button class="primary" data-act="quiz"'+(n<2?' disabled':'')+'>开始盲测'+icon('right')+'</button>';
+    const controls='<div class="controls">'+sizePicker(s)+'<div class="rail">'+switchControl('gray','灰度',s.gray)+switchControl('named','显示牌名',s.named)+
+        '<button data-act="hideAll" class="quiet soft"'+(!s.open.size&&!s.named?' disabled':'')+'>全部遮住</button></div></div>';
+    const tiles=s.order.map((k,i)=>{
+        const named=s.named||s.open.has(k),c=card[k];
+        return '<button class="'+(named?'show':'')+'" data-tile="'+i+'" aria-label="'+(named?'查看 '+my(k):'揭晓第 '+(i+1)+' 张')+'">'+imageOf(c,{anon:!named,eager:i<16})+
+          '<span class="caption">'+(named?my(k):'第 '+(i+1)+' 张')+'</span></button>';
+    }).join('');
+    return heading('小图辨认','先凭颜色和轮廓认牌。点一下揭晓牌名，再点查看原图。',buttons)+
+      '<div class="slab">'+controls+'<div class="mini-grid">'+tiles+'</div>'+
+      (n===1?'<p class="note">集齐两张画稿就能开始盲测。</p>':'')+'</div>';
+}
+function beginQuiz(repeat=null){
+    const ids=covers().map(keyOf);
+    if(ids.length<2)return;
+    const s=page.small;
+    const pool=repeat||((s.range==='filtered')?matches().filter(c=>c.art).map(keyOf):ids);
+    if(!pool.length){notify('这个范围暂无可用插图，请先到图鉴调整筛选。');return}
+    const questions=shuffle(pool).slice(0,!repeat&&s.range==='ten'?10:pool.length);
+    const tests=questions.map(id=>{
+        const friends=peerIds(id,ids);
+        const same=ids.filter(k=>k!==id&&card[k].type===card[id].type);
+        const options=uniq([id,...shuffle(friends),...shuffle(same),...shuffle(ids)]).slice(0,4);
+        return {id,choices:shuffle(options),pick:null};
+    });
+    s.quiz={tests,at:0};
+    renderSmall();
+    window.scrollTo(0,0);
+}
+function answer(index){
+    const q=page.small.quiz,t=q?.tests[q.at];
+    if(!t||t.pick!==null)return;
+    const chosen=index===-1?'':t.choices[index];
+    if(chosen===undefined)return;
+    t.pick=chosen;
+    t.width=page.small.size;t.gray=page.small.gray;
+    renderSmall();
+}
+function saveAnswers(){
+    const q=page.small.quiz;
+    if(!q||q.at<q.tests.length)return;
+    const columns=[['题次','编号','牌名','选择编号','选择牌名','结果','宽度像素','颜色','图片指纹']];
+    q.tests.forEach((t,i)=>columns.push([i+1,t.id,card[t.id].name,t.pick||'',card[t.pick]?.name||'',t.id===t.pick?'正确':t.pick?'错误':'跳过',t.width,t.gray?'灰度':'彩色',card[t.id].art.key]));
+    const quote=v=>'"'+String(v).replace(/^[=+@-]/,m=>"'"+m).replace(/"/g,'""')+'"';
+    const content=columns.map(row=>row.map(quote).join(',')).join('\r\n')+'\r\n';
+    const url=URL.createObjectURL(new Blob(['\ufeff',content],{type:'text/csv;charset=utf-8'}));
+    const a=document.createElement('a');
+    a.href=url;a.download='留白-辨图记录.csv';document.body.appendChild(a);
+    a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),9000);
+}
+function tally(q){
+    return q.tests.reduce((sum,row)=>sum+Number(row.pick===row.id),0);
+}
+function quiz(){
+    const q=page.small.quiz,s=page.small,t=q.tests[q.at],len=q.tests.length,score=tally(q);
+    const actions='<button class="secondary" data-act="backWall">'+icon('left')+'返回小图</button>';
+    if(!t){
+        const skip=q.tests.filter(x=>x.pick==='').length;
+        const title='答对 '+score+' / '+len+' 张';
+        const subtitle='答错 '+(len-score-skip)+' 张，跳过 '+skip+' 张。结果只在本页保留。';
+        const rows=q.tests.map((x,i)=>{
+            const k=x.id,good=x.pick===k;
+            return '<div class="record"><div class="rail">'+imageOf(card[k],{pin:true})+'<strong>'+my(k)+'</strong></div>'+
+            '<span class="col"><span class="'+(good?'good':'subtle')+'">'+(good?'答对':x.pick?'认作「'+my(x.pick)+'」':'已跳过')+'</span><small>'+x.width+' 像素 · '+(x.gray?'灰度':'彩色')+'</small></span>'+
+            (good||!x.pick?'<button class="soft" data-review="'+i+'">看原图</button>':'<button class="soft secondary" data-wrong="'+i+'">看区别</button>')+'</div>';
+        }).join('');
+        const retry=score<len?'<button data-act="retry">重测错题</button>':'';
+        return heading(title,subtitle,actions+'<button data-act="saveAnswers">导出记录</button>'+retry+'<button class="primary" data-act="quiz">再来一轮</button>')+'<div class="slab">'+rows+'</div>';
+    }
+    const done=t.pick!==null,good=t.pick===t.id;
+    const opts=t.choices.map((k,i)=>{
+        const cl=done?(k===t.id?'correct':k===t.pick?'wrong':''):'';
+        return '<button class="'+cl+'" data-answer="'+i+'"'+(done?' disabled':'')+'><span class="letter">'+(i+1)+'</span>'+my(k)+(cl==='correct'?icon('check'):cl==='wrong'?icon('x'):'')+'</button>';
+    }).join('');
+    const prompt=good?'答对了。':t.pick?'你选了「'+my(t.pick)+'」。':'已跳过。';
+    const feedback=done?'<div class="feedback" role="status">'+prompt+' 画面是「'+my(t.id)+'」。</div>':'';
+    const controls=done?'<div class="rail">'+(!good&&t.pick?'<button data-wrong="'+q.at+'" class="secondary">并排看区别</button>':'')+
+      '<button class="primary next" data-act="nextQuestion">'+(q.at===len-1?'看结果':'下一张')+icon('right')+'</button></div>':
+      '<button class="quiet" data-act="skip">暂时跳过</button>';
+    return heading('认一认这张牌','本轮 '+len+' 张，已答对 '+score+' 张。按数字键也可以作答。',actions)+
+     '<div class="slab"><div class="controls">'+sizePicker(s)+switchControl('gray','灰度',s.gray)+'</div>'+
+     '<div class="quiz"><figure class="quizfigure">'+imageOf(card[t.id],{pin:true,anon:!done,eager:true})+
+     '<figcaption class="subtle">'+(done?my(t.id):'第 '+(q.at+1)+' / '+len+' 张')+'</figcaption></figure>'+
+     '<div><div class="numbers">第 '+(q.at+1)+' 题</div><h3>这幅画对应哪一张牌？</h3><div class="answers">'+opts+'</div>'+feedback+controls+'</div></div></div>';
+}
+function renderSmall(){
+    stylePage('small');
+    const s=page.small;
+    $('#small').innerHTML=!s.order.length?noResults('还没有可用画稿','新增插图后就能在这里查看缩略效果。'):
+                               s.quiz?quiz():wall();
+}
+function suggestedPairs(){
+    const ids=covers().map(keyOf),result=[],seen=new Set();
+    for (const k of ids){
+        for (const candidate of peerIds(k,ids)){
+            const key=[k,candidate].sort().join('|');
+            if(!seen.has(key)){seen.add(key);result.push([k,candidate])}
+        }
+    }
+    return result;
+}
+function renderCompare(){
+    stylePage('compare');
+    const available=covers(),n=available.length,s=page.compare;
+    if(n<2){
+        $('#compare').innerHTML=noResults('需要两张画稿','当前有 '+n+' 张可用插图。','<button class="secondary" data-view="catalog">回到图鉴</button>');
+        return;
+    }
+    page.pair=firstPair();
+    const [a,b]=page.pair;
+    const direct='#'+a+'-'+b;
+    if(!page.returning&&!page.modal?.linked&&location.hash!==direct)replaceCardAddress(direct);
+    const actions=(page.returning?'<button class="secondary" data-act="backQuiz">'+icon('left')+'回到盲测</button>':'')+
+        '<button data-act="randomPair">'+icon('shuffle')+'换一组</button><button class="primary" data-act="clearPair">重新挑选</button>';
+    const control='<div class="controls">'+sizePicker(s)+switchControl('gray','灰度',s.gray)+'</div>';
+    const select=(k,i)=>'<select data-side="'+i+'" aria-label="'+(i===0?'左侧卡图':'右侧卡图')+'">'+available.map(c=>option(c.id,c.id+'　'+c.name,c.id===k)).join('')+'</select>';
+    const chooser='<div class="pair-pick">'+select(a,0)+'<button class="icon" data-act="swap" aria-label="交换左右">'+icon('swap')+'</button>'+select(b,1)+'</div>';
+    const peers=suggestedPairs();
+    const rank=([x,y])=>Number(x===a||y===a)+Number(x===b||y===b);
+    const choices=peers.filter(p=>rank(p)<2).sort((p,q)=>rank(q)-rank(p)).slice(0,6);
+    const presets=choices.length?'<div class="rail preset-pairs"><span class="subtle">相近主题</span>'+choices.map(([x,y])=>
+      '<button class="soft" data-showpair="'+x+'|'+y+'">'+my(x)+' / '+my(y)+'</button>').join('')+'</div>':'';
+    const columns=[a,b].map(k=>{
+        const c=card[k];
+        return '<div class="pair-column"><button class="big-art" data-pairview="'+k+'" aria-label="放大 '+my(k)+'">'+imageOf(c,{eager:true})+
+        '<span class="zoom">'+icon('zoom')+'</span></button><div class="pin-panel">'+imageOf(c,{pin:true,eager:true})+
+        '<small>'+my(k)+'　'+esc(c.type)+'</small></div>'+reportPlan(c)+'</div>';
+    }).join('');
+    $('#compare').innerHTML=heading('并排对比','点图放大，或切到灰度，只凭明暗和轮廓分辨。',actions)+
+        '<div class="slab">'+control+chooser+'<div class="pair-row">'+columns+'</div>'+presets+'</div>';
+}
+
+function command(op){
+    const s=page.small;
+    switch(op){
+        case 'reset':resetFilters();break;
+        case 'prev':turnPage(-1);break;
+        case 'next':turnPage(1);break;
+        case 'zoom':page.modal.solo=!page.modal.solo;renderViewer();break;
+        case 'close':closeView();break;
+        case 'suggest':{
+            const k=page.modal.id;
+            if(page.pair.includes(k)&&page.pair.length===2)openPair(...page.pair);
+            else openPair(k,page.pair.find(id=>id!==k)||partner(k));break
+        }
+        case 'clearPins':page.pair=[];render();break;
+        case 'openPins':openPair(...firstPair());break;
+        case 'clearPair':page.pair=[];page.bare=false;$('#borderless').checked=false;resetFilters();page.status='paint';selectPage('catalog');break;
+        case 'swap':page.pair.reverse();renderCompare();break;
+        case 'randomPair':{
+            const ids=shuffle(covers().map(keyOf)),different=ids.find(k=>!page.pair.includes(k));
+            if(different)page.pair=[different,partner(different)];
+            else page.pair.reverse();
+            renderCompare();break
+        }
+        case 'shuffle':s.order=shuffle(s.order);s.open.clear();renderSmall();break;
+        case 'hideAll':s.named=false;s.open.clear();renderSmall();break;
+        case 'quiz':beginQuiz();break;
+        case 'retry':beginQuiz(s.quiz.tests.filter(x=>x.pick!==x.id).map(keyOf));break;
+        case 'saveAnswers':saveAnswers();break;
+        case 'backWall':s.quiz=null;renderSmall();break;
+        case 'backQuiz':selectPage('small');break;
+        case 'skip':answer(-1);break;
+        case 'nextQuestion':{
+            if(s.quiz&&s.quiz.tests[s.quiz.at]?.pick!==null){s.quiz.at++;renderSmall()}
+            break
+        }
+    }
+}
+document.addEventListener('click',e=>{
+    const b=e.target.closest('button');
+    if(!b||b.disabled)return;
+    const a=b.dataset,s=page.small;
+    if(a.view)selectPage(a.view);
+    if(a.act)command(a.act);
+    if(a.type!==undefined){page.type=a.type;renderCatalog()}
+    if(a.status){page.status=a.status;renderCatalog()}
+    if(a.open)enlarge(a.open,page.shown);
+    if(a.visual&&page.modal&&Object.hasOwn(visuals,a.visual)&&card[page.modal.id][a.visual]){
+        page.modal.visual=a.visual;
+        renderViewer();
+    }
+    if(a.pin)togglePin(a.pin);
+    if(a.related){
+        const m=page.modal;
+        if(!m.ids.includes(a.related))m.ids=[m.id,a.related];
+        m.id=a.related;renderViewer()
+    }
+    if(a.width){
+        page[page.view].size=Number(a.width);
+        if(page.view==='small')renderSmall();
+        else renderCompare();
+    }
+    if(a.tile!==undefined){
+        const k=s.order[Number(a.tile)];
+        if(s.named||s.open.has(k))enlarge(k,s.order,true);
+        else{s.open.add(k);renderSmall()}
+    }
+    if(a.answer!==undefined)answer(Number(a.answer));
+    if(a.wrong!==undefined){
+        const t=s.quiz.tests[Number(a.wrong)];
+        page.compare.size=t.width;page.compare.gray=t.gray;
+        openPair(t.id,t.pick,true)
+    }
+    if(a.review!==undefined)enlarge(s.quiz.tests[Number(a.review)].id,s.quiz.tests.map(t=>t.id),true);
+    if(a.pairview)enlarge(a.pairview,page.pair,true);
+    if(a.showpair){page.pair=a.showpair.split('|');renderCompare()}
+});
+document.addEventListener('change',e=>{
+    const b=e.target,a=b.dataset;
+    if(b.id==='batch')page.small.range=b.value;
+    if(a.control){
+        page[page.view][a.control]=b.checked;
+        if(a.control==='named')page.small.open.clear();
+        if(a.control==='gray')stylePage(page.view);
+        else renderSmall();
+    }
+    if(a.side!==undefined){
+        const i=Number(a.side);
+        if(page.pair[1-i]===b.value)page.pair.reverse();
+        else page.pair[i]=b.value;
+        renderCompare();
+    }
+});
+document.addEventListener('keydown',e=>{
+    if(e.isComposing||e.ctrlKey||e.altKey||e.metaKey)return;
+    if(viewer.open){
+        if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+            e.preventDefault();turnPage(e.key==='ArrowRight'?1:-1);
+        }
+        return;
+    }
+    if(['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName))return;
+    const q=page.small.quiz;
+    if(page.view==='small'&&q&&q.tests[q.at]){
+        if(/^[1-4]$/.test(e.key))answer(Number(e.key)-1);
+        if(e.key==='Enter'&&q.tests[q.at].pick!==null&&e.target.tagName!=='BUTTON')command('nextQuestion');
+    }
+});
+viewer.addEventListener('click',e=>{if(e.target===viewer)closeView()});
+viewer.addEventListener('cancel',e=>{e.preventDefault();closeView()});
+window.addEventListener('hashchange',followCardLink);
+document.addEventListener('error',e=>{
+    const {extra,owner}=e.target?.dataset||{};
+    if(extra==='portrait'||extra==='badge'){
+        // 竖画和徽记丢失时只移除这一项，不重置正在进行的辨认或选好的对比。
+        if(!card[owner]?.[extra])return;
+        card[owner][extra]=null;
+        if(page.modal?.id===owner)renderViewer();
+        return;
+    }
+    const k=e.target?.dataset?.art,c=card[k];
+    if(!c?.art)return;
+    delete c.art;
+    c.broken=true;
+    page.pair=page.pair.filter(id=>id!==k);
+    page.small.order=page.small.order.filter(id=>id!==k);
+    page.small.quiz=null;
+    if(!covers().length&&page.status==='paint')page.status='all';
+    if(page.modal)renderViewer();
+    render();
+    notify('找不到 '+k+' 的原图，已标记为待绘。')
+},true);
+setupCatalog();
+render();
+followCardLink();
+})();
+</script>
+</body>
+</html>

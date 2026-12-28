@@ -1,0 +1,668 @@
+[
+  {
+    "id": "NEOW",
+    "name": "涅奥",
+    "ind": 0,
+    "visit": 0,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "涅奥",
+        "line": "你带回了……什么……",
+        "next": "张开掌心"
+      },
+      {
+        "speaker": "留白",
+        "line": "一枚扣子。上次同行的人把它缝在了我的袖口。",
+        "next": "递过去"
+      },
+      {
+        "speaker": "涅奥",
+        "line": "……那就……穿好它……",
+        "next": ""
+      }
+    ],
+    "extra": {
+      "title": "留白",
+      "shortTitle": "留白",
+      "titleObject": "留白",
+      "description": "一条收集半句话的白龙。\n以攻击或技能收笔，在下回合续写或转意。",
+      "possessiveAdjective": "她的",
+      "pronounObject": "她",
+      "pronounPossessive": "她的",
+      "pronounSubject": "她",
+      "aromaPrinciple": "我愿意忘掉那场火。可他最后说的话，也是在火里说的。",
+      "goldMonologue": "一袋买船，一袋买帆……剩下的，够两个人在岸边吃一碗面吗？",
+      "eventDeathPrevention": "等一等。我答应过，要把信送到。",
+      "bestiaryQuote": "把尾巴画得这么短？我得再去看它一眼。",
+      "banter.alive.endTurnPing": "慢慢想。我帮你挡着。",
+      "banter.dead.endTurnPing": "……替我把话说完。",
+      "cardsModifierDescription": "留白的卡牌现在会出现在奖励和商店中。",
+      "cardsModifierTitle": "留白的卡牌",
+      "unlockText": "留白在第一次启用模组时即可选择。"
+    }
+  },
+  {
+    "id": "NEOW",
+    "name": "涅奥",
+    "ind": 1,
+    "visit": 1,
+    "rep": true,
+    "lines": [
+      {
+        "speaker": "涅奥",
+        "line": "……这回……记住了多少……",
+        "next": "数一数"
+      },
+      {
+        "speaker": "留白",
+        "line": "半句话。比昨天多一个逗号。",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "NEOW",
+    "name": "涅奥",
+    "ind": 2,
+    "visit": 4,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "涅奥",
+        "line": "……为什么……不问我……那个人的名字……",
+        "next": "摸摸袖口"
+      },
+      {
+        "speaker": "留白",
+        "line": "万一你说了，我下次只记得名字，忘了他要去哪儿呢。",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "DARV",
+    "name": "达弗",
+    "ind": 0,
+    "visit": 0,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "达弗",
+        "line": "别踩！你右脚底下那张纸，世上就剩这一张了！",
+        "next": "抬脚"
+      },
+      {
+        "speaker": "留白",
+        "line": "这字是我写的。您收它做什么？",
+        "next": "听他估价"
+      },
+      {
+        "speaker": "达弗",
+        "line": "背面还有半张去海边的车票。你知道这地方离海有多远吗？",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "DARV",
+    "name": "达弗",
+    "ind": 1,
+    "visit": 1,
+    "rep": true,
+    "lines": [
+      {
+        "speaker": "达弗",
+        "line": "要不要换个新结？这儿有个金的！",
+        "next": "拉紧线头"
+      },
+      {
+        "speaker": "留白",
+        "line": "您先打个死结给我看看。用您那双手。",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "DARV",
+    "name": "达弗",
+    "ind": 2,
+    "visit": 4,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "达弗",
+        "line": "你上回寄存的东西，今天赎不赎？",
+        "next": "翻找钱袋"
+      },
+      {
+        "speaker": "留白",
+        "line": "多少金？",
+        "next": "等他开价"
+      },
+      {
+        "speaker": "达弗",
+        "line": "一句话。那天你说等你回来再告诉我结尾。",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "OROBAS",
+    "name": "欧洛巴斯",
+    "ind": 0,
+    "visit": 0,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "欧洛巴斯",
+        "line": "白的！白的里面藏了好多颜色！",
+        "next": "摊开翅膀"
+      },
+      {
+        "speaker": "留白",
+        "line": "朝左一点。阳光穿过去的时候最好看。",
+        "next": "等光穿过去"
+      },
+      {
+        "speaker": "欧洛巴斯",
+        "line": "啊啊啊我看见海了！！！",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "OROBAS",
+    "name": "欧洛巴斯",
+    "ind": 1,
+    "visit": 1,
+    "rep": true,
+    "lines": [
+      {
+        "speaker": "欧洛巴斯",
+        "line": "给我一颗牙！！！",
+        "next": "露出犬齿"
+      },
+      {
+        "speaker": "留白",
+        "line": "上次给过了。这次轮到你。",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "OROBAS",
+    "name": "欧洛巴斯",
+    "ind": 2,
+    "visit": 4,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "欧洛巴斯",
+        "line": "你猜我把哪一根线变成了彩虹？！",
+        "next": "指向水面"
+      },
+      {
+        "speaker": "留白",
+        "line": "最短的那根。",
+        "next": "拽一拽"
+      },
+      {
+        "speaker": "欧洛巴斯",
+        "line": "你怎么知道的？！",
+        "next": "给它看另一端"
+      },
+      {
+        "speaker": "留白",
+        "line": "长的系着我。你拽半天，我还在原地呢。",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "PAEL",
+    "name": "佩尔",
+    "ind": 0,
+    "visit": 0,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "佩尔",
+        "line": "小龙。你的鳞片掉了。",
+        "next": "捡起来"
+      },
+      {
+        "speaker": "留白",
+        "line": "送你吧。你还能把它放回去吗？",
+        "next": "把鳞按上去"
+      },
+      {
+        "speaker": "佩尔",
+        "line": "再陪我坐一会儿。等它沉下去。",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "PAEL",
+    "name": "佩尔",
+    "ind": 1,
+    "visit": 1,
+    "rep": true,
+    "lines": [
+      {
+        "speaker": "佩尔",
+        "line": "又见面了。想拿走我的哪一部分？",
+        "next": "挨着它坐下"
+      },
+      {
+        "speaker": "留白",
+        "line": "今天能借我靠一会儿吗？翅膀有点沉。",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "PAEL",
+    "name": "佩尔",
+    "ind": 2,
+    "visit": 4,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "佩尔",
+        "line": "你给我的鳞，还在这里。",
+        "next": "俯身去看"
+      },
+      {
+        "speaker": "留白",
+        "line": "都化得只剩一点白了。",
+        "next": "轻轻碰它"
+      },
+      {
+        "speaker": "佩尔",
+        "line": "不。你瞧，整片水都亮了。",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "TEZCATARA",
+    "name": "特兹卡塔拉",
+    "ind": 0,
+    "visit": 0,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "特兹卡塔拉",
+        "line": "冻坏了吧？来，把信交给我，点起来就暖和了。",
+        "next": "护住信纸"
+      },
+      {
+        "speaker": "留白",
+        "line": "烤尾巴可以。这些不行。",
+        "next": "把尾尖伸过去"
+      },
+      {
+        "speaker": "特兹卡塔拉",
+        "line": "哎哟，鳞片还会炸开呢！",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "TEZCATARA",
+    "name": "特兹卡塔拉",
+    "ind": 1,
+    "visit": 1,
+    "rep": true,
+    "lines": [
+      {
+        "speaker": "特兹卡塔拉",
+        "line": "张嘴，刚烤好的！",
+        "next": "咬一小口"
+      },
+      {
+        "speaker": "留白",
+        "line": "怎么把我的角也捏上去了……右边这只短了。",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "TEZCATARA",
+    "name": "特兹卡塔拉",
+    "ind": 2,
+    "visit": 4,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "特兹卡塔拉",
+        "line": "你偷偷藏了一块。给谁呀？",
+        "next": "掰成两半"
+      },
+      {
+        "speaker": "留白",
+        "line": "给一个从没赶上早饭的人。",
+        "next": "收进袖子"
+      },
+      {
+        "speaker": "特兹卡塔拉",
+        "line": "那就再拿一块。你咬过的归你。",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "NONUPEIPE",
+    "name": "诺奴佩普",
+    "ind": 0,
+    "visit": 0,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "诺奴佩普",
+        "line": "这么长的裙摆，没有哪条路会为它让开的。",
+        "next": "提起裙角"
+      },
+      {
+        "speaker": "留白",
+        "line": "磨破一寸，我就知道自己走了一寸。",
+        "next": "让她靠近"
+      },
+      {
+        "speaker": "诺奴佩普",
+        "line": "好吧。我给你缝一圈新的，省得你走到半路没法数了。",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "NONUPEIPE",
+    "name": "诺奴佩普",
+    "ind": 1,
+    "visit": 1,
+    "rep": true,
+    "lines": [
+      {
+        "speaker": "诺奴佩普",
+        "line": "想好今天穿什么去死了吗？",
+        "next": "拨开白发"
+      },
+      {
+        "speaker": "留白",
+        "line": "穿上次那件。血迹都洗掉了，浪费可惜。",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "NONUPEIPE",
+    "name": "诺奴佩普",
+    "ind": 2,
+    "visit": 4,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "诺奴佩普",
+        "line": "上次别在你耳边的那颗珍珠呢？",
+        "next": "指向腰间"
+      },
+      {
+        "speaker": "留白",
+        "line": "穿在绳结里。漂亮的东西我总舍不得摘。",
+        "next": "解开一层"
+      },
+      {
+        "speaker": "诺奴佩普",
+        "line": "那你可别数。这里头有好几颗是你的眼泪。",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "TANX",
+    "name": "坦克斯",
+    "ind": 0,
+    "visit": 0,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "坦克斯",
+        "line": "爪子！翅膀！尾巴！你有这么多武器，怎么先伸手啊？！",
+        "next": "指指他的脚"
+      },
+      {
+        "speaker": "留白",
+        "line": "您踩到我裙子了。",
+        "next": "等他挪开"
+      },
+      {
+        "speaker": "坦克斯",
+        "line": "好！现在再来一遍！",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "TANX",
+    "name": "坦克斯",
+    "ind": 1,
+    "visit": 1,
+    "rep": true,
+    "lines": [
+      {
+        "speaker": "坦克斯",
+        "line": "敢不敢让我先打一下？！",
+        "next": "把翅膀合上"
+      },
+      {
+        "speaker": "留白",
+        "line": "可以。你要盯紧我的尾巴。",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "TANX",
+    "name": "坦克斯",
+    "ind": 2,
+    "visit": 4,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "坦克斯",
+        "line": "我把你上次那招练会了！先挡！再甩尾！",
+        "next": "看看他身后"
+      },
+      {
+        "speaker": "留白",
+        "line": "然后呢？",
+        "next": "后退一步"
+      },
+      {
+        "speaker": "坦克斯",
+        "line": "然后……",
+        "next": "接住飞来的斧头"
+      },
+      {
+        "speaker": "留白",
+        "line": "然后记得看看尾巴上还挂着谁的东西。",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "VAKUU",
+    "name": "瓦库",
+    "ind": 0,
+    "visit": 0,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "瓦库",
+        "line": "我可以让你听见那句话的后半截。",
+        "next": "看着他的嘴"
+      },
+      {
+        "speaker": "留白",
+        "line": "说来听听。",
+        "next": "再近一点"
+      },
+      {
+        "speaker": "瓦库",
+        "line": "先答应我一件小事。",
+        "next": "转身"
+      },
+      {
+        "speaker": "留白",
+        "line": "他可从来不用我先答应什么。",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "VAKUU",
+    "name": "瓦库",
+    "ind": 1,
+    "visit": 1,
+    "rep": true,
+    "lines": [
+      {
+        "speaker": "瓦库",
+        "line": "要不要我替你开个头？",
+        "next": "把手放到耳边"
+      },
+      {
+        "speaker": "留白",
+        "line": "只许第一句。敢替我说完，我就咬你。",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "VAKUU",
+    "name": "瓦库",
+    "ind": 2,
+    "visit": 4,
+    "rep": false,
+    "lines": [
+      {
+        "speaker": "瓦库",
+        "line": "你怎么确定，那个人不是我装的？",
+        "next": "让他摊开手"
+      },
+      {
+        "speaker": "留白",
+        "line": "把这根线系好。",
+        "next": "等他打结"
+      },
+      {
+        "speaker": "瓦库",
+        "line": "瞧，一模一样。",
+        "next": "拆开绳结"
+      },
+      {
+        "speaker": "留白",
+        "line": "他不会。十七次，每次都是我帮他系的。",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "THE_ARCHITECT",
+    "name": "建筑师",
+    "ind": 0,
+    "visit": 0,
+    "rep": true,
+    "lines": [
+      {
+        "speaker": "建筑师",
+        "line": "我已经替你写好结尾了。",
+        "next": "抬起尾尖"
+      },
+      {
+        "speaker": "留白",
+        "line": "那就劳烦你，把纸翻到背面。",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "THE_ARCHITECT",
+    "name": "建筑师",
+    "ind": 1,
+    "visit": 1,
+    "rep": true,
+    "lines": [
+      {
+        "speaker": "建筑师",
+        "line": "你又带来了一封空信。",
+        "next": "打开信封"
+      },
+      {
+        "speaker": "留白",
+        "line": "上面的字得对着光才看得见。",
+        "next": "向上看"
+      },
+      {
+        "speaker": "建筑师",
+        "line": "这里没有太阳。",
+        "next": "张开双翼"
+      },
+      {
+        "speaker": "留白",
+        "line": "所以我来开一扇窗。",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "THE_ARCHITECT",
+    "name": "建筑师",
+    "ind": 2,
+    "visit": 2,
+    "rep": true,
+    "lines": [
+      {
+        "speaker": "建筑师",
+        "line": "你打碎这堵墙，后面还有一堵。",
+        "next": "凑近裂口"
+      },
+      {
+        "speaker": "留白",
+        "line": "嗯，我听到了。",
+        "next": "侧耳"
+      },
+      {
+        "speaker": "建筑师",
+        "line": "听到什么？",
+        "next": "再次扬起爪子"
+      },
+      {
+        "speaker": "留白",
+        "line": "潮声。",
+        "next": ""
+      }
+    ]
+  },
+  {
+    "id": "THE_ARCHITECT",
+    "name": "建筑师",
+    "ind": 3,
+    "visit": 3,
+    "rep": true,
+    "lines": [
+      {
+        "speaker": "建筑师",
+        "line": "你想救的人，早就把你忘了。",
+        "next": "将扣子缝回袖口"
+      },
+      {
+        "speaker": "留白",
+        "line": "轮到我去认识他了。",
+        "next": ""
+      }
+    ]
+  }
+]

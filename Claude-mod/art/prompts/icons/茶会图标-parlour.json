@@ -1,0 +1,131 @@
+[
+  {
+    "id": "U30",
+    "file": "art/icons/U30.png",
+    "caption": "金边黑扇展开，扇骨间映着七道橙色花纹。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "prompt": "Use case: stylized-concept. One original fantasy combat status icon isolated on a GENUINELY TRANSPARENT PNG ALPHA background, SQUARE canvas 1:1. Reference 1, our tiny pocket watch, is for style, scale and finish only. Reference 2 provides the object design. The object is ONE broad, opened, pleated black lacquer hand fan, as seen shielding the two guests in the second image. Portray the COMPLETE fan by itself with a handsome SCALLOPED GOLD rim sweeping over its curved outer edge. Smoothly splayed brass ribs held by a large rounded gold rivet at the base. Its open pleated silk face is a rich blue-black from which seven elegantly curved, broad persimmon-orange rays rise like long flower petals, radiating up from the pivot as in reference 2. A compact, open 110-degree arc tilted 22 degrees counterclockwise, pivot at lower right and broad edge toward upper left, almost face-on. Give the outer black edges narrow bright gold accents so they show up on a dark field. No tassels, other ornaments or people. One clear compact silhouette, legible even at 48px, chunky planes of rich buttery hand-painted oil strokes, firm dark umber painted outline with narrow rim of light, inky shadows and just a few crisp ivory highlights on brass. Centered, longest dimension 88 percent of square, clear transparent padding along all four edges, no cropping. No watch, dial, face, character, hands, detached sparkles, text, lettering, numbers, backdrop, scenery, floor, background shadow, outer glow, border, graphic tile, UI container, checkerboard or watermarks. Genuine alpha transparency outside the painted object. Square 1:1.",
+        "saved": "art/review/icons/U30-first.png",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png",
+          "art/cards/U30.png"
+        ]
+      },
+      {
+        "prompt": "Use case: precise-object-edit. A single isolated SQUARE 1:1 PNG inventory icon on real alpha transparency. Image 1 is the reference for oil impasto, outline weight and quality. Image 2 is the EDIT TARGET. Preserve the lovely hand-painted black lacquer fan in image 2, the seven broad orange petals and the rich brass rim. Fit it with just a touch more breathing room. The longest dimension of the full fan should be about 89 percent of the square with clean fully transparent alpha-zero margins on every side and all corners. Keep the fan crisply opaque throughout. No trace of a backdrop, border, haze, shadow, noise in transparent areas, letters, numbers or other objects. Keep the lively bold bristle strokes of the original black and gold fan, readable instantly at 48px. 1:1 transparent PNG.",
+        "saved": "art/icons/U30.png",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png",
+          "art/review/icons/U30-first.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U31",
+    "file": "art/icons/U31.png",
+    "caption": "橙色花饰别在黑缎结上，两束象牙白流苏一长一短。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "prompt": "Use case: stylized-concept. One original fantasy combat status icon isolated on a GENUINELY TRANSPARENT PNG ALPHA background, SQUARE canvas 1:1. Reference 1, our tiny pocket watch, is for style, scale and finish only. Reference 2 provides the object design. A single hair ornament from the young lady's LEFT temple in image 2. ONLY the hair clip, presented front-on by itself. A vivid radial persimmon-orange flower with ten large pointed petals around a round, plump central polished gold stud. A deep midnight BLACK satin bow with two short broad tails attached behind the orange flower at a slight angle, its chunky folds defined by narrow amber-gold rim lighting against the black. Exactly two small pearly ivory tassels dangle at different heights on its lower right, thick tapered bell-like bundles, each topped by one round pearl and a small brass collar. The large glowing orange petals are the dominant shape. Keep it compact, flowing, asymmetrical and almost square overall. Preserve generous empty transparent margins. No body parts, ears, hair, head, leaves, fan, pins, white flowers or second ornament. One clear compact silhouette, legible even at 48px, chunky planes of rich buttery hand-painted oil strokes, firm dark umber painted outline with narrow rim of light, inky shadows and just a few crisp ivory highlights on brass. Centered, longest dimension 88 percent of square, clear transparent padding along all four edges, no cropping. No watch, dial, face, character, hands, detached sparkles, text, lettering, numbers, backdrop, scenery, floor, background shadow, outer glow, border, graphic tile, UI container, checkerboard or watermarks. Genuine alpha transparency outside the painted object. Square 1:1.",
+        "saved": "art/icons/U31.png",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png",
+          "art/cards/U31.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U33",
+    "file": "art/icons/U33.png",
+    "caption": "铜花瓣下，黄铜壁灯透出蜂蜜色的光。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "prompt": "Use case: stylized-concept. One original fantasy combat status icon isolated on a GENUINELY TRANSPARENT PNG ALPHA background, SQUARE canvas 1:1. Reference 1, our tiny pocket watch, is for style, scale and finish only. Reference 2 provides the object design. One lit antique brass porch WALL LANTERN, as in reference 2. Compact left-side mounting bracket arching over the top in one elegant thick curl, a short vertical mounting strip with two brass studs, a little ring suspending the large lantern just right of center. The body is a gently tapered, broad faceted golden glass chamber with dark brass corner bars containing a rich honey light and an ivory-hot center. One understated diamond bevel on the front pane. The lid looks like overlapping downward copper-orange flower petals. A round brass finial at the bottom. Strong solid dark-edged silhouette, large warmly gleaming panes, bold undulating orange cap. All light must be contained within the dark outline. Clear transparent negative space between the scroll bracket and the body of the lamp. No wall, snow, sky, garland, hair, cloth, extra chains, sparks, glow on the background or separate elements. One clear compact silhouette, legible even at 48px, chunky planes of rich buttery hand-painted oil strokes, firm dark umber painted outline with narrow rim of light, inky shadows and just a few crisp ivory highlights on brass. Centered, longest dimension 88 percent of square, clear transparent padding along all four edges, no cropping. No watch, dial, face, character, hands, detached sparkles, text, lettering, numbers, backdrop, scenery, floor, background shadow, outer glow, border, graphic tile, UI container, checkerboard or watermarks. Genuine alpha transparency outside the painted object. Square 1:1.",
+        "saved": "art/review/icons/U33-first.png",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png",
+          "art/cards/U33.png"
+        ]
+      },
+      {
+        "prompt": "Use case: precise-object-edit. A single isolated SQUARE 1:1 PNG inventory icon on real alpha transparency. Image 1 is the reference for oil impasto, outline weight and quality. Image 2 is the EDIT TARGET. Preserve the lit honey-yellow brass porch lantern in image 2 with the petal-shaped copper top, lovely chunky old-gold mounting bracket on its left, broad panes with diamond bevels and small gold ball finial. No visible light spill beyond the silhouette. Fit it with just a touch more breathing room. The longest dimension of the subject should be about 89 percent of the square with clean fully transparent alpha-zero margins on every side and all corners. Keep the object crisply opaque throughout. No trace of a backdrop, border, haze, shadow, noise in transparent areas, letters, numbers or other objects. Keep the lively bold bristle strokes of the original, readable instantly at 48px. 1:1 transparent PNG.",
+        "saved": "art/icons/U33.png",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png",
+          "art/review/icons/U33-first.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U35",
+    "file": "art/icons/U35.png",
+    "caption": "白短靴的靴尖轻轻翘起，橙色鞋带穿过一排黄铜扣眼。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "prompt": "Use case: stylized-concept. One original fantasy combat status icon isolated on a GENUINELY TRANSPARENT PNG ALPHA background, SQUARE canvas 1:1. Reference 1, our tiny pocket watch, is for style, scale and finish only. Reference 2 provides the object design. ONE small ivory leather lace-up ankle boot, a walking boot belonging to the lady of reference 2. A side view turned slightly toward us to show the laces, Toe pointing LEFT and lifted a little, like taking a brisk confident step and just about to stub the toe. Rounded slightly upturned toe, chunky low ivory heel, slim dark chestnut outsole, a warm orange-piped cuff with a simple little orange three-petal sprig on it, four prominent crisscross russet laces threaded through golden brass eyelets. Sculpt the warm cream-white boot with lively cream highlights and cool lavender shadows. A single heroic compact shoe, very large on the square canvas, slightly diagonal. Keep an unbroken dark silhouette at the seam and the empty collar. No legs, body parts, worn boots, second shoe, skirt, wall, gardening, separate decorations or motion lines. The area around the boot must be fully transparent with a margin of empty zero-alpha pixels at every edge and corner. One clear compact silhouette, legible even at 48px, chunky planes of rich buttery hand-painted oil strokes, firm dark umber painted outline with narrow rim of light, inky shadows and just a few crisp ivory highlights on brass. Centered, longest dimension 88 percent of square, clear transparent padding along all four edges, no cropping. No watch, dial, face, character, hands, detached sparkles, text, lettering, numbers, backdrop, scenery, floor, background shadow, outer glow, border, graphic tile, UI container, checkerboard or watermarks. Genuine alpha transparency outside the painted object. Square 1:1.",
+        "saved": "art/icons/U35.png",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png",
+          "art/cards/U35.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R06",
+    "file": "art/icons/R06.png",
+    "caption": "一股金绳挽起半幅红丝绒，给返场的人留了一道缝。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "prompt": "Use case: stylized-concept. One original fantasy combat status icon isolated on a GENUINELY TRANSPARENT PNG ALPHA background, SQUARE canvas 1:1. Reference 1, our tiny pocket watch, is for style, scale and finish only. Reference 2 provides the object design. A single half-open crimson velvet THEATRE CURTAIN, taken from the red folds in reference 2. Depict the whole curtain as one freestanding symbol of a theatrical encore. Asymmetric stage drape: two heavy red velvet panels joined at the top by one shallow swag. One panel hangs nearly straight down on the LEFT, while the other has been lifted halfway and swept up to the RIGHT, caught by a thick golden cord with a single brass tassel. The space revealed between them forms a slanted arched opening of clear transparency, visibly opening at the bottom. Fold the bottom hems into soft curves with narrow brilliant golden piping. Large simple folds of ruby and vermilion with deep burgundy valleys, a few warm flecks on the highlighted ridges. One shape, only one tassel, no set, rods, poles, people, faces peeking out, ornaments, spotlight, ropes floating free or background. Zero-alpha void in the opening and clean clear transparent margins everywhere. One clear compact silhouette, legible even at 48px, chunky planes of rich buttery hand-painted oil strokes, firm dark umber painted outline with narrow rim of light, inky shadows and just a few crisp ivory highlights on brass. Centered, longest dimension 88 percent of square, clear transparent padding along all four edges, no cropping. No watch, dial, face, character, hands, detached sparkles, text, lettering, numbers, backdrop, scenery, floor, background shadow, outer glow, border, graphic tile, UI container, checkerboard or watermarks. Genuine alpha transparency outside the painted object. Square 1:1.",
+        "saved": "art/review/icons/R06-first.png",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png",
+          "art/cards/R06.png"
+        ]
+      },
+      {
+        "prompt": "Use case: precise-object-edit. A single isolated SQUARE 1:1 PNG inventory icon on real alpha transparency. Image 1 is the reference for oil impasto, outline weight and quality. Image 2 is the EDIT TARGET. Preserve the two halves of the crimson theater curtain in image 2, a single fabric swag joins them, the left side hangs down and the right side is pulled halfway up by a golden cord and a single large tassel to provide a transparent opening. Keep the vivid red velvet folds, warm highlights and distinct asymmetry. Fit it with just a touch more breathing room. The longest dimension of the subject should be about 89 percent of the square with clean fully transparent alpha-zero margins on every side and all corners. Keep the object crisply opaque throughout. No trace of a backdrop, border, haze, shadow, noise in transparent areas, letters, numbers or other objects. Keep the lively bold bristle strokes of the original, readable instantly at 48px. 1:1 transparent PNG.",
+        "saved": "art/icons/R06.png",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png",
+          "art/review/icons/R06-first.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R07",
+    "file": "art/icons/R07.png",
+    "caption": "木折椅支开了，交叉的椅腿间露出一颗黄铜铆钉。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "prompt": "Use case: stylized-concept. One original fantasy combat status icon isolated on a GENUINELY TRANSPARENT PNG ALPHA background, SQUARE canvas 1:1. Reference 1, our tiny pocket watch, is for style, scale and finish only. Reference 2 provides the object design. Depict one small wooden folding chair, the same dark walnut folding chair the woman carries over her shoulder in reference 2. Show the chair NOW OPEN AND READY TO SIT IN. A sturdy, very simple silhouette in a clear three-quarter front view with seat facing slightly to the left. A gently arched thick walnut crest rail, two broad vertical slats beneath it, wooden seat of three planks, stout crossed folding X legs with ONE bright round gold hinge on the visible side. The warm wood catches distinct amber and copper brushstrokes against deep aubergine-brown shadows. One small trio of tangerine petal inlays centered in the top rail, otherwise plain. Strong chunky short legs, well-spaced gaps that let the background show through the slats. Coherent woodworking and readable perspective. Warm light along edges. No cushion, carvings, armrests, snow, person, footprints, ornaments or sticker. All four outer margins and all corners are fully transparent zero alpha. One clear compact silhouette, legible even at 48px, chunky planes of rich buttery hand-painted oil strokes, firm dark umber painted outline with narrow rim of light, inky shadows and just a few crisp ivory highlights on brass. Centered, longest dimension 88 percent of square, clear transparent padding along all four edges, no cropping. No watch, dial, face, character, hands, detached sparkles, text, lettering, numbers, backdrop, scenery, floor, background shadow, outer glow, border, graphic tile, UI container, checkerboard or watermarks. Genuine alpha transparency outside the painted object. Square 1:1.",
+        "saved": "art/icons/R07.png",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png",
+          "art/cards/R07.png"
+        ]
+      }
+    ]
+  }
+]

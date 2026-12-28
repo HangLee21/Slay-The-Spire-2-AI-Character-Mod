@@ -1,0 +1,9 @@
+{
+  "id": "R04",
+  "file": "art/review/proof-02/R04.png",
+  "via": "built-in image_gen",
+  "prompt": "Use case: stylized-concept. Paint one new full-bleed LANDSCAPE game illustration, exact same canvas dimensions and aspect as FIRST reference (width 1438 height 1093, 25:19). Match this exact proportion. No frame, typography, UI, text, digits, watermark, montage or border. Genuine alla prima fantasy OIL ON PANEL. Emulate the reference series closely: heavy directional sweeps of opaque pigment, broad confident planar filbert strokes, dry dragged edges and scumbled darks, bright knife impasto at just a few contacts. Copper orange, candlelit warm ivory, deep petrol-blue and shaded violet. Strong simplified values and lost-and-found edges read at 125px. Rich painterly materials, never plastic CGI, airbrush, photographic, flat vector, cartoon outlines, sparkles or texture filter. One focal action inside middle 75% width, 60% height; top and bottom 18% will be covered. Use reference for painterly style only. Do not include the watch. 'One minute, for you'. A SINGLE elegant adult woman's bare hand with an ivory ruffled cuff enters from lower RIGHT, wrist straight, palm up, offering a delicate palm-sized glowing brass and clear glass hourglass balanced UPRIGHT standing on the FLAT CENTER of palm. Seen in PROFILE. The near edge of hand makes one simple continuous silhouette under base, four fingers grouped and extended gently together toward the LEFT, thumb resting behind along far side, softly bent. The hourglass has two parallel elliptical brass end caps, two vertical posts, warm orange sand climbing in a thin stream. Strong contact shadow between base and palm, no gripping. Focus the sparkling glass and gold at center. Deep indigo shadow, orange rim, cool reflected shadows in fingers. No face, second hand, no lettering or stray fingers.",
+  "referenced_image_paths": [
+    "art/cards/B04.png"
+  ]
+}

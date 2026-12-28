@@ -1,0 +1,10 @@
+{
+  "id": "C20",
+  "file": "art/review/proof-03/C20.png",
+  "via": "built-in image_gen",
+  "prompt": "Identity preserving edit of image 1. Single complete borderless landscape fantasy card painting, exact aspect 25:19 (1440 x 1094). Keep original composition and the richly brushed, copper orange and blue shadow alla prima anime oil painting of image 1, directional pigment strokes, luminous impasto highlights, same delicate faces. Correct only these two details of image 1. (1) Completely remove the orange flower, black bow and hanging tassels from the red-haired lady's hair on image left. Replace that visible temple with swept flame-orange hair strands, no ornament anywhere on her head in this view, because her ornament is hidden on the far side. Keep her COLLAR flower and black ruffle exactly. (2) On far RIGHT replace ALL bird feathers with a small graceful bat-shaped DRAGON wing matching the side view of Image 2 (anatomy reference only). A thin raised ivory leading edge bending at the high point and three slender radial ivory struts stretch a smooth semi-translucent pale lavender membrane with crisp scalloped lower silhouette like a little bat wing, growing behind the white-haired woman's shoulder blade. No plumes or feathers anywhere. Keep her ivory horns, white knot tassel, pointed ear, violet eyes and a tiny fang. Keep precisely the charming bashful surprise and their close eye-to-eye encounter with shoulders touching under the dark blue arched doorway in golden torch light. Preserve their positions, don't add hands. No text, no card frame, no lettering, no split panels or white borders. Keep the key gestures and expressions within middle 60 percent of height.",
+  "referenced_image_paths": [
+    "art/review/proof-02/C20.png",
+    "../GPT-mod/reference/gpt.png"
+  ]
+}

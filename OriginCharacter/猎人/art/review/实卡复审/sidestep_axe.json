@@ -1,0 +1,21 @@
+{
+  "id": "SIDESTEP",
+  "no": "84",
+  "name": "侧步",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "feedback": "这个感觉有点差 还没有官方的好看",
+  "alt": "斧刃的金色弧线掠过猎人的骨面，白发擦过斧下的阴影。",
+  "refs": [
+    "art/cards/sidestep.png",
+    "art/cards/blur.png",
+    "art/ancient/suppress_v2.png"
+  ],
+  "prompt": "One finished, full-bleed landscape 25:19 collectible illustration, SIDESTEP, for this illustrated series. Reference 1 is the rejected early draft: replace its composition completely, keep only the idea of narrowly evading an attack. Reference 2 is the actual style model: that exquisite economy, impasto bristle marks, graphic negative space and flowing silhouette. Reference 3 establishes our huntress's precise bone mask, pale angular antlers, short mane of windblown chalk-white hair, moss hood. No red. New image: a sudden lateral slip to the right by a hair's breadth. A tight kinetic chest-up crop. A HUGE heavy executioner's axe blade has just dropped vertically into empty space on the LEFT of frame, the edge a sweeping pale gold crescent curving within a finger's breadth of the tip of her long ivory skull mask at center. Glowing ochre downward drybrush behind the dark iron axe like one bold downward calligraphy stroke. The hooded huntress on the RIGHT is so close she has only just twisted her shoulder out of the path, head pulled sharply back to the right in cool side profile facing LEFT, looking sideways at that glancing edge. A SINGLE tiny citron slash in her cavernous black eye socket. No face or mouth, collar high across chin. Her compact hood and cape shape sweep away toward the lower right, but a few long ivory hair streaks still whip horizontally to the LEFT across that dark void BEHIND the axe as proof she has just moved sideways. The negative space separating weapon and mask matters; no collision, no impact sparks. Luminous honey and oxidized gold background on left against ink-black petrol teal on right. Two large interlocking shapes. Thick ragged real palette-knife paint with flat deep pools of shadow, broken chisel edges and simplified storybook graphic shapes. Urgent, slightly wild, readable at postage stamp size. No feet, no arms, no hands, no arrows, no extra figures or ghost heads, no intricate decoration, no ornate metalwork, no 3D or realism. Keep focus inside the middle 70 percent, full bleed. No card borders, text, lettering, logos or UI.",
+  "saved": "art/review/实卡复审/sidestep_axe.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "sha256": "5dc94617d1e53a269235fbaf9cd071170da3ddd463f2fa7bffd8bb3e5231bdce"
+}

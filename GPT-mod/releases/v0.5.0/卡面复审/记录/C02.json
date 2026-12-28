@@ -1,0 +1,11 @@
+{
+  "id": "C02",
+  "prompt": "Revise the FIRST artwork, a user-provided original illustration of the white dragon lady Liubai for her card deck. One finished landscape full-bleed painting, exactly the first image’s wide 25:19 aspect, no border, text, symbols, logos, marks, or split views. Preserve its handmade oil painting language and visual simplicity. Broad confident directional bristle strokes and solid planes of broken color, soft lavender-violet shadows, pearl-white and buttery warm light, strong silhouette at tiny card size. Only a few crisp edges at focus. No glossy digital polish, noise filter, busy sparkles or hard black outlines. Keep the tail as main subject. Preserve the original moonlit wooden floor, the heroine with one huge pearly tail sweeping from her lower back across the bottom foreground from right toward left in a powerful low arc. Her two slim ivory heels planted on the same wooden deck, knees and legs joined naturally under the skirt. Only change what the tail has struck on left. Replace BOTH black pompom creatures with ONE small distant, startled cultist being harmlessly knocked off balance by the sweep. A funny, minimal little enemy silhouette in a ragged dark indigo pilgrim robe, straw-white long hooked bird beak mask with round black eye sockets and a short red hood crest. Its robed feet just lifted off deck as one feather tumbles through the moonbeam. Make its beaked mask and a hint of wing-like sleeves instantly legible. This is a small secondary background narrative detail, never the subject. The original heroine and her one sweeping tail dominate. Warm highlights, deep purple shadows, strong directional action. Maintain the large-scale bristle strokes of the original. Reference 2 for Liubai anatomy and reference 3 for her face. Additional images are ONLY reference for the identity, costume or brushwork as specified. Do not copy their scene or layout.",
+  "paths": [
+    "../../GPT-mod/art/cards/C02.png",
+    "../../GPT-mod/reference/gpt.png",
+    "../../GPT-mod/art/cards/U17.png"
+  ],
+  "label": "C02",
+  "source": "exec-38fb1bdf-1242-4550-a7f9-e2602ec0a216.png"
+}

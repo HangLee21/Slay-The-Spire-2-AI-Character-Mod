@@ -1,0 +1,20 @@
+{
+  "id": "FADE",
+  "name": "消影",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "猎人掀起斗篷，将同伴的轮廓一同藏进月下的林影。",
+  "refs": [
+    "art/cards/piercing_wail.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Use case: stylized-concept. Create one original standalone full-bleed fantasy oil painting. Horizontal landscape, 25:19 ratio very close to 4:3. Clear and forceful even as a 250 x 190 thumbnail.\nFade. First image for the identity of the adult masked huntress. Second image for the raw authority of the paint. Invent a completely new still, hushed scene. A pair of companions hiding back-to-back in a moonlit woodland. Chest-up close shot. The huntress fills the LEFT half, her profile facing LEFT, stern closed lips, slim warm wheat-tan jaw. A moss-green hood, two fine forked antlers, sharply pointed elongated ivory bird-bone mask covers her eyes and nose, long white hair. At right a DIFFERENT ally looks to the RIGHT, hunched down behind her: simply a dark faceless knight in an angular, closed, dull brass helmet with one horizontal black visor slit, no horns, no plume. The sweeping deep green cloak of the huntress curls over BOTH of their shoulders and up to their chins, sheltering them. The knight is already half-disappearing into the cool sage mist and dark slender tree trunks, as strips of the cloak turn into a few large drifting green leaves across his silhouette. A band of pale blue-green moonlight in the background casts light on one edge of each head. Mostly very dark pine greens, slate and muted jade with one glint of old gold. Laconic and mysterious. Two heads in opposite directions only, no hands, no weapons, no birds, no human eyes visible, no teeth, no shouting, no giant moon. Lost edges where cloth turns into woodland shadow.\nMatch the attached references in physical paint handling. Heavily loaded palette knife, palpable broken ridges, coarse bristle scrapes and dry edges. Carve out angular planes with a few decisive strokes, deep quiet shadows and an unmistakable silhouette. A single punchy visual idea. Absolutely no letters, text, numerals, logos, frames, borders, interface, panels, collage, signatures or watermark. Avoid smooth vector outlines, airbrushing, photorealism, rendered CGI, fine clutter and cinematic special effects.",
+  "saved": "art/cards/fade.png",
+  "alt": "白发猎人与戴铜盔的同伴背靠背，深绿斗篷的边缘化作林雾里的树叶。",
+  "px": [
+    1438,
+    1093
+  ],
+  "no": "74",
+  "sha256": "fd881ebc00f9384d5a88bce4b0aa40ad89f056cc9e7d5213eccd0dd852b4b911"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "B04",
+  "prompt": "Revise the FIRST artwork, a user-provided original illustration of the white dragon lady Liubai for her card deck. One finished landscape full-bleed painting, exactly the first image’s wide 25:19 aspect, no border, text, symbols, logos, marks, or split views. Preserve its handmade oil painting language and visual simplicity. Broad confident directional bristle strokes and solid planes of broken color, soft lavender-violet shadows, pearl-white and buttery warm light, strong silhouette at tiny card size. Only a few crisp edges at focus. No glossy digital polish, noise filter, busy sparkles or hard black outlines. Preserve the large foreground gracefully arched pale lilac membrane wing across the top, dark purple moonlit stone arcade, and a sliver of an approaching opponent's boot at far right. Completely REMOVE the giant monster claw and stray dagger at left. In its place, peeking out from the low gap under the protective wing is a single elegant, narrow, slender silver rapier blade with a small knotted ivory ribbon around a rose-gold guard, ready for a counterthrust. A controlled sliver of moonlight gleams along its sharp tip aiming to the right just above the floor. The hilt is largely occluded by the wing on the LEFT; no visible hands, no talons, no fangs. Simple quiet iconic composition with strong dark empty space around the blade for contrast. Use the wing silhouette and painterly subtlety of reference 2. No extra object or person. Additional images are ONLY reference for the identity, costume or brushwork as specified. Do not copy their scene or layout.",
+  "paths": [
+    "../../GPT-mod/art/cards/B04.png",
+    "../../GPT-mod/art/cards/B02.png"
+  ],
+  "label": "B04",
+  "source": "exec-dc03839d-be7b-4b16-98b6-cdcdad3ca6b6.png"
+}

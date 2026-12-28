@@ -1,0 +1,10 @@
+{
+  "id": "U31",
+  "method": "image_gen",
+  "refs": [
+    "art/review/v032/U31.png",
+    "art/review/v032/U31-step.png"
+  ],
+  "prompt": "One original fantasy deckbuilder card illustration. Horizontal 25:19 full bleed image, no frame, text or panels. EXACT aspect ratio 25:19.\nImage 1 is our 25:19 source painting. Stay on its EXACT canvas size, 1438x1093. Image 2 is a pose correction to the feet; paint BOTH shoes and legs from that correction on the right, pointing right with the heels on the left, like a rear three-quarter view of both ankles. Preserve the second painting's anatomical correction, its right-facing feet, skirt and the white tail curving away to the LEFT around the kettlebell; don't turn the feet back left. Provide a bit more headroom and space beneath the feet than image 2 to fit the exact canvas aspect ratio of image 1, and keep the kettlebell and rightmost shoe well inside picture. Original real, hand-painted luminous oil-on-panel brushwork and warm wisteria sunrise. No other additions. Landscape 25:19.",
+  "saved": "art/cards/U31.png"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "LEG_SWEEP",
+  "name": "扫腿",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "从略高的角度看猎人伏身旋转，脚跟擦过的青白弧线在黑地上留出半轮月牙。",
+  "alt": "猎人单手撑地，斗篷向左掀起，白发扬向右侧，扫向右前方的赤足下留有一弯青色笔痕。",
+  "refs": [
+    "art/cards/piercing_wail.png",
+    "art/cards/backflip.png"
+  ],
+  "prompt": "An original illustration of a martial artist sweeping an opponent's feet away with a low spinning kick. Four by three landscape composition like the references. The first painting supplies the huntress's hood, skull mask and white hair, the second her stylized costume and bare feet. Invent a different pose altogether. Show the complete adult female huntress FROM SLIGHTLY ABOVE AND IN FRONT. Center the action with generous empty painted room on BOTH SIDES of the silhouette. The foreshortening is important. She is LOW in a tight crouch, facing right over her knee, one arm braced on the ground to the left of her body, the other hand guarding her chest. One leg supports the crouch, knee fully bent, the other leg SWEEPS STRAIGHT OUT DIAGONALLY TOWARDS US and to the lower right, her bare heel brushing the ground and her toes flexed upwards. Shorten this sweeping leg in perspective. It forms a broad diagonal across the lower middle, with the foot well inside the image at three quarters of the width. Both feet completely bare, simple natural athletic proportions. A triangular silhouette built around a dynamic twist. Dark wrapped trousers, linen wound about forearms and shins but not feet, warm light wheat skin. Compact hooded deep green cloak flying up to upper left, two thin forked antlers, hidden face behind a lowered pointed ivory avian skull mask, flying white hair. Near-black bottle-green ground, no horizon. One huge, rough swipe of bright opaque ice turquoise curls from the sweeping heel across the foreground in an unfinished half moon like a scythe cut to show her rotation. Empty room all around the figure. No opponents, no birds or weapons, no full rings, no shoes or socks, no visible human features. Keep the gesture grounded. Do not show an acrobatic flip.\nStandalone original hand-painted dark fantasy card illustration, landscape aspect 25:19, 1438 x 1094, one uninterrupted full-bleed canvas. Match the supplied works' physical oil paint, their bold flat shape design and emotional restraint. Broad flat stiff brush, dry scumbled pigment exposing dark ground, a few thick knife-loaded impasto cuts, expressive unfinished contours, big unlit areas. Minimal and stylized, dramatic graphic read even 250px wide. No realism, fine surface detail, digital polish, smooth shading, airbrush gradients, glow, glitter, confetti, frame, text, logo, UI, numbers, signature or panels.",
+  "saved": "art/cards/leg_sweep.png",
+  "prior_prompts": [
+    "Create a fresh illustration of a LOW LEG SWEEP in motion. Reference 1 supplies the huntress's skull hood, reference 2 her barefoot costume, both provide paint handling only. Use a new pose and setting. Slightly elevated oblique angle looking over one adult huntress performing a grounded martial-arts spinning low sweep. Weight very low over a deeply bent supporting leg on the LEFT. Left of center her lean torso tips forward and down, a linen-wrapped arm with one palm planted on the ground to the left, one bent arm held in guard near her chest, elbow in. Her OTHER leg makes one emphatic straight line fully extended from the hip to the far RIGHT across the bottom of the frame, heel skimming the earth, foot flexed with toes pointing up. Show the full length of that kicking leg in profile, with air between the extended leg and the body. Bare feet, warm light tan wheat skin, dark fitted trousers with simple off-white linen bands on her lower calves ending above her ankles. Hood facing right, long ivory beaked skull lowered over her entire face, two slim forked antlers on the hood, a white hair tuft. Her short green cape flares out like a torn dark flag to the upper left in counterbalance. Keep her mostly in graphic shadow, a few highlights. Only one huge, broken semicircular swipe of opaque ice-turquoise paint forks off her sweeping heel and arcs across the foreground like a scythe cut through deep night teal. Dry, almost black ground with no horizon. The composition is low, wide, triangular. No other people, no birds, no weapons, no full circles or flying somersault. No shoes, boots, socks or visible facial features.\nStandalone original hand-painted dark fantasy card illustration, landscape aspect 25:19, 1438 x 1094, one uninterrupted full-bleed canvas. Match the supplied works' physical oil paint, their bold flat shape design and emotional restraint. Broad flat stiff brush, dry scumbled pigment exposing dark ground, a few thick knife-loaded impasto cuts, expressive unfinished contours, big unlit areas. Minimal and stylized, dramatic graphic read even 250px wide. No realism, fine surface detail, digital polish, smooth shading, airbrush gradients, glow, glitter, confetti, frame, text, logo, UI, numbers, signature or panels."
+  ],
+  "prior_refs": [
+    [
+      "art/cards/piercing_wail.png",
+      "art/cards/backflip.png"
+    ]
+  ],
+  "px": [
+    1486,
+    1059
+  ]
+}

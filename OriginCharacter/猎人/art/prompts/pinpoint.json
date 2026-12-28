@@ -1,0 +1,18 @@
+{
+  "id": "PINPOINT",
+  "name": "精密瞄准",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "让一支翠羽短镖从翻转的方孔钱中心穿过，用孔缘留出的空隙表现精度。",
+  "alt": "一支带蓝绿尾羽的短镖由右向左穿过金色方孔钱，银尖露在钱币左侧。",
+  "refs": [
+    "art/cards/accuracy.png",
+    "art/cards/tools_of_the_trade.png"
+  ],
+  "prompt": "Paint an original, spare, dark-fantasy action still life. Reference 1 and 2 define ONLY hand-painted impasto brushwork, the extreme simplification of shapes and edges. Create an entirely different composition and different objects. A feat of impossible marksmanship: a single needle-thin hunting dart is flying cleanly through the little square hole in the middle of a single spinning gold coin in midair, with a hairline of clear space on each side.  \n\nBlack forest green background. On the left half a large, plain ancient gold coin tilts in perspective, fully visible as a thick oblique oval almost two thirds the height of this painting. A raised outer rim, a clear open SQUARE hole cut through its center, otherwise smooth, completely unmarked and blank, no writing. Saffron yellow and gold ochre against black. A short curved ochre smear just outside the lower rim suggests its spin. From the lower right a single long slim straight dark-steel blowdart with two broad, jagged, vivid kingfisher-turquoise feather vanes at the tail shoots diagonally LEFT and slightly up. Its bright bone-white tapered steel point is already projecting out to the left beyond the coin. The middle of the shaft is perfectly threaded THROUGH the square hole, NOT stuck in the metal. Crucial overlap: part of the dart is hidden behind the gold face of the coin. Keep the little hole clearly visible and the dart a single straight line. One sharp white painted highlight at the hole. Leave the rightmost end of the fletching fraying into a few very fast teal brush strokes. No hands, no people, no weapons besides this one dart, no extra coins, no target rings, no patterns or letters anywhere. Physical, abbreviated impasto oil sketch on black gesso. Very broad loaded square hog-bristle drag marks, broken dry edges, knife ridges of raised light paint only at the focal point. Leave half the picture in bold nearly black masses with visible directional brushwork. Very few large shapes, emphatic and legible at 250 by 190 pixels. No photorealism, soft blending, 3D gloss, gradients, light effects, gold dust, scattered flecks, tiny details or outlines. Edge-to-edge single landscape painting in 25:19 aspect ratio (approximately 1438 by 1094), opaque. No frame, writing, numbers, UI, emblem, signature or panels.",
+  "saved": "art/cards/pinpoint.png",
+  "px": [
+    1455,
+    1081
+  ]
+}

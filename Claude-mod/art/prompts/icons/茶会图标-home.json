@@ -1,0 +1,102 @@
+[
+  {
+    "id": "R13",
+    "file": "art/icons/R13.png",
+    "caption": "红印底下，箭头当场拐了个弯。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/icons/R13.png",
+        "prompt": "Use case: stylized-concept. One NEW, original, isolated small game inventory icon on a FULLY TRANSPARENT background (real PNG alpha) filling a SQUARE 1:1 canvas. The first reference is our original orange-blossom pocketwatch, use for consistent style and finish. Design our red return-to-sender status marker. Reference 2 shows the specific carved handle and red seal the auburn noblewoman uses. NO CLOCK or flowers from reference 1, just its painterly treatment. ONE very stout short antique round rubber stamp, tilted slightly clockwise toward us to show the sole. A bulbous oxblood mahogany handle, slim neck band, heavy gold brass round stamping base, vivid scarlet-red vermilion ink pad showing a single warm ivory CURVED U-TURN ARROW returning toward the LEFT in its center. The bent back arrow inside the red disc is large, bold, flat and plain enough to read instantly as returned mail. A glint of wet ink on one edge. Handle and red bottom disc together in a chunky compact silhouette. No envelope, writing or actual word on the stamp. Use the same buttery hand-painted alla prima oil strokes on chunky planes, silhouette outlined in dark umber, warm broken highlights, inky indigo shadows, rich brass glints, magical tangible object. This is small in game, so ensure a single distinct iconic silhouette and a few large color blocks, legible also at 40px. Use about 89 percent of square in longest direction, centered, no part touches the edge, generous clear margin on all sides. No person, hand, character, typography, text, digits, letters, graphic overlays, environment, sparkles, halo, shadow on the ground, platform, frame, UI container, checkerboard, or floor. Genuine transparent PNG, not an illustration of transparency. Square canvas.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png",
+          "art/cards/R13.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "L02",
+    "file": "art/icons/L02.png",
+    "caption": "月亮落在蓝珐琅座钟上，指针停在正上方。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/icons/L02.png",
+        "prompt": "Use case: stylized-concept. One NEW, original, isolated small game inventory icon on a FULLY TRANSPARENT background (real PNG alpha) filling a SQUARE 1:1 canvas. The first reference is our original orange-blossom pocketwatch, use for consistent style and finish. MIDNIGHT ON ITS FEET, the ancient evolved form of the reference timepiece. This one is an upright, rare navy enamel MANTEL CLOCK on two small ornate gilded claw feet, with a sculpted brass crescent moon as the finial. A wide round deep sapphire-blue celestial dial set into a plump curving rococo dark blue case. A SINGLE thick ivory minute hand points STRAIGHT UP to a big ivory four-point star at midnight. At 4 and 8 o'clock on the dial keep two small bold tangerine petals from the watch, but no other tick marks or numerals. A simple white five-petal orange blossom and dark teal leaf around one little foot recalling the first watch. The bright crescent at the top replaces the watch loop. No chain. Draw all this as a lovely one-piece antique midnight clock with a distinct readable gold, rich dark blue and ivory silhouette. Use the same buttery hand-painted alla prima oil strokes on chunky planes, silhouette outlined in dark umber, warm broken highlights, inky indigo shadows, rich brass glints, magical tangible object. This is small in game, so ensure a single distinct iconic silhouette and a few large color blocks, legible also at 40px. Use about 89 percent of square in longest direction, centered, no part touches the edge, generous clear margin on all sides. No person, hand, character, typography, text, digits, letters, graphic overlays, environment, sparkles, halo, shadow on the ground, platform, frame, UI container, checkerboard, or floor. Genuine transparent PNG, not an illustration of transparency. Square canvas.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "L03",
+    "file": "art/icons/L03.png",
+    "caption": "上紧的钢带里，还卡着发条鸟的一片橙色尾羽。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/icons/L03.png",
+        "prompt": "Use case: stylized-concept. One NEW, original, isolated small game inventory icon on a FULLY TRANSPARENT background (real PNG alpha) filling a SQUARE 1:1 canvas. The first reference is our original orange-blossom pocketwatch, use for consistent style and finish. WOUND SPRING. A beautiful large loose spring from a brass clockwork bird toy. A single tightly wound metallic strip, about two-and-a-half visible turns in a very clean open Archimedean spiral, from polished dark gunmetal-blue at center to a brass gilded edge. Three-quarter near-front view, it looks like a roll of wide blue-black spring steel tape, two flat gold edges catch the light. A winding key with a big brass bow pierced by two circular holes projects up and to the right behind its top edge. A single small scarlet-orange enamel FEATHER, borrowed from the mechanical bird in reference 2, catches on the spring's little outer hook at lower left. Simple and very legible when small! A single silhouette. No gears, watch case, clockface, flower, creature, birds, sugar or other items. Use the same buttery hand-painted alla prima oil strokes on chunky planes, silhouette outlined in dark umber, warm broken highlights, inky indigo shadows, rich brass glints, magical tangible object. This is small in game, so ensure a single distinct iconic silhouette and a few large color blocks, legible also at 40px. Use about 89 percent of square in longest direction, centered, no part touches the edge, generous clear margin on all sides. No person, hand, character, typography, text, digits, letters, graphic overlays, environment, sparkles, halo, shadow on the ground, platform, frame, UI container, checkerboard, or floor. Genuine transparent PNG, not an illustration of transparency. Square canvas.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png",
+          "art/cards/B01-fan.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "L04",
+    "file": "art/icons/L04.png",
+    "caption": "两把银匙系在一根橙缎带上，匙里映着两扇小窗。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/icons/L04.png",
+        "prompt": "Use case: stylized-concept. One NEW, original, isolated small game inventory icon on a FULLY TRANSPARENT background (real PNG alpha) filling a SQUARE 1:1 canvas. The first reference is our original orange-blossom pocketwatch, use for consistent style and finish. The Second Teaspoon. Draw a distinctive pair of exactly TWO matching small silver teaspoons, NOT crossed, one a little behind the other, both angled at 45 degrees from lower left to upper right. The two broad glossy oval silver bowls are adjacent like flower buds, one slightly higher. The two handles clearly separate then gather together with ONE bright tangerine satin ribbon tied in a pert bow. Each of the handles has a warm little gold tip and delicately scalloped edges. Use image 2 for the teaspoon design; keep silver blue highlights, indigo shadows and small hits of yellow gold, a simple strong readable silver paired-spoons silhouette. The generous orange bow decorates them at the neck. Just the two teaspoons and one bow, no other objects, clocks, forks, sugar, tea or pot. Use the same buttery hand-painted alla prima oil strokes on chunky planes, silhouette outlined in dark umber, warm broken highlights, inky indigo shadows, rich brass glints, magical tangible object. This is small in game, so ensure a single distinct iconic silhouette and a few large color blocks, legible also at 40px. Use about 89 percent of square in longest direction, centered, no part touches the edge, generous clear margin on all sides. No person, hand, character, typography, text, digits, letters, graphic overlays, environment, sparkles, halo, shadow on the ground, platform, frame, UI container, checkerboard, or floor. Genuine transparent PNG, not an illustration of transparency. Square canvas.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png",
+          "art/cards/C08.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P01",
+    "file": "art/icons/P01.png",
+    "caption": "水滴形的玻璃瓶里封着一线晨光，瓶口扎了一朵白橙花。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/icons/P01.png",
+        "prompt": "Use case: stylized-concept. One NEW, original, isolated small game inventory icon on a FULLY TRANSPARENT background (real PNG alpha) filling a SQUARE 1:1 canvas. The first reference is our original orange-blossom pocketwatch, use for consistent style and finish. STOLEN DEW, a little potion. Use the watch only for brushwork and complementary brass highlights. Draw ONE small standing round-bottom glass bottle with a pronounced plump water-drop silhouette tapering into a short, narrow corked neck. The neck is clasped by one brass ring. Filled almost to the top with sparkling crystalline mint-turquoise morning dew, a tilted waterline and two round white bubbles. One real five-petalled white orange blossom with a sunny golden heart and two simple dark emerald leaves are tied to the LEFT side of the neck with a thin twine, recalling the ornament on the first reference. A dawn sun reflected as a broad peach crescent caustic near the base of the flask. Strong teal and cool icy glass, dappled impasto highlights. Extremely clean silhouette. No outlines of a clock or numbers, no labels, no spoon or mug. Just one stoppered dew flask. Use the same buttery hand-painted alla prima oil strokes on chunky planes, silhouette outlined in dark umber, warm broken highlights, inky indigo shadows, rich brass glints, magical tangible object. This is small in game, so ensure a single distinct iconic silhouette and a few large color blocks, legible also at 40px. Use about 89 percent of square in longest direction, centered, no part touches the edge, generous clear margin on all sides. No person, hand, character, typography, text, digits, letters, graphic overlays, environment, sparkles, halo, shadow on the ground, platform, frame, UI container, checkerboard, or floor. Genuine transparent PNG, not an illustration of transparency. Square canvas.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "P02",
+    "file": "art/icons/P02.png",
+    "caption": "扁瓶里晃着晚安红茶，瓶颈的蓝带上挂着小月亮。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/icons/P02.png",
+        "prompt": "Use case: stylized-concept. One NEW, original, isolated small game inventory icon on a FULLY TRANSPARENT background (real PNG alpha) filling a SQUARE 1:1 canvas. The first reference is our original orange-blossom pocketwatch, use for consistent style and finish. GOODNIGHT TEA, a very special bottled dark red tea potion. A companion design for our mint potion shown in the second reference. Design a DIFFERENT, squat, flat-bottomed little glass tea flask with a distinctive faceted wide hexagonal shape, gently rounded shoulders, thick glass on the corners. Nearly full of dark warm ruby-amber liquid with a single luminous level meniscus. A wide round midnight blue enamel stopper like a tiny teapot lid set in a gold neck. There is one little gilded crescent moon charm hanging on a midnight blue ribbon at the neck, lying against the glowing red glass. Deep navy and red, orange marigold light refracted at its base. An elegantly simple gold star on the cap. The moon is large and easy to see. Keep this much broader than the round dew potion; no teal, no plants, no cork, no labels, no watch or dial, no teacup, no steam. One bottle only. Use the same buttery hand-painted alla prima oil strokes on chunky planes, silhouette outlined in dark umber, warm broken highlights, inky indigo shadows, rich brass glints, magical tangible object. This is small in game, so ensure a single distinct iconic silhouette and a few large color blocks, legible also at 40px. Use about 89 percent of square in longest direction, centered, no part touches the edge, generous clear margin on all sides. No person, hand, character, typography, text, digits, letters, graphic overlays, environment, sparkles, halo, shadow on the ground, platform, frame, UI container, checkerboard, or floor. Genuine transparent PNG, not an illustration of transparency. Square canvas.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png",
+          "art/icons/P01.png"
+        ]
+      }
+    ]
+  }
+]

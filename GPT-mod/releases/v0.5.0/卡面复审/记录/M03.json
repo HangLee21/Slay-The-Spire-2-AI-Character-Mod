@@ -1,0 +1,11 @@
+{
+  "id": "M03",
+  "prompt": "Revise the FIRST artwork, a user-provided original illustration of the white dragon lady Liubai for her card deck. One finished landscape full-bleed painting, exactly the first image’s wide 25:19 aspect, no border, text, symbols, logos, marks, or split views. Preserve its handmade oil painting language and visual simplicity. Broad confident directional bristle strokes and solid planes of broken color, soft lavender-violet shadows, pearl-white and buttery warm light, strong silhouette at tiny card size. Only a few crisp edges at focus. No glossy digital polish, noise filter, busy sparkles or hard black outlines. Tight edit of the first oil painting ONLY at bottom left. Keep composition, tail piercing the gold arrow on the bullseye, archway, lilac flowers, sunlight and edges almost unchanged. Remove the small yellow hooded figure entirely. In the same spot put a small cropped shoulder-up back three-quarter view of adult Wan Yin looking RIGHT at the bullseye, with her long flowing copper-red hair and signature orange flower, navy bow and pearl tassel, a glimpse of white and navy high cape collar. Leave comfortable space between her and the tail. See image 2 for the EXACT rear-facing identity of Wan Yin on its right edge, and 3 for colors. Keep her face mostly unseen. No one else except the tip of the beautiful pearl dragon tail. No letters, numbers, graphic marks or hood. Additional images are ONLY reference for the identity, costume or brushwork as specified. Do not copy their scene or layout.",
+  "paths": [
+    "../../GPT-mod/art/cards/M03.png",
+    "../../GPT-mod/art/cards/D01.png",
+    "../../../../../Claude-mod/art/cards/D01.png"
+  ],
+  "label": "M03",
+  "source": "exec-472c44a1-28fa-48af-a7ab-87a9033b2f35.png"
+}

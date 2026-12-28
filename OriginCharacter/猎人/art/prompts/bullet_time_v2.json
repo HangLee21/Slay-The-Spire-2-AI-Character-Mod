@@ -1,0 +1,30 @@
+{
+  "id": "BULLET_TIME",
+  "no": "14",
+  "name": "子弹时间",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "feedback": "可以取参考黑客帝国的表现形式",
+  "brief": "让一颗弹头擦过骨面，远近三道气纹把后仰的瞬间拉长。",
+  "alt": "猎人后仰躲避，白发垂向右下，三枚铜色弹头拖着环形气纹从她上方掠过。",
+  "refs": [
+    "art/review/第二轮/过程稿/14-子弹时间.png"
+  ],
+  "prompt": "Use case: precise-object-edit. Edit ONLY the little black gloved hand very near the bottom edge at lower right of this horizontal 1438×1093 impasto painting, where it overlaps the tumbling white hair. This is a tiny anatomical fix. Currently the hand seems to have only three hook fingers. Paint the hunter's full graceful human hand instead: same size and same near-black fitted glove, natural, slightly dropped and trailing in slow motion. Show the back of the hand, FOUR long fingers of graduated length loosely together, fingertips relaxed and extended down-right, and a single shorter curved thumb slightly apart. Five digits total, not clawlike. Use a few quiet charcoal planes as in the existing painting, no jewelry. It is acceptable to bend the little finger a bit to keep it inside the frame. Keep the wrist unchanged. Preserve the image exactly everywhere else, particularly the glint on the three bullets, the ripples, tiny gap over the beaked bone mask, the profile, two antlers, green cloak, hair, dark teal backdrop, linen wraps and current cropping. Do not change the rest of the pose, palette, texture, lighting or composition. Same full-bleed landscape ratio. No letters, no border, no added elements.",
+  "prior_prompts": [
+    "Use case: style-transfer. Paint ONE original full bleed HORIZONTAL 25:19 oil illustration, no border, for the concept BULLET TIME. Image 1 defines our fantasy huntress, silhouette, costume, chunky paint and ruthless simplicity. Image 2 is the previous artwork: keep just its copper bullet material and petrol palette. Change the entire camera and composition. No hand touching a bullet.\nAn impossibly slow instant of evasion, as if a circling camera has stopped time. Tilted side view looking down the line of fire. Three burnished copper projectiles, ALL heading in exactly the same direction from LEFT to RIGHT, arrested at sharply different depths. Closest bullet large near the upper right, narrow rings of compressed air progressively expanding in the wake BEHIND it, tiny far bullet higher up. One smaller middle-distance copper bullet misses the tip of her bone mask by the width of a brushstroke. Behind them along the lower half of frame is our green-cloaked hunter, tightly cropped from the waist, executing a breathtaking arched BACKWARD dodge. Her waist enters from LOWER LEFT, chest up, shoulders lean way back, masked head tipped back at right, long ivory bone beak pointing UP at the bullet. Her white hair tumbles down to the right like a stopped waterfall; her dark moss cloak, two small forked antlers, a braced bandage-wrapped arm trailing low, one thin yellow eye within an almost black shadow. Do not show legs. Face hidden completely. No contact or injury. Only a few interrupted translucent celadon elliptical ripples painted with dry crescents receding in perspective, the wake of each bullet like a tunnel in the air. Vast near-black peacock green ground, time and depth expressed by the freeze of those three bright copper shapes against the calm figure, no clutter. Flat graphic simplified forms at card scale, chunky hand-applied oil planes, expressive impasto glints, scraped edges. Not a movie frame, no modern person, no buildings, no code, gun, clock, text, UI, chrome effects, signature, or blur."
+  ],
+  "prior_refs": [
+    [
+      "art/cards/dash_v2.png",
+      "art/cards/bullet_time.png"
+    ]
+  ],
+  "saved": "art/cards/bullet_time_v2.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "previous": "art/cards/bullet_time.png",
+  "sha256": "47122b8e0e5503c4ab403983d45a94837983c334b8016e6f6bdf8079a75a2164"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "R02",
+  "file": "art/review/proof-03/R02.png",
+  "via": "built-in image_gen",
+  "prompt": "Use case: identity-preserving editorial reframe of the provided illustration. Image 1 is the original to edit. Output ONE full bleed painting on exactly the same LANDSCAPE 25:19 canvas, approximately 1440 wide × 1094 tall, matching source aspect. CRITICAL CHANGE: reframe the original as a closer, intimate WAIST-UP portrait. Move the woman's eyes and center of the clock dial together down from 12% to 40% of the canvas height. This means a generous upper quarter of image above her hair showing the dark teal panelled wall and carved wooden crown of the clock. Large face at x=52%, y=41%, eyes gently closed like the source, same bent listening pose. Keep ear resting against side of grandfather clock and one hand resting gently against dark wood below her cheek, anatomical natural grouping of fingers, her other hand concealed behind her back. Keep the ivory and gold clock face beside her head entirely visible, centered x=27%, y=39%, hands both at midnight, brass pendulum hanging below. Lower frame edge cuts through flowing skirt and lower clock cabinet, no floor, NO legs or boots. Her windblown hair fills the right, same poetic warm shadows as original. Preserve restrained quiet emotion and original finely painted brushwork. Retain the same original adult character, face, orange flower and black bow with two ivory tassels on her own left temple, flowing copper hair, costume and colours. Same painterly anime oil-on-panel quality, decisive thick directional brush strokes, rich cool shadow masses and restrained golden impasto. No UI, borders, letters, watermarks or caption. Quiet space at top is natural painted background continuing to the edges, never a band.",
+  "referenced_image_paths": [
+    "art/cards/R02.png"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "B01",
+  "stage": "初稿",
+  "method": "内置图像生成",
+  "refs": [
+    "art/review/v033/B01-first.png",
+    "art/review/v033/B01-fold.png"
+  ],
+  "saved": "art/review/v033/B01-angle.png",
+  "prompt": "Use case: precise-object-edit. Return one edge-to-edge finished fantasy card illustration exactly in the same almost-4:3 LANDSCAPE 25:19 aspect ratio as IMAGE 1 (1438 wide by 1093 tall). \nIMAGE 1 is the painting to be corrected. Keep its canvas, light, background, brush strokes, the sleeve, cuff ornament, wrist position, rock, the tiny warm impact and two chips unchanged.\nIMAGE 2 is a hand reference for the correct palm-side anatomy only. Use this new five-finger hand in place of the malformed hand of image 1. Repaint this small, feminine closed left fist in image 1's warm painterly style. The ivory sleeve runs diagonally from lower left toward the striking knuckles at upper right as in image 1. A delicate straight wrist with its natural tendon plane, in good alignment with the axis of the punching forearm. Exactly four fingers curled firmly into the palm, three tapering shadow creases between the fingers and the little finger fitting snugly at bottom. The top index and middle knuckles meet the slanted stone. The thumb folds DOWN ACROSS the outside of the index and rests diagonally onto the middle finger. Show the soft oval thumbnail a little further down and left than in image 2, clear of the hitting edge, pointing diagonally down-right. The first knuckle of the thumb is bent. Reduce the swollen rounded shape of the fingers in Image 2: use the planes, varied overlapping lengths, varied widths, flattened touching surfaces and bent joints of a real, tightly clenched woman's fist. Three-quarter palm-side view with the tips hidden and natural foreshortening, little finger is shorter. No additional fingers, no extra nails peeking out, no seams running through thumb. Restrained light, crisp silhouette. Match the broad expressive oily brushwork of the original, elegant, few details, quiet violet. No other objects, no letters, no border, no text. Output a single painting, same 25:19 frame as image 1."
+}

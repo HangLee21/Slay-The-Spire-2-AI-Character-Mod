@@ -1,0 +1,80 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'">
+<title>西边第三扇窗 · 只许你来</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 25%,#5c313244,transparent 60%),radial-gradient(ellipse at 85% 32%,#313d795c,transparent 60%),#0e1321;color:#fff0d5;font:16px/1.65 'Songti SC',SimSun,serif;min-height:100vh}
+main{width:min(960px,93%);margin:auto;padding:24px 0 32px}header,footer,.row,aside,nav{display:flex;align-items:center;justify-content:space-between;gap:12px}header{border-bottom:1px solid #fed39835;padding-bottom:14px}small,footer{color:#d9c0a6;font:13px/1.8 'Microsoft YaHei',sans-serif;letter-spacing:.08em}i{font:italic 23px Georgia}h1,h2,p{margin:0}h1{font-size:clamp(24px,3vw,36px);letter-spacing:.16em}h2{font-size:clamp(20px,2.3vw,27px);letter-spacing:.08em}
+button{background:#191c2f;border:1px solid #d9c3ac66;color:inherit;font:inherit;cursor:pointer;padding:6px 15px;border-radius:4px;transition:.25s}button:hover:not(:disabled),button:focus-visible{border-color:#ffe0ad;box-shadow:0 0 14px #ffe2bf25}button:focus-visible{outline:2px solid white;outline-offset:3px}
+section{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin:21px 0}article{--ink:#ffbf7a;position:relative;border:1px solid #e2be8844;padding:9px;background:linear-gradient(155deg,#482e2c,#1c1d2a 75%);box-shadow:0 10px 32px #0003;transition:.4s}article+article{--ink:#c7cbff;background:linear-gradient(155deg,#313458,#191d30 75%)}article.active{border-color:var(--ink);box-shadow:0 4px 40px #f6975621}
+.art{width:100%;padding:0;display:block;overflow:hidden;border:0;border-radius:0}img{display:block;width:100%;aspect-ratio:25/19;object-fit:cover;transition:.6s}.art:hover img{transform:scale(1.035)}.cost{position:absolute;left:19px;top:19px;width:42px;border:1px solid var(--ink);border-radius:50%;background:#151724e8;text-align:center;color:var(--ink);font:italic 27px/40px Georgia;pointer-events:none}
+.copy{padding:12px 14px 6px;display:flex;flex-direction:column;flex:1}article{display:flex;flex-direction:column}
+.row small{color:var(--ink);white-space:nowrap}.route{color:var(--ink);margin-bottom:4px;font-size:14px;letter-spacing:.08em}
+.rule{margin:7px 0 12px;line-height:1.65;flex:1}.quote{border-top:1px solid #ddb78340;padding-top:9px;color:var(--ink);font-size:15px}
+aside{padding:14px 21px;background:#0d1021aa;border-block:1px solid #d4b78738}aside p{font-size:18px}aside small{display:block;letter-spacing:0}nav{flex-shrink:0}nav button,#plus[aria-pressed=true]{color:#231621;background:linear-gradient(150deg,#ffdfa7,#eab16b);font-weight:600;border-color:#f2c892}
+nav button+button{background:#c4ceff;border-color:#c4ceff}
+footer{font-size:12px;letter-spacing:.02em;padding-top:15px}footer button{flex-shrink:0}dialog{background:#0e1321;padding:5px;border:1px solid #efca90;max-width:94vw;overflow:hidden}dialog img{max-height:86vh;max-width:90vw;aspect-ratio:auto;object-fit:contain;width:auto}dialog::backdrop{background:#070912ea}dialog button{position:absolute;right:12px;top:12px}
+@media(max-width:750px){section{gap:10px}.copy{padding:10px 5px}.row,aside{align-items:start;flex-direction:column;gap:5px}nav{flex-wrap:wrap;margin-top:8px}body{font-size:15px}nav button{padding:7px 11px}header small{letter-spacing:0}}
+@media(max-width:590px){section{grid-template-columns:1fr;margin:14px 0}main{max-width:440px;padding-top:12px}header i{display:none}aside{position:sticky;bottom:5px;background:#111728fa;padding:10px 12px;box-shadow:0 -5px 22px #090c19}aside p{font-size:16px}aside small{font-size:12px}.row{flex-direction:row;align-items:center}.art img{max-height:46vh}#plus{padding:5px 10px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+[hidden]{display:none!important}article+article{justify-content:center;padding:clamp(13px,3vw,32px);background:radial-gradient(ellipse at top right,#4c4d7966,transparent 70%),#191e30}
+.choices{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 19px}.choices button{flex:1;padding:6px 9px;font-size:15px;white-space:nowrap}
+[aria-pressed=true]{border-color:#e2b476;color:#ffda92;background:#402e2f}
+#seats{display:grid;gap:10px;margin-top:12px}#seats button{text-align:left;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(105deg,#323355,#1a2033);min-height:57px}#seats span{font-size:14px;color:#d8ceff}#seats button:disabled{opacity:.65;cursor:default}
+#empty{margin:auto;text-align:center;padding:46px 12px}#empty b{display:block;color:#edb375;font-size:27px;margin:16px 0 8px}
+#choices h2{margin-bottom:10px}#choices small{color:#cbc3f3}#choices label{display:block}#choices input{accent-color:#ffbd7d}
+@media(max-width:590px){#choices{grid-row:1}aside{position:static}#choices{padding:14px}#choices h2{display:none}.choices{margin:3px 0 9px}#seats{gap:5px}#seats button{min-height:41px}}
+</style><main>
+<header><div><small>晚 音　 ×　 留 白　 /　 联机限定</small><h1>西边第三扇窗</h1></div><i>By the Window</i><button id="plus" aria-pressed="false">看升级</button></header>
+<section>
+<article id="left"><div id="empty"><small>橙 花 茶 会</small><b>窗外静悄悄的。</b>没有存活的留白，晚音没写请柬。</div>
+<div id="card"><button class="art" aria-label="放大请柬"><img src="@@D01@@" alt="晚音从窗内递出橙花印的请柬"></button><b class="cost">0</b>
+<div class="copy"><div id="owner" class="route"></div><div class="row"><h2>只许你来</h2><small>技能 · 保留 · 消耗</small></div>
+<p class="rule">仅可指定一名存活的留白队友。给予她 <strong id="guard">9</strong> 点格挡。若赴约，她下回合开始时再获得 4 点固定格挡。</p>
+<p class="quote">“正门已经锁了。……西边第三扇窗没有。”</p></div></div></article>
+<article id="choices"><h2>窗边有谁？</h2>
+<small>同队的留白人数</small><div class="choices" id="team"><button>没有留白</button><button>一位</button><button>两位</button></div>
+<small>选择出牌人</small><div class="choices" id="who"><button>晚音 · 甲</button><button>晚音 · 乙</button></div>
+<label><input id="onTime" type="checkbox" checked> 让这张牌也赴约</label>
+<div id="seats"></div></article>
+</section>
+<aside><div aria-live="polite"><p id="line"></p><small id="hint"></small></div><nav><button id="reset">重来</button></nav></aside>
+<footer>离线选人演示 · 假设两位晚音都已首次赴约，仅展示本牌的格挡。改变队伍会重新开局。点画可放大。</footer>
+</main><dialog><img alt=""><button>关闭</button></dialog>
+<script>
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],dialog=$('dialog');
+$('.art').onclick=()=>{dialog.firstChild.src=$('.art img').src;dialog.firstChild.alt=$('.art img').alt;dialog.showModal()};
+dialog.onclick=()=>dialog.close();
+let count=2,who=0,plus=false,used=[],block=[],later=[],names=['甲','乙'];
+function start(){who=0;used=[false,false];block=[0,0];later=[0,0];paint()}
+function cast(i){
+ if(i>=count||used[who])return;
+ block[i]+=plus?12:9;
+ if($('#onTime').checked)later[i]+=4;
+ used[who]=true;
+ const text='晚音'+names[who]+'把请柬递给了留白'+names[i]+'。';
+ if(!used[1-who])who=1-who;
+ paint(text);
+}
+function paint(text){
+ const done=used.every(Boolean);
+ $('#plus').textContent=plus?'看原版':'看升级';$('#plus').setAttribute('aria-pressed',plus);
+ $('#guard').textContent=plus?12:9;$('#left h2').textContent='只许你来'+(plus?'＋':'');
+ $('#card').hidden=!count;$('#empty').hidden=!!count;
+ $('#owner').textContent='晚音 · '+names[who]+(used[who]?'　已消耗':'　手中');
+ $('#left').classList.toggle('active',!!count&&!used[who]);
+ all('#team button').forEach((b,i)=>b.setAttribute('aria-pressed',count===i));
+ all('#who button').forEach((b,i)=>{b.setAttribute('aria-pressed',who===i);b.textContent='晚音 · '+names[i]+(used[i]?' ✓':'')});
+ $('#seats').replaceChildren();
+ for(let i=0;i<count;i++){
+ const b=document.createElement('button');b.textContent='留白 · '+names[i];
+ let v=document.createElement('span');v.textContent='格挡 '+block[i]+'　下回合 +'+later[i];b.append(v);b.disabled=used[who];b.onclick=()=>cast(i);$('#seats').append(b);
+ }
+ $('#line').textContent=text||(!count?'本局没有专属牌。':used[who]?'这封请柬已经用过了。':'请替晚音'+names[who]+'选一位留白。');
+ $('#hint').textContent=!count?'原有卡池不变，照常赴约。':done?'两封都已用完，留白手里没有多出牌。':used[who]?'可以切换另一位晚音。':'点选留白直接给她格挡。两个人可以选同一位。';
+}
+all('#team button').forEach((b,i)=>b.onclick=()=>{count=i;start()});
+all('#who button').forEach((b,i)=>b.onclick=()=>{who=i;paint()});
+$('#reset').onclick=start;$('#plus').onclick=()=>{plus=!plus;paint()};start();
+</script></html>

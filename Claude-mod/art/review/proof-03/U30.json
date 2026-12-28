@@ -1,0 +1,10 @@
+{
+  "id": "U30",
+  "file": "art/review/proof-03/U30.png",
+  "via": "built-in image_gen",
+  "prompt": "Identity preserving edit of image 1. Single complete borderless landscape fantasy card painting, exact aspect 25:19 (1440 x 1094). Keep original composition and the richly brushed, copper orange and blue shadow alla prima anime oil painting of image 1, directional pigment strokes, luminous impasto highlights, same delicate faces. Only correct these two small details of image 1 while keeping its delightful expressive features: (1) Increase the separation between the two faces. Have the whispering orange-haired woman draw her entire head back slightly to the right about 5% of the painting width. Leave a clearly visible narrow patch of inky dark blue background (3 to 4 percent of painting width) separating the rounded tip of her small upturned nose and the tip of the pointed ear. Their silhouettes must NOT touch each other. She still leans in close to whisper into that ear, lips barely parted, flushing. The white-haired lady remains beaming with the same sidelong glance and blush. (2) At the far left edge behind her shoulder replace the bird feather fragment with a small cropped bat-like dragon wing in pale ivory and lavender matching image 2 (wing anatomy reference only). A graceful raised arched leading edge and three ivory struts radiating down in smooth lilac membrane with crisp scalloped edge. Absolutely no feathers. Preserve both hair ornaments, their tassels, right and left positions, expressions, fan fragment, collar details, warm copper brushwork, dark soft candle background. Do not change outfits, do not show hands. No text, no card frame, no lettering, no split panels or white borders. Keep the key gestures and expressions within middle 60 percent of height.",
+  "referenced_image_paths": [
+    "art/review/proof-02/U30.png",
+    "../GPT-mod/reference/gpt.png"
+  ]
+}

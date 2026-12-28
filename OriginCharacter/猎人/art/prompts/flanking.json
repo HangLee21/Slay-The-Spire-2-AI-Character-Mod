@@ -1,0 +1,20 @@
+{
+  "id": "FLANKING",
+  "name": "夹击",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "两侧一前一后合围，猎物的两只眼睛分头盯着刀尖。",
+  "alt": "紫色峡谷里，青甲虫被左后方猎人的短刀和右前方的铜矛夹在中间。",
+  "refs": [
+    "art/ancient/wraith_form.png",
+    "art/cards/the_hunt_v2.png"
+  ],
+  "prompt": "Create one original full-bleed landscape illustration for a small fantasy card, aspect ratio 25:19 (approximately 4:3 horizontal). Paint edge to edge. The supplied images are our own paintings and serve as medium and design references. Make an entirely new composition.\n\nPincer ambush in a narrow violet ravine. A single beautifully readable instant of dark humor: in the middle, a startled stout turquoise armored beetle creature the size of a boar, with two enormous amber eyes anxiously looking in opposite directions, hunches between two separate assailants. No humanoid face on the creature. Its domed shell has only a few large blue-green angular plates; show its little hooked feet on the pale ground and one bent antenna. View almost at its eye level. LEFT in silhouette and slightly behind the beetle, our lean adult huntress in a dark moss hood, two fine forked antlers, white hair and long pointed ivory animal skull mask covering eyes and nose, emerges from a triangular shadow and leans toward its back with a short silver dagger. On the RIGHT foreground only the point and broad triangular head of a different ally's heavy bronze spear enters from offscreen aimed inwards; the unseen spearman is in front of the beetle. Opposed diagonals close around the trapped creature like jaws. Separate weapons clearly, no contact, wounds or gore. Dominant amethyst and dusky lilac backlight with ink-purple dark sides. A few expressive gouges of paint describe the ground. Pale ivory, turquoise and amber accents. Make the three main shapes bold and easy to separate. Image one for brush energy alone; image two for mask and hood only.\n\nArt direction: an actual thick oil painting with tactile ridges and sharp loaded palette-knife cuts, scumbled bristle marks and planes of opaque color built to describe form. Simplify with confidence: a few large connected shapes, fierce silhouette, dark quiet passages between the lights, deliberate edge variation. Make this legible at 250 by 190 pixels. Keep the crucial forms clear of the outermost 10 percent. No glossy digital rendering, photo realism, anime, 3D, VFX bloom, confetti, particle noise or dense filigree. No writing, signature, typography, frame, border, UI or collage. Only the painting.",
+  "saved": "art/cards/flanking.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "no": "76",
+  "sha256": "808d3318c727ffb41899a51ea7daeb07eb481610626f0a17a965e429ded54970"
+}

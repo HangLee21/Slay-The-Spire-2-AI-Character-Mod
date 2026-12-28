@@ -1,0 +1,77 @@
+{
+  "id": "liubai.portrait",
+  "title": "留白",
+  "round": "联机番外 · 晚音客串",
+  "roundId": "v0.5.0-wanyin-1",
+  "view": "art",
+  "ratio": [
+    25,
+    19
+  ],
+  "intro": "这三张原画已通过。这里单独比较晚音和黄雨衣，选择不会影响主审阅页。",
+  "frameNote": "示意卡框 · 标准插画 250 × 190，先古 299 × 421。状态和诅咒借用技能框。点图查看完整画面。",
+  "cards": [
+    {
+      "id": "M03",
+      "name": "指路",
+      "en": "Show the Way",
+      "cost": 1,
+      "type": "攻击",
+      "rarity": "罕见",
+      "tags": "联机 单攻 易伤 支援  留白牌库",
+      "description": "造成8点伤害。本回合下次有其他队\n友攻击此敌人时，在命中前给予该\n敌人1层易伤。",
+      "frame": "attack",
+      "file": "卡面复审/改稿/M03.png",
+      "no": "090",
+      "alt": "留白 · 指路",
+      "retained": false,
+      "old": "GPT-mod/art/cards/M03.png",
+      "feedback": "小黄人雨衣的换成晚音吧 客串一下",
+      "primaryTitle": "晚音客串",
+      "alternateTitle": "v0.5.0 原画"
+    },
+    {
+      "id": "M04",
+      "name": "同舟",
+      "en": "In the Same Boat",
+      "cost": 2,
+      "type": "能力",
+      "rarity": "稀有",
+      "tags": "联机 格挡 成长 支援  留白牌库",
+      "description": "每个你的回合首次获得格挡时，其\n他存活队友各获得7点格挡。",
+      "frame": "power",
+      "file": "卡面复审/改稿/M04.png",
+      "no": "091",
+      "alt": "留白 · 同舟",
+      "retained": false,
+      "old": "GPT-mod/art/cards/M04.png",
+      "feedback": "小黄人雨衣的换成晚音吧 客串一下",
+      "primaryTitle": "晚音客串",
+      "alternateTitle": "v0.5.0 原画"
+    },
+    {
+      "id": "M05",
+      "name": "接力",
+      "en": "Pass the Baton",
+      "cost": 1,
+      "type": "技能",
+      "rarity": "稀有",
+      "tags": "联机 过牌 回费 支援 跨回合 消耗  留白牌库",
+      "description": "让另一名队友下回合多抽2张牌并获\n得1点能量。你抽2张牌。\n消耗。",
+      "frame": "skill",
+      "file": "卡面复审/改稿/M05.png",
+      "no": "092",
+      "alt": "留白 · 接力",
+      "retained": false,
+      "old": "GPT-mod/art/cards/M05.png",
+      "feedback": "小黄人雨衣的换成晚音吧 客串一下",
+      "primaryTitle": "晚音客串",
+      "alternateTitle": "v0.5.0 原画"
+    }
+  ],
+  "focus": [
+    "M03",
+    "M04",
+    "M05"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "UP_MY_SLEEVE",
+  "name": "袖里乾坤",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "敞开的掌心只露出两把短刃，刀柄还藏在暗绿袖内，像是下一秒才要出手。",
+  "alt": "缠着亚麻布的手从暗绿色袖口伸出，两把叶形短刃一长一短，平贴在半开的掌心。",
+  "refs": [
+    "art/cards/survivor.png",
+    "art/cards/fan_of_knives_v2.png"
+  ],
+  "prompt": "Use case: illustration-story. Paint ONE completely new, borderless, landscape 25:19 (near 4:3) fantasy card illustration. Full bleed to all four edges.\nImage 1 supplies the rough linen wrist wraps and painterly technique, image 2 the shape language of steel edges and green cloth only. New picture, UP MY SLEEVE. Tight still life of a concealed weapon being revealed, a secret the viewer alone notices. A single adult huntress's forearm crosses diagonally from upper LEFT toward the lower RIGHT. A loose, dark, moss green cloak sleeve forms a big almost black flaring triangular cuff in the upper left. Her hand emerges from it with the palm facing up and toward the viewer. Anatomically beautiful, calm and half-open, the fingers all slightly curved, thumb relaxed and apart, warm LIGHT sunkissed tan skin with ivory linen wrapped around the wrist. From the dark pocket on the INSIDE edge of the cuff, TWO compact, distinct, parallel leaf-shaped steel throwing knives slip across the palm with their sharp ends aimed toward the fingertips. The hilts still disappear inside the cuff, the longer blade a little farther out, one cool white glint on its cutting edge. Show the flat sides resting ON the palm. Composition about secretly slipping blades out of a sleeve, no wound, no piercing, no claws, no blade growing from skin, no fist, no second hand. Keep the relaxed hand simple and structurally correct, four fingers and one thumb. Faces, bodies and antlers out of view. One large shape of green-black fabric, one hand, two blue-silver blades. Soft faded apricot ground with a broad stroke of rich raw umber in one corner. Quiet economy of marks, subtle threatening stillness, an intimate image.\nHand-painted physical impasto oils, thick palette-knife ridges and bristly dry paint skipping across coarse ground. Large angular planes, a few emphatic strokes, deep quiet shadow shapes, powerful graphic silhouette and selective hard edges. Very legible at 250 by 190 pixels, with the key action well within the crop. No text, letters, logos, signatures, symbols, UI, frame, typography or collage. No photo, polished CGI, anime, glow bloom or micro-detail.",
+  "saved": "art/cards/up_my_sleeve.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "no": "92",
+  "sha256": "0f6437137020ef75e6d09260ddc8cc660bd1be6d58546b6d856aab8225c7dcf0"
+}

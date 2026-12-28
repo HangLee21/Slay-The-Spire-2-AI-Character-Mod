@@ -1,0 +1,15 @@
+{
+  "file": "art/portrait.png",
+  "via": "built-in image_gen",
+  "steps": [
+    {
+      "prompt": "Use case: identity-preserve. Repaint the original woman in image 1 as one SQUARE, edge-to-edge, tightly framed intimate game portrait of her head and high ruffled collar. Image 2 is the approved scene; match her exact adult face, hair length, hue and costume. Repaint Image 1 (the user's design sheet) as the SAME ONE original adult human noblewoman Lady Claude, age mid-twenties. Faithful amber eyes with a quiet spark, nuanced brows, slender oval chin, realistic adult shoulders, neck and waist, very long copper-orange hair in heavy locks down past her hips, face-framing bangs, one many-petalled orange sunburst rosette over a black bow with ivory tassels on HER OWN LEFT temple (viewer's right when facing us). No other hair ornaments. Ivory high ruffled collar, black cravat with matching orange flower brooch, small white embroidered capelet, full ivory bishop sleeves narrowing into fitted cross-laced cuffs, bare hands, black high waist with brass chain, ivory pleated long flared dress with persimmon inserts and black bows. No fantasy anatomy, no horns, wings, tail or pointed ears. Image 3 is solely a paint-handling reference from our sibling project. Translate its buoyant anime acting and hand-painted, alla prima fantasy storybook oil on panel surface. Decisive large square bristle planes, blocky opaque masses of light, broken warm edges, selective impasto glints, softly scumbled receding planes, a believable sense of depth, crisp contacts only at the focal point. Edit out clutter, no filter texture, no airbrushed gradients, plastic 3D, uniform ink outlines, cel fills or photorealism. Preserve HER warm copper, ivory and ink-black silhouette against inky petroleum blue, blue-green shadow, amber highlights. NOT the reference character or its lavender palette. One beautiful coherent painting, without letters, numbers, graphic symbols, titles, game HUD, frames, signatures or watermarks. In this new closeup, she leans her head down a little, looking slightly up and out toward us with a playful, almost secret, confident closed-mouth smile like she just got away with something. Both golden eyes clear with a matching spark of golden light. Crown to chin fills 69% of the height; the single orange flower, black bow and ivory tassel by her temple are clear at top right. Tight, centered, warm rim light just to one side from a window. Painterly petrol teal and navy shadow with a few loose golden patches behind her, no props, no hands. Must read at 85px. No frame, no black corners.",
+      "referenced_image_paths": [
+        "../Claude-mod/reference/claude.png",
+        "../Claude-mod/art/hero.png",
+        "../GPT-mod/art/cards/B01.png"
+      ],
+      "transparent_background": false
+    }
+  ]
+}

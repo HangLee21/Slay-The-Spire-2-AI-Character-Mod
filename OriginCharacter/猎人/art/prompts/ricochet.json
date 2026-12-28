@@ -1,0 +1,18 @@
+{
+  "id": "RICOCHET",
+  "name": "连续反弹",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "让飞镖借两只锹甲的硬壳接连变向，循着逐渐变宽的亮黄笔触冲出画面。",
+  "alt": "深紫色画面中，黄色轨迹依次撞到右上和左下两只锹甲，右下方飞出一枚四角镖。",
+  "refs": [
+    "art/cards/deflect.png",
+    "art/cards/tools_of_the_trade.png"
+  ],
+  "prompt": "One new standalone dark fantasy illustration about a RICOCHET. Reference 1 informs the blunt painterly strike accent, and reference 2 the four-pointed steel shuriken tucked in its roll. Use their impasto paint language only. A completely new image viewed from directly overhead, in sumptuous very dark plum purple, violet-black, and a punch of yellow lime.\n\nTwo gigantic armored stag beetles like black shields intrude into the picture from opposite borders, one on UPPER RIGHT, the other LOWER LEFT. Cropped by the edges. Minimal insect shapes: paired curved mandibles, huge ink-black oval shells picked out by one or two violet planes per shell, sharp little hooked leg silhouettes. The negative space between them is a broad passage of dark aubergine. A single steel FOUR-point throwing star is flying toward the viewer at LOWER RIGHT after bouncing off their hard armor. Give it a small round hole, a dark steel face and sharp bone-white edges, make it large and tactile. \n\nThe eye must be able to trace ONE crisp angular zigzag ricochet across the picture. A thin mustard stroke races in from upper left, hits the first shell in the upper right, rebounds sharply as a single straight lemon yellow knife drag to the other beetle at lower left, and there kicks off to the right in a thicker acid yellow streak, ending at the trailing edge of the shuriken at lower right. Exactly two impact points against chitin, each one a hard white broken notch flicking off one or two big chips of paint. Emphasize the two changes of direction. Flat graphic impact made with bristles and paint. No lightning branches or arrows, no lasers, no environment, no hands, no human, no dagger, just the one throwing weapon. Physical, abbreviated impasto oil sketch on black gesso. Very broad loaded square hog-bristle drag marks, broken dry edges, knife ridges of raised light paint only at the focal point. Leave half the picture in bold nearly black masses with visible directional brushwork. Very few large shapes, emphatic and legible at 250 by 190 pixels. No photorealism, soft blending, 3D gloss, gradients, light effects, gold dust, scattered flecks, tiny details or outlines. Edge-to-edge single landscape painting in 25:19 aspect ratio (approximately 1438 by 1094), opaque. No frame, writing, numbers, UI, emblem, signature or panels.",
+  "saved": "art/cards/ricochet.png",
+  "px": [
+    1455,
+    1081
+  ]
+}

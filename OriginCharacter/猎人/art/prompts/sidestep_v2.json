@@ -1,0 +1,21 @@
+{
+  "id": "SIDESTEP",
+  "no": "84",
+  "name": "侧步",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "feedback": "这个感觉有点差 还没有官方的好看",
+  "alt": "金黄背景中，猎人赤足向右错步，白发和披风仍飘在落空的长矛后方。",
+  "refs": [
+    "art/review/实卡复审/sidestep_study.png",
+    "art/ancient/suppress_v2.png",
+    "art/cards/footwork.png"
+  ],
+  "prompt": "Polish the FIRST picture of the huntress sidestepping the vertical spear. Preserve this EXACT legible composition, landscape 25:19, same zoom, same strong yellow ochre ground, silhouette and lateral gesture. ONLY refine the character drawing and drybrush expressiveness. Keep the figure agile, wiry and stylized. Make both legs anatomically convincing even as simple silhouettes: give the trailing calf and leading bent thigh a little weight, shorten the extended back leg slightly, a natural knee bend and a small clearly bare foot on each leg, a few cream strokes of ankle wrap and warm sienna rim light as in reference 3. Position the spear impact and the soles slightly HIGHER at 80% down the canvas, for readability with a trim at the bottom. Pose is a quick weightless side-hop. Let her cape break up into a few jagged vigorous drybrush strokes near its trailing ends. Refine the SMALL MASK inside the hood to look fierce, ivory tapering angular animal skull with a narrow deep shadow eye socket, tiny acid yellow glint like the stern one in reference 2, ebony shadow instead of skin. Keep her head SMALL with the white locks flowing left and swept antlers like ref 1. Lively and rough, emphatic thick palette-knife marks. Just a few incised golden flecks where the spear hit. Don't crowd it. No photo detail, no outlined cartoons, no new subjects, no typography or border.",
+  "saved": "art/cards/sidestep_v2.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "sha256": "759e39adf212725d582aa70ea9eeb80669efc24d43691f7a583b8f48227335fc"
+}

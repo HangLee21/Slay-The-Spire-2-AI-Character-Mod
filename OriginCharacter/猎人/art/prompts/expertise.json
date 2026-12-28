@@ -1,0 +1,20 @@
+{
+  "id": "EXPERTISE",
+  "name": "独门技术",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "把猎人的绝学藏在鹿角扣皮册里，青绳拢住扇形翻开的书页，呼应抽牌与保留。",
+  "refs": [
+    "art/cards/pinpoint_v2.png",
+    "art/cards/piercing_wail.png"
+  ],
+  "prompt": "Use case: stylized-concept. Create one original standalone full-bleed fantasy oil painting. Horizontal landscape, 25:19 ratio very close to 4:3. Clear and forceful even as a 250 x 190 thumbnail.\nExpertise. Reference 1 for metal and papery palette-knife edges, reference 2 for the shape language of branching antler and moss fabric. Invent a new tactile, powerful still life. No people. An old pocket field manual of a master huntress is falling open diagonally in mid-air, its forest-green leather cover seen from the front, turned slightly in perspective, the dark spine at the lower left. An actual small forked ivory antler toggle bound to the cover by a brass loop. Five thick blank cream parchment leaves spring out from the book in a single dramatic fan from the bottom toward the top right. A single long electric turquoise silk cord tied to the spine sweeps like a calligraphic stroke around the whole fan to catch and hold every leaf, its long gold tassel flying out to the left. The light sweeps over the pages, a single shell-like rhythm of warm ochre and pale ivory against big masses of dark violet, plum and indigo. Draw the subject big. Keep this iconic and spare, like a physically painted woodcut. Plain unmarked surfaces, NO writing, page numbers, diagrams, runes, stamps or decorative motifs. Do not depict birds, arrows, coins, faces or weapons.\nMatch the attached references in physical paint handling. Heavily loaded palette knife, palpable broken ridges, coarse bristle scrapes and dry edges. Carve out angular planes with a few decisive strokes, deep quiet shadows and an unmistakable silhouette. A single punchy visual idea. Absolutely no letters, text, numerals, logos, frames, borders, interface, panels, collage, signatures or watermark. Avoid smooth vector outlines, airbrushing, photorealism, rendered CGI, fine clutter and cinematic special effects.",
+  "saved": "art/cards/expertise.png",
+  "alt": "鹿角扣的深绿皮册翻开，青绳绕过扇形书页，金色流苏迎风扬起。",
+  "px": [
+    1438,
+    1093
+  ],
+  "no": "72",
+  "sha256": "d15c4246e7a909593ed1011e4bc8b31f5c4d6e318c258a956a0b7e32db855aec"
+}

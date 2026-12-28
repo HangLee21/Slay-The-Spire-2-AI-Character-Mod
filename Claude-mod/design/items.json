@@ -1,0 +1,68 @@
+[
+  {
+    "id": "L01",
+    "name": "橙花怀表",
+    "en": "Orange Blossom Watch",
+    "type": "遗物",
+    "rarity": "初始",
+    "desc": "每回合仅首次赴约有奖。攻击对生命最低的可攻击敌人造成 4 点固定伤害，技能获得 5 点固定格挡，能力抽 1 张牌。",
+    "enDesc": "Only your first On Time play each turn earns a reward. Attacks deal 4 fixed damage to the targetable enemy with the lowest HP, Skills grant 5 fixed Block, and Powers draw 1 card.",
+    "flavor": "修表匠挑出卡住分针的花瓣。她等他一转身，又悄悄塞了回去。",
+    "enFlavor": "The watchmaker freed the hand. As soon as he turned away, she slipped the petal back in."
+  },
+  {
+    "id": "L02",
+    "name": "不落座的十二点",
+    "en": "Midnight on Its Feet",
+    "type": "遗物",
+    "rarity": "先古",
+    "desc": "替换橙花怀表。每回合首次赴约照常领奖（攻击追击 4、技能固定格挡 5、能力抽 1）。若本回合亲手打出的第一张牌仍在弃牌堆，将那张牌拿回手中。",
+    "enDesc": "Replaces Orange Blossom Watch. Keep its first On Time reward each turn (4 fixed damage to the lowest-HP targetable enemy, 5 fixed Block, or draw 1). If the first card you manually played this turn is still in the Discard Pile, return it to your Hand.",
+    "flavor": "“座位已经撤了。”她把自己的椅子往旁边挪了半寸。",
+    "enFlavor": "“We put your chair away.” She slid half an inch to the side."
+  },
+  {
+    "id": "L03",
+    "name": "上紧的发条",
+    "en": "Wound Spring",
+    "type": "遗物",
+    "rarity": "普通",
+    "desc": "每场战斗的首回合开始时，拨快 1 刻。",
+    "enDesc": "At the start of the first turn of each combat, Advance by 1.",
+    "flavor": "她答应发条鸟，等宴会散了就还给它。",
+    "enFlavor": "She promised the little bird it could have this back after the party."
+  },
+  {
+    "id": "L04",
+    "name": "第二把银匙",
+    "en": "Second Teaspoon",
+    "type": "遗物",
+    "rarity": "罕见",
+    "desc": "每回合第二次赴约时，获得 1 点能量。",
+    "enDesc": "The second time you arrive On Time each turn, gain 1 Energy.",
+    "flavor": "一把搅茶，另一把敲醒睡着的客人。",
+    "enFlavor": "One to stir the tea. One to wake a guest."
+  },
+  {
+    "id": "P01",
+    "name": "偷来的朝露",
+    "en": "Stolen Dew",
+    "type": "药水",
+    "rarity": "普通",
+    "desc": "拨快 2 刻。抽 1 张牌。",
+    "enDesc": "Advance by 2. Draw 1 card.",
+    "flavor": "天还没亮，她就把早晨装进了瓶子。",
+    "enFlavor": "She bottled the morning before dawn."
+  },
+  {
+    "id": "P02",
+    "name": "晚安红茶",
+    "en": "Goodnight Tea",
+    "type": "药水",
+    "rarity": "罕见",
+    "desc": "获得 12 点固定格挡。下回合多抽 2 张牌。",
+    "enDesc": "Gain 12 fixed Block. Draw 2 extra cards next turn.",
+    "flavor": "杯子放稳了再打哈欠。",
+    "enFlavor": "Set the cup down before you yawn."
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "id": "ADRENALINE",
+  "name": "肾上腺素",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "沿用心跳急升的折线，以破开深蓝底色的朱红厚漆表现骤然涌起的力量。",
+  "refs": [
+    "art/cards/deadly_poison.png"
+  ],
+  "prompt": "Make a single original abstract oil painting. Use exactly the same horizontal 25:19 canvas proportions, width 1438 height 1093. The example is a reference strictly for the powerful simplicity and unblended physical oil paint. No skull, bottle, smoke or green.\n\nAn adrenaline spike. One raw, continuous stroke of carmine and hot vermilion impasto is dragged across the entire canvas, rising into the unmistakable silhouette of one enormous racing heartbeat. From the left edge a low level pulse, one little preparatory bump, a sudden tall, narrow, violently asymmetrical red crest just left of center, a steep plunge into a deep sharp V just right of center, then a small counterbeat and it races away to the right edge. Leave breathing room above and below the peak. The pulse itself is the entire subject. Give the line real thickness, from a hand's breadth on the side swipes to a knife edge where it turns. The main peak is a physical ridge of scarlet paint with an almost white-hot coral knife scrape along its top. In its shadow a little crimson drags into the blue. A few flat planes of deep saturated ultramarine turn to near-black indigo at the edges, tilted and pushed back by the force of the pulse. Exhilarating, terse, legible at a glance in miniature.\n\nMake the marks dramatically tactile and gestural, as if a painter with a big square-ended boar bristle brush and a steel palette knife made this painting in just twelve decisive passes. Brush troughs, raked paint, abrupt dry skips and a few scuffed-through edges. Opaque impasto. Irregular, material and hand-painted. No literal heart or anatomy, no props or figures, no grid or monitor, no graphic design, no parallel echo lines, no uniform geometric zigzag, no glow effects, sparkles, outlines, letters, numbers, signature, border, or UI. Full bleed.",
+  "saved": "art/cards/adrenaline.png",
+  "alt": "一道厚涂的朱红色脉搏线横穿群青底色，在画心陡然冲高，又折向下方。",
+  "px": [
+    1486,
+    1058
+  ]
+}

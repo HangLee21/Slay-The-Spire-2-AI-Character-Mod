@@ -1,0 +1,18 @@
+{
+  "id": "NOXIOUS_FUMES",
+  "name": "毒雾",
+  "type": "能力",
+  "tool": "OpenAI image_gen",
+  "brief": "从上方俯看硫黄浓雾漫过远近两只甲虫，让不同深浅的虫影显出毒雾的覆盖范围。",
+  "alt": "硫黄色雾带裹住一只暗红锹甲的后半截，一条前足向右伸出，左上方还隐约可见另一只锹甲。",
+  "refs": [
+    "art/cards/deadly_poison.png",
+    "art/cards/survivor.png"
+  ],
+  "prompt": "Make a single original, full bleed 25:19 landscape oil illustration (canvas about 1438 x 1093). Both references show ONLY a style of laying on thick oil in broad directional strokes. Do not transfer their colors, subjects or compositions.\nA suffocating overhead view: looking straight down into a sea of heavy, poisonous mustard gas as a single large dark vermilion stag beetle is swallowed by it. The beetle is an arresting, solid, simple, red silhouette near the center, seen from above at a slant, large dark hooked mandibles pointing to the upper right, two split shell covers. One bent black foreleg clawing out over the fog. Let the rear of the red shell and the other legs DISAPPEAR under a bank of fumes. The fumes are the main subject. Cloud upon cloud spreads sideways across the entire canvas from left to right in big, low, overlapping yellow curls. In the distance a second tiny faded shell silhouette is almost completely blotted out by gas. Imply the air is wrong, poisonous even to insects. No ground visible.\nThree simple color masses: thick and opaque sulphur yellow, yellow ochre, pale warm lemon highlights, cold dark petrol blue shadows in the hollows, a very distinct flash of lacquer red on the beetle. Tight overhead composition with rolling overlapping bands filling all four edges, not a symmetrical vortex. Use broad dry broken scumbled strokes for opaque choking vapor and a very few knife-loaded bright planes for the beetle. Real thick opaque paint dragged with coarse squared bristles. Great clarity from across a room, simplified, dark and graphic, no tiny detailing. No bottle, no skull, no anthropomorphic clouds, no person, no plants, no horizon, no stars, no sparkles, no bloom, no misty digital gradients, no UI, signature, marks or type. All landscape.",
+  "saved": "art/cards/noxious_fumes.png",
+  "px": [
+    1439,
+    1093
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "R05",
+  "prompt": "One finished full-bleed landscape illustration for Liubai's original deck, same wide 25:19 format. Hand-painted anime oil illustration faithful to this deck, bold directional bristle marks, pearl whites, restrained lavender shadows and luminous honey highlights. Strong negative space and simple dramatic shapes that read when tiny. Absolutely no captions, border, frame, lettering, watermark, collage, glossy 3D render or noisy sparks. Very localized correction to image 1 \"Borrowed Tomorrow\". The composition is loved. Keep ALL the upper half untouched: her face, back view, both little wings, horn pair and silver hair, bell and moon with missing segment. Keep the lower-left SWEEP and the tip of her beautiful scaled tail balancing the glowing moon slice. Fix ONLY the implausible tail origin on lower right. Conceal the base completely behind the overlapping pearl-white drapery of her skirt and stone parapet. Show an uninterrupted natural high waist and delicate narrow belt with the two knots and real hanging folds down the center back of the skirt. NO visible hole, plug or attachment in the dress. Her single tail curls from BEHIND the voluminous skirt folds LOW DOWN by the bottom edge, it slides out under the LEFT edge of the hanging fabric near bottom center-right, behind a fold, clearly occluded before it emerges. From there the same continuous scaled tail lies gracefully along the parapet toward lower left, rising into the original slim curved tip and holding the piece of moon. No extra tails or truncated stumps. Image 2 for anatomical context only.",
+  "paths": [
+    "../../卡面复审/改稿/R05.png",
+    "../../GPT-mod/reference/gpt.png"
+  ],
+  "label": "R05",
+  "source": "exec-b962888c-5ffc-4b14-bf99-369b40785b9d.png"
+}

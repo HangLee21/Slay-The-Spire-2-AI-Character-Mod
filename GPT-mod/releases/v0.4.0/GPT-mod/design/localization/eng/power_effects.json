@@ -1,0 +1,21 @@
+{
+  "U28": "The first time you gain Block on each of your turns, deal {InkValue} damage to ALL enemies.",
+  "U29": "Whenever you Exhaust 1 card during your turn, gain {InkValue} Block. Up to 3 times per turn.",
+  "U30": "The first time you discard from your hand on each of your turns, draw {InkValue}.",
+  "U31": "When you play your 2nd Attack this turn, gain {InkValue} Strength.",
+  "U32": "If you Retain at least 1 card at the end of your turn, gain {InkValue} Block next turn.",
+  "U33": "After you play your first other card with a base cost of 2 or more each turn, draw {InkValue}.",
+  "U34": "At the start of each turn, add {InkValue} × Shed Scale to your hand.",
+  "U35": "If your Last Stroke is an Attack, deal {InkValue} damage to the enemy with the least HP. If it’s a Skill, gain {InkOther} Block.",
+  "R18": "At the start of your turn, gain {Amount} Block for every 1 card in your Exhaust pile, up to 12 cards.",
+  "R19": "After you play your first other card with a base cost of 2 or more each turn, gain {InkValue} Strength.",
+  "R20": "At turn end, a Last Stroke grants {Amount} Strength or {InkValue} if you triggered Continue. A Pivot grants {InkOther} Block.",
+  "R21": "The first time you apply Weak to an enemy each turn, gain {InkValue} Dexterity.",
+  "R22": "The first time you play a 0-cost card on each of your turns, draw {InkValue}.",
+  "R23": "After a Pivot, you may Retain {Amount} Attacks at turn end. Each turn the first Attack you play manually that you Retained last turn gains Replay {Amount}.",
+  "R24": "When you play your 3rd Skill each turn, deal {InkValue} damage to ALL enemies and gain {Amount} Energy.",
+  "R25": "The first 4 times you Exhaust a card on your turn, deal {InkValue} damage to the lowest-HP enemy. Add {InkOther} damage for every 1 prior trigger this turn.",
+  "A02": "At turn end, record your last manually played non-X Attack or Skill. Skip this book’s copies. Next turn, receive {Amount} × the recorded card. Each copy costs 0 and has Ethereal and Exhaust.",
+  "M04": "The first time you gain Block on each of your turns, all other living allies gain {InkValue} Block.",
+  "R26": "On your next Knot, Continue deals {InkValue} damage to ALL enemies or Pivot grants {InkOther} Block. Both grow with each Knot you untie. You can tie Knots without your starting relic. With no Last Stroke, tie a Claw Knot."
+}

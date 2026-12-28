@@ -1,0 +1,11 @@
+{
+  "id": "claw",
+  "method": "image_gen",
+  "refs": [
+    "art/review/v032/claw.png",
+    "art/ui/wing.png",
+    "art/items/L01.png"
+  ],
+  "prompt": "Use case: stylized-concept.\nAsset type: a single isolated hand-painted status charm for our original silver dragon lady, square transparent RGBA sprite. Redesign the first supplied icon, the second supplied wing is a style and clarity companion only, the third supplied six-petal silk clasp is a reference for the small fastener.\nReplace the entire grotesque talon silhouette with an elegant jeweled hairpin evoking THREE parallel calligraphic claw marks left by a graceful swipe. This is an abstract emblem made of silver and champagne gold, a tiny item of court jewelry. Design it as a single small soft lilac braided flower loop with an ivory pearl and just a touch of satin gold at the top left, holding three long separated flowing bright silver-gold strokes, like three slender scimitar-shaped ribbons of moonlight, sweeping gently down and to the right. Give the three strokes different graceful lengths and a common direction with transparent negative space all the way between them. Broad simple brush-tapers, bright moon-ivory faces, muted honey highlights and cool lilac shadow planes, fine dark aubergine outer edge. The sweeping parallel slash silhouette must read first, even at 28px. No literal paw, hand, monster, fingers, knuckles, teeth, nails, tusks, horn or bone. No wings or feathers. Restrained painterly gouache and oil brush facets like the supplied icons; soft, refined and dignified. No photo or 3D rendering, no flat vector. One centered item occupying 76% of the square with clear safe margins on all sides. Upper-left to lower-right diagonal. No additional sparkles or particles, no outer frame, no UI, no text, no background or floor, no cast shadow or glow. Genuine transparent background.",
+  "saved": "art/ui/claw.png"
+}

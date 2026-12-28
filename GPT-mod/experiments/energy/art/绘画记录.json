@@ -1,0 +1,74 @@
+[
+  {
+    "id": "B01",
+    "stage": "初稿",
+    "method": "内置图像生成",
+    "refs": [
+      "art/review/v033/B01.png"
+    ],
+    "saved": "art/review/v033/B01-first.png",
+    "prompt": "Use case: stylized-concept. New finished full-bleed illustration for the ordinary basic STRIKE of an original white dragon woman in a painterly deckbuilder. Landscape aspect 25:19 almost 4:3. The supplied painting is the OLD card, ONLY borrow her warm ivory skin, billowy white silk sleeve with cool wisteria shadows, pearly braided flower knot, tactile confident romantic storybook oil paint texture. REPLACE THE ENTIRE COMPOSITION. No lettering, UI, cost, borders, numbers or watermarks.\n\nA single readable shape. Extreme side close-up of ONE small, firmly CLOSED, anatomically correct bare feminine human FIST punching diagonally from the lower left toward the upper right. Forearm in perspective, wrist straight in line with the knuckles, a cloud of folded silver-white and lavender silk sleeve swept back and cropped by left and bottom edges. One tiny, simple white flower-shaped cord knot on her cuff. Dorsal three-quarter side view, thumb locked visibly across the outer bent fingers in a natural punch, knuckle line first. Soft rose warm skin against cool dark background, no manicure. The punch at center-right is connecting with the very edge of a single dark violet stone tile entering from the far right edge. One short sharp buttery-gold burst at the contact point and at most TWO chunky rock chips. Strong sense of force with almost no effects. Fist silhouette very easy to read at 85px width. All important shapes inside the central 75 percent, nothing essential in corners.\n\nVisual economy of a common card. The sole background is a deeply blurred shadowy indigo stone training hall, two or three broad blue plum brush masses and one soft slant of apricot light. Enough physical space to have depth with no legible decoration. Upper left 1/3 completely quiet. Broad angular loaded oil-brush planes, firm edges on the lit knuckles, warm ochre rim light, broken softer edges on the trailing cuff, opaque hand-painted shadows with uneven scumbling, very sparse little details. Elegant, light, playful, nonviolent, no injury. No face, no head, no hair, no whole character or extra arm, no other hand, NO open fingers, no claws or gauntlet, no other characters, no target symbol, wing, enemy, scenery, arch, tower, lanterns, stars, sparkles, speed lines, manga graphics, confetti or glitter. No red backdrop, NO allover noise, no glossy 3D, no outlined vector, no airbrush. One gesture painted in very few large shapes."
+  },
+  {
+    "id": "B01",
+    "stage": "初稿",
+    "method": "内置图像生成",
+    "refs": [
+      "art/review/v033/B01-first.png"
+    ],
+    "saved": "art/review/v033/B01-fold.png",
+    "prompt": "Use case: precise-object-edit. Input image 1 is the EDIT TARGET, an original playing-card illustration. Produce ONE corrected full bleed landscape painting at the same 25:19 aspect, approximately 1438 by 1093. Retain the original artwork's design, composition and painterly brushwork.\nReplace only the central bare hand and the little bit of wrist after the silver knot. The reference hand anatomy is wrong. Completely redraw the hand from the thumb side in a slightly palm-facing three-quarter view so the anatomy of a clenched punching fist is unambiguous. The single slender adult feminine forearm extends from the cuff at lower left to the stone on the right, wrist straight in line with forearm. A neat, compact, convincing clenched left fist with the thumb side uppermost, knuckle end striking the stone, four curled fingers and one thumb total. Show a clean row of FOUR snug folded finger segments stacked from index at the top through middle and ring to the smaller pinky at the bottom, with three softly shadowed separations, the outer knuckle line gently stepping back towards the pinky. The thumb grows naturally out of the flesh of its base at the upper wrist and folds diagonally DOWN across the OUTSIDE of the curled index and middle fingers, short visible softly painted thumbnail. Let this thumb overlap read clearly, like an artist's anatomy reference for a punching fist. Keep the fingers firmly tucked, tips hidden, thumb outside. No loose digits, no extra knuckles, no gaps, no doubled contours, no thumb sticking up, no protrusion between fingers. Contact at the index and middle knuckles, tiny amber glint against rock. Naturally warm ivory skin and delicate feminine proportions, not bulky. A single, readable gesture even at thumbnail size.\nKeep the exact little braided silver flower knot and tassel, billowing ivory sleeve with lilac shadows in the lower left, quiet dark violet background, warm diagonal light, right-hand slanted edge of stone, single impact spark and two chips. Preserve the beautiful simplified color blocks and visible oil-paint strokes, minimal detail. No changes to the rest of the scene. No labels, text, watermark, multi-panel views, inset drawings, accessories or second hand."
+  },
+  {
+    "id": "B01",
+    "stage": "初稿",
+    "method": "内置图像生成",
+    "refs": [
+      "art/review/v033/B01-first.png",
+      "art/review/v033/B01-fold.png"
+    ],
+    "saved": "art/review/v033/B01-angle.png",
+    "prompt": "Use case: precise-object-edit. Return one edge-to-edge finished fantasy card illustration exactly in the same almost-4:3 LANDSCAPE 25:19 aspect ratio as IMAGE 1 (1438 wide by 1093 tall). \nIMAGE 1 is the painting to be corrected. Keep its canvas, light, background, brush strokes, the sleeve, cuff ornament, wrist position, rock, the tiny warm impact and two chips unchanged.\nIMAGE 2 is a hand reference for the correct palm-side anatomy only. Use this new five-finger hand in place of the malformed hand of image 1. Repaint this small, feminine closed left fist in image 1's warm painterly style. The ivory sleeve runs diagonally from lower left toward the striking knuckles at upper right as in image 1. A delicate straight wrist with its natural tendon plane, in good alignment with the axis of the punching forearm. Exactly four fingers curled firmly into the palm, three tapering shadow creases between the fingers and the little finger fitting snugly at bottom. The top index and middle knuckles meet the slanted stone. The thumb folds DOWN ACROSS the outside of the index and rests diagonally onto the middle finger. Show the soft oval thumbnail a little further down and left than in image 2, clear of the hitting edge, pointing diagonally down-right. The first knuckle of the thumb is bent. Reduce the swollen rounded shape of the fingers in Image 2: use the planes, varied overlapping lengths, varied widths, flattened touching surfaces and bent joints of a real, tightly clenched woman's fist. Three-quarter palm-side view with the tips hidden and natural foreshortening, little finger is shorter. No additional fingers, no extra nails peeking out, no seams running through thumb. Restrained light, crisp silhouette. Match the broad expressive oily brushwork of the original, elegant, few details, quiet violet. No other objects, no letters, no border, no text. Output a single painting, same 25:19 frame as image 1."
+  },
+  {
+    "id": "B01",
+    "stage": "初稿",
+    "method": "内置图像生成",
+    "refs": [
+      "art/review/v033/B01-angle.png"
+    ],
+    "saved": "art/review/v033/B01-thumb.png",
+    "prompt": "Use case: precise-object-edit. Image 1 is the edit target. Deliver the same single landscape 25:19 card illustration (1438 × 1093), same framing. Preserve it very closely. Make ONE small surgical anatomy correction to the striking hand only: move the whole tip of the thumb away from the wall and bend it down by a little more. Keep the count of four curled fingers beneath the one folded thumb.\nAn elegant and properly closed boxing fist seen from the palm side, adult slender feminine left hand. The THUMB currently reaches too far forward. Pull its bent end back toward the wrist on the LEFT so its small oval nail sits near the middle of the middle finger's length, well inside the silhouette. Angle this short thumb down instead of forward, smoothly hinged in from the mound of the palm. Leave a clearly visible band of the curled index and middle fingers to the RIGHT of the end of the thumbnail. Bring those two upper striking knuckles firmly into contact with the stone at the amber glint. Only the folded fingers hit the stone. Define the subtle flattened angled planes and the folds of these four gently tapering curled fingers and keep their tips tucked out of sight. A single neatly foreshortened thumb, just one nail visible. Preserve the hand's scale and straight wrist. No extra fingers, no duplicated thumb, no sharp claw or gap at the point of contact.\nDo not change any other element, preserve the small pearly knot with tassel on her cuff, pale lavender fabric and brushstrokes, background, diagonal shaft of light, warm skin, rock and impact, quiet empty space and precise widescreen composition as in input image. Painterly warm hand-painted oils, simple readable silhouette. No text, markup, comic effects or borders. A single painting at the input 25:19 proportion."
+  },
+  {
+    "id": "B01",
+    "stage": "定稿",
+    "method": "内置图像生成",
+    "refs": [
+      "art/review/v033/B01-angle.png",
+      "art/review/v033/B01-thumb.png"
+    ],
+    "saved": "art/cards/B01.png",
+    "prompt": "Use case: precise-object-edit. This is an exact matching game card art task. The output canvas must be LANDSCAPE 25:19, almost four-to-three (1438 pixels wide × 1093 pixels tall). Use the proportions, corners and full bleed framing of INPUT 1.\nINPUT 1 is the card to update. Replace the bare fist in image 1 with the corrected hand from INPUT 2 ONLY. Image 2 is the definitive accurate pose. Match image 2's fist very closely: four separate curled fingers tapering down in size in a compact row, AND the thumb angled downward with its small nail resting over the middle of the middle finger well back from the point of impact. The upper two knuckles strike the tiny golden spark. Keep the gentle straight wrist continuous. Use the same skin tone, shadows and painterly brush strokes. Keep image 1's silver knot, flowing silk cuff in the lower left, background, right-hand cliff, chips, spark, and warm diagonal illumination undisturbed. No text, panels, borders or anything new. Output one full-bleed picture in the original 25:19 frame of Image 1."
+  },
+  {
+    "id": "B02",
+    "stage": "初稿",
+    "method": "内置图像生成",
+    "refs": [
+      "art/review/v033/B02.png"
+    ],
+    "saved": "art/review/v033/B02-first.png",
+    "prompt": "Use case: stylized-concept. Create a NEW landscape basic DEFEND illustration, 25:19 (almost 4:3), full bleed, no frame, caption, text or UI. The supplied OLD artwork is ONLY a reference for the creamy silver bat-like lilac wing and broad storybook oil painting style. Redesign the entire composition so this is a legible BASIC defense card.\n\nONE dominant arching dragon wing in pale frosted silvery periwinkle curving protectively from lower left OVER to center right like a convex round shield, facing out to the RIGHT. The wing fills the center and lower 70% of the image. Three simple thick smooth ivory radial wing bones and broad lavender-blue membrane panels, only two or three generous scallops on the lower edge. A single straight dark-shafted arrow approaching from the RIGHT is firmly STOPPED at the OUTER right surface of the wing. One tiny bright mint-white four pointed glint where arrowhead touches wing, fletching on the RIGHT end of the arrow. Just one arrow and one contact point, no rain of projectiles. A few simple, weighty brush marks. Strong dark value separation around the outside of the arch so the protective dome silhouette is immediately legible at 80px width. Completely hide the dragon woman behind her wing. The big pale wing and the one arrow are the entire story. \n\nBehind, in the shadow of an ancient tower at blue hour: two or three very dark quiet indigo and teal masses, the soft hint of a stone step beneath the wing and a little cool reflection on it. No additional interest in the background. Cool pooled moonlight on the rounded protective wing, dominant muted wisteria / pearly blue, a single icy mint accent. Graphic simplicity with a very tactile hand-painted oil on board surface. Large opaque scumbled blocks, broad square paint handling, thick directional daubs on lit ridges, lost and found edges. Soft darkness along the outer margins. Calm and lovely. No scale texture, no patterns, no jewels. Absolutely no visible woman, face, hands, feet, horns or eyes, no person, claws or tail peeking out. No architecture in focus, buildings, pillars, archways, lamps, stars, sparks, lettering, snow, extra arrows, ornaments, gold or pink sky. No outline, no cel shading, no glossy gradients, no photoreal render. Horizontal composition."
+  },
+  {
+    "id": "B02",
+    "stage": "定稿",
+    "method": "内置图像编辑",
+    "refs": [
+      "art/review/v033/B02-first.png"
+    ],
+    "saved": "art/cards/B02.png",
+    "prompt": "Use case: precise-object-edit. Refine this EXACT basic Defend card painting in place, single full-bleed landscape 25:19 image. Image 1 is the edit target. Keep its exact big simple convex pearly lavender and blue dragon wing with radial bones intercepting a single incoming arrow coming from the right, with a tiny white-mint glint. The wing is attached to a dragon OUTSIDE the frame on the left. Keep the elegant broad hand-painted oil strokes, dark teal indigo palette, quiet wet stone below and graphic simplicity. Make only three small changes. (1) Widen the wing along the lower left edge so its root continues OFF the canvas, entering naturally from the left and bottom-left corner instead of ending with a little foot at the floor. Keep the scalloped bottom on the right, do not add any body parts. (2) Make the arrow and the point of contact clearly readable at tiny thumbnail size. One straight thicker light silver shaft about twice as thick as the current arrow with an illuminated upper edge against the darkness, one pointed dark metal arrowhead with the tip touching the wing exactly at the little mint glint, TWO big ivory fletching feathers on the shaft toward the right end. Shorten or shift inward just enough that the two feathers and arrow nock are entirely inside the right safe margin, about 8 percent of the canvas width left empty to their right. Keep it simple and clean. (3) Darken the bright blurry patch in the upper right background into muted dark midnight teal. Keep the warm debossed silver lilac impasto on the wing. No extra light sources, no separate sparks, no symbols, no additional arrows, no dragon head, people, hand or face, no ornament, no typography, no border, no UI. Full landscape, handsomely painted and very simple."
+  }
+]

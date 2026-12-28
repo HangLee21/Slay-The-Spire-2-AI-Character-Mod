@@ -1,0 +1,47 @@
+<section id="album" aria-labelledby="albumTitle">
+  <div class="album-heading">
+    <div><small>橙花怀表　／　插画集</small><h2 id="albumTitle">她把座位留给了谁</h2></div>
+    <p><b>@@pictured@@</b> 幅　·　点画看大图<span>打击、防御和红章可以翻看另一稿</span></p>
+  </div>
+  <div id="printNav" hidden>
+    <div class="shelves" role="group" aria-label="选择画册范围">
+      <button type="button" data-shelf="selection">精选</button>
+      <button type="button" data-shelf="pairs">对页</button>
+      <button type="button" data-shelf="new">本批新画</button>
+      <button type="button" data-shelf="all">全册</button>
+    </div>
+    <label><select id="artPool" aria-label="按牌池翻画"><option value="">按牌池</option>
+      <option value="B">初始</option><option value="C">普通</option><option value="U">罕见</option>
+      <option value="R">稀有</option><option value="A">先古</option><option value="M">联机</option><option value="T">衍生</option>
+    </select></label>
+    <input type="search" id="artSearch" placeholder="搜全册 · 牌名或编号" aria-label="搜索全册牌名或编号" autocomplete="off">
+    <span id="artCount" role="status"></span>
+  </div>
+  <div class="proofs" id="proofs">@@plates@@</div>
+  <p id="noPrint" hidden>没找到这张牌。<button type="button" id="allPrints">翻回全册</button></p>
+  <div id="footprints" hidden><button id="morePrints" type="button">展开全册 ↓</button><a href="#play">去试牌桌 ↓</a></div>
+  <script id="folioGuide" type="application/json">@@artguide@@</script>
+</section>
+<dialog id="folio" aria-labelledby="folioName">
+  <div class="leaf">
+    <div class="bigart"><img id="folioImage" alt=""></div>
+    <div class="notes">
+      <div class="folioBar"><small id="folioIndex"></small><button type="button" id="closeArt" aria-label="关闭画册" autofocus>关闭 ×</button></div>
+      <div class="folioInfo" aria-live="polite">
+        <div id="folioMeta"></div>
+        <h2 id="folioName"></h2>
+        <p id="flavour"></p>
+        <p id="folioText"></p>
+      </div>
+      <button id="opposite" type="button" hidden></button>
+      <div class="folioTools">
+        <button type="button" id="versionArt" aria-pressed="false" hidden></button>
+        <button type="button" id="tryPlate">放到手里试</button>
+      </div>
+      <div class="folioFeet">
+        <button id="prevPlate" type="button" aria-label="上一幅">← 上一幅</button>
+        <button id="nextPlate" type="button" aria-label="下一幅">下一幅 →</button>
+      </div>
+    </div>
+  </div>
+</dialog>

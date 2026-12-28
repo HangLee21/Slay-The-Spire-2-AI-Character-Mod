@@ -1,0 +1,17 @@
+{
+  "id": "BOUNCING_FLASK",
+  "name": "弹跳药瓶",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "药液和弹跳的弧线共用毒药的黄绿，保住原来的群青底和瓶肩反光。",
+  "alt": "青绿色药液从瓶口将落未落，两道黄绿弧线交在甲片上，身后是群青色暗底。",
+  "refs": [
+    "art/review/v04/cards/bouncing_flask.png"
+  ],
+  "prompt": "A strict palette edit to this exact painting. Keep the 1486 × 1058 landscape composition: a dancing orb of glass, midnight ultramarine ground, armor along the bottom, one collision point. All existing painting style, scraped oil strokes, the bronze neck band, white impasto highlights, thumbnail economy and framing should remain exactly as they are.\nChange THE RED LIQUID AND ITS TWO RED TRAILS only. Make this flask contain a vivid poisonous acid yellow-green potion: chartreuse along the crest of the sloshing liquid, leaf green in the body and cool green darks at the very bottom. The one thick droplet leaving the neck becomes chartreuse. The curved path that describes the rebound off the armor should be a sharp strike of the same yellow-green bouncing away into two broken brushstrokes of green, FEATHERED as before. A little ivory remains exactly where the bottle hit the warm-colored metal. Preserve the dark BLUE ground. Avoid extra marks and splashes. Preserve the warm grays and golds of metal. No magical glow, faces, skulls, lettering, labels, borders, logos, changes of drawing or extra details. No green wash over the whole picture.",
+  "saved": "art/cards/bouncing_flask.png",
+  "px": [
+    1486,
+    1058
+  ]
+}

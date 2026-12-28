@@ -1,0 +1,9 @@
+{
+  "id": "U01",
+  "file": "art/review/proof-03/U01.png",
+  "via": "built-in image_gen",
+  "prompt": "Use case: identity-preserving editorial reframe of the provided illustration. Image 1 is the original to edit. Output ONE full bleed painting on exactly the same LANDSCAPE 25:19 canvas, approximately 1440 wide × 1094 tall, matching source aspect. CRITICAL composition change: her face used to be at 10% from the top and got completely obscured. Move it dramatically DOWN to x=76%, y=39% from the top. Fill the upper third on the right with rain-streaked panes high above her head. To accomplish this, change her stance: she leans forward from the waist in a gentle deep courtly bow towards the vacant blue chair, stooping to look down at it, knees straight, hands still hidden behind her back. Her full soft shy knowing smile and downcast amber eyes clearly visible to us at 40% height. Preserve her adult proportions, natural neck and legs, her boots on the same level of floor. Keep the majestic empty navy velvet chair large in left foreground with four carved wooden feet embedded in shattered stone tiles, cracks, gilded reflections on wet marble, the exact rainy night window atmosphere. Leave generous headroom even if other items shift slightly. Retain the same original adult character, face, orange flower and black bow with two ivory tassels on her own left temple, flowing copper hair, costume and colours. Same painterly anime oil-on-panel quality, decisive thick directional brush strokes, rich cool shadow masses and restrained golden impasto. No UI, borders, letters, watermarks or caption. Quiet space at top is natural painted background continuing to the edges, never a band.",
+  "referenced_image_paths": [
+    "art/cards/U01.png"
+  ]
+}

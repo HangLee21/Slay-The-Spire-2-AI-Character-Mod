@@ -1,0 +1,10 @@
+{
+  "relics": {
+    "LIUBAI-L10.back": "等我们出去以后，先别忙着去海边。你上次说码头那碗面太咸，我想再尝尝。",
+    "LIUBAI-L10.close": "收好"
+  },
+  "potions": {
+    "LIUBAI-P01.space": "手牌还有 {Slots} 个空位。",
+    "LIUBAI-P02.selectionScreenPrompt": "从弃牌堆选择1张牌加入手牌。它本回合少耗1点能量。"
+  }
+}

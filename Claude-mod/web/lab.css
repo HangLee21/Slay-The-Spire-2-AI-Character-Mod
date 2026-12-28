@@ -1,0 +1,52 @@
+.night{background:radial-gradient(ellipse at 15% 10%,#263840,transparent 65%),#0a1924;border-top:1px solid #c59b643d}
+.night h2{color:#ffda9d;font-size:clamp(32px,4.6vw,60px);margin-bottom:.45em}
+.night h2 em{display:block;font:italic 400 .45em Georgia,serif;color:#dcb08a;margin-top:.35em;letter-spacing:.02em}
+.verse{font:500 clamp(18px,1.65vw,24px)/1.55 var(--s);letter-spacing:.04em}
+.night blockquote{padding:.55em 1em;background:#b87e3c0f;font-size:22px;color:#f3c897;margin:.8em 0}
+.caption,.fine{color:#bdd3d9;font-size:.95rem}.score{align-self:center;border-top:1px solid #d5a77277;padding:1.5rem 0}
+.score h3{font:600 clamp(19px,2.05vw,27px)/1.6 var(--s);margin:.35em 0 .8em}.turnlink{display:inline-block;color:#ffd19b;margin-top:1.1em}
+#play{background:#122c39;border-top:1px solid #a0d1c526}
+.sheethead,.dash,.extras,.toggles,#actions,#enemies,#player,#auras,.rowbuttons,.reviewtabs{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}
+.sheethead{justify-content:space-between;margin:.3em 0 .85em}.sheethead h2{margin:0}.sheethead select{color:#ffda9d;font-size:.95em;background:#0a202c;max-width:100%}
+#board{margin-top:1rem;font-size:15px}button{transition:background .12s}button:disabled{cursor:default;opacity:.55}button:not(:disabled):hover{background:#223c49}
+.tabletop{background:#0d202a;padding:1.25rem 1.4rem;border:1px solid #60808080;border-radius:10px;box-shadow:0 8px 30px #0516221c}
+.dash{column-gap:1rem}.dial{position:relative;flex:0 0 70px;height:70px;border:1px solid #ad855c;box-shadow:inset 0 0 0 4px #0f2330,inset 0 0 0 5px #b8925b80;background:radial-gradient(ellipse at top,#39424b,#101d2d);border-radius:50%;color:#ffc389;text-align:center;font-size:.86em}
+.dial b{position:absolute;bottom:9px;left:0;width:100%}.dial:before,.dial:after{content:"";position:absolute;left:calc(50% - 3px);top:calc(50% - 3px);width:6px;height:6px;border-radius:50%;background:#e5aa70}
+.dial:before{top:8px;height:4px;width:4px;left:calc(50% - 2px);box-shadow:21px 12px #c99966,-21px 12px #c99966}
+#handLine{position:absolute;top:24%;left:calc(50% - 1px);height:26%;width:2px;transform-origin:50% 100%;background:#efc47a;transition:transform .24s}
+#player{display:grid;gap:0}#player b{font-size:1.08em;font-weight:600;color:#ffdcab}#player span,#enemies span{color:#d4e1e3;font-size:.9em}
+#enemies{margin-left:auto}#enemies button{text-align:left;background:#102936;padding:.45em 1em;line-height:1.55;font-size:.94em}
+#enemies button[aria-pressed=true]{border-color:#e8ad73;background:#57382844}#enemies span{display:block}
+#auras{font-size:.88em;gap:.4rem .85rem;color:#bdd6dc;line-height:1.6;margin:.86em 0}#auras .active{color:#ffc98b}
+#inhand{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(172px,100%),1fr));gap:.65em}
+#inhand button{font-size:.91em;line-height:1.6;min-height:112px;text-align:left;position:relative;display:flex;flex-direction:column;padding:.9em;background:linear-gradient(165deg,#234655,#152d39);border-color:#4b6a77;border-radius:7px;color:#f4f5ee}
+#inhand b{font:600 1.23em/1.45 var(--s);color:#fff0ce;overflow-wrap:anywhere}#inhand i{font:600 1em Georgia,serif;color:#ffce95;padding-right:.65em}
+#inhand b+span{margin-top:.5em}#inhand .still{color:#a7e4d0}#inhand button.singable{border:1px solid #e5af76}
+#inhand button:disabled{opacity:1;color:#a7bbc4;background:#122833}#inhand button:disabled b,#inhand button:disabled i{color:#adbcc3}
+#inhand button:not(:disabled):hover{border-color:#ffdfab;background:#294c59}#inhand .payoff{margin-top:auto;padding-top:.65em;font-size:.94em;color:#ffcf8c}
+#decision{margin:1rem 0 .8rem;border-top:1px solid #aad2c33b;padding-top:.78rem;font-size:1em;line-height:1.68;color:#d6e8ec}
+#decision b{color:#b5edd7}#decision .receipt{display:block;color:#ffca9e;font-weight:600}#enemies button.sealed{border-color:#f3a28b;background:#512e2f}#enemies button.sealed[aria-pressed=true]{box-shadow:inset 0 0 0 1px #ffd8a7}#enemies .sealed span{color:#ffd3c0}#latest{margin-top:.85em;line-height:1.7;font-size:.88em;color:#afc2cc;overflow-wrap:anywhere}
+#endturn,.trycard{color:#1b272b;background:#f2c088;font-weight:bold;border-color:#f2c088}#endturn:not(:disabled):hover,.trycard:hover{background:#ffe0b2!important}
+#actions button,.rowbuttons button,.toggles button{padding:.42em .95em;font-size:.95em}
+.extras{gap:0 1.8rem;align-items:start;margin-top:.65rem}.extras details{flex:1 1 350px;min-width:0;padding:.75em 0;border-color:#8cb1be38}
+.extras summary{color:#f8ca94}.extras summary:before{content:'＋';padding-right:.6em}.extras [open] summary:before{content:'−'}
+.extras p,.extras ol{font-size:.9em;margin:.65em 0;color:#cbe1e6;overflow-wrap:anywhere}.extras ol{max-height:17rem;overflow-y:auto;padding-left:2em}
+.extras li{padding-bottom:.4em}.fine{font-size:.83em;color:#a8c2cb}.toggles select{font-size:.93em;max-width:100%}
+.rowbuttons{margin:.85em 0}.revision{padding:.7em .9em;margin-top:.9em;border-left:2px solid #d39c67;background:#16313e;font-size:.92em;color:#d6e4e8}
+.revision b{color:#f1be85}.revision p{margin-top:.35em}.more .revision p:last-child{font:inherit;margin-top:.5em;color:#d6e4e8}
+#changes{background:#10232e;border-top:1px solid #d5be9044}#changes strong{color:#ffd19b}
+#changes table{border-collapse:collapse;margin:1.15em 0;font-size:.93em;width:100%;text-align:left;font-variant-numeric:tabular-nums}
+#changes th,#changes td{border-bottom:1px solid #88acb042;padding:.55em .3em;vertical-align:top}
+#changes th{color:#e4b782}#changes .current{color:#ade3d4}
+#changes details{margin-top:.8rem;padding:.65em 0}#changes summary{color:#f4cb95}#changes summary:after{content:" ＋"}#changes [open] summary:after{content:" −"}
+#changes details p{font-size:.93em;color:#d3e4e6;margin-top:.7em}
+@media(max-width:800px){.score{padding:1em 0 0}#board{font-size:14px}.tabletop{padding:1rem}#inhand{grid-template-columns:1fr 1fr}#enemies{margin:0;width:100%}#enemies button{flex:1}.sheethead select{width:100%}#changes table{font-size:.88em}}
+@media(max-width:550px){.night blockquote{font-size:19px}.night h2 em{font-size:.53em}
+#board{margin:1em -.25rem 0}.tabletop{padding:.8rem}.dial{flex-basis:62px;height:62px}.dial b{bottom:6px}#player b{font-size:1.01em}
+#inhand{grid-template-columns:1fr;gap:.45em}#inhand button{min-height:0;padding:.6em .75em;font-size:.95em;display:block;line-height:1.5}
+#inhand b{font-size:1.11em;display:block;margin-bottom:.2em}#inhand .payoff{display:inline;font-size:.94em;padding:.1em 0 .1em .65em}
+#inhand button span{display:inline}#inhand .still{padding-left:.2em}#enemies button{padding:.42em .7em}
+#actions{gap:.45em}#actions button{padding:.52em .6em;flex:auto}#decision{margin:.7em 0}.extras summary{padding:.3em 0}#changes table{font-size:.8em}.toggles select{padding:.45em .5em}}
+@media print{#board,.turnlink,.rowbuttons,.reviewtabs{display:none}.night,#play,#changes{background:white!important;color:black!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+[hidden]{display:none!important}

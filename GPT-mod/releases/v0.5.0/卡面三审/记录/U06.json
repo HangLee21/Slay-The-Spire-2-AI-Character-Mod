@@ -1,0 +1,11 @@
+{
+  "id": "U06",
+  "prompt": "One finished full-bleed landscape illustration for Liubai's original deck, same wide 25:19 format. Hand-painted anime oil illustration faithful to this deck, bold directional bristle marks, pearl whites, restrained lavender shadows and luminous honey highlights. Strong negative space and simple dramatic shapes that read when tiny. Absolutely no captions, border, frame, lettering, watermark, collage, glossy 3D render or noisy sparks. Correct image 1 \"Press the wind\", keep its lovely over-the-shoulder composition of the white dragon girl sweeping a downward gust through golden wheat with her wing. She is missing one horn. PAINT EXACTLY TWO very readable tapered ivory ridged horns, same size, shape and anatomical roots as the pair on the turn-around in image 2. Angle her head just enough in a rear three-quarter view so TWO separate matching horns grow naturally out of opposite sides of the top of the skull. One near horn rises over her visible ear and the other FAR horn appears beyond the crown on viewer's right with clearly its own curved tip. Leave a clean wedge of purple sky between, silhouette BOTH against the dark sky with space above. Preserve single silver knot and hanging tassel near ear. No extra protrusions. Keep the large batlike membranous wing pressing over wind-bent grass as dominant shape, moonlit mountains and ruin.",
+  "paths": [
+    "../../卡面复审/改稿/U06.png",
+    "../../GPT-mod/reference/gpt.png",
+    "../../GPT-mod/art/cards/U06.png"
+  ],
+  "label": "U06",
+  "source": "exec-6bdd03a1-6fb0-4d96-bf7a-3866a9ea0fc3.png"
+}

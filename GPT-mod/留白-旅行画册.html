@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>留白的旅行画册</title>
+<style>
+*{box-sizing:border-box}
+:root{--page:#fbf8f1;--ink:#322039;--dim:#6f5d70;--plum:#654078;--gold:#936643;--line:#d8cbd2;--serif:"Songti SC","Noto Serif SC","STSong","SimSun",serif;--sans:system-ui,"Microsoft YaHei",sans-serif}
+body,h1,h2,p,figure,blockquote{margin:0}
+body{color:var(--ink);font:15px/1.7 var(--sans);background:linear-gradient(136deg,#fbf7ef,#f6eff0 85%,#eee7f0) fixed;min-height:100svh}
+a,button,select{color:inherit;text-decoration:none;cursor:pointer;font:inherit}
+button{background:none;border:0;padding:0;touch-action:manipulation}button:disabled{opacity:.32;cursor:default}a:hover,button:hover:not(:disabled){color:var(--plum)}
+:focus-visible{outline:3px solid #ac79c2;outline-offset:5px}
+a,button{transition:color .18s,box-shadow .18s,background-color .18s}
+.shell{width:min(90%,1450px);margin-inline:auto}
+.bar,.book,.foot,.brand,nav,.chapter,.view,.paging,.back,.dlgbar,.actions,.sections{display:flex;align-items:center}
+.bar{height:clamp(70px,9vh,96px);border-bottom:1px solid var(--line);justify-content:space-between;gap:18px}
+.brand{gap:12px;font:700 18px/1.3 var(--serif);letter-spacing:.11em}
+.brand img{width:32px;height:43px;object-fit:contain}
+.brand span{font-family:var(--sans);font-weight:400;font-size:12px;color:var(--dim);letter-spacing:.08em;margin-left:5px;border-left:1px solid var(--line);padding-left:16px}
+nav{gap:clamp(12px,2vw,38px);font-size:14px;color:var(--dim);white-space:nowrap}
+nav a:hover{text-decoration:underline;text-underline-offset:7px}
+.book{justify-content:space-between;gap:clamp(26px,5vw,86px);min-height:calc(100svh - clamp(70px,9vh,96px) - 88px);padding-block:clamp(21px,4vh,56px)}
+aside{width:27%;flex-shrink:0;max-width:358px;align-self:center}
+.chapter{gap:12px;color:var(--gold);font:600 12px/1.3 var(--sans);letter-spacing:.22em}
+.chapter:before{content:"";width:28px;height:1px;background:#b68a61}
+h1{font-family:var(--serif);font-size:clamp(32px,3.35vw,57px);line-height:1.28;letter-spacing:.045em;margin:.5em 0 .64em;text-wrap:balance}
+.poem{white-space:pre-line;font-family:var(--serif);font-size:clamp(17px,1.5vw,24px);font-weight:600;line-height:1.94;color:#56315d}
+.note{margin:1.7em 0 2em;font-size:clamp(14px,1.05vw,16px);line-height:1.98;color:var(--dim);text-wrap:pretty}
+.go{display:inline-flex;align-items:center;gap:18px;background:#4a2d5b;color:#fff9f3;padding:11px 20px;border-radius:6px;letter-spacing:.04em;font-size:14px;box-shadow:0 5px 12px #44215314;font-weight:600}
+.go i{font-size:1.28em;font-style:normal;line-height:1}
+a.go:hover{background:#633c75;color:white}
+.view{width:68%;min-width:0;justify-content:center;flex-direction:column;gap:11px}
+.plates{width:100%;display:grid;gap:clamp(12px,1.65vw,26px);position:relative;justify-content:center;align-items:center}
+.plates button{display:block;min-width:0;position:relative}
+.plates img{width:100%;display:block;object-fit:contain}
+.plates .name{display:block;font-size:14px;margin-top:7px;line-height:1.45;color:#5c475d;text-align:left}
+.name b{font-size:10px;color:#936643;border-right:1px solid #cdb8b6;margin-right:10px;padding-right:10px;line-height:1;font-family:var(--sans);font-weight:550}
+.plates button:hover .name{color:#69307c}
+.quad,.pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vh,24px) clamp(16px,1.55vw,26px)}
+.quad{max-width:min(100%,calc((74svh - 90px)*1.3158));min-width:min(580px,100%)}
+.quad img,.pair img,.wide .panorama img{box-shadow:0 8px 20px -8px #36234252,0 0 0 1px #4a263419;border-radius:2px}
+.quad img{aspect-ratio:25 / 19}
+.pair{max-width:min(100%,calc(100svh - 40px));min-width:min(525px,100%)}
+.pair img{aspect-ratio:1058/1487}
+.quad button:hover img,.pair button:hover img,.panorama:hover img{box-shadow:0 10px 26px -6px #39264062,0 0 0 2px #fff,0 0 0 3px #967352}
+.wide,.sequence{display:flex;flex-direction:column;gap:16px}
+.panorama{width:100%}
+.panorama img{width:100%;max-height:55svh}
+.plates .strip{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:100%}
+.strip button{padding:4px;border-radius:2px}
+.strip button[aria-pressed=true]{outline:1.5px solid var(--plum)}
+.strip img{width:clamp(72px,8vw,106px);aspect-ratio:2/1;object-fit:cover}
+.sequence .strip{gap:6px;max-width:690px}
+.sequence .strip button{width:calc((100% - 8 * 6px) / 9);background:#eae1eb;border-radius:4px}
+.sequence .strip img{aspect-ratio:1;width:100%;height:auto;object-fit:contain}
+.sequence .panorama img,.hands,.toys{background:radial-gradient(ellipse at 48% 58%,#75658c,#413556 65%,#2b243a);border-radius:3px}
+.sequence .panorama img{height:clamp(220px,calc(80svh - 330px),520px);max-height:none}
+.small{grid-template-columns:repeat(6,minmax(0,1fr));align-content:center;gap:18px 12px;max-width:840px}
+.small img{aspect-ratio:1}
+.small .name,.icons .name,.hands .name,.toys .name{text-align:center;font-size:14px}
+.small button,.icons button{padding:7px 2px;border-radius:12px}
+.small button:hover,.icons button:hover{background:#fffcfccc;box-shadow:0 10px 24px -8px #35214420}
+@media(min-width:1001px){
+ .small[data-chapter=powers]{grid-template-columns:repeat(7,minmax(0,1fr))}
+ .small[data-chapter=powers] button:nth-child(15){grid-column:2}
+}
+.icons{grid-template-columns:repeat(4,minmax(0,1fr));width:100%;align-items:end}
+.icons button:first-child{grid-column:span 2;grid-row:span 3;align-self:center}
+.icons img{max-height:min(48vh,455px);object-position:center bottom}
+.icons button:not(:first-child) img{height:clamp(84px,min(10vw,14.2svh),153px)}
+.hands,.toys{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:30px 12px 0;align-items:end}
+.hands .name,.toys .name{font-size:15px;letter-spacing:.1em;margin:0 0 15px;color:#ede4f8;order:-1}
+.hands button:hover .name,.toys button:hover .name{color:#ffdb9a}
+.hands button,.toys button{display:flex;flex-direction:column;align-items:center}
+.hands img{aspect-ratio:743/2116;max-height:62svh;object-position:center bottom}
+.toys{padding-block:clamp(25px,10vw,118px);gap:0}
+.toys img{aspect-ratio:1}
+.hint{width:100%;font-size:12px;text-align:center;color:#796679;letter-spacing:.025em;margin-top:5px}
+.foot{border-top:1px solid var(--line);justify-content:space-between;padding-block:16px 21px;min-height:80px;gap:16px}
+.paging{gap:12px}.paging>button,.round{width:42px;height:42px;border:1px solid #c5b4c4;border-radius:50%;font-size:23px;display:grid;place-items:center}
+.paging button:not(:disabled):hover{background:#fffaf3;border-color:var(--plum)}
+select{appearance:auto;border:0;background:transparent;padding:5px 6px;color:var(--ink);max-width:220px}
+.sections{gap:6px;justify-content:center;flex:1}
+.sections button{position:relative;width:clamp(13px,2.1vw,33px);height:38px}
+.sections button:before{content:"";display:block;background:#d4c3ce;height:2px}
+.sections button[aria-current]:before{background:#775080;height:4px}
+.sections button:hover:before{background:#ae7c50}
+.back{gap:10px;color:var(--dim);font-size:13px;justify-content:flex-end;min-width:180px}
+#overlay{padding:0;background:#171420f9;color:#f9f3ff;width:100vw;max-width:100vw;height:100svh;max-height:100svh;margin:auto;border:0;overflow:auto}
+#overlay::backdrop{background:#171420}
+#overlay[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+#overlay button,#overlay a{color:inherit}
+#overlay .round{border-color:#ffffff3d}
+#overlay .round:hover{background:#ffffff1a}
+.dlgbar{padding:16px max(20px,4vw);gap:15px;justify-content:space-between}
+.dlgbar h2{font:600 21px/1.4 var(--serif);color:#fff0e6}
+.dlgbar .actions{gap:20px;font-size:14px}
+#large{display:block;min-height:0;min-width:0;width:100%;height:100%;object-fit:contain}
+#caption{max-width:48em;margin:auto;text-align:center;color:#eadff0;line-height:1.6}
+#dims{color:#baa9c9;font-size:13px;white-space:nowrap}
+#original{color:#f4cf9d}
+#overlay a:hover{text-decoration:underline}
+body:has(dialog[open]){overflow:hidden}
+[hidden]{display:none!important}
+@media(min-width:950px) and (max-height:820px){
+ .bar{height:60px}.foot{min-height:60px;padding-block:9px}.book{min-height:calc(100svh - 125px);padding-block:16px}
+ .note{margin:1.1em 0 1.3em}.quad,.pair{min-width:min(480px,100%)}.small{gap:9px;max-width:720px}.small button{padding:0}.small{gap:10px;max-width:min(100%,calc((97svh - 320px)*1.93))}
+ .strip img{max-height:40px}.sequence .strip img{max-height:55px}.sequence .strip button{max-width:62px}
+ .sequence .panorama img{height:clamp(216px,calc(100svh - 399px),383px)}
+ .hands img{max-height:59svh}
+}
+@media(max-width:1000px){
+ .shell{width:92%}.book{gap:31px}aside{width:30%}.note{line-height:1.78}h1{font-size:31px}
+ .small .name{font-size:12px}.small{grid-template-columns:repeat(5,minmax(0,1fr))}
+ .back{min-width:0}.brand span{display:none}.back .help{display:none}.icons img{max-height:39vh}
+}
+@media(max-width:760px){
+ .shell{width:min(91%,585px)}.bar{height:62px}.brand{font-size:15px;letter-spacing:.02em;gap:7px}.brand img{width:26px;height:36px}
+ nav{font-size:13px;gap:17px}nav a:last-child,.sections,.back,.help{display:none}
+ .book{flex-direction:column;align-items:stretch;justify-content:center;gap:20px;padding:24px 0;min-height:0}
+ aside,.view{width:100%;max-width:none}.chapter{font-size:10px}
+ h1{font-size:31px;margin:.22em 0 .34em}
+ .poem{font-size:17px;line-height:1.65;white-space:normal}
+ .note{font-size:14px;line-height:1.7;margin:.65em 0 .9em}
+ .go{padding:6px 13px;font-size:13px}
+ .quad,.pair{gap:12px}.plates .name{font-size:12px;margin-top:5px}
+ .foot{background:#fbf8f1ed;backdrop-filter:blur(12px);position:sticky;bottom:0;padding:9px 0 max(9px,env(safe-area-inset-bottom));min-height:62px}
+ .paging{width:100%;justify-content:space-between}.paging>button{width:38px;height:38px}
+ .small{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 3px}.small button{padding:1px}
+ .icons{gap:11px}.icons button:not(:first-child) img{height:82px}
+ .hands{padding:15px 2px 0}.toys{padding:38px 4px}.hands .name,.toys .name{margin-top:0;margin-bottom:9px}
+ .wide .strip button{width:17%;padding:2px}.strip{width:100%}.wide .strip img{width:100%}
+ .sequence .strip{gap:4px}.sequence .strip button{width:calc((100% - 5 * 4px) / 6);padding:1px}
+ .sequence .panorama img{height:290px}
+ .dlgbar{gap:10px;padding:12px 15px}.dlgbar h2{font-size:17px}.dlgbar .actions{font-size:13px;gap:12px}
+ #dims{display:none}#caption{font-size:13px}
+ #overlay .round{width:37px;height:37px;font-size:20px;flex-shrink:0}
+}
+@media(max-width:500px){nav .port{display:none}}
+@media(max-width:365px){.brand{font-size:14px}.bar{gap:7px}nav{gap:10px;font-size:12px}.name b{display:none}.note{font-size:13px}}
+</style>
+</head>
+<body>
+<header class="shell bar">
+  <a href="留白-初见.html" class="brand" title="回到港口"><img src="art/special/map.png" width="32" height="43" alt="">留白的旅行画册<span>十四处停靠 · v0.3.3</span></a>
+  <nav aria-label="从画册出发"><a class="port" href="留白-初见.html">回到港口</a><a href="留白-卡面集.html">卡面集</a><a href="留白-状态与诅咒.html">状态与诅咒</a><a href="留白-试牌手册.html">试牌手册</a></nav>
+</header>
+<main class="shell book">
+ <aside>
+  <div class="chapter" id="index"></div>
+  <h1 id="title" aria-live="polite"></h1>
+  <blockquote id="line" class="poem"></blockquote>
+  <p id="body" class="note"></p>
+  <a id="go" class="go"><span id="cta"></span><i aria-hidden="true">→</i></a>
+ </aside>
+ <section class="view" aria-label="本页画稿"><div id="plates" class="plates"></div><p class="hint" id="hint">点画面看大图</p></section>
+</main>
+<footer class="shell foot">
+ <div class="paging"><button id="prev" aria-label="上一页">←</button>
+   <select id="chapters" aria-label="画册目录"></select>
+   <button id="next" aria-label="下一页">→</button></div>
+ <div class="sections" aria-label="各页停靠点"></div>
+ <div class="back"><span class="help">← → 翻页　·　</span><a href="留白-卡面集.html">全部 93 张卡面 ↗</a></div>
+</footer>
+<dialog id="overlay" aria-labelledby="imgTitle">
+ <div class="dlgbar"><h2 id="imgTitle"></h2><span id="dims"></span>
+   <div class="actions"><a id="details">看卡牌</a><a id="original" target="_blank" rel="noopener">原图 ↗</a>
+   <button class="round" id="close" aria-label="关闭大图" autofocus>×</button></div></div>
+ <img id="large" alt="">
+ <div class="dlgbar">
+   <button id="prevImage" class="round" aria-label="上一幅">←</button>
+   <p id="caption"></p><button id="nextImage" class="round" aria-label="下一幅">→</button>
+ </div>
+</dialog>
+<script id="pages" type="application/json">[{"key":"hello","layout":"quad","title":"先笑的人","line":"「嗷。」\n木头人往后一仰，\n她自己先笑了。","body":"她伸手时，五指一下就到了眼前。躲箭时，翼缝里还露着一只鞋。轮到木头人，它倒得比谁都快。","panels":[{"src":"art/cards/B01.png","name":"打击","note":"造成6点伤害。","url":"留白-卡面集.html#B01","w":1438,"h":1093,"key":"61df48bcdef9"},{"src":"art/cards/B02.png","name":"防御","note":"获得5点格挡。","url":"留白-卡面集.html#B02","w":1438,"h":1093,"key":"12e8fe13a5e3"},{"src":"art/cards/B03.png","name":"佯攻","note":"造成8点伤害。收笔时留下翼结。","url":"留白-卡面集.html#B03","w":1438,"h":1093,"key":"57c3cfed0424"},{"src":"art/cards/B04.png","name":"翼下藏锋","note":"获得7点格挡。收笔时留下爪结。","url":"留白-卡面集.html#B04","w":1438,"h":1093,"key":"2354fe4d0073"}],"url":"留白-战斗演练.html#preset=knot&last=wing","cta":"试一手爪与翼"},{"key":"scale","layout":"quad","title":"一枚落鳞","line":"「这块要留着挡箭的。」\n「……刚才那块呢？」","body":"落鳞打出来就有格挡，接《掠雪》能多打 5 点。要是缺牌，先用《细嚼慢咽》抽 3 张，再决定吃掉手里哪一张。","panels":[{"src":"art/cards/C07.png","name":"削鳞","note":"造成6点伤害。将1张落鳞加入手牌。","url":"留白-卡面集.html#C07","w":1438,"h":1093,"key":"01b513cec883"},{"src":"art/cards/T01.png","name":"落鳞","note":"虚无。获得3点格挡。消耗。","url":"留白-卡面集.html#T01","w":1438,"h":1093,"key":"2ee8929ecfda"},{"src":"art/cards/U23.png","name":"细嚼慢咽","note":"抽3张牌。消耗1张手牌。","url":"留白-卡面集.html#U23","w":1438,"h":1093,"key":"89c7eef5e5de"},{"src":"art/cards/C08.png","name":"掠雪","note":"造成14点伤害。若你拥有格挡，额外造成5点伤害。","url":"留白-卡面集.html#C08","w":1438,"h":1093,"key":"ffa06c197ef7"}],"url":"留白-战斗演练.html#preset=fork","cta":"换个顺序再打"},{"key":"air","layout":"quad","title":"憋住，别笑","line":"她说，龙也会打嗝。\n我问她打嗝的时候，\n天上是不是就下雨了。","body":"冰牙把铜盾咬了个缺口。呼一口气，云里钻出一条小龙。再轻一点，烛火只颤了颤。雪光刺眼，她抬手挡住了眉毛。","panels":[{"src":"art/cards/C10.png","name":"霜牙","note":"造成8点伤害。给予1层虚弱。收笔时留下翼结。","url":"留白-卡面集.html#C10","w":1438,"h":1093,"key":"13b674f90412"},{"src":"art/cards/R24.png","name":"吞云吐雾","note":"每个你的回合，当你打出第3张技能牌时，对所有敌人造成9点伤害，并获得1点能量。","url":"留白-卡面集.html#R24","w":1438,"h":1093,"key":"b682f902f376"},{"src":"art/cards/U27.png","name":"白息","note":"本回合一名敌人失去7点力量。获得6点格挡。消耗。","url":"留白-卡面集.html#U27","w":1438,"h":1093,"key":"7ee990764411"},{"src":"art/cards/R07.png","name":"雪盲","note":"对所有敌人造成14点伤害。所有带虚弱的敌人失去2点力量。消耗。","url":"留白-卡面集.html#R07","w":1438,"h":1093,"key":"b8122cc151ac"}],"url":"留白-卡面集.html#C10","cta":"看《霜牙》"},{"key":"tiny","layout":"quad","title":"把灯挑高些","line":"光落在纸上，\n和照在鳞上，\n有那么一点儿像。","body":"尾尖提着方灯，逆鳞抵着矛尖。远处峡谷有三弯雪。再凑近一点，能看见一阵风藏在她眼睛里。","panels":[{"src":"art/cards/U20.png","name":"照夜","note":"查看抽牌堆顶的3张牌。将其中任意张置入弃牌堆，其余按原顺序放回。","url":"留白-卡面集.html#U20","w":1438,"h":1093,"key":"83d66066770a"},{"src":"art/cards/U28.png","name":"逆鳞","note":"每个你的回合首次获得格挡时，对所有敌人造成5点伤害。","url":"留白-卡面集.html#U28","w":1438,"h":1093,"key":"75344f57315a"},{"src":"art/cards/U13.png","name":"回雪","note":"随机对敌人造成3点伤害3次。获得2点格挡，每多命中1名不同的敌人，此值增加2。收笔时留下翼结。","url":"留白-卡面集.html#U13","w":1438,"h":1093,"key":"09632ede7f57"},{"src":"art/cards/R22.png","name":"风眼","note":"每个你的回合第一次打出0费牌时，抽1张牌。","url":"留白-卡面集.html#R22","w":1438,"h":1093,"key":"7a2c4cf40505"}],"url":"留白-卡面集.html","cta":"去卡面集做盲测"},{"key":"ancient","layout":"pair","title":"塔顶有一页书","line":"风翻到最后一页，\n她顺着那一页，\n走了很久很久。","body":"古老牙齿把《翼下藏锋》变成《一翼遮天》。尘封魔典翻开另一条路，昨晚写到一半的招式，今天又抄了一份。","panels":[{"src":"art/ancient/A01.png","name":"一翼遮天","note":"获得16点格挡。抽2张牌。下回合获得1点能量。收笔时留下爪结。","url":"留白-卡面集.html#A01","w":1058,"h":1487,"key":"c8272f6b4bc5"},{"src":"art/ancient/A02.png","name":"未完之书","note":"回合结束时，记录你本回合最后主动打出的非X费攻击或技能，跳过本书的复制品。下回合开始时获得其0费复制品。它具有虚无与消耗。","url":"留白-卡面集.html#A02","w":1058,"h":1487,"key":"3c49b161efbb"}],"url":"留白-试牌手册.html#ancient","cta":"读先古的礼物"},{"key":"cast","layout":"icons","title":"小东西也认路","line":"「在地图上找到我了吗？」\n「小金坠指着的地方，\n就是咱们要去的地方。」","body":"右角有个牙印的是特兹卡塔拉的美味饼干。留白坚持说，收到的时候就已经这样了。","panels":[{"src":"art/special/select.png","name":"选人小像","note":"","url":"","w":1030,"h":1526,"key":"326486b1cdab"},{"src":"art/special/map.png","name":"地图坠","note":"","url":"","w":1098,"h":1433,"key":"7105e57944e5"},{"src":"art/special/cookie.png","name":"美味饼干","note":"","url":"","w":1254,"h":1254,"key":"07f2887c6cef"},{"src":"art/ui/portrait.png","name":"顶栏头像","note":"","url":"","w":1254,"h":1254,"key":"8e8a38b61cf8"},{"src":"art/ui/claw.png","name":"爪结","note":"","url":"","w":1254,"h":1254,"key":"117a59fe3948"},{"src":"art/ui/wing.png","name":"翼结","note":"","url":"","w":1254,"h":1254,"key":"55d27679b67a"},{"src":"art/ui/turn.png","name":"转意","note":"","url":"","w":1254,"h":1254,"key":"eaf7bf8a46e3"}],"url":"reference/gpt.png","cta":"看角色三视图"},{"key":"hands","layout":"hands","title":"猜猜我出什么","line":"「你出拳头，\n我就出布。」\n「那你为什么先说出来？」","body":"联机时伸进画面的是同一只右手。盯住袖口的花结。换手势时，白结还在腕骨的同一边。","panels":[{"src":"art/hands/point.png","name":"指路","note":"","url":"","w":743,"h":2116,"key":"ac13ee0e57a6"},{"src":"art/hands/rock.png","name":"石头","note":"","url":"","w":743,"h":2116,"key":"53cbac206bcb"},{"src":"art/hands/scissors.png","name":"剪刀","note":"","url":"","w":743,"h":2116,"key":"28a1c8b708b7"},{"src":"art/hands/paper.png","name":"布","note":"","url":"","w":743,"h":2116,"key":"2f741c539aeb"}],"url":"留白-卡面集.html#M04","cta":"看联机牌《同舟》"},{"key":"dance","layout":"sequence","title":"尾巴慢半拍","line":"她先冲过来，\n尾巴绕了个弯，\n又敲了一下木头人。","body":"沿着下面的姿势翻看。挥爪接触在第 188 毫秒，单独甩尾在第 213 毫秒。想看一整段，去训练场放一次连击。","panels":[{"src":"art/motion/ready.png","name":"站稳","note":"","url":"","w":1254,"h":1254,"key":"1604040cdfca"},{"src":"art/motion/blink.png","name":"眨眼","note":"","url":"","w":1254,"h":1254,"key":"6f04201b2f31"},{"src":"art/motion/poise.png","name":"蓄力","note":"","url":"","w":1254,"h":1254,"key":"a970824fc02a"},{"src":"art/motion/spring.png","name":"扑出","note":"","url":"","w":1254,"h":1254,"key":"a62108ff50c1"},{"src":"art/motion/palm.png","name":"探爪","note":"","url":"","w":1254,"h":1254,"key":"dea4a2426a87"},{"src":"art/motion/follow.png","name":"追身","note":"","url":"","w":1254,"h":1254,"key":"a9e93461edbc"},{"src":"art/motion/recover.png","name":"收势","note":"","url":"","w":1254,"h":1254,"key":"8e762b41ec9c"},{"src":"art/motion/coil.png","name":"蓄尾","note":"","url":"","w":1254,"h":1254,"key":"4c13f3e8adea"},{"src":"art/motion/whip.png","name":"甩尾","note":"","url":"","w":1254,"h":1254,"key":"02b7a08a004a"},{"src":"art/motion/sweep.png","name":"扫过","note":"","url":"","w":1254,"h":1254,"key":"bd900504d32e"},{"src":"art/motion/settle.png","name":"站定","note":"","url":"","w":1254,"h":1254,"key":"003253dab07a"},{"src":"art/motion/tuck.png","name":"低身","note":"","url":"","w":1254,"h":1254,"key":"453ab41da0ec"},{"src":"art/motion/cover.png","name":"拢翼","note":"","url":"","w":1254,"h":1254,"key":"428a76ab407b"},{"src":"art/motion/brace.png","name":"顶住","note":"","url":"","w":1254,"h":1254,"key":"63283cedeb31"},{"src":"art/motion/focus.png","name":"合袖","note":"","url":"","w":1254,"h":1254,"key":"10a840844351"},{"src":"art/motion/bloom.png","name":"展翼","note":"","url":"","w":1254,"h":1254,"key":"04722480303f"},{"src":"art/motion/hurt.png","name":"踉跄","note":"","url":"","w":1254,"h":1254,"key":"843f4f37fb09"},{"src":"art/motion/down.png","name":"跌坐","note":"","url":"","w":1254,"h":1254,"key":"ecd966daa262"}],"url":"留白-战斗演练.html#motion","cta":"看动作预演"},{"key":"bag","layout":"small","title":"袖子里的家当","line":"掉出十件小东西，\n三瓶药，\n还有一阵响个不停的叮当声。","body":"点开看清一件，再左右翻。她藏起了半张船票，等到了营火边，才肯让你看背面。","panels":[{"src":"art/items/L01.png","name":"六瓣结","note":"你只管往前走，我记得回去的路。","url":"","w":1254,"h":1254,"key":"0dd9f2da6667"},{"src":"art/items/L02.png","name":"双生龙结","note":"两个线头，一端在我手里。","url":"","w":1254,"h":1254,"key":"cb0a934952dc"},{"src":"art/items/L03.png","name":"蜕下的尾尖","note":"它还会自己动。别塞进枕头。","url":"","w":1254,"h":1254,"key":"e68054d36da1"},{"src":"art/items/L04.png","name":"褪色书签","note":"那一页翻得太勤，连墨都掉了。","url":"","w":1254,"h":1254,"key":"8ab09d60f76d"},{"src":"art/items/L05.png","name":"小银秤","note":"秤盘两头，一边是纸，一边是雪。","url":"","w":1254,"h":1254,"key":"63f215bca32a"},{"src":"art/items/L06.png","name":"逆水梭","note":"我曾用它从瀑布底下捞回一行字。","url":"","w":1254,"h":1254,"key":"61f8e303a8eb"},{"src":"art/items/L07.png","name":"两面印","note":"翻过来看看。这边也盖过章。","url":"","w":1254,"h":1254,"key":"e7233bac26d7"},{"src":"art/items/L08.png","name":"空心龙角","note":"风一吹，就有人在极远的地方答话。","url":"","w":1254,"h":1254,"key":"f6da8ef45820"},{"src":"art/items/L09.png","name":"压信石","note":"一块很普通的石头。是你第一次送我的。","url":"","w":1254,"h":1254,"key":"c4bd36ff703e"},{"src":"art/items/L10.png","name":"半张船票","note":"背面写着两个人的名字。","url":"","w":1254,"h":1254,"key":"45dcb745b839"},{"src":"art/items/P01.png","name":"鳞光露","note":"瓶底有两片小小的月亮。","url":"","w":1254,"h":1254,"key":"68958f405f31"},{"src":"art/items/P02.png","name":"倒流沙","note":"沙粒升到瓶口就停住了。","url":"","w":1254,"h":1254,"key":"0dfbb60c3f7e"},{"src":"art/items/P03.png","name":"明日酿","note":"喝下去之后，先醉的是明天的你。","url":"","w":1254,"h":1254,"key":"b0584877576e"}],"url":"留白-试牌手册.html#items","cta":"翻看这些物品的用处"},{"key":"powers","layout":"small","title":"缩小的魔法","line":"一本书能垫着睡，\n能再读一次，\n也能走进去。","body":"找找《枕书》《重读》和《未完之书》。再看那双望着你的紫眼睛。点开《白龙形态》，选「看卡牌」，就知道她低头在看什么了。","panels":[{"src":"art/powers/U28.png","name":"逆鳞","note":"每个你的回合首次获得格挡时，对所有敌人造成5点伤害。","url":"留白-卡面集.html#U28","w":1254,"h":1254,"key":"74cf0611f547"},{"src":"art/powers/U29.png","name":"旧伤成甲","note":"在你的回合内，每消耗1张牌，获得4点格挡。每回合最多触发3次。","url":"留白-卡面集.html#U29","w":1254,"h":1254,"key":"d617f4e6e73a"},{"src":"art/powers/U30.png","name":"风读","note":"每个你的回合首次主动丢弃手牌时，抽2张牌。","url":"留白-卡面集.html#U30","w":1254,"h":1254,"key":"6276b4ac41e8"},{"src":"art/powers/U31.png","name":"晨练","note":"每个你的回合打出第2张攻击牌时，获得1点力量。","url":"留白-卡面集.html#U31","w":1254,"h":1254,"key":"2bdea5deab29"},{"src":"art/powers/U32.png","name":"枕书","note":"回合结束时，若你保留了至少1张牌，下回合获得5点格挡。","url":"留白-卡面集.html#U32","w":1254,"h":1254,"key":"3b0dd264bae1"},{"src":"art/powers/U33.png","name":"腹稿","note":"每个你的回合首次打出其他原费至少为2的牌后，抽1张牌。","url":"留白-卡面集.html#U33","w":1254,"h":1254,"key":"32d25d696244"},{"src":"art/powers/U34.png","name":"掉书袋","note":"每个你的回合开始时，将1张落鳞加入手牌。","url":"留白-卡面集.html#U34","w":1254,"h":1254,"key":"10077272ce05"},{"src":"art/powers/U35.png","name":"偏锋","note":"以攻击牌收笔时，对生命值最低的敌人造成5点伤害。以技能牌收笔时，获得4点格挡。","url":"留白-卡面集.html#U35","w":1254,"h":1254,"key":"0a203caa688a"},{"src":"art/powers/R18.png","name":"龙骨长城","note":"每个你的回合开始时，获得等同于消耗堆中卡牌数的格挡，最多12点。","url":"留白-卡面集.html#R18","w":1254,"h":1254,"key":"9379431dcc1b"},{"src":"art/powers/R19.png","name":"一字千钧","note":"每个你的回合首次打出其他原费至少为2的牌后，获得2点力量。","url":"留白-卡面集.html#R19","w":1254,"h":1254,"key":"c758212329e0"},{"src":"art/powers/R20.png","name":"长夜将尽","note":"收笔时，获得1点力量。若本回合续写过，改为获得2点力量。转意时，获得6点格挡。","url":"留白-卡面集.html#R20","w":1254,"h":1254,"key":"546aa56683c5"},{"src":"art/powers/R21.png","name":"薄冰","note":"每个你的回合首次给予敌人虚弱时，获得2点敏捷。","url":"留白-卡面集.html#R21","w":1254,"h":1254,"key":"ad0b4f91ed82"},{"src":"art/powers/R22.png","name":"风眼","note":"每个你的回合第一次打出0费牌时，抽1张牌。","url":"留白-卡面集.html#R22","w":1254,"h":1254,"key":"4aceb6de12a1"},{"src":"art/powers/R23.png","name":"重读","note":"若本回合转意过，回合结束时可保留1张攻击牌。每回合主动打出的第一张上回合保留过的攻击牌额外重放1次。","url":"留白-卡面集.html#R23","w":1254,"h":1254,"key":"c907a45f4196"},{"src":"art/powers/R24.png","name":"吞云吐雾","note":"每个你的回合，当你打出第3张技能牌时，对所有敌人造成9点伤害，并获得1点能量。","url":"留白-卡面集.html#R24","w":1254,"h":1254,"key":"f8f8615a90b4"},{"src":"art/powers/R25.png","name":"白龙过隙","note":"每个你的回合前4次消耗牌时，对生命值最低的敌人造成4点伤害。本回合每触发过1次，伤害增加2点。","url":"留白-卡面集.html#R25","w":1254,"h":1254,"key":"7fd244527079"},{"src":"art/powers/R26.png","name":"白龙形态","note":"变身后第N次解结，续写对所有敌人造成3×N点伤害，转意获得2×N点格挡。未收笔时留下爪结。","url":"留白-卡面集.html#R26","w":1254,"h":1254,"key":"486325e28e60"},{"src":"art/powers/A02.png","name":"未完之书","note":"回合结束时，记录你本回合最后主动打出的非X费攻击或技能，跳过本书的复制品。下回合开始时获得其0费复制品。它具有虚无与消耗。","url":"留白-卡面集.html#A02","w":1254,"h":1254,"key":"bce46523d856"},{"src":"art/powers/M04.png","name":"同舟","note":"每个你的回合首次获得格挡时，其他存活队友各获得7点格挡。","url":"留白-卡面集.html#M04","w":1254,"h":1254,"key":"768644870480"}],"url":"留白-战斗演练.html#preset=demo","cta":"带着《吞云吐雾》练习"},{"key":"rooms","layout":"wide","title":"傍晚的塔","line":"她开始学着自己生火。\n第一串点心比夜色\n来得还要早。","body":"从庭院走到铺子，再到营火。橙黄只落在要紧的地方，照着小瓶里的药和尾巴尖上那串点心。","panels":[{"src":"art/world/camp.png","name":"篝火边","note":"","url":"","w":1672,"h":941,"key":"d401bea5a459"},{"src":"art/world/shop.png","name":"药铺","note":"","url":"","w":1672,"h":941,"key":"c4e5f3e65ae3"},{"src":"art/world/courtyard.png","name":"紫藤庭院","note":"","url":"","w":1774,"h":887,"key":"7c9547ca81fa"},{"src":"art/world/select.png","name":"码头的约定","note":"","url":"","w":1672,"h":941,"key":"c1f2bf4c6600"}],"url":"留白-试牌手册.html#story","cta":"听她和先古聊天"},{"key":"port","layout":"wide","title":"灯塔在右边","line":"「等我忙完这一趟，\n就带你去看海。」","body":"沿着三幅画找同一座灯塔。码头的天还亮着，船上已经起了风，到顶楼只剩一道月光。","panels":[{"src":"art/trip/quay.png","name":"暗港","note":"","url":"","w":1774,"h":887,"key":"f6b21e1499e1"},{"src":"art/trip/deck.png","name":"摆渡船","note":"","url":"","w":1774,"h":887,"key":"921f060a080f"},{"src":"art/trip/beacon.png","name":"灯塔之顶","note":"","url":"","w":1774,"h":887,"key":"abdc708d88a6"}],"url":"留白-战斗演练.html#trip","cta":"上船试航"},{"key":"toys","layout":"toys","title":"木头人也出海","line":"纸鸥飞得比船快，\n浮标追了三条街。\n钟偶呢？它还在等天黑。","body":"左起是陪她练习的枫木偶，还有试航途中遇见的三种木偶。长长的钟舌摆起来时，记得先挡住连击。","panels":[{"src":"art/world/dummy.png","name":"枫木偶","note":"","url":"","w":1254,"h":1254,"key":"816cff7106a7"},{"src":"art/trip/gull.png","name":"纸鸥","note":"","url":"","w":1254,"h":1254,"key":"444aefbbd203"},{"src":"art/trip/buoy.png","name":"浮标","note":"","url":"","w":1254,"h":1254,"key":"9ffd229d42ac"},{"src":"art/trip/bell.png","name":"守灯钟偶","note":"","url":"","w":1254,"h":1254,"key":"a9b4ea5c3722"}],"url":"留白-战斗演练.html#watch","cta":"看一局试航"},{"key":"letter","layout":"wide","title":"等我们出去以后","line":"「这次你先想好。\n纸快用完了。」","body":"从第二幅起是三封不同的回信。最后一幅藏在半张船票的背面。想亲自选，就先去读信。","panels":[{"src":"art/story/E00.png","name":"前半句话","note":"","url":"","w":1672,"h":941,"key":"ba26c714503b"},{"src":"art/story/E01.png","name":"去海边","note":"","url":"","w":1672,"h":941,"key":"0498e761494c"},{"src":"art/story/E02.png","name":"去码头","note":"","url":"","w":1672,"h":941,"key":"3c334349830e"},{"src":"art/story/E03.png","name":"把笔递给她","note":"","url":"","w":1672,"h":941,"key":"14f2a1e99d30"},{"src":"art/story/E04.png","name":"背面的字","note":"","url":"","w":1672,"h":941,"key":"1255fff82b1a"}],"url":"留白-试牌手册.html#letter","cta":"给她回信"}]</script>
+<script>
+'use strict';
+const $=s=>document.querySelector(s),pages=JSON.parse($('#pages').textContent);
+const plate=$('#plates'),overlay=$('#overlay'),menu=$('#chapters'),large=$('#large');
+let n=0,j=0,pano=null,swatches=[];
+function num(k){return String(k+1).padStart(2,'0')}
+function button(label,callback){
+ const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',label);b.title=label;b.onclick=callback;return b
+}
+pages.forEach((p,i)=>{
+ const name=num(i)+'　'+p.title;
+ menu.add(new Option(name,String(i)));
+ $('.sections').append(button(name,()=>gotoPage(i)))
+})
+const imageSrc=a=>a.src+'?v='+a.key;
+function imageOf(a){
+ const x=new Image();
+ x.src=imageSrc(a);x.alt=a.name;x.draggable=false;
+ return x
+}
+function zoom(k){
+ j=k;const p=pages[n],list=p.panels,a=list[j];
+ large.alt=a.name;large.src=imageSrc(a);$('#imgTitle').textContent=a.name;
+ $('#original').href=a.src;$('#details').hidden=!a.url;$('#details').href=a.url||'#';
+ $('#dims').textContent=a.w+' × '+a.h;
+ $('#caption').textContent=a.note||p.title+'　'+(j+1)+' / '+list.length;
+ if(!overlay.open)overlay.showModal()
+}
+function card(k,primary=false){
+ const p=pages[n],a=p.panels[k],b=button('放大'+a.name,()=>zoom(k)),label=document.createElement('span');
+ if(primary)b.className='panorama';
+ label.className='name';
+ if(['quad','pair'].includes(p.layout)){const i=document.createElement('b');i.textContent=num(k);label.append(i)}
+ label.append(a.name);b.append(imageOf(a),label);return b
+}
+function showStill(k,focus=false){
+ j=k;
+ const next=card(k,true);
+ if(pano)pano.replaceWith(next);else plate.prepend(next);
+ pano=next;
+ swatches.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===k)));
+ if(focus)swatches[k]?.focus({preventScroll:true})
+}
+function gotoPage(i,update=true){
+ if(i<0||i>=pages.length)return;
+ if(overlay.open)overlay.close();
+ n=i;j=0;pano=null;swatches=[];
+ const p=pages[n];
+ document.title=p.title+' · 留白的旅行画册';
+ if(update&&location.hash!=='#'+p.key)location.hash='#'+p.key;
+ $('#index').textContent=num(n)+' / '+pages.length;
+ for(const k of ['title','body','line','cta'])$('#'+k).textContent=p[k];
+ $('#go').href=p.url;menu.value=String(n);
+ $('#prev').disabled=n===0;$('#next').disabled=n===pages.length-1;
+ Array.from($('.sections').children).forEach((b,k)=>{if(k===n)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
+ plate.replaceChildren();plate.className='plates '+p.layout;plate.dataset.chapter=p.key;
+ const film=['wide','sequence'].includes(p.layout);
+ if(film){
+   const rail=document.createElement('div');rail.className='strip';
+   p.panels.forEach((a,k)=>{
+     const b=button('查看'+a.name,()=>showStill(k));
+     b.append(imageOf(a));swatches.push(b);rail.append(b)
+   });
+   plate.append(rail);showStill(0)
+ }else p.panels.forEach((a,k)=>plate.append(card(k)));
+ $('#hint').textContent=film?'点下方小图切换画面　·　点大图放大':p.key==='powers'?'点徽记查看原画':'点画面看大图';
+ window.scrollTo({top:0,left:0,behavior:'instant'})
+}
+function route(){
+ const i=pages.findIndex(p=>p.key===location.hash.slice(1));
+ const k=i>=0?i:0;
+ if(k!==n||!plate.children.length)gotoPage(k,false)
+}
+function flip(delta){
+ if(overlay.open){
+    const count=pages[n].panels.length;
+    zoom((j+delta+count)%count)
+ } else gotoPage(n+delta)
+}
+menu.onchange=()=>gotoPage(Number(menu.value));
+$('#prev').onclick=()=>flip(-1);$('#next').onclick=()=>flip(1);
+$('#prevImage').onclick=()=>flip(-1);$('#nextImage').onclick=()=>flip(1);
+$('#close').onclick=()=>overlay.close();
+overlay.onclose=()=>{if(pano)showStill(j);large.removeAttribute('src')};
+document.addEventListener('keydown',e=>{
+ if(e.target===menu||e.altKey||e.ctrlKey||e.metaKey||e.isComposing)return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+   e.preventDefault();
+   const d=e.key==='ArrowRight'?1:-1;
+   if(!overlay.open&&swatches.includes(document.activeElement))
+     showStill((j+d+swatches.length)%swatches.length,true);
+   else flip(d)
+ }
+});
+window.addEventListener('hashchange',route);
+route();
+</script>
+</body>
+</html>

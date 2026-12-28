@@ -1,0 +1,17 @@
+{
+  "id": "TRACKING",
+  "name": "跟踪",
+  "type": "能力",
+  "tool": "OpenAI image_gen",
+  "brief": "借兽印里的一汪雨水，让两根指尖量出猎物的体型。",
+  "alt": "两根指尖搭上巨大兽印的边缘，青蓝的水光映上指甲。",
+  "refs": [
+    "art/cards/footwork.png"
+  ],
+  "prompt": "A fresh, very graphic hand-painted illustration in the attached small-card series. Single HORIZONTAL LANDSCAPE 25:19 (1438×1094), one full-bleed painting to all four edges, no lettering, symbols, numerals, borders, signatures, watermarks, card furniture or typography. Take ONLY the visual language and quality of PAINT from the references. Strongly simplified shapes and severe silhouettes with breathing room. Imperfect dragged strokes of an actual loaded flat bristle brush, broad thickly worked oil, contrasting sharp ridges of impasto in the highlights, dry scumbling over masses of almost black. Spare and powerful when reduced to 250 by 190. No lifelike or 3D rendering, airbrush, translucent digital glows, sparks, photorealism, fine decorative flecks or fussy details. Use large dark quiet areas as boldly as the light.\nTRACKING. Picture the moment a tracker judges how fresh the trail is. An extreme overhead detail. A single enormous paw print sunk into night-dark slate-blue clay diagonally across the center-left, pointing toward the upper left. Its irregular deep pad and four distinct clawed toe impressions are full of still, luminous blue-green RAINWATER reflecting the sky, with a few sharp icy planes and ochre cut edges. One more small and incomplete dim print escaping through the upper left corner. Scattered around the edges of the track, just two broken strokes of flattened ochre grass. From lower RIGHT enters ONLY a cropped wrapped wrist and the back of one small slender warm wheat-tan human right hand of the hunter. Deliberate graphic anatomy, a black fingerless glove with a single unbleached linen wrap at wrist, index and middle fingertips just touching the lower lip of this huge animal print side by side, other fingers naturally bent, thumb visible. The animal dwarfs her. A hairline pale break on the water directly under the touch. Hard slivers of turquoise sky light on the fingertips, the rest merges into the ground. Suggest this vast darkness with brusque indigo angular strokes; beautiful turquoise, charcoal and two tiny accents of amber. Unsymmetrical, organic, a tracker in the field, never a floating paw logo or stencil. No character or face, no weapon, no animal, no human footprint or bird. NOT a foot on water, not circular ripples. Avoid literal content from the reference.",
+  "saved": "art/cards/tracking.png",
+  "px": [
+    1486,
+    1058
+  ]
+}

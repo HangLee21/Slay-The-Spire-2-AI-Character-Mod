@@ -1,0 +1,18 @@
+{
+  "id": "BUBBLE_BUBBLE",
+  "name": "咕嘟冒泡",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "把倾洒的毒液画成不断鼓起的厚泡，最大那颗的弧面浮出一个转瞬即逝的骷髅倒影。",
+  "alt": "深紫底上，左下方翻倒的瓶口淌出绿液，右侧鼓起带骷髅暗影的大泡，小泡斜向左上飘去。",
+  "refs": [
+    "art/cards/bouncing_flask.png",
+    "art/cards/deadly_poison.png"
+  ],
+  "prompt": "Use case: stylized-concept. Make a single original full bleed landscape oil painting in 25:19 aspect ratio, roughly 1438 by 1094 pixels. References 1 and 2 are paintings from our series for the style of thick brushwork, severe simplification and bold value shapes only. Invent a new scene. No smoke or flying flasks.\nBUBBLE BUBBLE. Crouch at ground level in a midnight-purple pool of spilled poison. From the bottom-left edge the small mouth of an overturned dark bottle, most of its body cropped away, oozes a slick of rich emerald liquid along the very bottom. It is coming to a vicious boil. A huge lopsided turquoise-green bubble is swelling out of the slick to the right of center, taking up more than half the height of the painting. On the film of this one giant bubble, three little dark shapes in the reflections briefly suggest the eye sockets and nose of a sinister skull, simple, ominous, distorted by the curve, no teeth or separate floating skull. A handful of smaller blue-green bubbles of strikingly different sizes bob up and away diagonally toward the upper left, with plenty of inky violet-black space between them. These are fragile hollow membranes, their irregular curves described by only two or three broad, broken strokes of paint apiece, pale mint cream catches above, a poisonous chartreuse on the underside. Keep the bubbles' centers mostly dark. A sliver of lilac bounced light here and there. No sparkle, splatter or fizz particles.\nPainterly and graphic. Stiff bristle marks and thick palette knife ridges in brisk arcs over the dark exposed ground. A small number of brutally simplified flat masses with rough edges. Very legible at 250 x 190. Dark fantasy, no cute faces, no candy, no 3D gloss, no photorealism, no gradients, no busy detailing. No text, numbers, logo, signature, UI, frame, border or panels.",
+  "saved": "art/cards/bubble_bubble.png",
+  "px": [
+    1438,
+    1093
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "C01",
+  "file": "art/review/proof-03/C01.png",
+  "via": "built-in image_gen",
+  "prompt": "Use case: identity-preserving editorial reframe of the provided illustration. Image 1 is the original to edit. Output ONE full bleed painting on exactly the same LANDSCAPE 25:19 canvas, approximately 1440 wide × 1094 tall, matching source aspect. Keep the spinning, twice-dented top hat with red satin band at the same spot on the polished stone floor in the lower right foreground. CRITICAL: reframe ONLY the woman, moving her head DOWN from the top edge into the middle-left of this composition by having her bend further forward in a very graceful deep formal bow. Top of her hair placed 22% down, eyes centered x=39%, y=40% height. The top fifth of the canvas above her head must be filled with the same blue arches of this vaulted arcade. Preserve that very precise small demure smile, eyes quietly closed, chin tucked a little, one hand flat over her heart, relaxed and anatomically natural with graceful delicate fingers. The other arm neatly hidden behind her back. The copper hair is swept to the left. Preserve impressionist dabs of cream flowers, sunlight through the right colonnades, midnight blue shadows, intimate low angle and entire palette. No change in costume. Only adjust pose and framing for ample headroom. Retain the same original adult character, face, orange flower and black bow with two ivory tassels on her own left temple, flowing copper hair, costume and colours. Same painterly anime oil-on-panel quality, decisive thick directional brush strokes, rich cool shadow masses and restrained golden impasto. No UI, borders, letters, watermarks or caption. Quiet space at top is natural painted background continuing to the edges, never a band.",
+  "referenced_image_paths": [
+    "art/cards/C01.png"
+  ]
+}

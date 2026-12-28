@@ -1,0 +1,9 @@
+{
+  "id": "U06",
+  "method": "image_gen",
+  "refs": [
+    "art/review/v032/U06-step.png"
+  ],
+  "prompt": "A precise local correction of the bottom left area of this original oil painting. Keep the entire original at the very same framing, ratio 25:19, 1438 by 1093. The white dragon tail emerging under her skirt at the bottom left is much too thin. Triple the diameter of the visible section in that corner, with a natural outward sweep and broad pearly white overlapping scales, each individually catching the evening light. The tail is not a narrow cord but a solid dragon's tail about the same thickness as one thigh. It emerges at the middle of her lower back, through that existing opening in the skirt, visible portion is its thick beginning, taper off out of sight far beyond the bottom left. Preserve the floral belt, proportions, costume pleats, body, bat wings, wind over grass, intact face, hair, face silhouette and landscape, warm oil brush strokes and purplish shadows. The wing on the RIGHT remains the main focus of this painting. Nothing else changes, no letters, no border.",
+  "saved": "art/cards/U06.png"
+}

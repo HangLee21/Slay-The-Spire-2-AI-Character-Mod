@@ -1,0 +1,29 @@
+{
+  "id": "LEG_SWEEP",
+  "no": "28",
+  "name": "扫腿",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "feedback": "形体动作不太符合人体工学 不过设计很好看",
+  "brief": "把重心放回屈膝的支撑脚和撑地手掌之间，留住白发和金色的扫痕。",
+  "alt": "猎人一脚屈膝踩地，一手撑住地面，另一腿向左贴地扫出，金弧中挑起几根细草。",
+  "refs": [
+    "art/review/第二轮/过程稿/28-扫腿.png"
+  ],
+  "prompt": "Use case: precise-object-edit. A single tiny retouch in Image 1, an existing full-bleed 1439 by 1093 landscape impasto painting. Everything is finished except the small distant bare hand at the extreme UPPER RIGHT margin of the painting (her raised trailing arm beyond the cream wrist wrap). Please paint a graceful natural gesture instead of missing fingers there. Make it read as a relaxed, open human hand in perspective with one short thumb and FOUR fine tapered fingers close together, five digits including the thumb. The longest is the middle finger. Slender, light ocher, soft shade on the edges, tiny and understated. It must still be the same size at that upper-right corner. Match the simple stylized dry brushwork. Preserve absolutely everything else, including the OTHER hand planted on the ground (it is already correct), sweep posture and leg proportions, bare feet, white hair, bird skull, two bone antlers, green-black background, golden ground arc and bits of flying grass. No new content, no repainting of other areas or costume, same crop and same full bleed horizontal layout. No text, no frame.",
+  "prior_prompts": [
+    "Use case: identity-preserve. EDIT Image 1, a single existing full bleed HORIZONTAL 25:19 oil painting of the leg sweep. Keep the beloved design: exactly this low panoramic golden brush crescent skimming dry grass at the bottom, black pine ground, windswept green shapes above left, breaking straw at left, white hair curling overhead like a breaking wave, moss-green hood with ivory skull beak facing left, two small antlers, the same dark costume and color values. Preserve its loose, rough, angular flat planes of impasto.\nRedraw ONLY the anatomy of the woman to make a powerful, physically credible LOW martial arts sweep. Study a wushu front sweep from a low crouch. It must look like she can actually rotate under her own weight. Elevate her masked head, chest and pelvis a little to give her a visible torso and identifiable hip joint. Her hips sit low over a clearly visible planted PIVOT foot at center right, the supporting knee deeply flexed and bent up on the right, shin folding BACK under that knee so the ball of her bare pivot foot is visibly pressed to the ground under her seat. The other leg extends in one unbroken long line from her hip across the picture to the left, straight at the knee, leading with the heel and grazing the gold crescent. Let the bare sweeping foot be a natural SIDE VIEW with heel and toes, ankle slightly flexed, normal size. Wrap both ankles in linen above the bare feet. Make the difference between two legs unmistakable with warm side light on the folded shin. The upper body leans forward over a single firm open palm placed on the ground just in front and to the right of the hips, supporting shoulder nearly over the braced straight arm. Other arm sweeps up behind her to frame right as counterbalance. Two legs TWO feet, two arms only. Keep a clean dark triangle of air beneath the torso, separate the limbs. Athletic adult proportions, kinetic and elegant, no hyperextension. The hunter's face is entirely concealed. No shoes, socks, weapon, lens effect, lettering, border, stamp, or added scenery."
+  ],
+  "prior_refs": [
+    [
+      "art/cards/leg_sweep_v2.png"
+    ]
+  ],
+  "saved": "art/cards/leg_sweep_v3.png",
+  "px": [
+    1439,
+    1093
+  ],
+  "previous": "art/cards/leg_sweep_v2.png",
+  "sha256": "5d02d06d3f851c17a9d0e8ba44b6e8f76b83aa1106afbb064946614695dfcc3f"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "LEG_SWEEP",
+  "name": "扫腿",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "让撑地的掌心当圆心，脚尖和飞起的白发画出一大一小两道弧线。",
+  "alt": "猎人压低身子，单掌撑地向左扫腿，金色弧光卷起几根断草。",
+  "refs": [
+    "art/cards/shadow_step.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Use case: style-transfer. Make ONE original horizontal landscape illustration in our established small card painting series. Full bleed to all four edges, landscape 25:19, 1438 by 1094. Use the supplied paintings for the quality of the paint and character continuity only. Design for a tiny 250 x 190 viewing size. Large blocky shadows, sharp stylized silhouettes cut from fields of directional brushwork. A real loaded broad flat brush, thick raised palette-knife streaks, dry bristle breaks, scratched negative edges like woodcut, two or three rich colors against almost black. Bold brushstrokes can lose whole contours. Very few small accents, almost unfinished in the shadows. No text, borders, UI, frames, typography, logos, signatures or symbols. No photographic anatomy, 3D, airbrush, photorealism, digital glows, clutter, sparkles, particle effects or smooth generic fantasy art.\nLEG SWEEP. Drastic fast rotational movement, a violent brush-painted arc, like a dancer spinning so low she skims the ground. Ref 1 is the character, ref 2 the ferocity and broken edges of the brush; do not borrow their poses. A bold high oblique view looking DOWN at the hunter's TURNING BACK and shoulder. Her planted hand at center-right is the pivot. She is swinging around this pivot in the split second when the striking leg is HORIZONTAL, extended like the hand of a clock, cutting clean from right to LEFT across the lower half of the picture. That leg and its small, pointed, bare foot seen from the top, perfectly in profile with the instep in line with the shin. No foreshortened foot, no sole visible. One knee tucked tight under the body. Head and shoulders very low and hunched at right, pale beak turned sharply to the left inside the turn. The ragged green cape and white hair are flung upward and to the RIGHT by the speed, a second counter-curve. Her reaching arm merges with the dark cape. Weight off her hips. No sitting splits, no upright torso, no kick at the viewer, no weapons.\nThe dominant shape is ONE broad corn-yellow ochre slash of paint from the sweeping heel, a fierce imperfect open crescent curling through the whole lower foreground like a brush dragged through dust, ragged and thick at the leading edge and snapping to a thin dry end. Severe dark bottle-green ground, a wedge of broken jade paint gouged into the upper left; quiet dark air around the arc. A few flung broken reeds. Make it alive, flat, nearly a silhouette; the figure locked inside the circle of the kick, room at edges. Keep every important shape 8% in from the image edges.\nThe adult lean woman huntress: very dark ragged moss-green hood and short cloak, a long sharp ivory bird-skull mask fitting under the hood over her eyes and nose and two short swept-back forked antlers, a cut of white windblown hair. Human face lost in black shadow completely. No smile. Matte near-black loose pants and a few old ivory linen wraps on the forearms and shins only. Any skin glimpsed is a small flat shape of honey wheat tan. All visible feet are BARE in dark silhouette and in natural proportion; absolutely no footwear.\n",
+  "saved": "art/cards/leg_sweep_v2.png",
+  "px": [
+    1439,
+    1093
+  ],
+  "previous": "art/cards/leg_sweep.png"
+}

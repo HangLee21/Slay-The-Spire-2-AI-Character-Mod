@@ -1,0 +1,91 @@
+[
+  {
+    "id": "select-shy",
+    "file": "art/world/select-shy.png",
+    "caption": "她收住笑，垂眼看向手里的怀表。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/world/select-shy.png",
+        "prompt": "Use case: precise-object-edit. Image 1 is the existing finished oil painting to EDIT. Make a minimal local change for a consecutive expression frame of this same character selection screen. EXACT 16:9 widescreen canvas of image 1, 1671 × 941 pixels. Locked camera and registration. Only change the expression on the adult lady's face. She turns shy and outwardly cool. Lower her upper eyelids slightly and move both amber irises toward the LOWER LEFT OF THE SCREEN to look at the open pocket watch in her own hand. Eyes still visibly OPEN. Let the inviting smile fade into a restrained, level, closed mouth with the corners relaxed. Add a subtle warm rose blush at the top of her visible ear under the black bow, the gentlest hint of blush across her cheeks. No tears, no frown. Preserve the precise tilt of her head, face outline, flower hair clip, flowing locks, posture and both arms. Keep all props, the open watch and fingers, teacup, saucer, white blossoms, chair, arches and sunset completely still in the exact same position and scale. Preserve all unmentioned pixels of image 1, its luminous oil brushwork, colors, fine edges and light. Absolutely no reframing, crop, zoom, head movement, camera shift, new decorations, writing, watermark or UI. Leave the entire dark space on the left untouched.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/hero.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "select-blink",
+    "file": "art/world/select-blink.png",
+    "caption": "她轻轻眨眼，举着怀表的手纹丝不动。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/world/select-blink.png",
+        "prompt": "Use case: precise-object-edit. Image 1 is the existing finished oil painting to EDIT. Make a minimal local change for a consecutive expression frame of this same character selection screen. EXACT 16:9 widescreen canvas of image 1, 1671 × 941 pixels. Locked camera and registration. Edit ONLY the two eyes. At this exact instant of a natural brief blink both eyes of the lady are completely CLOSED. Draw the delicate dark lash lines of her fully closed lids in gentle relaxed curves. Leave eyebrows, cheek blush, the same tiny closed-mouth smile, exact position and tilt, bangs and every other detail untouched. No visible iris, pupil or white of the eyes. The clock, open gold pocket watch, teacup and every other object must remain precisely fixed as in image 1. Preserve all unmentioned pixels of image 1, its luminous oil brushwork, colors, fine edges and light. Absolutely no reframing, crop, zoom, head movement, camera shift, new decorations, writing, watermark or UI. Leave the entire dark space on the left untouched.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/hero.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "select-fan",
+    "file": "art/world/select-fan.png",
+    "caption": "她匆匆举扇挡住下半张脸，眼神躲向一边，耳尖已经红了。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/review/stage/select-fan-first.png",
+        "prompt": "Use case: precise-object-edit. Image 1 is the existing finished oil painting to EDIT. Make a minimal local change for a consecutive expression frame of this same character selection screen. EXACT 16:9 widescreen canvas of image 1, 1671 × 941 pixels. Locked camera and registration. The edit applies to the WIDE image 1 ONLY. Image 2 is a prop reference for the folding fan and blush only. Do not adopt the close-up, framing or head angle from image 2. \nThe woman's own LEFT hand, previously hidden behind her back at SCREEN RIGHT, now shyly lifts one open black folding fan in front of her lips from screen right. Repose only that one arm, ivory puff sleeve and fitted cross-laced cuff into a natural bend, connected to her existing shoulder and coming forward in front of her long hair. The elbow stays close to her side at screen right. Her slim bare fingers grip the brass pivot below and to the right of her chin. Preserve her other arm and the watch EXACTLY. Two arms and two hands total.\nThe fan has a narrow scalloped gold edge, black pleated face, radiating persimmon-orange petal design. Angle its arc from just below her exposed eyes, covering the lower half of her face from her nose down. Its left edge must stay well clear of the raised pocket watch. Amber eyes still open but glancing shyly aside to screen left, visible ear under her black ribbon flushed coral red, a soft blush on her cheeks. Keep the entire orange flower hairclip exactly in place. Body, head and hair stationary. Keep the open watch, watch hand, chain, empty chair, steaming teacup, saucer, white blossoms, dark left field and background pixel-aligned with image 1. Preserve all unmentioned pixels of image 1, its luminous oil brushwork, colors, fine edges and light. Absolutely no reframing, crop, zoom, head movement, camera shift, new decorations, writing, watermark or UI. Leave the entire dark space on the left untouched.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/hero.png",
+          "art/cards/U31.png"
+        ]
+      },
+      {
+        "saved": "art/world/select-fan.png",
+        "prompt": "Use case: precise-object-edit. Keep this EXACT wide 16:9, 1670 × 941 oil painting of the lady behind her fan, with everything frozen in place except the two pupils and the color of her ear. She has been caught looking and shyly averts her gaze. Move ONLY BOTH amber irises and pupils distinctly to the LEFT of their eye openings, towards the pocket watch on the LEFT of the picture, so she is no longer looking at the viewer. Eyes remain open, both looking sideways to the left. Gently deepen the warm coral blush on the little exposed ear just below the black ribbon. Keep all other details, head angle, exact eye positions, cheeks, eyelids, hands, watch and chain, fan, trim, body, cup, clock tower and garden perfectly aligned with this image. No zoom, crop, change of scale or camera shift. Preserve original paint texture, colors and the dark space on left, no lettering, graphics or other additions.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/review/stage/select-fan-first.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "select-sip",
+    "file": "art/world/select-sip.png",
+    "caption": "她还举着怀表，另一只手已把花瓷杯送到唇边，桌上留着空碟。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/world/select-sip.png",
+        "prompt": "Use case: precise-object-edit. Image 1 is the existing finished oil painting to EDIT. Make a minimal local change for a consecutive expression frame of this same character selection screen. EXACT 16:9 widescreen canvas of image 1, 1671 × 941 pixels. Locked camera and registration. There is ONE porcelain TEACUP in the lower right. Move that same white teacup with the persimmon flower painted on its side, thin brass lip and gold loop handle from the table to just in front of her mouth, retaining its size. Her own LEFT arm formerly behind her back on screen RIGHT now bends forward to lift that cup to her lips. Render that one white sleeve and slim fitted crisscross cuff, elbow relaxed at her side, forearm coming up to her face, wrist and graceful bare fingers around the cup handle at screen right. A natural small sip from a single fragile cup, lip of cup resting lightly on her mouth, below her nose. She blushes and avoids meeting our eyes, both amber eyes still open, lowered a little and glancing gently off to screen RIGHT past the rim. Her hair and face stay in the exact same place. \nThe tabletop in the lower right MUST show only the EMPTY matching round white and gold saucer in its original place beside the unchanged white orange blossom. Remove the vapor from the table. Render no second cup or cup-shaped reflection. Keep TWO arms total. Her right arm holding the open brass pocket watch and chain, to the left of her face, is completely UNCHANGED. Preserve her head, hair ornament, chair and the entire winter background, exact proportions and alignment. Preserve all unmentioned pixels of image 1, its luminous oil brushwork, colors, fine edges and light. Absolutely no reframing, crop, zoom, head movement, camera shift, new decorations, writing, watermark or UI. Leave the entire dark space on the left untouched.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/hero.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "select-listen",
+    "file": "art/world/select-listen.png",
+    "caption": "她躲在扇后悄悄笑了一下，眼睛弯成两道月牙。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/world/select-listen.png",
+        "prompt": "Use case: precise-object-edit. Image 1 is the existing finished oil painting to EDIT. Make a minimal local change for a consecutive expression frame of this same character selection screen. EXACT 16:9 widescreen canvas of image 1, 1671 × 941 pixels. Locked camera and registration. Change ONLY the expression of the two open eyes behind the raised fan. She has just heard a sweet remark and is hiding a quiet little smile behind the fan. Both eyes gently CLOSED in smiling crescents, two soft, slightly upward-arched dark lash curves with no visible irises. Keep the relaxed brows and warm blush. Her mouth remains completely concealed. Do not shift any other detail, especially the raised black fan, its golden outline and orange design, her hair, the hand holding the watch, the steaming teacup and flower. Everything except those two tiny eyelids should be the same frame. Preserve all unmentioned pixels of image 1, its luminous oil brushwork, colors, fine edges and light. Absolutely no reframing, crop, zoom, head movement, camera shift, new decorations, writing, watermark or UI. Leave the entire dark space on the left untouched.",
+        "transparent_background": false,
+        "referenced_image_paths": [
+          "art/world/select-fan.png"
+        ]
+      }
+    ]
+  }
+]

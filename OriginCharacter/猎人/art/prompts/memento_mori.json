@@ -1,0 +1,18 @@
+{
+  "id": "MEMENTO_MORI",
+  "name": "铭记死亡",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "让濒死的食人花结出颅骨状的枯蒴果，穿过花颈的吹箭点出致命一击。",
+  "refs": [
+    "art/cards/neutralize.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "A new standalone full bleed HORIZONTAL illustration. Landscape 25:19 (1438 by 1093). Only borrow the two attached paintings' handling of thick oil and their clarity. Create a different subject, palette and composition. \n\"Memento mori\" as an eerie botanical vanitas, at the precise instant the last petal is lost. A single dying poppy monster fills the left two thirds of the canvas, head drooping on one thin crooked dark stem. It turns three quarters toward us. Its exposed pale dried seedpod is uncannily shaped like a small weathered, desiccated skull with two deep socket-shaped hollows. Brown thorn-like sepals at its base hook like the teeth of a carnivorous flower. A long, slender golden blowdart, with small black fletching at its right end, flies diagonally from the upper right and has just pierced the neck immediately beneath the seedpod: the needle point protrudes cleanly on the left. A last dislodged vermilion poppy petal tumbles away in the space at lower right, mirroring a few remaining torn folds of dark carmine on the far side of the seedpod. Breathtaking stillness, a simple emblem of precision and mortality. No hands or characters. \nBackground only broad strokes of soft ashy lilac and dusty lavender, darkening to bruised violet at the foot. Strong silhouetted crimson against that quiet pale background. Aged parchment and soft ochre on the skull, deep plum cavities, a single high stroke of creamy yellow on the dart. Block in the shapes with a flat stiff hog-bristle brush, scuffed edges and short impasto knife ridges in the highlights, large graphic painterly strokes in the shadows. Spare, grave, tactile, forceful even at thumbnail scale. No gore, no blood, no miscellaneous props, no landscape, no lettering, no framing, no signature, no glow or glitter, no digital FX.",
+  "alt": "黑羽金杆的吹箭斜穿骷髅花的细茎，一瓣深红的花瓣飘落在浅紫色背景里。",
+  "saved": "art/cards/memento_mori.png",
+  "px": [
+    1439,
+    1093
+  ]
+}

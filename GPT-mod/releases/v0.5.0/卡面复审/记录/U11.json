@@ -1,0 +1,10 @@
+{
+  "id": "U11",
+  "prompt": "Revise the FIRST artwork, a user-provided original illustration of the white dragon lady Liubai for her card deck. One finished landscape full-bleed painting, exactly the first image’s wide 25:19 aspect, no border, text, symbols, logos, marks, or split views. Preserve its handmade oil painting language and visual simplicity. Broad confident directional bristle strokes and solid planes of broken color, soft lavender-violet shadows, pearl-white and buttery warm light, strong silhouette at tiny card size. Only a few crisp edges at focus. No glossy digital polish, noise filter, busy sparkles or hard black outlines. Fix only the geometry interaction of the ivory horn with the curtain in this charming peekaboo scene. Preserve the cheerful smiling crescent eyes, hair, face, doorway, pink drapery and established painterly feeling. The two short ivory RIDGED horns grow as a matching pair from the same level of her crown; the one nearer the pink curtain at left must be just as upright as the other with a slight outward and backward curl. Its tip slips UNDER the curtain hem, tenting the fabric above the horn, showing a little contact shadow as the hem rests naturally on the horn. The fabric should fall from that single lifted point with soft weighted folds and clear continuous edge. No horn piercing fabric, no kink, no floating cloth, no extra horn. Reference 2 for proper paired horns. Keep both arms hidden behind doorframe. Additional images are ONLY reference for the identity, costume or brushwork as specified. Do not copy their scene or layout.",
+  "paths": [
+    "../../GPT-mod/art/cards/U11.png",
+    "../../GPT-mod/art/cards/U17.png"
+  ],
+  "label": "U11",
+  "source": "exec-39261d42-30e5-4c47-b6c3-d96c69a1f4c3.png"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "PRECISE_CUT",
+  "name": "精确切击",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "一线刀光平分青铜兽面，连正中的金钉也分成两半，切面不留碎屑。",
+  "alt": "一道斜向的白色刀光经过青铜虎面正中的金钉，将面具整齐地切成两片。",
+  "refs": [
+    "art/cards/pinpoint_v2.png",
+    "art/cards/blade_of_ink.png"
+  ],
+  "prompt": "Create one original full-bleed landscape illustration for a small fantasy card, aspect ratio 25:19 (approximately 4:3 horizontal). Paint edge to edge. The supplied images are our own paintings and serve as medium and design references. Make an entirely new composition.\n\nA precise cut. A bold, almost emblematic close-up of one EMPTY, inanimate oxidized bronze war mask in the shape of a snarling jade-green tiger, floating in air. The mask is viewed straight on, with dark hollow eye slits, angular cheek planes, two short brass fangs and ONE prominent round gold rivet at the bridge of its nose. It has just been cleaved clean through by an impossibly fine slash. A perfectly straight diagonal of ivory-white blade light rakes across the entire painting from LOWER LEFT to UPPER RIGHT. That line passes exactly through the center of the golden stud, bisecting both the stud and the mask in one stroke. The two matching pieces of the SAME mask have opened slightly apart along this razor-straight cut; a sliver of bright background and crisp golden cross-section show between the two cut edges. This is the crucial image: one mask, two perfectly cut sections, single utterly clean incision. No cracks, no other cuts, no chips, no debris. Keep the whole outer contour of the mask legible in a frontal, tightly framed view. The beast mask has dark viridian and peacock-green patina and sparse aged gold accents. Backdrop is beautiful luminous pale blue-green celadon with cool turquoise shadow strokes creeping in at corners. Image one only for the clarity and metal handling, image two for the painterly simplicity of a light ground. No coins, darts, weapons in view, ribbons, faces behind the mask, humans or animals. The tiger is a stylized sculpted metal object.\n\nArt direction: an actual thick oil painting with tactile ridges and sharp loaded palette-knife cuts, scumbled bristle marks and planes of opaque color built to describe form. Simplify with confidence: a few large connected shapes, fierce silhouette, dark quiet passages between the lights, deliberate edge variation. Make this legible at 250 by 190 pixels. Keep the crucial forms clear of the outermost 10 percent. No glossy digital rendering, photo realism, anime, 3D, VFX bloom, confetti, particle noise or dense filigree. No writing, signature, typography, frame, border, UI or collage. Only the painting.",
+  "saved": "art/cards/precise_cut.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "no": "83",
+  "sha256": "3f7cac603cf1264ec949091cafdcfc5785bf9e03e3b834f35684468281842713"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "SURVIVOR",
+  "name": "生存者",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "保留举拳的剪影和青蓝色。把腕后的放射线变成破水的浪尖。",
+  "refs": [
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Use case: new interpretation of a motif, via the oil handling of our paintings. One HORIZONTAL 25:19 full bleed painted image. Never include text, icons, signature, borders, card frame or typography.\nRef 1 provides ONLY the way the brush moves. The subject of that picture doesn't belong in the new scene. Use the confident, broken strokes of actual expressive oil painting: hard flat planes, scumbled lost edges, thick impasto deposited in long decisive strikes on dark underpaint. Leave quiet areas fairly bare. Use abstraction to convey motion. Let the strokes have different sizes, directions and pressures. No clean digital outlines, no plastic, no uniform canvas grain, no particle effects. Read the whole silhouette at the size of a postage stamp.\nSURVIVOR. The single image of a person who refuses to drown. From water level, we see ONLY one powerful, tight, raised human fist on a diagonally rising forearm that has just broken through the surface of deep blue water. No people or objects in the background. This is almost an emblem, cut out of light and paint.\nMake the fist palpable: the left fist of a dark brown skinned adult woman hunter, palm toward the viewer slightly turned, four naturally clenched fingers with the four knuckles stepping DOWN to the little finger. Her thumb LOCKS ACROSS the first two folded fingers; a clear crease under it. A worn ivory linen fighting wrap around the base of the hand, wrist and knuckles, brown finger joints exposed. One short torn strip of wet linen snapping off the outside of her wrist. Keep the anatomy natural. Her forearm punches up on a diagonal from just left of bottom center to a fist just RIGHT of center. The solid fist is near halfway across the image in size. Keep generous air above the knuckles. \nThe silhouette of spray from the surface is a broken crown of PALE AQUAMARINE oil behind that hand. Make the water with three or four huge ripping upward mint-green and turquoise wedges whipped to either side of the fist, broad thick scraping marks with a few big, elongated flying drops broken off the tips. Close to us a short black rolling ridge of a wave wraps round the forearm across the bottom quarter. The almost-black ink hand, warm glints of brown and great chalk planes of the top knuckles jump out against this bright, cold shape. A bold asymmetrical diagonal. Push light grey-green against ultramarine. The rest is an expansive, quiet cobalt blue-black ground. No lightning bolts, weather effects, horizon or shore. No glossy water FX, no photorealism. Feel how HEAVY water is, feel it give way. A raw, unusual, limited-palette oil sketch with the urgency and economy of the sample. No creature, no weapon, no other hand or body.",
+  "saved": "art/cards/survivor.png",
+  "px": [
+    1438,
+    1093
+  ]
+}

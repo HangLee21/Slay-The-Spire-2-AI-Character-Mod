@@ -1,0 +1,18 @@
+{
+  "id": "PREPARED",
+  "name": "早有准备",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "猎人掀开斗篷，手指已经从腰间暗袋拈出了留作后手的解药。",
+  "alt": "缠着亚麻布的手从画面左上伸向皮囊，拇指和食指捏住碧绿色圆瓶的瓶口，背后露出匕首柄上的铜环。",
+  "refs": [
+    "art/cards/tools_of_the_trade.png",
+    "art/cards/footwork.png"
+  ],
+  "prompt": "Use case: illustration-story. One new, original, static hand-painted dark fantasy illustration. Entire landscape canvas 25:19 (around 1438 x 1094), full bleed. The supplied paintings are our references ONLY for brushwork and shape language. Invent this entirely new composition.\nThe secret reserve. In an extreme close crop from the side, a huntress is already snatching a round turquoise glass vial of antidote by its short corked neck from a small open saddle-brown leather pouch worn on her belt. Freeze it halfway out. The fat round glowing-color body of the flask catches a single mint-white crescent of reflected light at the exact center; half the dark leather lip of the pouch still cups it. One and only one slender, warm light-ochre hand enters from upper left, loose frayed ivory linen wrapping her wrist back into the upper left corner. The thumb presses the front of the bottleneck against a curled index behind, the other fingers curl loosely away in shadow. Natural anatomy, a clean and highly simplified gesture. Dark green cape lifted by movement at right, one small brass ring end of a spare sheathed knife peeking from the belt behind, dark hip exits frame lower right. No head, no full figure, no tabletop. Deep aubergine-black void behind the moving hand, swept with a single long raspberry-purple dry stroke behind the bottle. Poised, quick, secretive. A taut rising diagonal from the pouch at lower right through the one sharp turquoise flask to the wrist. Keep the few forms extremely bold, do not ornament the leather or the plain little bottle.\nMatch the physical mark-making of the references. Broad loaded flat hog-bristle strokes, torn drybrush edges allowing black underpaint to breathe, scraped thick palette-knife ridges on just the lights. Fierce loose brush economy, massive simple flat silhouettes and negative space, a very few decisive bright marks. Strong read at 250 x 190 pixels. Leave some edges lost to the dark. No tiny details, gold dust, glowing particles, airbrush, graphic outlines, smooth digital shading, 3D or realism. One borderless artwork. Absolutely no text, numerals, signature, markings, symbols, icons, arrows, charts, panels, game interface, decorative framing or corners.",
+  "saved": "art/cards/prepared.png",
+  "px": [
+    1454,
+    1082
+  ]
+}

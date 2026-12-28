@@ -1,0 +1,83 @@
+// Minimal stand-ins for the room and card data. All Godot nodes, calls,
+// transforms, animations, Variant conversions and scripts are native.
+global using System;
+global using System.Collections.Generic;
+global using System.Threading.Tasks;
+global using Liubai;
+global using MegaCrit.Sts2.Core.Entities.Cards;
+global using MegaCrit.Sts2.Core.Entities.Creatures;
+global using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+global using MegaCrit.Sts2.Core.Nodes.Combat;
+global using MegaCrit.Sts2.Core.Nodes.Rooms;
+global using MegaCrit.Sts2.Core.Rooms;
+global using MegaCrit.Sts2.Core.ValueProps;
+using Godot;
+
+namespace MegaCrit.Sts2.Core.Entities.Cards {
+    public class CardModel { }
+    public record CardPlay(Player Player, CardModel Card);
+}
+namespace MegaCrit.Sts2.Core.Entities.Creatures {
+    public class Creature { public Player? Player; public bool IsEnemy => Player is null; }
+    public record DamageResult(Creature Receiver, int TotalDamage, int UnblockedDamage,
+        bool WasFullyBlocked, bool WasTargetKilled);
+}
+namespace MegaCrit.Sts2.Core.GameActions.Multiplayer { public class PlayerChoiceContext { } }
+namespace MegaCrit.Sts2.Core.Helpers { public static class NonInteractiveMode { public static bool IsActive; } }
+namespace MegaCrit.Sts2.Core.Nodes {
+    public static class NGame { public static bool IsMainThread() => OS.GetThreadCallerId() == OS.GetMainThreadId(); }
+}
+namespace MegaCrit.Sts2.Core.Rooms { public enum CombatRoomMode { Inactive,ActiveCombat } }
+namespace MegaCrit.Sts2.Core.ValueProps { public enum ValueProp { Move } }
+namespace MegaCrit.Sts2.Core.Nodes.Combat {
+    public partial class NCreatureVisuals : Node2D {
+        public Marker2D VfxSpawnPosition { get; } = new() { Position=new Vector2(17,-96) };
+        public NCreatureVisuals() => AddChild(VfxSpawnPosition);
+    }
+    public partial class Actor : Node2D {
+        public NCreatureVisuals Visuals { get; } = new();
+        public Vector2 VfxSpawnPosition => Visuals.VfxSpawnPosition.GlobalPosition;
+        public Actor() => AddChild(Visuals);
+    }
+}
+namespace MegaCrit.Sts2.Core.Nodes.Rooms {
+    public partial class NCombatRoom : Node2D {
+        public static NCombatRoom? Instance { get; set; }
+        public CombatRoomMode Mode = CombatRoomMode.ActiveCombat;
+        public Control CombatVfxContainer { get; } = new();
+        public Dictionary<Creature,Actor> Units { get; } = new();
+        public Actor GetCreatureNode(Creature target) => Units[target];
+        public Actor GetCreatureNodeIncludingDying(Creature target) => Units[target];
+        public Actor Add(Creature creature, Vector2 position) {
+            var actor = new Actor { Position=position };
+            Units.Add(creature,actor);
+            return actor;
+        }
+    }
+}
+namespace Liubai {
+    public sealed class LiuBai { }
+    public sealed class Player {
+        public Creature Creature { get; } = new();
+        public LiuBai Character { get; } = new();
+        public Player() => Creature.Player=this;
+    }
+    public sealed class InkCard(string code,Player owner,bool plus) : CardModel {
+        public string Code { get; }=code;
+        public Player Owner { get; }=owner;
+        public bool IsUpgraded { get; }=plus;
+    }
+    internal record Beat(int Open,int Answer);
+    public abstract class Hooks {
+        public abstract Task AfterDamageGiven(PlayerChoiceContext context,Creature? from,DamageResult result,
+            ValueProp props, Creature target, CardModel? source);
+    }
+    public sealed partial class InkHooks : Hooks {
+        static partial void CueCard(CardPlay play, Beat beat);
+        internal static void Begin(CardPlay play,Beat beat) => CueCard(play,beat);
+    }
+    internal static class Art {
+        internal static Texture2D Texture(string key) =>
+            GD.Load<Texture2D>("res://Liubai/art/"+key+".png") ?? throw new Exception("No texture "+key);
+    }
+}

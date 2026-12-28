@@ -1,0 +1,11 @@
+{
+  "id": "R24",
+  "prompt": "One finished full-bleed landscape illustration for Liubai's original deck, same wide 25:19 format. Hand-painted anime oil illustration faithful to this deck, bold directional bristle marks, pearl whites, restrained lavender shadows and luminous honey highlights. Strong negative space and simple dramatic shapes that read when tiny. Absolutely no captions, border, frame, lettering, watermark, collage, glossy 3D render or noisy sparks. Make one precise local anatomy fix to image ONE. Keep this beautiful face, violet eyes, tiny pursed mouth, pose, lighting and whole cloud-dragon unchanged. Her two ivory horns are both on the same side of her head. MOVE ONLY THE SECOND HORN to the opposite temple. Leave the near horn above the knot at far left as it is. REMOVE the horn directly next to it that currently points toward the left edge of the image. Replace its base with flowing silver hair. Put the second matching, foreshortened ivory horn on the OTHER, far side of the skull, above her rightmost eye, emerging from the crown to the RIGHT of the centered curled strand of hair. Its tip curves UP AND TO THE RIGHT. Two well separated symmetrical horns framing the curled lock, wide area of silver hair in between. They should sit as far apart as in image 2. Preserve all the brushwork and all other details of image 1 exactly, in particular don't change the face or the little cloud creature.",
+  "paths": [
+    "../改稿/R24.png",
+    "../改稿/C15.png",
+    "../../GPT-mod/reference/gpt.png"
+  ],
+  "label": "R24b",
+  "source": "exec-4538be57-44f2-4be9-a17f-3c7abd2bc7a7.png"
+}

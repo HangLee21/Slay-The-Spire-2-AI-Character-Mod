@@ -1,0 +1,9 @@
+{
+  "id": "Folly",
+  "method": "image_gen",
+  "refs": [
+    "art/ailments/Folly.png"
+  ],
+  "prompt": "Please return this exact hand-painted illustration preserving every detail except the height of her two pointed ears. Make the ears sit just a bit HIGHER than they do in the given original. Lift BOTH ears by about TWO THIRDS OF AN EAR'S THICKNESS including their entire pinna, tips and base. Their attachment points belong at the height of the eyes hidden by the velvet hat. Aim for the ear tips halfway between the CENTER of the white knot (high point) and the TOP WHITE PEARL under it (low point). The left ear tip should appear aligned with the little triangle of gold trim just above its old location under the red fabric. The ear on the viewer's right extends from directly BEHIND and under the white flower's lowermost petal with the small red thread knot overlapping its root; the two white pearls hang free BELOW her new ear. Tips just slightly higher than their roots, like the original. The underside of either ear disappears behind the lower edge of the brim, well above the mouth. Paint silver hair where the ears used to be. There should only be one pair of pointed ears. Preserve her exact closed-off eyes hidden by the hat, shy smile and tiny fang, cheek sweat drop, neat chin, the bell edges, the white horns and wings, colors, theatrical setting and puppet. No repaint besides the ears. Keep painterly oil brushwork, crisp thick highlights and clean large shadow masses. Same dimensions 1438 by 1093, 25:19 landscape. No text or graphic additions.",
+  "source": "exec-63e8115d-2dfe-4e32-bdea-420f44bc772a.png"
+}

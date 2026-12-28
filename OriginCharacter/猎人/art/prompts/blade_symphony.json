@@ -1,0 +1,18 @@
+{
+  "id": "BLADE_SYMPHONY",
+  "name": "刀刃交响曲",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "同伴们一齐举刀，三柄刀从远到近依次抬高，像同一句乐声渐次增强。",
+  "refs": [
+    "art/cards/deflect.png",
+    "art/cards/grand_finale.png"
+  ],
+  "prompt": "Use case: stylized-concept. Create a new standalone full-bleed horizontal dark fantasy impasto painting called Blade Symphony. Wide aspect 25:19, approximately 1438x1094. Take only the extremely bold paint handling and elegant simplicity from the two supplied paintings. Invent a NEW camera angle and composition.\nLooking up from within a band of three allies as they raise their knives in unison, like a rising musical chord. Only THREE cropped forearms, THREE fists, THREE short daggers against a vast saffron-gold sky. No heads, no bodies. Dynamic extreme forced perspective. From far away at lower left to VERY CLOSE on the right, each dagger rises higher and bigger than its neighbor, all three bodies of the knives tilt slightly toward the upper left, with a little variation, each silhouetted separately against the dazzling gold. Broad, arresting upward movement. Far left, a small fist in a dark bronze plated gauntlet thrusts up a stout dagger. In the middle, a medium size indigo-gloved fist with a purple cuff thrusts up a slim straight dagger. Dominant foreground on RIGHT, the huntress's tightly clenched fist and wrist bound in rough strips of cream linen, little hints of warm tan skin, green cloth tail whipping back, grip one large curved, leaf-shaped fighting knife. The fists are solid, coiled shapes like the grip in the first reference. Chunky, simple knife guards, blue-black steel with one deliciously thick swipe of lemon ivory along each cutting edge.\nAgainst the clear glowing field of cadmium yellow and rich amber, a pair of very long, white-gold vibrating bow strokes leap up and across all three dark blades in a single lyrical gesture like the resonance of struck metal. Sweeping UP toward the right, tying the blades together. An exhilarating note of accord between three very different fighters. No literal musical notation, no instruments, no arrows, no flying objects, no scenery. Strong silhouettes substantially simplified to big shapes for perfect readability at a thumbnail. Flat forceful masses of real thick opaque paint, economical strokes from a stiff flat bristle brush and palette knife, broken edges, deep dark shadows. Avoid any filigree, realism, digital effects, glows on the weapons, particles, sparkles. No typography, symbols, logos, UI, borders, frames, panels or watermark.",
+  "saved": "art/cards/blade_symphony.png",
+  "alt": "金黄天幕下，铜甲、紫袖和亚麻布缠臂的三只手一同举起短刀，浅金弧线沿刀尖上扬。",
+  "px": [
+    1438,
+    1094
+  ]
+}

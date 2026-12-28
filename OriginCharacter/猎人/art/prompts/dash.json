@@ -1,0 +1,18 @@
+{
+  "id": "DASH",
+  "name": "冲刺",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "从地面仰看赤足发力，让斜切的黄绿笔触与向后迸出的碎石带出起跑的爆发力。",
+  "alt": "猎人的前脚掌抵住石沿，脚跟抬起，亚麻布条向左飘出，三块碎石落在明黄的斜线中。",
+  "refs": [
+    "art/cards/footwork.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Paint the explosive push-off of a sprinter, a new dark-fantasy illustration. The first reference informs the character's costume and simplified bare foot shape, the second shows the rugged brush force I want. Use a wholly different action and layout from both. Ground-level crop of ONLY the two lower legs of the same adult huntress, already hurtling towards the upper RIGHT. Her near leg forms a powerful diagonal from the top right down to the left of center. Its one warm light wheat-toned bare foot in simple SIDE VIEW points right, heel HIGH, toes driving forcefully off a jagged dark slate ledge near lower center. A pale linen wrap around the shin ends well ABOVE the ankle, a loose end whipping back left. Farther away, the second, much smaller, shadowed bare foot is already swinging forward and up at the right, connected to the other bent dark trouser leg entering frame from the top. The feet are simple, natural and graphic, without fine detail. A sliver of torn dark green cloak above. Emphasize the force of takeoff by three chunky angular black slate chips kicked backward into a harsh wedge of sulfur yellow paint tearing down to the lower left from the point of contact. The brightest accents are the thick yellow paint on the breaking ledge. Two or three forceful slanting brush marks only. Large near-black petrol-green void. Sharp, weighty and kinetic. No water, no ripples, no circular arcs, no spectral figure, no upper body, no soldiers, no shoes, no boots, no socks, no bandages covering feet.\nStandalone original hand-painted dark fantasy card illustration, landscape aspect 25:19, 1438 x 1094, one uninterrupted full-bleed canvas. Match the supplied works' physical oil paint, their bold flat shape design and emotional restraint. Broad flat stiff brush, dry scumbled pigment exposing dark ground, a few thick knife-loaded impasto cuts, expressive unfinished contours, big unlit areas. Minimal and stylized, dramatic graphic read even 250px wide. No realism, fine surface detail, digital polish, smooth shading, airbrush gradients, glow, glitter, confetti, frame, text, logo, UI, numbers, signature or panels.",
+  "saved": "art/cards/dash.png",
+  "px": [
+    1486,
+    1058
+  ]
+}

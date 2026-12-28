@@ -1,0 +1,112 @@
+[
+  {
+    "id": "R08",
+    "file": "art/icons/R08.png",
+    "caption": "发条鸟在青釉铜钟上挺胸啼鸣。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/icons/R08.png",
+        "prompt": "Use case: style-transfer. Adapt our painting into ONE unique miniature game status icon, ISOLATED ON GENUINE TRANSPARENT ALPHA. Square 1:1. Image 1 is our existing icon's chunky oil texture, strong edge, scale, square canvas, palette and transparent background reference only. No pocket watch, dial, watch loop or clock hands. Image 2 is the subject reference. MORNING BELL. The little wind-up robin from image 2 perched proudly on top of ONE bright gold-bronze bell. Draw the entire compact flared bell with its dark lip and round clapper in the lower half, a vivid turquoise enamel accent on its rim. In the upper half, a tiny chubby orange-red bird with one large round black eye, two layered midnight blue metal wings edged in gilt, head tilted up towards the LEFT, beak open wide singing, and the bold double-loop winding key protruding from its back. The bird grips the top of the bell, forming ONE combined silhouette. Compress legs. No glass dome or building, no music notes or sparkles. A single compact recognizable motif, centered, completely inside the square with 7 percent transparent breathing room on all sides. Simplify to large rich light planes and strong inky shadow shapes so the silhouette reads vividly at 48 pixels. Chunky alla prima oil illustration. Firm dark painted contour with narrow warm ivory rim light and a few sharp metallic highlights. Bold directional bristle strokes like image 1, no photorealism, no glossy 3D. Clean transparent cutout; no floor or backdrop, no glow outside the object, no cast shadow, no rays, no lettering, no extra marks, no text, no numbers, no base plate, no border, no sticker outline, no square or circular UI frame.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png",
+          "art/cards/R08.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R22",
+    "file": "art/icons/R22.png",
+    "caption": "橙花黑结缀在描金半面具上，酒红缎带随舞步飘起。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/icons/R22.png",
+        "prompt": "Use case: style-transfer. Adapt our painting into ONE unique miniature game status icon, ISOLATED ON GENUINE TRANSPARENT ALPHA. Square 1:1. Image 1 is our existing icon's chunky oil texture, strong edge, scale, square canvas, palette and transparent background reference only. No pocket watch, dial, watch loop or clock hands. Image 2 is the subject reference. THE SILENT BALL. Image 2 gives the palette, Lady Claude's black bow and the signature copper-orange flower ONLY. No woman or background. A single original Venetian ballroom half mask at a jaunty diagonal, tilted up to the right. Lustrous midnight blue-black lacquer, with a thick gilt edge, gently winged corners and two very large almond-shaped genuinely transparent eye openings with gold rims. A single bold copper-orange sunburst flower brooch pinned to a black silk bow at its high RIGHT corner as in image 2. Two short claret satin streamers from the knot curl down in a single generous S shape under the mask, like a waltz step. Keep shapes clean and boldly graphic in silhouette. No lace, feathers, handle, no face or eyes inside the mask, no body, hand or other props. A single compact recognizable motif, centered, completely inside the square with 7 percent transparent breathing room on all sides. Simplify to large rich light planes and strong inky shadow shapes so the silhouette reads vividly at 48 pixels. Chunky alla prima oil illustration. Firm dark painted contour with narrow warm ivory rim light and a few sharp metallic highlights. Bold directional bristle strokes like image 1, no photorealism, no glossy 3D. Clean transparent cutout; no floor or backdrop, no glow outside the object, no cast shadow, no rays, no lettering, no extra marks, no text, no numbers, no base plate, no border, no sticker outline, no square or circular UI frame.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png",
+          "art/cards/R22.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R23",
+    "file": "art/icons/R23.png",
+    "caption": "拱窗还亮着，雪已经积上窗台。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/icons/R23.png",
+        "prompt": "Use case: style-transfer. Adapt our painting into ONE unique miniature game status icon, ISOLATED ON GENUINE TRANSPARENT ALPHA. Square 1:1. Image 1 is our existing icon's chunky oil texture, strong edge, scale, square canvas, palette and transparent background reference only. No pocket watch, dial, watch loop or clock hands. Image 2 is the subject reference. THE WINDOW IS STILL LIT. Use only the window and warm light colors of image 2. A single little front-facing arched WINTER WINDOW as seen from outdoors at night, a short broad sill piled with a soft cap of white snow. One strong pointed Gothic arch with a thick midnight blue carved wooden surround, a slim worn bronze accent, a large simple dark crosspiece and only two diagonal divisions above, forming a glowing diamond pane at the point. Brilliant honey-yellow light inside the amber glass panes, solid luminous brush strokes that stay inside the glass, warm ivory near the center and tangerine at the edges. A little snowy white clump on one side of the arch. Graphic, simple and unmistakable little piece of architecture, no wall around it. No people, no visible light source, no lamps, no flame, no lantern hardware, no hangers or handles, no roof. Just the illuminated arched window with snow, fully transparent everywhere outside the object. A single compact recognizable motif, centered, completely inside the square with 7 percent transparent breathing room on all sides. Simplify to large rich light planes and strong inky shadow shapes so the silhouette reads vividly at 48 pixels. Chunky alla prima oil illustration. Firm dark painted contour with narrow warm ivory rim light and a few sharp metallic highlights. Bold directional bristle strokes like image 1, no photorealism, no glossy 3D. Clean transparent cutout; no floor or backdrop, no glow outside the object, no cast shadow, no rays, no lettering, no extra marks, no text, no numbers, no base plate, no border, no sticker outline, no square or circular UI frame.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png",
+          "art/cards/R23.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R24",
+    "file": "art/icons/R24.png",
+    "caption": "一双手轻轻拍合，指间透出一点暖光。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/review/icons/R24-first.png",
+        "prompt": "Use case: style-transfer. Adapt our painting into ONE unique miniature game status icon, ISOLATED ON GENUINE TRANSPARENT ALPHA. Square 1:1. Image 1 is our existing icon's chunky oil texture, strong edge, scale, square canvas, palette and transparent background reference only. No pocket watch, dial, watch loop or clock hands. Image 2 is the subject reference. LATE APPLAUSE. Adapt ONLY the pair of clapping hands in image 2, preserving the natural gesture and the elegant ivory cuffs with dark navy trim and one round gold cufflink apiece. The two hands together form one compact, diagonal, unmistakable icon for gentle applause, seen from the side. One pair of adult bare hands, exactly two hands, left and right hand from the same person. Wrists close together at the lower right, hands raised to upper LEFT. One palm in profile, cupped a little, fingertips together. The other hand coming in at a more shallow angle so the fingertips meet that palm with a sliver of bright golden reflected light between the fingers. A relaxed, asymmetric clap like the painting, not praying hands, no interlocked fingers, no high five. Preserve correct natural hand anatomy with gently grouped fingers. Simplify to broad peach ivory and warm honey planes in ochre shadow. End each wrist cleanly at a short self-contained navy and white cuff, fully visible with clear space around. No arms extending past the cuffs, no body, no stage, no flowers, no curtain. No action lines or sound symbols. A single compact recognizable motif, centered, completely inside the square with 7 percent transparent breathing room on all sides. Simplify to large rich light planes and strong inky shadow shapes so the silhouette reads vividly at 48 pixels. Chunky alla prima oil illustration. Firm dark painted contour with narrow warm ivory rim light and a few sharp metallic highlights. Bold directional bristle strokes like image 1, no photorealism, no glossy 3D. Clean transparent cutout; no floor or backdrop, no glow outside the object, no cast shadow, no rays, no lettering, no extra marks, no text, no numbers, no base plate, no border, no sticker outline, no square or circular UI frame.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png",
+          "art/cards/R24.png"
+        ]
+      },
+      {
+        "saved": "art/icons/R24.png",
+        "prompt": "Use case: precise-object-edit. Preserve the original clapping hands icon in image 1, isolated on genuine transparent alpha. Square 1:1. One small anatomical clarification: show the FOUR fingers on the back of the hand on the RIGHT more clearly. Currently only three fingers show on that hand. Include the slender fourth fingertip along its upper edge, for exactly four parallel fingers gently clapping against the open palm on the left. The thumb of the right hand stays hidden behind the palm. The hand on the LEFT is already correct, with four fingers plus the thumb visible. Leave it untouched. Preserve the iconic gesture of applause, warm skin tones, rich chunky oil brush strokes, two pristine ivory cuffs with navy hems and golden cufflinks. Keep this single compact icon well inside the image; a little fully transparent breathing room around all edges, all four corners must be completely transparent. No other changes. No outer glow or shadows. No stage, text, effects, backdrop, framing or extra objects.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/review/icons/R24-first.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R25",
+    "file": "art/icons/R25.png",
+    "caption": "黑猫伸出前爪，金色的眼睛只睁开了一只。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/icons/R25.png",
+        "prompt": "Use case: style-transfer. Adapt our painting into ONE unique miniature game status icon, ISOLATED ON GENUINE TRANSPARENT ALPHA. Square 1:1. Image 1 is our existing icon's chunky oil texture, strong edge, scale, square canvas, palette and transparent background reference only. No pocket watch, dial, watch loop or clock hands. Image 2 is the subject reference. I HAVE BEEN WAITING. Isolate and simplify the sleepy charcoal BLACK CAT from the lower left of image 2. No people, lap, hand, clothes, furniture or room. A compact round black cat curled up, seen from slightly above. A soft round arched back, two clear triangular ears, BIG sleepy face turned towards the viewer, one golden amber eye just opening and the other eye closed, a faintly content expression as the cat wakes up. Large almond sliver of brilliant gold with a dark vertical pupil and a single bright glint. Head lying on the front paws. A thick tail curls around the lower left, a single little forepaw reaches out towards the lower right in a gentle sleepy stretch. Limit the subject to a few bold shapes in blue-black, warm charcoal purple, midnight and bands of bright copper-bronze sunlight along the fur and outer contour, especially the ears, paw and tail. Paint clear tufts with broad bristle marks, no fine fur noise. Must stand out against a very dark background when used as a game icon. No accessories, clothing, collars or flowers. A single compact recognizable motif, centered, completely inside the square with 7 percent transparent breathing room on all sides. Simplify to large rich light planes and strong inky shadow shapes so the silhouette reads vividly at 48 pixels. Chunky alla prima oil illustration. Firm dark painted contour with narrow warm ivory rim light and a few sharp metallic highlights. Bold directional bristle strokes like image 1, no photorealism, no glossy 3D. Clean transparent cutout; no floor or backdrop, no glow outside the object, no cast shadow, no rays, no lettering, no extra marks, no text, no numbers, no base plate, no border, no sticker outline, no square or circular UI frame.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png",
+          "art/cards/R25.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "R26",
+    "file": "art/icons/R26.png",
+    "caption": "夜莺展开乌铜色双翼，长尾羽像黑缎带一样扬起。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/icons/R26.png",
+        "prompt": "Use case: style-transfer. Adapt our painting into ONE unique miniature game status icon, ISOLATED ON GENUINE TRANSPARENT ALPHA. Square 1:1. Image 1 is our existing icon's chunky oil texture, strong edge, scale, square canvas, palette and transparent background reference only. No pocket watch, dial, watch loop or clock hands. Image 2 is the subject reference. NIGHTINGALE FORM. Image 2 is the reference for the great sweeping feather shapes and sunlit copper edges ONLY. The icon is ONE whole living NIGHTINGALE flying upward and singing, a richly painted silhouette with two great raised fan-like wings unfurled in a soaring V and two long flowing central tail feathers sweeping down and to the left like black ribbons. The small round head faces RIGHT in clear profile, one amber eye, a short delicate pointed open singing beak. Graceful compact songbird body catching orange-copper sunset light across the throat and breast. No visible feet. Sweeping wing tips rise to the upper left and upper right corners with ample room. Bold overlapping broad feathers in near-black navy, blue violet and dark bronze, edges kissed with just enough bright warm copper to separate the main feathers. Let the silhouette read instantly like a dancing pair of open black fans with a real bird's body between them. No mechanical parts or keys, no human or angel, no bell, no music notes, no embroidery or ornament, no flames, no phoenix crest, no long neck, no hooked eagle beak. Isolate just the bird on transparency. A single compact recognizable motif, centered, completely inside the square with 7 percent transparent breathing room on all sides. Simplify to large rich light planes and strong inky shadow shapes so the silhouette reads vividly at 48 pixels. Chunky alla prima oil illustration. Firm dark painted contour with narrow warm ivory rim light and a few sharp metallic highlights. Bold directional bristle strokes like image 1, no photorealism, no glossy 3D. Clean transparent cutout; no floor or backdrop, no glow outside the object, no cast shadow, no rays, no lettering, no extra marks, no text, no numbers, no base plate, no border, no sticker outline, no square or circular UI frame.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/icons/L01.png",
+          "art/cards/R26.png"
+        ]
+      }
+    ]
+  }
+]

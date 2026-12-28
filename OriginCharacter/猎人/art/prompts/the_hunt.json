@@ -1,0 +1,18 @@
+{
+  "id": "THE_HUNT",
+  "name": "狩猎",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "取狩猎刚结束的静默一拍，面具低垂，只有一滴毒液还在往下落。",
+  "alt": "猎人的白骨面具从绿兜帽下压低，眼窝闪着细细的黄光，喙尖垂着一滴绿液。",
+  "refs": [
+    "art/cards/piercing_wail.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "A fresh, very graphic hand-painted illustration in the attached small-card series. Single HORIZONTAL LANDSCAPE 25:19 (1438×1094), one full-bleed painting to all four edges, no lettering, symbols, numerals, borders, signatures, watermarks, card furniture or typography. Take ONLY the visual language and quality of PAINT from the references. Strongly simplified shapes and severe silhouettes with breathing room. Imperfect dragged strokes of an actual loaded flat bristle brush, broad thickly worked oil, contrasting sharp ridges of impasto in the highlights, dry scumbling over masses of almost black. Spare and powerful when reduced to 250 by 190. No lifelike or 3D rendering, airbrush, translucent digital glows, sparks, photorealism, fine decorative flecks or fussy details. Use large dark quiet areas as boldly as the light.\nTHE HUNT. An ominous portrait, only the moment AFTER the strike. Tight, startling graphic closeup of the ivory beaked animal-skull mask in the first painting. The mask completely covers the hunter’s face FROM ABOVE THE BROW TO BELOW THE CHIN, sits fitted within a deep green hood and has a hollow eye socket with just one thin venom-yellow eye glint as in reference 2. No skin, no human face. Instead of a profile looking up, turn the head towards us in three-quarter view and BOW it downwards, tilting the beak diagonally down towards the lower left. Skull and moss green cowl partly cropped by top and right, huge sharpened triangular bone planes from upper right to center-left, two thin forked antlers rising out of frame. Wind has stopped; a single streak of long chalk-white hair hangs motionless down the right. Three fierce strokes of sour green sap-like ichor smeared on the pale underside of the bone beak. Clear, glutinous pear-green venom stretches into ONE long tapering strand hanging from its low sharp tip. One separate fat chartreuse drop is about to fall below. Easy to read at a very small size. A dramatic very still composition. Recess the entire hunter into a torn black mantle. On the left an expanse of deep burnt umber and antique amber-yellow paint scraped down to peach gold in a broken raking wedge behind the green drops. Acid green against quiet earth. Substantial dark negative space. The lower half nearly swallowed by black. See the weight and bitterness in her pose without ever seeing her expression. Draw only the skull, cowl, hair and the fresh green drips, no red, no blood or gore, no knives, no hands or fingers, no mouth, no birds, no visible human features or realistic anatomy. Savage and spare; the shadows should feel almost unfinished.",
+  "saved": "art/cards/the_hunt.png",
+  "px": [
+    1455,
+    1081
+  ]
+}

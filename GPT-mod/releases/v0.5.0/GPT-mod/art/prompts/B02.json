@@ -1,0 +1,10 @@
+{
+  "id": "B02",
+  "stage": "定稿",
+  "method": "内置图像编辑",
+  "refs": [
+    "art/review/v033/B02-first.png"
+  ],
+  "saved": "art/cards/B02.png",
+  "prompt": "Use case: precise-object-edit. Refine this EXACT basic Defend card painting in place, single full-bleed landscape 25:19 image. Image 1 is the edit target. Keep its exact big simple convex pearly lavender and blue dragon wing with radial bones intercepting a single incoming arrow coming from the right, with a tiny white-mint glint. The wing is attached to a dragon OUTSIDE the frame on the left. Keep the elegant broad hand-painted oil strokes, dark teal indigo palette, quiet wet stone below and graphic simplicity. Make only three small changes. (1) Widen the wing along the lower left edge so its root continues OFF the canvas, entering naturally from the left and bottom-left corner instead of ending with a little foot at the floor. Keep the scalloped bottom on the right, do not add any body parts. (2) Make the arrow and the point of contact clearly readable at tiny thumbnail size. One straight thicker light silver shaft about twice as thick as the current arrow with an illuminated upper edge against the darkness, one pointed dark metal arrowhead with the tip touching the wing exactly at the little mint glint, TWO big ivory fletching feathers on the shaft toward the right end. Shorten or shift inward just enough that the two feathers and arrow nock are entirely inside the right safe margin, about 8 percent of the canvas width left empty to their right. Keep it simple and clean. (3) Darken the bright blurry patch in the upper right background into muted dark midnight teal. Keep the warm debossed silver lilac impasto on the wing. No extra light sources, no separate sparks, no symbols, no additional arrows, no dragon head, people, hand or face, no ornament, no typography, no border, no UI. Full landscape, handsomely painted and very simple."
+}

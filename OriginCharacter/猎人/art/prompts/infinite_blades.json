@@ -1,0 +1,18 @@
+{
+  "id": "INFINITE_BLADES",
+  "name": "无尽刀刃",
+  "type": "能力",
+  "tool": "OpenAI image_gen",
+  "brief": "猎手掀起披风，内衬的刀刃像重叠的飞羽，越往深处越看不到尽头。",
+  "alt": "白发猎手戴着尖长的骨面具从左上俯视，绿披风下的一排银刀从右侧近景向左逐渐隐入褶皱深处。",
+  "refs": [
+    "art/cards/piercing_wail.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Use case: stylized-concept. Paint one wholly new landscape illustration, 25:19 ratio like the first reference, approximately 1438 x 1094, full bleed. Use the first painting for the exact masked huntress character and both paintings for the raw, forceful flat bristle marks, sculpted lights and graphic negative space. New action, composition and colors. No birds, no ghost, no shouting.\nINFINITE BLADES. The dark lining of a cloak conceals an impossibly deep arsenal. An asymmetrical close-up from a low viewpoint, as if looking into the folds. At far upper LEFT, a relatively small glimpse of the huntress looking down to the right, the sharp long ivory animal skull mask pulled low over the eyes, nose and whole face, dark green hood, two delicate forked antlers and one lock of white hair. Quiet and grim, her mouth entirely hidden. Torso and hands vanish in deep shadow. Her great green mantle stretches up and out beyond the upper RIGHT corner, its hem a single sweeping thick fold. Beneath that fold a succession of short silver throwing knives hangs point DOWN from a dark leather band inside the cloak, as if they were huge overlapping flight feathers of a folded wing. The arsenal inside the mantle is the true subject and takes up most of the frame. The nearest brilliant silver shiv in the right foreground is ENORMOUS, display its simple short bound handle, bronze ferrule and razor-clean long diamond bevel. Each successive knife to its left is smaller, duller, buried further in shadow, an impossible receding row stretching away until the last blades disappear into a bottomless blue-black fold beneath her mask. Let just a few more blade tips emerge in the deeper fold below. Evoke an endless supply with seven or eight carefully spaced shapes, lost edges and deep darkness. Keep the motif of actual metal knives instantly clear. No literal wings or feathers, no flying weapons, no vortex, no infinity sign.\nPalette: midnight green and inky blue shadow, one luminous yellow-green brush of cloak rim, pale sage-silver and ivory steel. Bold dark shapes; matte heavy oils, broad gouged-out strokes, rough dry bristle edges and palette-knife ridges in the highlights. Extremely simplified, just two or three painted facets per blade and one emphatic white stroke. Reads immediately at 250x190. No detailing, realistic human face, exposed eyes, smiling, realistic metal, glows, sparks, fine dust, decorative pattern, glossy rendering, labels, writing, numerals, frames, panels, UI, watermark or signature.",
+  "saved": "art/cards/infinite_blades.png",
+  "px": [
+    1455,
+    1081
+  ]
+}

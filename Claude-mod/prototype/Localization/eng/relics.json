@@ -1,0 +1,19 @@
+{
+  "SEA_GLASS.CLAUDELADY-LADY_CLAUDE.title": "Amber Sea Glass",
+  "CLAUDELADY-L01.title": "Orange Blossom Watch",
+  "CLAUDELADY-L01.description": "Only your first On Time play each turn earns a reward. Attacks deal 4 fixed damage to the targetable enemy with the lowest HP, Skills grant 5 fixed Block, and Powers draw 1 card.",
+  "CLAUDELADY-L01.flavor": "The watchmaker freed the hand. As soon as he turned away, she slipped the petal back in.",
+  "CLAUDELADY-L01.descriptionWithAmount": "Only your first On Time play each turn earns a reward. Attacks deal 4 fixed damage to the targetable enemy with the lowest HP, Skills grant 5 fixed Block, and Powers draw 1 card.",
+  "CLAUDELADY-L02.title": "Midnight on Its Feet",
+  "CLAUDELADY-L02.description": "Replaces Orange Blossom Watch. Keep its first On Time reward each turn (4 fixed damage to the lowest-HP targetable enemy, 5 fixed Block, or draw 1). If the first card you manually played this turn is still in the Discard Pile, return it to your Hand.",
+  "CLAUDELADY-L02.flavor": "“We put your chair away.” She slid half an inch to the side.",
+  "CLAUDELADY-L02.descriptionWithAmount": "Replaces Orange Blossom Watch. Keep its first On Time reward each turn (4 fixed damage to the lowest-HP targetable enemy, 5 fixed Block, or draw 1). If the first card you manually played this turn is still in the Discard Pile, return it to your Hand.",
+  "CLAUDELADY-L03.title": "Wound Spring",
+  "CLAUDELADY-L03.description": "At the start of the first turn of each combat, Advance by 1.",
+  "CLAUDELADY-L03.flavor": "She promised the little bird it could have this back after the party.",
+  "CLAUDELADY-L03.descriptionWithAmount": "At the start of the first turn of each combat, Advance by 1.",
+  "CLAUDELADY-L04.title": "Second Teaspoon",
+  "CLAUDELADY-L04.description": "The second time you arrive On Time each turn, gain 1 Energy.",
+  "CLAUDELADY-L04.flavor": "One to stir the tea. One to wake a guest.",
+  "CLAUDELADY-L04.descriptionWithAmount": "The second time you arrive On Time each turn, gain 1 Energy."
+}

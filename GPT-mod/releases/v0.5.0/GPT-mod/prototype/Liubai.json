@@ -1,0 +1,17 @@
+{
+  "id": "Liubai",
+  "name": "留白 · 一条记得上回合的龙",
+  "author": "GPT-MOD",
+  "description": "双结。系下爪与翼，白龙记住一攻一守。与晚音同行时，收到一只折好的纸龙。",
+  "version": "v0.5.0",
+  "has_pck": true,
+  "has_dll": true,
+  "min_game_version": "0.115.0",
+  "dependencies": [
+    {
+      "id": "BaseLib",
+      "min_version": "3.4.10"
+    }
+  ],
+  "affects_gameplay": true
+}

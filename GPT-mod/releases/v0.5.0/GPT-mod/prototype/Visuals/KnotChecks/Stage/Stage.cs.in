@@ -1,0 +1,407 @@
+using Godot;
+using MegaCrit.Sts2.Core.Nodes.Combat;
+using Path = System.IO.Path;
+
+// An isolated stage. The two actors and both charm pairs use the same art,
+// timelines, and drawing code as the mod. Only the camera and clock are ours.
+public partial class Stage : Node
+{
+    private const int W = 1280, H = 720;
+    private readonly SystemFont _font = new()
+    {
+        FontNames = ["Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans CJK SC", "PingFang SC"]
+    };
+    private readonly SubViewport _canvas = new()
+    {
+        Size = new(W, H), Disable3D = true, TransparentBg = true,
+        RenderTargetUpdateMode = SubViewport.UpdateMode.Always
+    };
+    private readonly Node2D _set = new();
+    private readonly PackedScene _scene = GD.Load<PackedScene>("res://Liubai/scenes/battle.tscn");
+    private string _directory = "";
+    private KnotReading _ready, _opened, _transferred;
+    private int _saved;
+
+    private static void Check(bool condition, string rule)
+    {
+        if (!condition) throw new InvalidOperationException(rule);
+    }
+
+    public override async void _Ready()
+    {
+        try
+        {
+            var args = OS.GetCmdlineUserArgs();
+            _directory = args[0];
+            await Deal(form: true);
+            AddChild(_canvas);
+            var ground = Art.Texture("world/courtyard");
+            var backdrop = new Sprite2D
+            {
+                Texture = ground, Position = new(W / 2f, H / 2f), Modulate = new Color("8C859E"),
+                Scale = Vector2.One * Math.Max(W / (float)ground.GetWidth(), H / (float)ground.GetHeight())
+            };
+            _canvas.AddChild(backdrop);
+            _canvas.AddChild(_set);
+            backdrop.Hide();
+            if (args.Contains("sweep")) await Clearance();
+            await CheckAnchors();
+            backdrop.Show();
+            await Swatches();
+            await Portraits();
+            await Recovery();
+            if (args.Contains("frames"))
+            {
+                await Deal(form: false);
+                await Sequence();
+            }
+            GD.Print($"STAGE_OK {_saved} frames / Puppet + InkMotion + KnotRibbon / {_directory}");
+            GetTree().Quit();
+        }
+        catch (Exception error)
+        {
+            GD.PushError("STAGE_ERROR " + error);
+            GetTree().Quit(1);
+        }
+    }
+
+    // The illustrated tooltip uses the form and the upgraded knot. The movie
+    // deliberately uses just the starter, so the small charm starts empty.
+    private async Task Deal(bool form)
+    {
+        var d = new Desk { PickMax = false, ForceAsync = false };
+        if (form) d.P.Give<L02>();
+        else d.P.Give<L01>();
+        d.Deck(8);
+        await d.Start();
+        if (form)
+        {
+            await d.Play<R26>();
+            await d.Finish();
+            await d.Start();
+        }
+        await d.Play<B03>();
+        Check(InkHooks.Reading.Reversed && InkHooks.Reading.Next == Seal.Wing, "B03 reverse");
+        await d.Finish();
+        await d.Start();
+        _ready = InkHooks.Reading;
+        Check(_ready.Ready && _ready.Previous == Seal.Wing && _ready.Twin == form, "pending wing");
+        Check(form ? _ready.Next == Seal.Claw && _ready.Dragon is { Automatic: true, Hit: 6, Block: 4 }
+            : _ready.Next == Seal.Empty && !_ready.Dragon.Active, "preview before attack");
+        await d.Play<B01>();
+        _opened = InkHooks.Reading;
+        Check(_opened is { Resolved: Answer.Change, Ready: false, Next: Seal.Claw }
+            && _opened.Opened == (form ? 2 : 1) && (!form || _opened.Dragon is { Hit: 9, Block: 6 })
+            && InkHooks.Cue.Name == "B01", "B01 pivot");
+        await d.Finish();
+        await d.Start();
+        _transferred = InkHooks.Reading;
+        Check(_transferred.Ready && _transferred.Previous == _opened.Next
+            && (form || _transferred.Next == Seal.Empty), "turn hand-off");
+    }
+
+    private sealed class Shot
+    {
+        internal readonly KnotRibbon Ribbon = new();
+        internal readonly Node2D Joint;
+        private readonly AnimationPlayer _clock;
+        private readonly Stage _stage;
+        private readonly KnotAnchor _anchor = new();
+        private readonly Rect2 _body;
+
+        internal Shot(Stage stage, Vector2 feet, float scale = 1, bool alternate = false)
+        {
+            _stage = stage;
+            var camera = new Node2D { Position = feet, Scale = Vector2.One * scale };
+            stage._set.AddChild(camera);
+            var actor = stage._scene.Instantiate<Node2D>();
+            InkMotion.Attach(new NCreatureVisuals(actor));
+            _clock = actor.GetNode<AnimationPlayer>("AnimationPlayer");
+            _clock.CallbackModeProcess = AnimationMixer.AnimationCallbackModeProcess.Manual;
+            camera.AddChild(actor);
+            Joint = actor.GetNode<Node2D>("Visuals/Puppet");
+            Joint.SetProcess(false);
+            _clock.Play("Idle");
+            Step(0);
+            Check(Joint.IsVisibleInTree() && Joint.HasNode("Crown") && Joint.HasNode("Cuff1") &&
+                Joint.HasNode("FallingLace") &&
+                Joint.HasNode("PearlTail") && !actor.GetNode<Sprite2D>("Visuals/Ink").Visible &&
+                actor.GetNode<Sprite2D>("Visuals/Shadow").Visible, "missing rig, shadow, or visible fallback");
+            camera.AddChild(Ribbon.Root);
+            Ribbon.Root.ZIndex = 20;
+            Ribbon.Root.Show();
+            Ribbon.Present(stage._ready, true, stage._font);
+            var view = camera.GetGlobalTransformWithCanvas().AffineInverse() * new Rect2(0, 0, W, H);
+            _body = actor.GetNode<Control>("Bounds").GetRect();
+            _anchor.Begin(view, view.Position.Y, 1);
+            // One occupied spot at horn level forces the near-side placement.
+            if (alternate) _anchor.Avoid(new Rect2(_body.Position + new Vector2(-2, -47), new Vector2(58, 46)));
+            Check(_anchor.Place(Ribbon, _body, false, true, _body), "No safe anchor on stage");
+            Step(.65);
+            Check(!Ribbon.Tip.Visible && Ribbon.Root.Size == new Vector2(116, 100), "idle charm layout");
+        }
+
+        internal void Hover(bool english = false)
+        {
+            Ribbon.Present(_stage._ready, !english, _stage._font);
+            Check(_anchor.Place(Ribbon, _body, false, true, _body), "missing hover anchor");
+            Ribbon.Tip.Visible = true;
+            var bounds = Ribbon.Tip.GetGlobalRect();
+            Check(new Rect2(8, 8, W - 16, H - 16).Encloses(bounds), "tooltip clipped " + bounds);
+            Check(!bounds.Intersects(Ribbon.Root.GetGlobalRect()), "overlapping charm and tip");
+            Check(!(Ribbon.Root.GetParent<Node2D>().GlobalTransform.AffineInverse() * bounds)
+                .Intersects(_body), "tooltip overlaps body");
+            GD.Print($"HOVER {(english ? "en" : "zh")} bounds={bounds}");
+        }
+
+        internal void Attack()
+        {
+            var cue = InkHooks.Cue;
+            Joint.Call("cue_card", cue.Name, cue.Opened, cue.Answer, cue.Upgraded);
+            Ribbon.Present(_stage._opened, true, _stage._font);
+            _clock.Play("Attack");
+            Step(0);
+        }
+
+        internal void NextTurn() => Ribbon.Present(_stage._transferred, true, _stage._font);
+
+        // No real-time process callbacks or Input events. Fixed increments also
+        // exercise the production cross-fade when Attack queues Idle.
+        internal void Step(double seconds)
+        {
+            do
+            {
+                double dt = Math.Min(seconds, 1.0 / 60);
+                _clock.Advance(dt);
+                Joint.Call("_process", dt);
+                Ribbon.Animate((float)dt);
+                seconds -= dt;
+            }
+            while (seconds > 1e-8);
+        }
+
+        internal void BeginClip(string name)
+        {
+            _clock.Play(name);
+            Step(0);
+        }
+
+        internal double Duration(string name) => _clock.GetAnimation(name).Length;
+
+        internal void VerifyPose(string name, float expectedX)
+        {
+            Check(Joint.Get("_name").AsString() == name &&
+                Math.Abs(Joint.Position.X - expectedX) < 1, $"wanted {name}/{expectedX}, got {Joint.Position}");
+        }
+    }
+
+    private async Task CheckAnchors()
+    {
+        var high = new Shot(this, new(416, 585));
+        var side = new Shot(this, new(944, 585), alternate: true);
+        Shot[] poses = [high, side];
+        foreach (var pose in poses) pose.Ribbon.Root.Hide();
+        await Render();
+        using var plain = _canvas.GetTexture().GetImage();
+        foreach (var pose in poses) pose.Ribbon.Root.Show();
+        await Render();
+        using var dressed = _canvas.GetTexture().GetImage();
+        foreach (var pose in poses)
+        {
+            var offset = pose.Ribbon.Root.GlobalPosition;
+            foreach (var (center, radius) in new[] { (KnotRibbon.MainCenter, 35), (KnotRibbon.PreviewCenter, 25) })
+            {
+                int covered = 0, ink = 0;
+                int x = (int)(offset.X + center.X), y = (int)(offset.Y + center.Y);
+                for (int j = -radius; j <= radius; j++)
+                for (int i = -radius; i <= radius; i++)
+                {
+                    if (i * i + j * j > radius * radius) continue;
+                    if (plain.GetPixel(x + i, y + j).A > .25f) covered++;
+                    if (dressed.GetPixel(x + i, y + j).A > .75f) ink++;
+                }
+                GD.Print($"ANCHOR {pose.Ribbon.Root.Position} center {center} overlap={covered} opaque={ink}");
+                Check(covered == 0 && ink > radius * radius * .55f, "knot obscured or not drawn");
+            }
+        }
+        Clear();
+    }
+
+    // Only draw the space behind the horns. This bounds the readback for
+    // the whole sweep to a small fraction of a full-screen video.
+    private async Task Clearance()
+    {
+        var hero = new Shot(this, new(205, 382));
+        hero.Ribbon.Root.Hide();
+        var a = hero.Ribbon.Root.GlobalPosition + KnotRibbon.MainCenter;
+        var b = hero.Ribbon.Root.GlobalPosition + KnotRibbon.PreviewCenter;
+        Check(a.DistanceTo(new(109, 77)) < 1, "unexpected fitted slot " + a);
+        _canvas.Size = new(240, 190);
+        int count = 0;
+        int collisions = 0;
+        foreach (var clip in new[] { "Idle", "Relaxed", "Attack", "Tail", "Combo", "Guard", "Cast",
+                                     "PowerUp", "Hit", "Dead", "Revive", "Win" })
+        {
+            hero.BeginClip(clip);
+            double duration = hero.Duration(clip);
+            int n = (int)Math.Ceiling(duration * 60);
+            int touched = 0;
+            for (int i = 0; i < n; ++i)
+            {
+                if (i > 0) hero.Step(1d / 60);
+                await Render(first: i == 0);
+                using var frame = _canvas.GetTexture().GetImage();
+                Check(frame.GetFormat() == Image.Format.Rgba8, "Expected RGBA8 readback");
+                var data = frame.GetData();
+                bool Paint(Vector2 center, int r)
+                {
+                    int x = (int)center.X, y = (int)center.Y;
+                    for (int j = -r; j <= r; ++j)
+                    for (int k = -r; k <= r; ++k)
+                        if (j*j + k*k <= r*r && data[((y+j) * 240 + x+k) * 4 + 3] > 64) return true;
+                    return false;
+                }
+                if (Paint(a, 29) || Paint(b, 21)) ++touched;
+                ++count;
+            }
+            GD.Print($"RIG_CLEARANCE {clip} samples={n} occupied={touched}");
+            collisions += touched;
+        }
+        GD.Print($"SILK_CLEARANCE total={count} occupied={collisions}");
+        Check(collisions == 0, "Character overlaps the chosen knot positions");
+        _canvas.Size = new(W, H);
+        Clear();
+    }
+
+    private async Task Swatches()
+    {
+        var states = new KnotReading[]
+        {
+            default, _ready with { Next = Seal.Empty, Dragon = default },
+            _transferred with { Next = Seal.Empty, Dragon = default },
+            _ready with { Dragon = default, Next = Seal.Claw },
+            _transferred with { Dragon = default, Next = Seal.Wing }, _opened,
+            _opened with { Previous = Seal.Claw, Next = Seal.Wing, Resolved = Answer.Continue, Reversed = true },
+            _ready with { Previous = Seal.Empty, Next = Seal.Claw, Dragon = default }
+        };
+        string[] labels = ["无结", "待解翼结", "待解爪结", "翼 · 留爪", "爪 · 留翼", "解翼 · 留爪", "解爪 · 反写", "无结 · 留爪"];
+        for (int row = 0; row < 4; ++row)
+        {
+            _set.AddChild(new ColorRect {
+                Color = new Color[] { new("151730DD"), new("224351E3"), new("F7D9B0E0"), new("00000000") }[row],
+                Position = new Vector2(0, row * 158), Size = new Vector2(1280, 156)
+            });
+            for (var col = 0; col < states.Length; ++col)
+            {
+                var knot = new KnotRibbon();
+                _set.AddChild(knot.Root);
+                float sc = new[]{1.34f, 1f, 1f, 2f/3f}[row];
+                knot.Root.Scale = new(sc,sc);
+                knot.Root.Position = new Vector2(80 + 160 * col, 80 + 158 * row) - new Vector2(56,50) * sc;
+                knot.Present(states[col], true, _font);
+                knot.Root.Show();
+                knot.Animate(.8f);
+                if (row == 3) Caption(80 + 160 * col, labels[col], 686);
+            }
+        }
+        await Save("states.png");
+        Clear();
+    }
+
+    private async Task Portraits()
+    {
+        var close = new Shot(this, new(450, 620), 1.6f);
+        var native = new Shot(this, new(964, 620));
+        close.VerifyPose("Idle", 0);
+        native.VerifyPose("Idle", 0);
+        Caption(420, "放大  1.6×");
+        Caption(940, "原尺寸  1×");
+        await Save("courtyard.png");
+        Clear();
+        _ = new Shot(this, new(406, 606), 1.4f);
+        _ = new Shot(this, new(974, 606), 1.4f, true);
+        Caption(388, "上方");
+        Caption(956, "外侧");
+        await Save("anchors.png");
+        Clear();
+        var inspect = new Shot(this, new(936, 626), 1.5f);
+        inspect.Hover();
+        await Save("hover.png");
+        Clear();
+        var english = new Shot(this, new(490, 620), 1.08f);
+        english.Hover(english: true);
+        await Save("hover_en.png");
+        Clear();
+    }
+
+    private async Task Recovery()
+    {
+        var attack = new Shot(this, new(215, 558));
+        var draw = new Shot(this, new(635, 558));
+        var wait = new Shot(this, new(1086, 558));
+        foreach (var pose in new[] { attack, draw, wait }) pose.Attack();
+        attack.Step(InkMotion.PalmHitMs * .001);
+        attack.VerifyPose("Attack", 136);
+        draw.Step(.415);
+        wait.Step(.84);
+        wait.VerifyPose("Idle", 0);
+        Caption(261, "转意", 626);
+        Caption(656, "收爪", 626);
+        Caption(1066, "待机", 626);
+        await Save("return.png");
+        Clear();
+    }
+
+    private async Task Sequence()
+    {
+        const int fps = 60, count = 330;
+        var main = new Shot(this, new(630, 636), 1.625f);
+        var folder = Path.Combine(_directory, "motion");
+        Directory.CreateDirectory(folder);
+        for (int i = 0; i < count; i++)
+        {
+            if (i == 90) main.Attack();
+            if (i == 102) main.VerifyPose("Attack", 136);
+            if (i == 138) main.VerifyPose("Idle", 0);
+            if (i == 204) main.NextTurn();
+            Check(main.Ribbon.Root.Visible && !main.Ribbon.Tip.Visible, "unexpected HUD change");
+            await Save($"motion/{i:0000}.png", first: i == 0);
+            main.Step(1d / fps);
+        }
+        GD.Print($"SEQUENCE {count} frames at {fps} fps; attack 90; following turn 204");
+        Clear();
+    }
+
+    private void Caption(float x, string title, float y = 682)
+    {
+        var pen = new Node2D { Position = new(x, y) };
+        _set.AddChild(pen);
+        pen.Draw += () =>
+        {
+            const int size = 22;
+            var start = new Vector2(-Mathf.Round(_font.GetStringSize(title, fontSize: size).X / 2), 0);
+            pen.DrawStringOutline(_font, start, title, fontSize: size, size: 5, modulate: new Color("171329AD"));
+            pen.DrawString(_font, start, title, fontSize: size, modulate: new Color("F8EBD5"));
+        };
+    }
+
+    private void Clear()
+    {
+        foreach (var node in _set.GetChildren()) node.Free();
+    }
+
+    private async Task Render(bool first = true)
+    {
+        if (first) await ToSignal(RenderingServer.Singleton, RenderingServer.SignalName.FramePostDraw);
+        await ToSignal(RenderingServer.Singleton, RenderingServer.SignalName.FramePostDraw);
+    }
+
+    private async Task Save(string name, bool first = true)
+    {
+        await Render(first);
+        using var image = _canvas.GetTexture().GetImage();
+        Check(image.GetWidth() == W && image.GetHeight() == H, "wrong viewport");
+        Check(image.SavePng(Path.Combine(_directory, name)) == Error.Ok, "save failed " + name);
+        _saved++;
+    }
+}

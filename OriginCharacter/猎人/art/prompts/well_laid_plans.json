@@ -1,0 +1,18 @@
+{
+  "id": "WELL_LAID_PLANS",
+  "name": "计划妥当",
+  "type": "能力",
+  "tool": "OpenAI image_gen",
+  "brief": "疾风卷起三页纸，羽毛笔一落，手里的计划便留到了下一回合。",
+  "alt": "深蓝底色上，象牙白羽毛笔从左上弯下，金色笔尖压住三张向右翻起的浅蓝纸页，笔尖下洇开一汪墨。",
+  "refs": [
+    "art/cards/footwork.png",
+    "art/cards/blade_of_ink.png"
+  ],
+  "prompt": "Use case: illustration-story. One new, original, static hand-painted dark fantasy illustration. Entire landscape canvas 25:19 (around 1438 x 1094), full bleed. The supplied paintings are our references ONLY for brushwork and shape language. Invent this entirely new composition.\nWell-laid plans. In a gust that would have swept them away, THREE precious slips of folded paper remain pinned together by one huge writing quill driven through their common corner. Extreme close-up on a dark cobalt-blue stained wooden desk from just above. The proud feather is the main shape, curving from its pointed gold nib embedded at the lower middle, sweeping high to the UPPER LEFT corner. Exaggerate the beautiful long curve and flame-like split barbs of the oversized feather, painted in four or five untidy sweeps of warm ivory and pale ochre with a deep dark-blue ink tip and a single gold spine. Seen clearly against a generous almost-black ultramarine void. At its base are just three overlapping thin, unmarked, rectangular paper sheets with torn edges in three values from dusky blue-grey to pale periwinkle, arrayed like a small fan toward the right edge, their free corners dramatically curling upward together in the gust. Their other ends are anchored firmly beneath the shaft. Where the sharp golden nib pierces all three, a single small puddle of midnight ink. One or two long cerulean bristle skates outside the papers suggest the rushing wind moving rightwards. Silvery night, beautiful but austere. Very simple and bold. No text or images on the papers, no border on any sheet, no hands, no ink bottle, no additional items.\nMatch the physical mark-making of the references. Broad loaded flat hog-bristle strokes, torn drybrush edges allowing black underpaint to breathe, scraped thick palette-knife ridges on just the lights. Fierce loose brush economy, massive simple flat silhouettes and negative space, a very few decisive bright marks. Strong read at 250 x 190 pixels. Leave some edges lost to the dark. No tiny details, gold dust, glowing particles, airbrush, graphic outlines, smooth digital shading, 3D or realism. One borderless artwork. Absolutely no text, numerals, signature, markings, symbols, icons, arrows, charts, panels, game interface, decorative framing or corners.",
+  "saved": "art/cards/well_laid_plans.png",
+  "px": [
+    1486,
+    1058
+  ]
+}

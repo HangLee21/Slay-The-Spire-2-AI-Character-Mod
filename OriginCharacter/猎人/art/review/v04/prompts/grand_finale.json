@@ -1,0 +1,18 @@
+{
+  "id": "GRAND_FINALE",
+  "name": "华丽收场",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "保留落花中鞠躬谢幕的动作，把空舞台收成一把巨刃，暗示牌堆耗尽时的最后一击。",
+  "refs": [
+    "art/cards/blade_dance.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Create one NEW horizontal landscape illustration in rich physical oil paint, aspect 25:19, 1438 by 1093, full bleed. Reference one is for the identity of the hooded woman and reference two for bold bristle-painted cloth and silhouette only. All new scene and composition. \nA last theatrical bow, on a blade instead of a stage. In a stark SIDE VIEW a single slender adult huntress in a moss green cloak stands with both boots on the bare spine of an enormous steel knife extending from the right across the entire lower fifth of the composition, its long tapering point to the left. She bows deeply from the waist TOWARDS THE LEFT with head hanging down and her back nearly horizontal. Her right forearm crosses her breast in a performer's solemn salute, her other arm sweeps behind and slightly upwards. Knees straight, ankles close, elegant and controlled. A clear FULL LENGTH figure, very recognizable shape, centered, fills most of the painting height. Hood up, two small ivory forked antlers, narrow animal skull mask concealing her bowed face, a lock of white hair falling vertically from under her hood, dark brown skin, linen forearm wraps, narrow dark trousers and leather boots. One broad sweep of her trailing dark forest-green cape forms a splendid fan of folds billowing up behind her to the right, painterly and angular. \nEmpty, blazing scarlet stage atmosphere, deep oxblood at the edges with an asymmetrical broad wedge of warm apricot stage light coming diagonally from the upper left behind her silhouette, all made of thick strokes of paint. Exactly a few broad red rose petals fall through the warm empty space in front of her bow. A single long pale gleam of paint along the lower steel edge, tidily reflected red above, dark below. A wordless curtain call, austere, darkly triumphant, painterly high contrast. No visible setting or actual stage equipment, no spectators, no other figures, no extra weapons, no blood. \nReduce into big, decisively designed shapes with darks massed together. Thick opaque oils pulled hard with a flat stiff brush, directional ridges, broken drydrag edges, palette-knife accents. No glowy digital effects, airbrush, sparkles, decoration, text, type, UI, frame, borders or signature.",
+  "alt": "猎人站在巨刃的刀背上俯身谢幕，墨绿披风向右舒展，三瓣红花从左上方的暖光里飘落。",
+  "saved": "art/cards/grand_finale.png",
+  "px": [
+    1486,
+    1058
+  ]
+}

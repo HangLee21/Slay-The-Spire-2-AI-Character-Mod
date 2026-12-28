@@ -1,0 +1,20 @@
+{
+  "id": "CONCOCT",
+  "name": "调制",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "让两位同伴的兵刃在同一钵毒液中相遇，用最后一滴药汁点出调制。",
+  "refs": [
+    "art/cards/deadly_poison.png",
+    "art/cards/pinpoint_v2.png"
+  ],
+  "prompt": "Use case: stylized-concept. Create one original standalone full-bleed fantasy oil painting. Horizontal landscape, 25:19 ratio very close to 4:3. Clear and forceful even as a 250 x 190 thumbnail.\nConcoct, mixing poison for an ally. Reference 1 informs the luminous yellow-green and loose gestural paint handling. Reference 2 shows the sculptural metal texture. Wholly new emblematic still life, oblique overhead view. A deep black hammered bronze mortar fills the lower two thirds of the canvas, forming a large tilted ellipse. Two DIFFERENT weapons approach from opposite sides, both tips immersed in a swirling pool of vivid chartreuse venom: a broad scarred iron sword entering from the left and a narrow curved silver stiletto with a glint of a brass guard from the top right. A large dark purple berry, gripped between two tiny green sepals and split open on the branch at top center, sheds exactly one fat luminous violet drop toward the pool. The violet droplet makes a tiny crown in the sharp green circular whirl. Large simple tranquil negative space of dark mulberry behind the blade and berry. Let the brass rim appear in just two golden strokes. Large, spare and painterly, as if carved with a trowel. No characters, hands, arrows, coins, skulls, bottles, lettering or realism.\nMatch the attached references in physical paint handling. Heavily loaded palette knife, palpable broken ridges, coarse bristle scrapes and dry edges. Carve out angular planes with a few decisive strokes, deep quiet shadows and an unmistakable silhouette. A single punchy visual idea. Absolutely no letters, text, numerals, logos, frames, borders, interface, panels, collage, signatures or watermark. Avoid smooth vector outlines, airbrushing, photorealism, rendered CGI, fine clutter and cinematic special effects.",
+  "saved": "art/cards/concoct.png",
+  "alt": "紫色浆果滴落药汁，宽剑与细刃从两侧探入黄绿色药液。",
+  "px": [
+    1438,
+    1093
+  ],
+  "no": "70",
+  "sha256": "429131405d90f4c1bd410fe7b3df21356aed11c26ac0a85024a9fb7303c88018"
+}

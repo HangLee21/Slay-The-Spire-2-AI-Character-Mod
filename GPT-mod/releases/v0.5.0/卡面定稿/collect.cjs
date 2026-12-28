@@ -1,0 +1,42 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
+const root=path.dirname(__dirname);
+const read=p=>fs.readFileSync(path.resolve(root,p),'utf8'),data=p=>JSON.parse(read(p));
+const digest=buf=>crypto.createHash('sha256').update(buf).digest('hex');
+const hash=p=>digest(fs.readFileSync(path.resolve(root,p)));
+const src=data('GPT-mod/留白-卡面审阅卡表.json'), fourth=data('留白-4张改稿四审卡表.json');
+const prior=data('卡面四审/三审记录-按反馈整理.json');
+const page=read('卡面四审/留白-4张改稿四审.html');
+const review=JSON.parse(page.match(/<script id="manifest" type="application\/json">([^]*?)<\/script>/)[1]);
+const fifth=data('留白-遮雨黄雨衣卡表.json').cards[0];
+assert.equal(fifth.file,'卡面五审/改稿/M01c.png');
+const finalList=[],sha=[],entries=[],old=new Set(),chosen=[];
+assert.equal(src.cards.length,132);
+for(const [i,c] of src.cards.entries()){
+ const p=fourth.cards[i],v=prior.cards[i],u=review.cards[i];
+ assert.equal(c.id,p.id);assert.equal(v.id,c.id);assert.equal(c.id,u.id);
+ assert.equal(hash(p.file),u.hash);
+ assert.equal(u.active,['B04','U11','R01','M01'].includes(c.id));
+ if(!u.active){assert(v.keep);assert.equal(u.hash,v.previous?v.oldHash:v.artHash)}
+ const pick=c.id==='M01'?fifth.file:p.file;
+ const bytes=fs.readFileSync(path.resolve(root,pick)),key=digest(bytes),orig=hash('GPT-mod/'+c.file);
+ if(c.id==='M01')assert.equal(key,hash('卡面五审/改稿/M01c.png'));
+ if(['R07','M02'].includes(c.id))assert.equal(key,hash('卡面复审/改稿/'+c.id+'.png'));
+ if(['U02','U13'].includes(c.id))assert.equal(key,orig);
+ assert(!old.has(c.file));old.add(c.file);
+ const dst=path.join(__dirname,c.file);assert(dst.startsWith(__dirname+path.sep+'art'+path.sep));
+ fs.mkdirSync(path.dirname(dst),{recursive:true});
+ if(!fs.existsSync(dst))fs.writeFileSync(dst,bytes,{flag:'wx'});
+ assert.equal(hash(dst),key);
+ const info={...c,retained:true};entries.push(info);
+ sha.push(key+'  '+c.file);
+ finalList.push({no:c.no,id:c.id,name:c.name,file:c.file,source:pick,sha256:key,original:orig});
+ if(key!==orig)chosen.push(c.no+' '+c.name);
+}
+assert.equal(chosen.length,18);
+const write=(p,d)=>fs.writeFileSync(path.join(__dirname,p),d);
+write('SHA256SUMS.txt',sha.join('\n')+'\n');
+write('定稿来源.json',JSON.stringify(finalList,null,2));
+write('留白-定稿卡表.json',JSON.stringify({...src,round:'双结 · 132 张定稿',roundId:'liubai-final-050',intro:'全部 132 张已定稿。点图放大或按名称搜索。',focus:[],cards:entries},null,2));
+write('说明.md','# 留白 · 双结卡面定稿\n\n132 张，含 92 张角色卡、2 张先古卡插图及 38 张状态和诅咒等插图。沿用 v0.5.0 的编号和相对路径。\n\n《遮雨》采用晚音放下兜帽的同身高稿。《雪盲》《抛绳》选回二审稿，《绕梁》《回雪》保留最早的版本。其余三张四审稿采用《翼下藏锋》《掀帘》《万籁俱寂》。\n\n## 相对 v0.5.0 更换的 18 张\n\n'+chosen.join('、')+'。\n\n定稿仅包含美术资源，尚未替换原始发行包。\n');
+console.log(chosen);

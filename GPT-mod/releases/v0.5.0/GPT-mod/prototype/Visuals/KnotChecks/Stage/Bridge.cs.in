@@ -1,0 +1,40 @@
+using Godot;
+
+// InkMotion only needs AddChild. The supplied node is the actual battle.tscn
+// instance in the independent project, with its original parent hierarchy.
+namespace MegaCrit.Sts2.Core.Nodes.Combat
+{
+    internal sealed class NCreatureVisuals(Node2D actor)
+    {
+        internal void AddChild(AnimationPlayer player) => actor.AddChild(player);
+    }
+}
+
+namespace Liubai
+{
+    internal static partial class Art
+    {
+        internal static Texture2D Texture(string relative) =>
+            GD.Load<Texture2D>($"res://Liubai/art/{relative}.png")
+            ?? throw new InvalidOperationException("Missing art " + relative);
+    }
+
+    // Sample the actual contract desk at the same hand-off points as the
+    // in-game UI. No simulated combat room, globals, timers, or mouse input.
+    public sealed partial class InkHooks
+    {
+        internal static KnotReading Reading { get; private set; }
+        internal static (string Name, int Opened, int Answer, bool Upgraded) Cue { get; private set; }
+
+        static partial void ShowKnot(Turn turn, Beat? played, bool clear)
+        {
+            Reading = clear ? default : KnotReading.Read(Reading, turn, played);
+        }
+
+        static partial void CueCard(CardPlay play, Beat beat)
+        {
+            if (play.Card is InkCard card)
+                Cue = (card.Code, (int)beat.Open, (int)beat.Answer, card.IsUpgraded);
+        }
+    }
+}

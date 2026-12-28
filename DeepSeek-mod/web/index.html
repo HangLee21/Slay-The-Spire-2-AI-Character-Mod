@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071d32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 56 38'%3E%3Crect width='56' height='38' rx='9' fill='%23071a2e'/%3E%3Cpath d='M4 23C2 13 10 7 21 9c10 1 13 13 23 9-3-4-2-9-1-10 4 1 7 4 7 7 2-2 4-2 6-2-1 6-5 8-10 9C34 36 8 35 4 23Z' fill='%23f5cc87'/%3E%3Ccircle cx='12' cy='18' r='2' fill='%23071a2e'/%3E%3C/svg%3E">
+<title>小寻 · 井底有人吗？ ｜ DeepSeek 角色初见</title>
+<link rel="stylesheet" href="story.css">
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="whale" viewBox="0 0 56 38">
+    <path d="M4 23C2 13 10 7 21 9c10 1 13 13 23 9-3-4-2-9-1-10 4 1 7 4 7 7 2-2 4-2 6-2-1 6-5 8-10 9C34 36 8 35 4 23Z" fill="currentColor"/>
+    <path d="M7 24c6 1 8-1 11-2 4 6 14 6 21 4-8 6-24 7-32-2Z" fill="#11304a"/>
+    <circle fill="#11304a" cx="12" cy="18" r="1.65"/>
+    <path d="M19 6Q18 2 14 2M23 6q1-5 6-5" stroke="currentColor" fill="none" stroke-width="2.1" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19M14 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="rope" viewBox="0 0 32 32"><g stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M15 1v10m3-10v10M11 13h11l-10 3h10M13 17c0 3-5 5-5 9 0 6 17 6 17 0 0-4-5-6-5-9M11 6s-6 4-3 9m17-9s4 3 2 8"/></g></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 0C10 10 10 10 0 12c10 2 10 2 12 12 2-10 2-10 12-12C14 10 14 10 12 0Z" fill="currentColor"/></symbol>
+  <symbol id="restart" viewBox="0 0 24 24"><path d="M3 5v6h6M4 10a8 8 0 1 1 1 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="undo-icon" viewBox="0 0 24 24"><path d="M8 5l-6 6 6 6M2 11h11q8 0 8 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<main>
+<section id="hello" class="cover">
+  <img src="../art/井边初见.png" alt="月夜的石井边，蓝发鲸尾女仆小寻笑着递来绳头，井沿上的一杯水还冒着热气。" class="hero-art">
+  <header class="wrap">
+    <a href="#hello" class="brand"><svg><use href="#whale"/></svg><span>DEEPSEEK</span></a>
+    <nav aria-label="章节"><a href="#voices">听她说</a><a href="#play">井下试牌</a><a href="#gallery">画册</a></nav>
+  </header>
+  <div class="opening wrap">
+    <p class="eyebrow"><span class="line"></span>蓝鲸女仆</p>
+    <h1>小寻<svg aria-hidden="true"><use href="#star"/></svg></h1>
+    <div class="intro" id="meeting" aria-live="polite">
+      <p>半夜，你随口说了句口渴。<br>她递来的水温度刚好，发梢却还在滴水。</p>
+      <p>“你掉井里了？”<br>“没有呀。我放桶下去的时候，<br>底下有人帮我托了一下。”</p>
+      <p class="callout">“您喝完了，能陪我再去一趟吗？”</p>
+    </div>
+    <div class="actions">
+      <a href="#play" class="button gold">接过绳头<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <button id="towel" class="bare">先给她擦擦头发</button>
+    </div>
+  </div>
+  <div class="cover-foot wrap"><span>杀戮尖塔 2　/　非官方角色提案</span><a href="#voices">往下读　↓</a></div>
+</section>
+
+<section id="voices" class="paper">
+  <div class="wrap voice-grid">
+    <div>
+      <p class="eyebrow"><span class="line"></span>井边小事</p>
+      <h2>“诶，您等一下。”</h2>
+      <p class="description">听到这五个字，留白就知道，今晚又睡不成了。</p>
+      <div class="choices" id="cast" role="group" aria-label="小剧场">
+        <button data-scene="guess" aria-pressed="true">留白的半句话</button>
+        <button data-scene="watch" aria-pressed="false">大小姐的怀表</button>
+        <button data-scene="theory" aria-pressed="false">小寻的推理</button>
+        <button data-scene="home" aria-pressed="false">回家的路</button>
+        <button data-scene="sea" aria-pressed="false">谁丢了海</button>
+        <button data-scene="truth" aria-pressed="false">只剩你们俩</button>
+      </div>
+      <button id="notebook">翻开小寻的值班簿 <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+    <article class="dialogue" id="conversation" aria-live="polite"></article>
+  </div>
+</section>
+
+<section id="play" class="sea">
+  <div class="wrap">
+    <div class="row heading">
+      <div><p class="eyebrow"><span class="line"></span>井下试牌</p><h2>测深绳</h2></div>
+      <div class="controls">
+        <label class="select-wrap"><select id="room" aria-label="选一场演练">
+          <option value="first">一　生锈的绞盘</option>
+          <option value="rush">二　失控的井盖</option>
+          <option value="echo">三　有人吗？</option>
+          <option value="free">四　自由洗牌</option>
+        </select></label>
+        <button class="quiet" id="info">玩法</button>
+      </div>
+    </div>
+    <p class="help">每回合可免费打捞一次。<strong>点井底的牌，再选一张手牌与它交换。</strong>其余时候点手牌直接打出。</p>
+    <div class="row stats">
+      <div class="player">
+        <span id="round"></span><b id="energy"></b><span id="health"></span><span id="guard"></span>
+      </div>
+      <div class="enemy"><strong id="foe"></strong><span id="danger"></span></div>
+    </div>
+    <div class="row prompt"><span id="line" aria-live="polite"></span><button id="clue" class="bare">给个提示</button></div>
+    <div class="arena">
+      <div class="well">
+        <div class="label"><svg><use href="#rope"/></svg><span id="depth">井底</span></div>
+        <button type="button" id="bottom"></button>
+      </div>
+      <div class="hands">
+        <div class="label"><span id="action">手牌</span><button id="deck" title="查看抽牌堆和弃牌堆"></button></div>
+        <div id="hand"></div>
+      </div>
+    </div>
+    <div class="row tools">
+      <div class="controls">
+        <button id="undo" class="quiet"><svg aria-hidden="true"><use href="#undo-icon"/></svg>撤回</button>
+        <button id="reset" class="quiet"><svg aria-hidden="true"><use href="#restart"/></svg>重来</button>
+        <button id="log" class="bare">记录</button>
+      </div>
+      <div class="controls end"><span id="damage"></span><button class="button gold" id="end">结束回合</button></div>
+    </div>
+    <div class="after" hidden id="after"><h3 id="result"></h3><p id="post"></p><button id="epilogue" class="button gold">回到井边</button><button id="next" class="quiet">下一场</button></div>
+  </div>
+</section>
+
+<section class="paper" id="gallery">
+  <div class="wrap">
+    <div class="row heading"><div><p class="eyebrow"><span class="line"></span>画册</p><h2>围裙里藏着什么</h2></div>
+      <div class="controls"><button data-picture="origin" class="bare">原始三视图</button><button data-picture="cover" class="bare">井边初见</button></div>
+    </div>
+    <div class="illustrations">
+      <button data-picture="s"><img alt="鲸尾打飞齿轮" src="../art/cards/打击.png"><strong>打击</strong><span>“我两只手都端着东西呢。”</span></button>
+      <button data-picture="d"><img alt="银托盘挡住飞镖" src="../art/cards/防御.png"><strong>防御</strong><span>“您看看，底下还印着保修呢。”</span></button>
+      <button data-picture="p"><img alt="小寻拎起木桶，朝右前方抡去" src="../art/cards/借过一下.png"><strong>借过一下</strong><span>“说过了呀，借过一下！”</span></button>
+      <button data-picture="h"><img alt="水面下有两只蟹钳托着桶底" src="../art/cards/搭把手.png"><strong>搭把手</strong><span>“咦？怎么忽然轻啦？”</span></button>
+    </div>
+    <div class="pair">
+      <div class="pair-text">
+        <p class="eyebrow"><span class="line"></span>金卡与回音</p>
+        <h2>绳子动了两下</h2>
+        <p class="description">她写了一整页的开场白。真到了井边，脱口而出的只有三个字。</p>
+        <a href="#play" class="button" id="try-echo">试试这两张牌 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <button data-picture="q"><img alt="小寻拢手向井里喊话" src="../art/cards/有人吗.png"><strong>有人吗？<small>1 费 · 稀有技能</small></strong><span>获得 6 点格挡。将一张《在呢》放到抽牌堆底。消耗。</span></button>
+      <button data-picture="r"><img alt="水底的小螃蟹用钳子拉住绳子" src="../art/cards/在呢.png"><strong>在呢<small>0 费 · 衍生技能</small></strong><span>获得 7 点格挡。若本回合被打捞，获得 1 点能量。消耗。</span></button>
+    </div>
+    <footer class="row"><span>小寻　/　DeepSeek　 ·　离线试演稿</span><a href="#hello">回到井边 ↑</a></footer>
+  </div>
+</section>
+</main>
+<dialog id="modal" aria-labelledby="modalTitle">
+  <div class="row"><h3 id="modalTitle"></h3><button aria-label="关闭" id="close">×</button></div>
+  <div id="body"></div>
+</dialog>
+<template id="sheet"><img src="../reference/deepseek.png" alt="小寻原始三视图"></template>
+<noscript>请用启用了 JavaScript 的浏览器打开这份离线稿，体验对白与试牌。</noscript>
+<script src="well.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Texture2D" path="res://ClaudeLady/art/motion/ready.png" id="1_ready"]
+
+[ext_resource type="Script" path="res://ClaudeLady/scenes/petals.gd" id="2_bloom"]
+
+[ext_resource type="Script" path="res://ClaudeLady/scenes/motion.gd" id="3_motion"]
+
+[ext_resource type="Script" path="res://ClaudeLady/scenes/dancer.gd" id="4_actor"]
+
+[sub_resource type="Gradient" id="Gradient_shadow"]
+offsets = PackedFloat32Array(0, 0.58, 1)
+colors = PackedColorArray(0.105, 0.049, 0.045, 0.55, 0.105, 0.049, 0.045, 0.31, 0.105, 0.049, 0.045, 0)
+
+[sub_resource type="GradientTexture2D" id="Texture_shadow"]
+gradient = SubResource("Gradient_shadow")
+width = 184
+height = 30
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[node name="LadyClaude" type="Node2D"]
+
+[node name="FormVfx" type="Control" parent="."]
+unique_name_in_owner = true
+mouse_filter = 2
+
+[node name="Visuals" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="Shadow" type="Sprite2D" parent="Visuals"]
+position = Vector2(-8, -2)
+texture = SubResource("Texture_shadow")
+
+[node name="Silhouette" type="Sprite2D" parent="Visuals"]
+texture = ExtResource("1_ready")
+centered = false
+offset = Vector2(-512, -1480)
+scale = Vector2(0.19, 0.19)
+
+[node name="Dancer" type="Node2D" parent="Visuals"]
+script = ExtResource("4_actor")
+
+[node name="Petals" type="Node2D" parent="Visuals"]
+script = ExtResource("2_bloom")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+script = ExtResource("3_motion")
+
+[node name="Bounds" type="Control" parent="."]
+unique_name_in_owner = true
+offset_left = -122.0
+offset_top = -288.0
+offset_right = 100.0
+offset_bottom = 2.0
+mouse_filter = 2
+
+[node name="CenterPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(-6, -144)
+
+[node name="IntentPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(-6, -358)
+
+[node name="OrbPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(-6, -326)
+
+[node name="TalkPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(65, -220)

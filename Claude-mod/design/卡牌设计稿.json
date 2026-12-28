@@ -1,0 +1,2903 @@
+[
+  {
+    "id": "B01",
+    "name": "打击",
+    "en": "Strike",
+    "rarity": "初始",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        6,
+        9
+      ]
+    ],
+    "template": "造成 {0} 点伤害。",
+    "enTemplate": "Deal {0} damage.",
+    "route": "先手",
+    "flavor": "“我敲过门了。”门板这时才倒下来。",
+    "scene": "合起的扇子碰到发条鸟的喙，方糖飞起。她露出一瞬间的得意。",
+    "partner": "C04",
+    "pick": "把两张打击分到防御前后，就能自己选怀表奖励。",
+    "skip": "有了更强的伤害牌，且没依赖打击标签时可先删。",
+    "pool": "初始",
+    "count": 4
+  },
+  {
+    "id": "B02",
+    "name": "防御",
+    "en": "Defend",
+    "rarity": "初始",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "block",
+        5,
+        8
+      ]
+    ],
+    "template": "获得 {0} 点格挡。",
+    "enTemplate": "Gain {0} Block.",
+    "route": "留座",
+    "flavor": "“没笑。”黑扇又往上移了半寸。",
+    "scene": "银茶匙碰上黑扇，趁她抬扇时能看到眼角弯了一下。",
+    "partner": "U33",
+    "pick": "敌人打十时，把防御留给第三声，正好挡满。",
+    "skip": "等候牌或稳定格挡够多以后，再考虑少带一张。",
+    "pool": "初始",
+    "count": 4
+  },
+  {
+    "id": "B03",
+    "name": "请柬奉还",
+    "en": "Return to Sender",
+    "rarity": "初始",
+    "type": "攻击",
+    "cost": 2,
+    "plusCost": 2,
+    "effects": [
+      [
+        "hit",
+        13,
+        17
+      ],
+      [
+        "hit",
+        4,
+        5,
+        "date"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。若赴约，再造成 {1} 点伤害。",
+    "enTemplate": "Deal {0} damage. If On Time, deal {1} damage again.",
+    "route": "先手",
+    "flavor": "“地址错了。”她退回了信，留下了你画的那朵小花。",
+    "scene": "朱红信封贴着她侧脸飞回去，蜡封还在，折过一道弯的飞行轨迹留在半空。",
+    "partner": "B04",
+    "pick": "借一刻接它，正好打出两段攻击和怀表追击。",
+    "skip": "没有拨表和免费牌时，常常只能打第一段。",
+    "pool": "初始",
+    "count": 1
+  },
+  {
+    "id": "B04",
+    "name": "借一刻",
+    "en": "Borrow a Tick",
+    "rarity": "初始",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "block",
+        6,
+        9
+      ],
+      [
+        "tick",
+        1,
+        1,
+        "early"
+      ]
+    ],
+    "template": "获得 {0} 点格挡。若此牌未赴约，拨快 {1} 刻。",
+    "enTemplate": "Gain {0} Block. If not On Time, advance by {1}.",
+    "route": "先手",
+    "flavor": "她把表盖合上。“还早。”",
+    "scene": "金色表冠被指尖拨动，针的影子偷偷快了一格，蓝窗只在表壳上留一点反光。",
+    "partner": "B03",
+    "pick": "开手就能拨到两刻。可以接重击，也可以直接停下来等候。",
+    "skip": "一刻出手时额外拨表会撞上上限。别把它当成随时都多一刻。",
+    "pool": "初始",
+    "count": 1
+  },
+  {
+    "id": "C01",
+    "name": "先斩后奏",
+    "en": "Without Leave",
+    "rarity": "普通",
+    "type": "攻击",
+    "cost": 0,
+    "plusCost": 0,
+    "effects": [
+      [
+        "hit",
+        3,
+        5
+      ],
+      [
+        "hit",
+        2,
+        2,
+        "early"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。若此牌未赴约，再造成 {1} 点伤害。",
+    "enTemplate": "Deal {0} damage. If not On Time, deal {1} damage again.",
+    "route": "先手",
+    "flavor": "“抱歉。”她把帽子还给了地上的人。",
+    "scene": "低机位仰拍，一顶高礼帽刚挨过第二记，大小姐还在一本正经地行礼。",
+    "partner": "U17",
+    "pick": "先上易伤再打这张，两个小段都能吃到加成。",
+    "skip": "打在第三声时少一段，力量高时尤其可惜。",
+    "pool": "常规"
+  },
+  {
+    "id": "C02",
+    "name": "回旋托盘",
+    "en": "Spinning Tray",
+    "rarity": "普通",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "all",
+        5,
+        8
+      ],
+      [
+        "seat",
+        1,
+        1,
+        "one"
+      ]
+    ],
+    "template": "对所有敌人造成 {0} 点伤害。从 1 刻打出时，将 {1} 张《座签》加入手牌。",
+    "enTemplate": "Deal {0} damage to ALL enemies. If played at 1 tick, add {1} Place Card to your Hand.",
+    "route": "先手",
+    "flavor": "银盘兜了一圈，顺手收走了每个人的刀。",
+    "scene": "巨大的银盘贴着长桌横扫，三把餐刀被吸在盘底。",
+    "partner": "C19",
+    "pick": "先打一张普通牌，再转动托盘。新送来的座签正好可以赴约回费。",
+    "skip": "只差六点群伤就能清场时，基础版会让每人剩一滴。",
+    "pool": "常规"
+  },
+  {
+    "id": "C03",
+    "name": "裙边藏针",
+    "en": "A Pin in the Hem",
+    "rarity": "普通",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        6,
+        9
+      ],
+      [
+        "weak",
+        1,
+        1,
+        "notWeak"
+      ],
+      [
+        "tick",
+        1,
+        1,
+        "weakTarget"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。若目标原本有虚弱，拨快 {2} 刻。否则给予 {1} 层虚弱。",
+    "enTemplate": "Deal {0} damage. If the target was already Weak, advance by {2}. Otherwise, apply {1} Weak.",
+    "route": "留座",
+    "flavor": "她自己缝的。哪根是活线，自然也只有她知道。",
+    "scene": "手指挑起一截白裙边，橙色刺绣间露出一枚带线的银针。",
+    "partner": "U18",
+    "pick": "第一次扎针给虚弱，下次换成拨表。中间还可以用《扇骨》补防。",
+    "skip": "需要连续压住同一个敌人时，第二针不能续上虚弱。",
+    "pool": "常规"
+  },
+  {
+    "id": "C04",
+    "name": "失礼了",
+    "en": "Pardon Me",
+    "rarity": "普通",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        8,
+        11
+      ],
+      [
+        "vuln",
+        2,
+        2,
+        "date"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。若赴约，给予 {1} 层易伤。",
+    "enTemplate": "Deal {0} damage. If On Time, apply {1} Vulnerable.",
+    "route": "先手",
+    "flavor": "“领口歪了。”她顺手卸下了整块面甲。",
+    "scene": "她把扇尖探进面甲扣下，眼睛看着别处。",
+    "partner": "C05",
+    "pick": "赴约后接免费小攻击，或把易伤留给下一轮。",
+    "skip": "怀表追加本身吃不到易伤。没有后续攻击就少了一半用途。",
+    "pool": "常规"
+  },
+  {
+    "id": "C05",
+    "name": "双响",
+    "en": "Double Knock",
+    "rarity": "普通",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        4,
+        5
+      ],
+      [
+        "hit",
+        4,
+        5
+      ],
+      [
+        "tick",
+        1,
+        1,
+        "date"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。再造成 {1} 点伤害。若赴约，拨快 {2} 刻。",
+    "enTemplate": "Deal {0} damage. Deal {1} damage again. If On Time, advance by {2}.",
+    "route": "先手",
+    "flavor": "敲两下门，是家里人的暗号。",
+    "scene": "黄铜门环在门上留下两圈颤音。门后有一只圆溜溜的眼睛。",
+    "partner": "U16",
+    "pick": "多段吃两次力量，赴约还替下一声垫一刻。",
+    "skip": "反伤多的战斗别把两段当成白赚。",
+    "pool": "常规"
+  },
+  {
+    "id": "C06",
+    "name": "抢钟",
+    "en": "Beat the Bell",
+    "rarity": "普通",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        7,
+        10
+      ],
+      [
+        "tick",
+        1,
+        1,
+        "early"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。若此牌未赴约，拨快 {1} 刻。",
+    "enTemplate": "Deal {0} damage. If not On Time, advance by {1}.",
+    "route": "先手",
+    "flavor": "她先到了一步，扶着门，假装正好要走。",
+    "scene": "她停在塔内螺旋梯的最后一级，手还扶着门。",
+    "partner": "U02",
+    "pick": "用一费攻击把二费群攻送到赴约位。",
+    "skip": "缺甲又不缺拨表时，初始的《借一刻》就够了。",
+    "pool": "常规"
+  },
+  {
+    "id": "C07",
+    "name": "空椅子",
+    "en": "Empty Chair",
+    "rarity": "普通",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "block",
+        6,
+        9
+      ],
+      [
+        "nextTick",
+        1,
+        1,
+        "wait"
+      ]
+    ],
+    "template": "保留。获得 {0} 点格挡。等候时，下回合开始拨快 {1} 刻。",
+    "enTemplate": "Retain. Gain {0} Block. Waiting: advance by {1} at the start of your next turn.",
+    "route": "留座",
+    "flavor": "“……椅子本来就在那里。”",
+    "scene": "窗边一把椅子的高背拦住了一支箭，椅垫上还有一个没散开的浅窝。",
+    "retain": true,
+    "partner": "C02",
+    "pick": "把椅子空着，下一轮从一刻开始，接《回旋托盘》正好送来一张座签。",
+    "skip": "若下一轮非要从零刻打出《下马威》，这轮就把椅子收起来。",
+    "pool": "常规"
+  },
+  {
+    "id": "C08",
+    "name": "倒数第二块糖",
+    "en": "One Lump Left",
+    "rarity": "普通",
+    "type": "技能",
+    "cost": 0,
+    "plusCost": 0,
+    "effects": [
+      [
+        "block",
+        2,
+        4
+      ],
+      [
+        "tick",
+        1,
+        1
+      ]
+    ],
+    "template": "获得 {0} 点格挡。拨快 {1} 刻。消耗。",
+    "enTemplate": "Gain {0} Block. Advance by {1}. Exhaust.",
+    "route": "先手",
+    "flavor": "糖罐盖儿底下还黏着一块。",
+    "scene": "一只银糖夹正从墨绿糖罐里夹出一块糖，盖子底下还粘着一块。",
+    "exhaust": true,
+    "partner": "U16",
+    "pick": "零费起手就到两刻，第一声后还有费打追击。",
+    "skip": "手里要靠一刻条件打伤害时，会把那一格直接跳掉。",
+    "pool": "常规"
+  },
+  {
+    "id": "C09",
+    "name": "换壶",
+    "en": "Fresh Pot",
+    "rarity": "普通",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "draw",
+        2,
+        3
+      ],
+      [
+        "nextTick",
+        1,
+        1,
+        "date"
+      ]
+    ],
+    "template": "抽 {0} 张牌。若赴约，下回合开始时拨快 {1} 刻。",
+    "enTemplate": "Draw {0} cards. If On Time, advance by {1} at the start of your next turn.",
+    "route": "续杯",
+    "flavor": "“要热的。”她把凉透的那杯倒给了自己。",
+    "scene": "两只壶抢着给客人倒茶，她把凉掉的那一杯挪到自己面前。",
+    "partner": "C02",
+    "pick": "在第三声换壶，下一轮从一刻起，正好让《回旋托盘》送来座签。",
+    "skip": "手里只剩一费，抽到的重牌往往用不上。下轮想从零刻起也要留心。",
+    "pool": "常规"
+  },
+  {
+    "id": "C10",
+    "name": "披肩",
+    "en": "Cashmere",
+    "rarity": "普通",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "block",
+        5,
+        8
+      ],
+      [
+        "lined",
+        3,
+        3
+      ]
+    ],
+    "template": "获得 {0} 点格挡。手里每有 1 张带等候效果的牌，额外获得 {1} 点格挡，最多计 2 张。",
+    "enTemplate": "Gain {0} Block, plus {1} for each card with Waiting in your Hand (up to 2).",
+    "route": "等候",
+    "flavor": "那晚风大。她把另一半也推给了你。",
+    "scene": "从客人的视角，格纹披肩被扬到头顶，透光的布边卷着一片雪。",
+    "partner": "U15",
+    "pick": "《隔窗听雨》和《别关门》都不必交出去，先把披肩穿好，一次就能挡 11。",
+    "skip": "手上没有等候牌时和防御一样。敏捷只加一次。",
+    "pool": "常规"
+  },
+  {
+    "id": "C11",
+    "name": "明早见",
+    "en": "Until Morning",
+    "rarity": "普通",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "block",
+        6,
+        9
+      ],
+      [
+        "nextEnergy",
+        1,
+        1,
+        "late"
+      ]
+    ],
+    "template": "获得 {0} 点格挡。若本回合此前已赴约过，下回合获得 {1} 点额外能量。",
+    "enTemplate": "Gain {0} Block. If an earlier card was On Time this turn, gain {1} extra Energy next turn.",
+    "route": "留座",
+    "flavor": "“明早见。”关上门，她才把这三个字说完。",
+    "scene": "她掩上两扇高门，靠着门框把那三个字又说了一遍。",
+    "partner": "R26",
+    "pick": "先把钟敲响，留一费挡住今天的攻击。下一轮花三费变身后，还能再出一张。",
+    "skip": "这张自己第一次赴约，拿得到怀表的甲，攒不下明天的能量。",
+    "pool": "常规"
+  },
+  {
+    "id": "C12",
+    "name": "白手套",
+    "en": "White Gloves",
+    "rarity": "普通",
+    "type": "技能",
+    "cost": 0,
+    "plusCost": 0,
+    "effects": [
+      [
+        "block",
+        3,
+        5
+      ],
+      [
+        "draw",
+        1,
+        1,
+        "date"
+      ]
+    ],
+    "template": "获得 {0} 点格挡。若赴约，抽 {1} 张牌。",
+    "enTemplate": "Gain {0} Block. If On Time, draw {1}.",
+    "route": "续杯",
+    "flavor": "指尖的墨印藏住了，袖口的没藏住。",
+    "scene": "一只戴上白手套的手把扑来的小墨团接住，白袖口染了一粒蓝黑。",
+    "partner": "U16",
+    "pick": "二刻时免费赴约，靠抽到的牌继续打。",
+    "skip": "放在前两刻只有很少格挡，牌组不缺免费牌时可以跳过。",
+    "pool": "常规"
+  },
+  {
+    "id": "C13",
+    "name": "多写了一张",
+    "en": "A Spare Name",
+    "rarity": "普通",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        6,
+        9
+      ],
+      [
+        "seat",
+        1,
+        1,
+        "empty"
+      ],
+      [
+        "nextDraw",
+        1,
+        1,
+        "has"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。手里没有《座签》时，加入 {1} 张。已有座签时，改为下回合多抽 {2} 张牌。",
+    "enTemplate": "Deal {0} damage. If you have no Place Card in Hand, add {1}. Otherwise, draw {2} extra card next turn.",
+    "route": "留座",
+    "flavor": "“写错了。”两张上面都是你的名字。",
+    "scene": "两张墨迹未干的座签叠在一起。她用笔尖把上面那张推远了一点。",
+    "partner": "U14",
+    "pick": "留着旧签，下一轮多看一张。若先交给《撕掉名单》，这张又能帮你把签补回来。",
+    "skip": "要凑齐三张签打《一桌之隔》时，第二份请柬不会再给签。",
+    "pool": "常规"
+  },
+  {
+    "id": "C14",
+    "name": "别关门",
+    "en": "Leave It Ajar",
+    "rarity": "普通",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        8,
+        11
+      ],
+      [
+        "guard",
+        4,
+        6,
+        "wait"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。等候时，获得 {1} 点固定格挡。",
+    "enTemplate": "Deal {0} damage. Waiting: gain {1} fixed Block.",
+    "route": "等候",
+    "flavor": "门缝里的光刚好够你认出路。",
+    "scene": "一只白靴抵住即将合拢的门，门外是大雪。",
+    "partner": "C17",
+    "pick": "敌人只差一点血可以打出去，否则让它在手里挡一次。",
+    "skip": "习惯在零刻收手的牌组很少用得上后半句。",
+    "pool": "常规"
+  },
+  {
+    "id": "C15",
+    "name": "不许插队",
+    "en": "Wait Your Turn",
+    "rarity": "普通",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        7,
+        10
+      ],
+      [
+        "extend",
+        1,
+        1,
+        "one"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。从 1 刻打出时，令目标已有的虚弱和易伤各延长 {1} 回合。",
+    "enTemplate": "Deal {0} damage. At 1 tick, extend Weak and Vulnerable already on the target by {1} turn each.",
+    "route": "先手",
+    "flavor": "扇子只往旁边移了一寸，整条队伍就直了。",
+    "scene": "俯看一把横在队伍里的黑扇，歪掉的脚印排回一条线。",
+    "partner": "U17",
+    "pick": "接在《裙边藏针》后把虚弱留到明天。若先打《下马威》，这一下还能赶上易伤。",
+    "skip": "不会凭空施加减益。手上没有能先挂虚弱或易伤的牌，优先挑别的攻击。",
+    "pool": "常规"
+  },
+  {
+    "id": "C16",
+    "name": "叠餐巾",
+    "en": "Folded Linen",
+    "rarity": "普通",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "block",
+        5,
+        8
+      ],
+      [
+        "seat",
+        1,
+        1,
+        "early"
+      ],
+      [
+        "seatPlus",
+        1,
+        1,
+        "date"
+      ]
+    ],
+    "template": "获得 {0} 点格挡。将 {1} 张《座签》加入手牌。若赴约，改为加入 {2} 张已升级的《座签》。",
+    "enTemplate": "Gain {0} Block. Add {1} Place Card to your Hand. If On Time, add {2} upgraded Place Card instead.",
+    "route": "留座",
+    "flavor": "她叠了只天鹅。你那只多了两粒黑芝麻。",
+    "scene": "白餐巾折出天鹅的脖子，喙下夹一张小签。",
+    "partner": "C19",
+    "pick": "赴约时多挡五点，还能把新签立刻打出去，下回合多抽两张。",
+    "skip": "只想收签或用签回能时，升级签没有额外好处。",
+    "pool": "常规"
+  },
+  {
+    "id": "C17",
+    "name": "再等一会儿",
+    "en": "Just a Moment",
+    "rarity": "普通",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "block",
+        7,
+        10
+      ],
+      [
+        "nextDraw",
+        2,
+        3,
+        "wait"
+      ]
+    ],
+    "template": "获得 {0} 点格挡。等候时，下回合多抽 {1} 张牌。",
+    "enTemplate": "Gain {0} Block. Waiting: draw {1} extra next turn.",
+    "route": "等候",
+    "flavor": "她没说要等谁。雪已经扫到台阶最下面了。",
+    "scene": "她背对镜头扫开长阶积雪，只留下两串脚印。",
+    "partner": "B03",
+    "pick": "重牌加一张普通牌正好停在两刻，手里这张能替下一轮补牌。",
+    "skip": "眼前就要掉很多血，别为了多抽两张硬停。",
+    "pool": "常规"
+  },
+  {
+    "id": "C18",
+    "name": "捋平袖口",
+    "en": "Smooth the Cuff",
+    "rarity": "普通",
+    "type": "技能",
+    "cost": 0,
+    "plusCost": 0,
+    "effects": [
+      [
+        "rewind",
+        1,
+        1
+      ],
+      [
+        "block",
+        2,
+        4
+      ]
+    ],
+    "template": "回拨 {0} 刻。获得 {1} 点格挡。",
+    "enTemplate": "Rewind by {0}. Gain {1} Block.",
+    "route": "先手",
+    "flavor": "有人碰了碰她的手背。那条袖口已经理了七遍。",
+    "scene": "白袖口的褶子被她来回抚平，表针在后退。",
+    "partner": "C15",
+    "pick": "一刻时先补一点甲，回拨后还是一刻。接《不许插队》时仍能延长减益。",
+    "skip": "它从零刻打出仍是零刻。想靠免费牌往前走，选别的。",
+    "pool": "常规"
+  },
+  {
+    "id": "C19",
+    "name": "撤碟",
+    "en": "Clear the Plates",
+    "rarity": "普通",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "block",
+        7,
+        10
+      ],
+      [
+        "block",
+        5,
+        5,
+        "cash"
+      ]
+    ],
+    "template": "获得 {0} 点格挡。收签后，再获得 {1} 点格挡。",
+    "enTemplate": "Gain {0} Block. If you Cash In, gain {1} more Block.",
+    "route": "留座",
+    "flavor": "“还吃吗？”话说到一半，碟子又放下了。",
+    "scene": "两只碟子叠在手腕上，最下方压着一张小签。",
+    "partner": "C16",
+    "pick": "两段格挡都受敏捷影响。手上有座签时能硬挡大招。",
+    "skip": "想用座签赴约回能量，先把它打掉再撤碟。",
+    "pool": "常规"
+  },
+  {
+    "id": "C20",
+    "name": "侧身让路",
+    "en": "After You",
+    "rarity": "普通",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "block",
+        6,
+        9
+      ],
+      [
+        "weak",
+        1,
+        1,
+        "zero"
+      ]
+    ],
+    "template": "获得 {0} 点格挡。从 0 刻打出时，给予目标 {1} 层虚弱。",
+    "enTemplate": "Gain {0} Block. If played from 0 ticks, apply {1} Weak to the target.",
+    "route": "先手",
+    "flavor": "她先往左，你也往左。两个人都站住了。",
+    "scene": "门廊上，两个人的影子同时往一侧让。",
+    "partner": "C15",
+    "pick": "对手段数多时从零刻开手，虚弱和格挡一起生效。再用《不许插队》延长虚弱。",
+    "skip": "若每回合都从一刻或两刻起步，开手补防就挂不上虚弱。",
+    "pool": "常规"
+  },
+  {
+    "id": "U01",
+    "name": "再坐一会儿",
+    "en": "Do Stay",
+    "rarity": "罕见",
+    "type": "攻击",
+    "cost": 2,
+    "plusCost": 2,
+    "effects": [
+      [
+        "hit",
+        9,
+        11
+      ],
+      [
+        "hit",
+        9,
+        11
+      ],
+      [
+        "weak",
+        1,
+        1,
+        "date"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。再造成 {1} 点伤害。若赴约，给予 {2} 层虚弱。",
+    "enTemplate": "Deal {0} damage. Deal {1} damage again. If On Time, apply {2} Weak.",
+    "route": "留座",
+    "flavor": "“外面下雨。”椅子陷进了地砖里。",
+    "scene": "她站在下陷的椅子旁，垂下眼，雨点正打在窗外。",
+    "partner": "R07",
+    "pick": "两次吃力量，重击回合赴约还会给虚弱。",
+    "skip": "两费牌已经很多，缺启动时先找借一刻的搭档。",
+    "pool": "常规"
+  },
+  {
+    "id": "U02",
+    "name": "钟摆扫堂",
+    "en": "Grand Pendulum",
+    "rarity": "罕见",
+    "type": "攻击",
+    "cost": 2,
+    "plusCost": 2,
+    "effects": [
+      [
+        "all",
+        11,
+        15
+      ],
+      [
+        "block",
+        6,
+        6,
+        "date"
+      ]
+    ],
+    "template": "对所有敌人造成 {0} 点伤害。若赴约，获得 {1} 点格挡。",
+    "enTemplate": "Deal {0} damage to ALL enemies. If On Time, gain {1} Block.",
+    "route": "留座",
+    "flavor": "这座钟每天只扫一次地。",
+    "scene": "仰看黄铜钟摆荡过宴会厅，三只小发条鸟齐齐缩起双脚。",
+    "partner": "C06",
+    "pick": "抢钟起手接钟摆扫堂，群攻和格挡同时到手。",
+    "skip": "单体压力大且拿不到赴约时，防守会落空。",
+    "pool": "常规"
+  },
+  {
+    "id": "U03",
+    "name": "请帖夹层",
+    "en": "Secret Enclosure",
+    "rarity": "罕见",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        7,
+        10
+      ],
+      [
+        "recallWait",
+        1,
+        1,
+        "cash"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。收签后，将弃牌堆中最靠上的 {1} 张带等候效果的牌拿回手中。",
+    "enTemplate": "Deal {0} damage. Cash In: return {1} card with Waiting from your Discard Pile to your Hand, starting from the top.",
+    "route": "留座",
+    "flavor": "另一张请帖的收件人，住在你的影子里。",
+    "scene": "透过一封刚拆开的蓝信封看进去，第二封微型金信正在展开纸翅膀。",
+    "partner": "R26",
+    "pick": "压在请帖里的《隔窗听雨》能赶上本次赴约后的夜莺，也能先拿回一张等候牌挡刀。",
+    "skip": "收签必定消耗一张签。先翻翻弃牌堆，里面可能还没有能取回的牌。",
+    "pool": "常规"
+  },
+  {
+    "id": "U04",
+    "name": "掷签",
+    "en": "Short Straw",
+    "rarity": "罕见",
+    "type": "攻击",
+    "cost": 0,
+    "plusCost": 0,
+    "effects": [
+      [
+        "hit",
+        6,
+        9
+      ],
+      [
+        "energy",
+        1,
+        1,
+        "date"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。若赴约，获得 {1} 点能量。消耗。",
+    "enTemplate": "Deal {0} damage. If On Time, gain {1} Energy. Exhaust.",
+    "route": "先手",
+    "flavor": "她抽走了短签。长的那根早就搁在你手边。",
+    "scene": "一根有花纹的竹签从她指间弹出，正中摆动的红樱桃。",
+    "exhaust": true,
+    "partner": "R01",
+    "pick": "两刻免费出手，回一费把大招接起来。",
+    "skip": "没有稳定的第三声时，这张很快就消耗掉了。",
+    "pool": "常规"
+  },
+  {
+    "id": "U05",
+    "name": "剪烛",
+    "en": "Trim the Wick",
+    "rarity": "罕见",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        9,
+        12
+      ],
+      [
+        "str",
+        1,
+        1,
+        "early"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。若此牌未赴约，获得 {1} 点力量。消耗。",
+    "enTemplate": "Deal {0} damage. If not On Time, gain {1} Strength. Exhaust.",
+    "route": "先手",
+    "flavor": "灯芯剪短了。墙上那只狼缩成了小狗。",
+    "scene": "铜剪刀咔哒剪断细长烛芯，墙上一只巨狼的影子跟着变成小狗。",
+    "exhaust": true,
+    "partner": "C05",
+    "pick": "未赴约时叠力量，赶在双响前面打。",
+    "skip": "总把攻击卡在第三声时，拿不到力量。",
+    "pool": "常规"
+  },
+  {
+    "id": "U06",
+    "name": "恕不远送",
+    "en": "See Yourself Out",
+    "rarity": "罕见",
+    "type": "技能",
+    "cost": 2,
+    "plusCost": 2,
+    "effects": [
+      [
+        "block",
+        13,
+        18
+      ],
+      [
+        "rescue",
+        1,
+        1,
+        "date"
+      ]
+    ],
+    "template": "获得 {0} 点格挡。若赴约，从消耗堆拿回最近消耗的 {1} 张《座签》。消耗。",
+    "enTemplate": "Gain {0} Block. If On Time, return {1} Place Card from your Exhaust Pile to your Hand, most recent first. Exhaust.",
+    "route": "留座",
+    "flavor": "“下次不用带请柬。”她把刚才划掉的名字又描了一遍。",
+    "scene": "房门只开了一掌宽，缝隙里伸出一只白手套，把刚丢进壁炉的半张座签塞了回来。",
+    "exhaust": true,
+    "partner": "C19",
+    "pick": "先把旧签交给《撤碟》。轮到她送客时，那张签又夹在了你的衣兜里。",
+    "skip": "没用过签时只有一大段格挡。拿回来的签还是原来的等级。",
+    "pool": "常规"
+  },
+  {
+    "id": "U07",
+    "name": "袖里餐具",
+    "en": "Spare Setting",
+    "rarity": "罕见",
+    "type": "技能",
+    "cost": 0,
+    "plusCost": 0,
+    "effects": [
+      [
+        "nextEnergy",
+        1,
+        2
+      ],
+      [
+        "nextTick",
+        2,
+        2,
+        "cash"
+      ]
+    ],
+    "template": "下回合获得 {0} 点额外能量。收签后，下回合开始时拨快 {1} 刻。消耗。",
+    "enTemplate": "Gain {0} extra Energy next turn. Cash In: advance by {1} at the start of your next turn. Exhaust.",
+    "route": "续杯",
+    "flavor": "袖口够宽，就永远能多请一个人。",
+    "scene": "从蕾丝袖口滑出一副银餐具，稳稳插进餐巾折成的口袋。",
+    "exhaust": true,
+    "partner": "R01",
+    "pick": "把餐具和签一并收好，下一轮三费《钟楼谢幕》起手就能赴约。",
+    "skip": "战斗这轮就能结束，或下轮已有《晨钟》帮忙拨表时，收签的代价偏高。",
+    "pool": "常规"
+  },
+  {
+    "id": "U08",
+    "name": "慢半拍",
+    "en": "A Beat Behind",
+    "rarity": "罕见",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "vuln",
+        2,
+        3,
+        "one"
+      ],
+      [
+        "weak",
+        2,
+        3,
+        "notOne"
+      ]
+    ],
+    "template": "保留。从 1 刻打出时，给予 {0} 层易伤。否则给予 {1} 层虚弱。",
+    "enTemplate": "Retain. If played at 1 tick, apply {0} Vulnerable. Otherwise, apply {1} Weak.",
+    "route": "留座",
+    "flavor": "她踩了你一脚。那一晚的舞，她一步也没敢再跳。",
+    "scene": "俯瞰舞池里白靴刚刚往后缩去，另一只皮靴上留着浅浅的白印。",
+    "retain": true,
+    "partner": "U18",
+    "pick": "一刻时让下一张攻击收尾，危险时就留在零刻或两刻救场。",
+    "skip": "同一次只能上一种减益。对面有人工制品时，先想好用哪张去抵。",
+    "pool": "常规"
+  },
+  {
+    "id": "U09",
+    "name": "各取所需",
+    "en": "As You Please",
+    "rarity": "罕见",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "block",
+        7,
+        10
+      ],
+      [
+        "draw",
+        1,
+        1,
+        "early"
+      ],
+      [
+        "energy",
+        1,
+        1,
+        "date"
+      ]
+    ],
+    "template": "获得 {0} 点格挡。若此牌赴约，获得 {2} 点能量。否则抽 {1} 张牌。",
+    "enTemplate": "Gain {0} Block. If On Time, gain {2} Energy. Otherwise draw {1} card.",
+    "route": "续杯",
+    "flavor": "“茶还是咖啡？”两位客人都伸手去拿奶油。",
+    "scene": "她端着小圆盘，两只截然不同的机械小爪同时探向正中央的奶油。",
+    "partner": "U16",
+    "pick": "早打过牌，第三声则把这一费退回，留给门后的人。",
+    "skip": "缺抽牌又只能让它赴约时，只能拿到能量。",
+    "pool": "常规"
+  },
+  {
+    "id": "U10",
+    "name": "留座",
+    "en": "Reserved",
+    "rarity": "罕见",
+    "type": "能力",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "power",
+        2,
+        3
+      ]
+    ],
+    "template": "每次赴约后，获得 {0} 点固定格挡。",
+    "enTemplate": "Whenever you arrive On Time, gain {0} Block (fixed).",
+    "route": "留座",
+    "flavor": "那张名签早被雨泡花了。她每天照旧放回原处。",
+    "scene": "一根橙缎带在椅背打成端正的结，飞来的雪被挡在缎带围起的弧面外。",
+    "powerDesc": "每次赴约，获得 {Amount} 点固定格挡。",
+    "enPowerDesc": "Whenever you arrive On Time, gain {Amount} Block (fixed).",
+    "partner": "R05",
+    "pick": "每一次赴约都有格挡，连着赴约收益最高。",
+    "skip": "只想停两刻，或者战斗一两轮就结束。",
+    "pool": "常规"
+  },
+  {
+    "id": "U11",
+    "name": "碎瓷舞",
+    "en": "Porcelain Waltz",
+    "rarity": "罕见",
+    "type": "能力",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "power",
+        3,
+        4
+      ]
+    ],
+    "template": "每次赴约后，对所有敌人造成 {0} 点固定伤害。",
+    "enTemplate": "Whenever you arrive On Time, deal {0} fixed damage to ALL enemies.",
+    "route": "先手",
+    "flavor": "碎掉的时候，她正好转到第三圈。",
+    "scene": "旋转的大小姐被一圈蓝白碎瓷簇拥，瓷片在空气中拼出另一条裙摆。",
+    "powerDesc": "每次赴约，对所有敌人造成 {Amount} 点固定伤害。",
+    "enPowerDesc": "Whenever you arrive On Time, deal {Amount} fixed damage to ALL enemies.",
+    "partner": "C12",
+    "pick": "低费连打时用技能赴约也能磨掉所有敌人的血。",
+    "skip": "只缺立即解围的第一下群伤时，先拿回旋托盘。",
+    "pool": "常规"
+  },
+  {
+    "id": "U12",
+    "name": "续杯",
+    "en": "Another Cup",
+    "rarity": "罕见",
+    "type": "能力",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "power",
+        1,
+        2
+      ]
+    ],
+    "template": "每回合首次赴约时，抽 {0} 张牌。",
+    "enTemplate": "The first time you arrive On Time each turn, draw {0}.",
+    "route": "续杯",
+    "flavor": "她没有问你还喝不喝。壶嘴一直停在杯口。",
+    "scene": "一线琥珀茶汤从上方落下，杯中映着一扇本来已经熄灯的窗。",
+    "powerDesc": "每回合首次赴约时，抽 {Amount} 张牌。",
+    "enPowerDesc": "The first time you arrive On Time each turn, draw {Amount}.",
+    "partner": "R06",
+    "pick": "在第一次赴约前铺好，抽到的牌正好用返场的能量打。",
+    "skip": "用它自己赴约，不会补发这一轮的抽牌。",
+    "pool": "常规"
+  },
+  {
+    "id": "U13",
+    "name": "别过脸去",
+    "en": "Look Away",
+    "rarity": "罕见",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        8,
+        11
+      ],
+      [
+        "whisper",
+        1,
+        1,
+        "guarded"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。出牌前已有格挡时，触发手里最左侧 {1} 张等候牌的等候效果。",
+    "enTemplate": "Deal {0} damage. If you had Block before playing this card, trigger Waiting on the first {1} eligible card in your Hand, starting from the left.",
+    "route": "等候",
+    "flavor": "“别看我。看前面。”前面什么也没有。",
+    "scene": "侧脸转进影子，发红的耳尖还在灯下。",
+    "partner": "U15",
+    "pick": "先用《借一刻》拿格挡。只要《隔窗听雨》排在等候牌的最左边，这一击就能带出雨声。",
+    "skip": "只认最靠左的等候牌。左边有一张《空椅子》时，右边的雨声就被挡住了。",
+    "pool": "常规"
+  },
+  {
+    "id": "U14",
+    "name": "撕掉名单",
+    "en": "Tear Up the List",
+    "rarity": "罕见",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        8,
+        11
+      ],
+      [
+        "hit",
+        9,
+        12,
+        "cash"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。收签后，再造成 {1} 点伤害。",
+    "enTemplate": "Deal {0} damage. If you Cash In, deal {1} damage again.",
+    "route": "留座",
+    "flavor": "她把你的名字沿着边剪了下来，收进袖子。剩下的才撕掉。",
+    "scene": "两张纸被向相反方向撕开，中间留下细细一条完整的名字。",
+    "partner": "C13",
+    "pick": "一费打出两段重击。先看目标血量够不够承受第二段。",
+    "skip": "还没有产签牌时，只有一段普通伤害。",
+    "pool": "常规"
+  },
+  {
+    "id": "U15",
+    "name": "隔窗听雨",
+    "en": "Rain on Glass",
+    "rarity": "罕见",
+    "type": "攻击",
+    "cost": 2,
+    "plusCost": 2,
+    "effects": [
+      [
+        "all",
+        10,
+        14
+      ],
+      [
+        "volley",
+        5,
+        7,
+        "wait"
+      ]
+    ],
+    "template": "对所有敌人造成 {0} 点伤害。等候时，对所有敌人造成 {1} 点固定伤害。",
+    "enTemplate": "Deal {0} damage to ALL enemies. Waiting: deal {1} fixed damage to ALL enemies.",
+    "route": "等候",
+    "flavor": "“雨太大。”她没说的是，钟声也听不清了。",
+    "scene": "蓝窗内外两重雨痕与扇骨重叠，街灯晕开。",
+    "partner": "U33",
+    "pick": "停在两刻能清掉一群残血，空出两费先处理别的威胁。",
+    "skip": "需要当场打破格挡再追击时，等到回合末就太迟了。",
+    "pool": "常规"
+  },
+  {
+    "id": "U16",
+    "name": "门后的人",
+    "en": "Behind the Door",
+    "rarity": "罕见",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        8,
+        11
+      ],
+      [
+        "nextBlock",
+        7,
+        10,
+        "late"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。若本回合此前已赴约过，下回合开始时获得 {1} 点固定格挡。",
+    "enTemplate": "Deal {0} damage. If an earlier card was On Time this turn, gain {1} fixed Block at the start of your next turn.",
+    "route": "续杯",
+    "flavor": "她贴着门站了半晌，才发觉门外的人也没敢敲。",
+    "scene": "门缝下一双鞋尖对着另一双，落在门上的手迟迟没有敲下。",
+    "partner": "U09",
+    "pick": "借《各取所需》赴约退回的一费，在门外留个人，下一轮有人替你守着。",
+    "skip": "眼前在挨打时，来不及等到明天。",
+    "pool": "常规"
+  },
+  {
+    "id": "U17",
+    "name": "下马威",
+    "en": "First Impressions",
+    "rarity": "罕见",
+    "type": "攻击",
+    "cost": 2,
+    "plusCost": 2,
+    "effects": [
+      [
+        "vuln",
+        2,
+        2,
+        "zero"
+      ],
+      [
+        "hit",
+        12,
+        16
+      ]
+    ],
+    "template": "从 0 刻打出时，先给予 {0} 层易伤。造成 {1} 点伤害。",
+    "enTemplate": "If played at 0 ticks, apply {0} Vulnerable first. Deal {1} damage.",
+    "route": "先手",
+    "flavor": "“请进。”门把手留在了来客手里。",
+    "scene": "一只金色门把还攥在铁手套里，门已经不见了。",
+    "partner": "C15",
+    "pick": "起手先上易伤，再打出 18 点。剩下的一费交给一刻的《不许插队》。",
+    "skip": "从一刻或两刻入场时，费力摆出的架势只剩十二点。",
+    "pool": "常规"
+  },
+  {
+    "id": "U18",
+    "name": "扇骨",
+    "en": "Black Lacquer",
+    "rarity": "罕见",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        7,
+        10
+      ],
+      [
+        "block",
+        6,
+        8,
+        "weakTarget"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。若目标原本有虚弱，获得 {1} 点格挡。",
+    "enTemplate": "Deal {0} damage. If the target was Weak, gain {1} Block.",
+    "route": "先手",
+    "flavor": "扇骨裂了一根。她回屋就把那一根换成了钢的。",
+    "scene": "一枚漆黑的扇骨折出银白截面，缝里透着冷光。",
+    "partner": "C03",
+    "pick": "接在虚弱后，一费攻防两用，能把技能赴约位让出来。",
+    "skip": "只会施加易伤、没有虚弱来源时不划算。",
+    "pool": "常规"
+  },
+  {
+    "id": "U19",
+    "name": "无声逐客",
+    "en": "Silent Dismissal",
+    "rarity": "罕见",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "all",
+        7,
+        10
+      ],
+      [
+        "weakHigh",
+        2,
+        2,
+        "cash"
+      ]
+    ],
+    "template": "对所有敌人造成 {0} 点伤害。收签后，给予剩余敌人中生命最高的一名 {1} 层虚弱。",
+    "enTemplate": "Deal {0} damage to ALL enemies. Cash In: apply {1} Weak to the survivor with the most HP.",
+    "route": "留座",
+    "flavor": "她一句话没说，只把大门多开了半扇。",
+    "scene": "穿堂风掀起一整排帽子，门边的她只露出半边裙摆。",
+    "partner": "C16",
+    "pick": "小怪退场后，名单上生命最多的人会收到逐客令。对付一大两小正合适。",
+    "skip": "只能劝走一位。多名残血敌人同时出手，改用《银匙搅月》。",
+    "pool": "常规"
+  },
+  {
+    "id": "U20",
+    "name": "落款",
+    "en": "Signed at Last",
+    "rarity": "罕见",
+    "type": "攻击",
+    "cost": 0,
+    "plusCost": 0,
+    "effects": [
+      [
+        "hit",
+        4,
+        6
+      ],
+      [
+        "sign",
+        1,
+        1
+      ]
+    ],
+    "template": "造成 {0} 点伤害。升级手中的 {1} 张未升级的《座签》。",
+    "enTemplate": "Deal {0} damage. Upgrade {1} unupgraded Place Card in your Hand.",
+    "route": "留座",
+    "flavor": "她签完名，又把纸翻过去，朝下放好。",
+    "scene": "钢笔尖在纸上顿住，墨点映出她低垂的眼。",
+    "partner": "C13",
+    "pick": "给座签落款，再提前打掉，下回合能多抽两张。",
+    "skip": "签只拿来收走，或只在第三声回能时，落款就白写了。",
+    "pool": "常规"
+  },
+  {
+    "id": "U21",
+    "name": "一言不发",
+    "en": "Not a Word",
+    "rarity": "罕见",
+    "type": "技能",
+    "cost": 0,
+    "plusCost": 0,
+    "effects": [
+      [
+        "weak",
+        1,
+        1
+      ],
+      [
+        "nextBlock",
+        4,
+        7,
+        "zero"
+      ]
+    ],
+    "template": "给予 1 名敌人 {0} 层虚弱。从 0 刻打出时，下回合开始获得 {1} 点固定格挡。",
+    "enTemplate": "Apply {0} Weak to an enemy. If played at 0 ticks, gain {1} fixed Block at the start of your next turn.",
+    "route": "先手",
+    "flavor": "新来的侍者学会了看扇子。合上是添茶，摊开是谢客。",
+    "scene": "扇尖轻点空了的杯子，茶壶从远处探进来。",
+    "partner": "U18",
+    "pick": "零刻开场让敌人今天收手，下一轮还有一点防守。能给《扇骨》挂好虚弱。",
+    "skip": "非零刻时只能压一次伤害。急着补甲就先挑《白手套》。",
+    "pool": "常规"
+  },
+  {
+    "id": "U22",
+    "name": "压住裙摆",
+    "en": "Mind the Hem",
+    "rarity": "罕见",
+    "type": "技能",
+    "cost": 2,
+    "plusCost": 2,
+    "effects": [
+      [
+        "block",
+        14,
+        19
+      ],
+      [
+        "guard",
+        6,
+        6,
+        "wait"
+      ]
+    ],
+    "template": "获得 {0} 点格挡。等候时，获得 {1} 点固定格挡。",
+    "enTemplate": "Gain {0} Block. Waiting: gain {1} fixed Block.",
+    "route": "等候",
+    "flavor": "“风大。”她把披肩往你那边又压了压。",
+    "scene": "疾风吹翻了桌布，她一手压住裙摆，一手按住另一张椅子。",
+    "partner": "B03",
+    "pick": "把能量留给两张攻击，停在两刻时，它在手里也能补防。",
+    "skip": "敌人打得轻，额外护甲经常溢出。",
+    "pool": "常规"
+  },
+  {
+    "id": "U23",
+    "name": "偏心",
+    "en": "Playing Favourites",
+    "rarity": "罕见",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "block",
+        6,
+        9
+      ],
+      [
+        "draw",
+        2,
+        2,
+        "cash"
+      ]
+    ],
+    "template": "获得 {0} 点格挡。收签后，抽 {1} 张牌。",
+    "enTemplate": "Gain {0} Block. If you Cash In, draw {1} cards.",
+    "route": "留座",
+    "flavor": "“都一样。”你的那杯下面垫了两层软木。",
+    "scene": "一排茶杯，只有最末一只杯垫露出双层软木边。",
+    "partner": "U34",
+    "pick": "收签腾出一格再抽牌，适合需要同回合找到输出时。",
+    "skip": "没有剩余能量又不缺防守，留着签等下轮更好。",
+    "pool": "常规"
+  },
+  {
+    "id": "U24",
+    "name": "错开一步",
+    "en": "Out of Step",
+    "rarity": "罕见",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "draw",
+        2,
+        3
+      ],
+      [
+        "rewind",
+        1,
+        1
+      ]
+    ],
+    "template": "抽 {0} 张牌。回拨 {1} 刻。",
+    "enTemplate": "Draw {0} cards. Rewind by {1}.",
+    "route": "先手",
+    "flavor": "走廊太长了。她放慢脚步，等身后那串脚步声跟上。",
+    "scene": "两双鞋在石廊地面错开半步，身后的光影刚好并肩。",
+    "partner": "C15",
+    "pick": "一刻时先换一手牌，再把一刻留给后来的攻击。",
+    "skip": "想用一费抽牌顺便走到两刻，它会把表拨回来。",
+    "pool": "常规"
+  },
+  {
+    "id": "U25",
+    "name": "把话咽回去",
+    "en": "Lost for Words",
+    "rarity": "罕见",
+    "type": "技能",
+    "cost": 0,
+    "plusCost": 0,
+    "effects": [
+      [
+        "nextEnergy",
+        1,
+        2,
+        "wait"
+      ],
+      [
+        "draw",
+        1,
+        2
+      ]
+    ],
+    "template": "抽 {1} 张牌。等候时，下回合获得 {0} 点额外能量。消耗。",
+    "enTemplate": "Draw {1}. Waiting: gain {0} extra Energy next turn. Exhaust.",
+    "route": "等候",
+    "flavor": "“我……”她低头喝茶。那杯已经空了。",
+    "scene": "空杯底映出她没说完的话，耳朵染红。",
+    "partner": "R01",
+    "pick": "现在缺牌就开口，明天要打三费牌就让它留在手里。",
+    "skip": "打出去会消耗，无法再靠同一张等候攒费。",
+    "exhaust": true,
+    "pool": "常规"
+  },
+  {
+    "id": "U26",
+    "name": "寄存处",
+    "en": "Cloakroom",
+    "rarity": "罕见",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "seat",
+        2,
+        3
+      ],
+      [
+        "nextTick",
+        1,
+        1
+      ]
+    ],
+    "template": "将 {0} 张《座签》加入手牌。下回合开始时拨快 {1} 刻。消耗。",
+    "enTemplate": "Add {0} Place Cards to your Hand. Advance by {1} at the start of next turn. Exhaust.",
+    "route": "留座",
+    "flavor": "牌子上的字很小。倒是每一件衣服都挂在她够得着的地方。",
+    "scene": "深色大衣下垂着两张黄铜小号牌。",
+    "partner": "R15",
+    "pick": "先备好两张签，下轮从一刻开始，打《这桌我请》能把签换成能量。",
+    "skip": "手里塞满保留牌时，先算还放不放得下。",
+    "exhaust": true,
+    "pool": "常规"
+  },
+  {
+    "id": "U27",
+    "name": "请靠窗坐",
+    "en": "Window Seat",
+    "rarity": "罕见",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "weak",
+        2,
+        3
+      ],
+      [
+        "guard",
+        5,
+        8,
+        "wait"
+      ]
+    ],
+    "template": "给予一名敌人 {0} 层虚弱。等候时，获得 {1} 点固定格挡。",
+    "enTemplate": "Apply {0} Weak. Waiting: gain {1} fixed Block.",
+    "route": "等候",
+    "flavor": "“那里暖和。”她坐去了漏风的那边。",
+    "scene": "她把靠窗的椅子推到一束午后阳光里。",
+    "partner": "U18",
+    "pick": "缺费时能用等候救一手，重击前一轮也能提前挂虚弱。",
+    "skip": "敌人已挂足虚弱、手里又有更好的等候牌。",
+    "pool": "常规"
+  },
+  {
+    "id": "U28",
+    "name": "留一盏灯",
+    "en": "A Light Left On",
+    "rarity": "罕见",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "block",
+        6,
+        9
+      ],
+      [
+        "dim",
+        1,
+        1,
+        "date"
+      ]
+    ],
+    "template": "获得 {0} 点格挡。若赴约，本回合以 {1} 刻收手也触发手牌的等候效果。",
+    "enTemplate": "Gain {0} Block. If On Time, the Waiting effects in your Hand can also trigger at {1} tick at the end of this turn.",
+    "route": "等候",
+    "flavor": "人都散了。二楼最里面那扇窗还亮着。",
+    "scene": "一扇琥珀色的灯窗，窗台支着一只凉透的茶杯。",
+    "partner": "C14",
+    "pick": "用最后一费赴约，接一张零费牌停在一刻。《别关门》就会帮你补上最后几点甲。",
+    "skip": "门廊灯与回廊尽头只认两刻。停在一刻时，留灯对它们无效。",
+    "pool": "常规"
+  },
+  {
+    "id": "U29",
+    "name": "银匙搅月",
+    "en": "Stir the Moon",
+    "rarity": "罕见",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "weakAll",
+        1,
+        2
+      ],
+      [
+        "draw",
+        1,
+        1
+      ],
+      [
+        "tick",
+        1,
+        1,
+        "late"
+      ]
+    ],
+    "template": "给予所有敌人 {0} 层虚弱。抽 {1} 张牌。本回合此前已赴约过时，拨快 {2} 刻。",
+    "enTemplate": "Apply {0} Weak to ALL enemies. Draw {1}. If already On Time earlier this turn, Advance by {2}.",
+    "route": "续杯",
+    "flavor": "月亮在杯子里碎开，她慢慢把它搅圆。",
+    "scene": "银匙划过一圈映着月光的水波。",
+    "partner": "U18",
+    "pick": "一声后再给群体虚弱，把表拨到下一张收尾牌前。",
+    "skip": "只有一个敌人又急需打伤害时。",
+    "pool": "常规"
+  },
+  {
+    "id": "U30",
+    "name": "悄悄话",
+    "en": "Under Her Breath",
+    "rarity": "罕见",
+    "type": "能力",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "power",
+        1,
+        2
+      ]
+    ],
+    "template": "每当你以 2 刻结束回合，下回合多抽 {0} 张牌。",
+    "enTemplate": "Whenever you end a turn at 2 ticks, draw {0} extra next turn.",
+    "route": "等候",
+    "flavor": "除了坐在她身边的人，谁都没听见。",
+    "scene": "黑扇在两个人之间围出一小片安静。",
+    "partner": "U25",
+    "pick": "就算手里没有等候牌，停在两刻也能给下回合铺路。",
+    "skip": "已经经常抽到手牌上限时，用等候换能量更好。",
+    "powerDesc": "每当你以 2 刻结束回合，下回合多抽 {Amount} 张牌。",
+    "enPowerDesc": "Whenever you end a turn at 2 ticks, draw {Amount} extra next turn.",
+    "pool": "常规"
+  },
+  {
+    "id": "U31",
+    "name": "耳尖发烫",
+    "en": "A Dead Giveaway",
+    "rarity": "罕见",
+    "type": "能力",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "power",
+        5,
+        7
+      ]
+    ],
+    "template": "每回合首次亲手打出《座签》后，对所有敌人造成 {0} 点固定伤害。",
+    "enTemplate": "The first time you manually play a Place Card each turn, deal {0} fixed damage to ALL enemies.",
+    "route": "留座",
+    "flavor": "扇子够大。可惜只挡住了脸。",
+    "scene": "发梢露出一小片泛红的耳尖，衣领的金扣被映得发亮。",
+    "partner": "U32",
+    "pick": "能稳定拿签时，每回合打一张零费技能就能打出群伤。",
+    "skip": "收签不算打出。若每张签都要拿来收，别拿这张。",
+    "powerDesc": "每回合首次亲手打出《座签》后，对所有敌人造成 {Amount} 点固定伤害。",
+    "enPowerDesc": "The first time you manually play a Place Card each turn, deal {Amount} fixed damage to ALL enemies.",
+    "pool": "常规"
+  },
+  {
+    "id": "U32",
+    "name": "每天多一副",
+    "en": "One More Setting",
+    "rarity": "罕见",
+    "type": "能力",
+    "cost": 2,
+    "plusCost": 1,
+    "effects": [
+      [
+        "power",
+        1,
+        1
+      ]
+    ],
+    "template": "每回合开始时，若手里已有《座签》，升级其中 {0} 张。否则加入 {0} 张《座签》。",
+    "enTemplate": "At the start of your turn, if you have a Place Card in Hand, upgrade {0} of them. Otherwise, add {0} Place Card.",
+    "route": "留座",
+    "flavor": "“习惯了。”她把空着的餐具往你那边挪了挪。",
+    "scene": "一副银叉与刀并排落在原本空着的桌角。",
+    "partner": "U20",
+    "pick": "用完签就补一张。留到下轮，升级签提前打能多抽两张。",
+    "skip": "手里已经有升级签时，它不会额外补一张。想囤签就用《寄存处》。",
+    "powerDesc": "每回合开始时，若手里已有《座签》，升级其中 {Amount} 张。否则加入 {Amount} 张《座签》。",
+    "enPowerDesc": "At the start of your turn, if you have a Place Card in Hand, upgrade {Amount} of them. Otherwise, add {Amount} Place Card.",
+    "pool": "常规"
+  },
+  {
+    "id": "U33",
+    "name": "门廊灯",
+    "en": "Porch Light",
+    "rarity": "罕见",
+    "type": "能力",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "power",
+        4,
+        6
+      ]
+    ],
+    "template": "每当你以 2 刻结束回合，获得 {0} 点固定格挡。",
+    "enTemplate": "Whenever you end a turn at 2 ticks, gain {0} fixed Block.",
+    "route": "等候",
+    "flavor": "你一回头，帘子立刻落了下来。",
+    "scene": "小小的黄铜壁灯照着门边一截没藏好的橙色发梢。",
+    "partner": "U15",
+    "pick": "让等候的群伤和格挡一起结算。两刻就停，仍有防守。",
+    "skip": "打算每回合只打三张一费牌，指针通常回到零。",
+    "powerDesc": "每当你以 2 刻结束回合，获得 {Amount} 点固定格挡。",
+    "enPowerDesc": "Whenever you end a turn at 2 ticks, gain {Amount} fixed Block.",
+    "pool": "常规"
+  },
+  {
+    "id": "U34",
+    "name": "折痕",
+    "en": "Fold Marks",
+    "rarity": "罕见",
+    "type": "能力",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "power",
+        2,
+        3
+      ]
+    ],
+    "template": "每回合首次收签后，抽 {0} 张牌。",
+    "enTemplate": "The first time you Cash In each turn, draw {0} cards.",
+    "route": "留座",
+    "flavor": "座签对折了两次，小得恰好能藏在手心里。",
+    "scene": "展开的纸块在窗下投出四块不同深浅的方影。",
+    "partner": "U23",
+    "pick": "签有稳定来源，还有至少两张收签牌时再拿。",
+    "skip": "打出座签本身不会触发，手里只有产签牌就先跳过。",
+    "powerDesc": "每回合首次收签后，抽 {Amount} 张牌。",
+    "enPowerDesc": "The first time you Cash In each turn, draw {Amount} cards.",
+    "pool": "常规"
+  },
+  {
+    "id": "U35",
+    "name": "目不斜视",
+    "en": "Eyes Ahead",
+    "rarity": "罕见",
+    "type": "能力",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "power",
+        4,
+        6
+      ]
+    ],
+    "template": "每回合亲手打出的第一张攻击牌若未赴约，获得 {0} 点固定格挡。",
+    "enTemplate": "If your first manual Attack each turn is not On Time, gain {0} fixed Block.",
+    "route": "先手",
+    "flavor": "“请认真看路。”她自己差点走进花坛。",
+    "scene": "眼睛直视前方，靴尖碰到了花坛的矮墙。",
+    "partner": "U17",
+    "pick": "重击起手时也能补防，省下第三声输出。",
+    "skip": "从两刻用攻击开局就错过了这一轮的格挡。",
+    "powerDesc": "每回合亲手打出的第一张攻击牌若未赴约，获得 {Amount} 点固定格挡。",
+    "enPowerDesc": "If your first manual Attack each turn is not On Time, gain {Amount} fixed Block.",
+    "pool": "常规"
+  },
+  {
+    "id": "R01",
+    "name": "钟楼谢幕",
+    "en": "The Last Chime",
+    "rarity": "稀有",
+    "type": "攻击",
+    "cost": 3,
+    "plusCost": 3,
+    "effects": [
+      [
+        "all",
+        22,
+        29
+      ],
+      [
+        "all",
+        9,
+        11,
+        "date"
+      ]
+    ],
+    "template": "对所有敌人造成 {0} 点伤害。若赴约，再对所有敌人造成 {1} 点伤害。",
+    "enTemplate": "Deal {0} damage to ALL enemies. If On Time, deal {1} damage to ALL enemies again.",
+    "route": "先手",
+    "flavor": "钟声落地时，鸽子才想起来飞。",
+    "scene": "极远景。塔顶大铜钟从束带中坠落，石屑、白鸽和金色声浪一层层向外翻。",
+    "partner": "R20",
+    "pick": "前一轮先存两刻，下回合直接把三费大招当赴约牌。",
+    "skip": "开局只有三个能量、没有拨表或预存，第三声难安排。",
+    "pool": "常规"
+  },
+  {
+    "id": "R02",
+    "name": "第十三响",
+    "en": "The Thirteenth Stroke",
+    "rarity": "稀有",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        13,
+        17
+      ],
+      [
+        "nextEnergy",
+        1,
+        1,
+        "date"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。若赴约，下回合获得 {1} 点额外能量。",
+    "enTemplate": "Deal {0} damage. If On Time, gain {1} extra Energy next turn.",
+    "route": "先手",
+    "flavor": "等钟声过去，她才把耳朵悄悄贴上去。",
+    "scene": "她踮起脚，把耳朵贴在古老的座钟上。",
+    "partner": "R08",
+    "pick": "两刻开场就有高伤，还能替下一轮存一费。",
+    "skip": "缺群攻或急需保命时，这张解决不了。",
+    "pool": "常规"
+  },
+  {
+    "id": "R03",
+    "name": "长夜未尽",
+    "en": "The Long Night",
+    "rarity": "稀有",
+    "type": "技能",
+    "cost": 2,
+    "plusCost": 2,
+    "effects": [
+      [
+        "block",
+        12,
+        16
+      ],
+      [
+        "str",
+        2,
+        2,
+        "date"
+      ],
+      [
+        "dex",
+        2,
+        2,
+        "early"
+      ]
+    ],
+    "template": "获得 {0} 点格挡。若赴约，获得 {1} 点力量。否则获得 {2} 点敏捷。消耗。",
+    "enTemplate": "Gain {0} Block. If On Time, gain {1} Strength. Otherwise, gain {2} Dexterity. Exhaust.",
+    "route": "留座",
+    "flavor": "“再坐一会儿。”她把这句练了整整一晚。",
+    "scene": "她坐在覆雪的石栏边，掌心星光照亮微微张开的嘴。",
+    "exhaust": true,
+    "partner": "C05",
+    "pick": "想靠《双响》抢血就踩第三声。要守到下一轮，就提前出手，把敏捷带走。",
+    "skip": "打出去只能选一边。怀表、夜莺和等候都用固定值，吃不到这两种加成。",
+    "pool": "常规"
+  },
+  {
+    "id": "R04",
+    "name": "赠你一分钟",
+    "en": "A Minute to Spare",
+    "rarity": "稀有",
+    "type": "技能",
+    "cost": 0,
+    "plusCost": 0,
+    "effects": [
+      [
+        "tick",
+        2,
+        2
+      ],
+      [
+        "energy",
+        1,
+        1,
+        "early"
+      ],
+      [
+        "draw",
+        2,
+        3,
+        "date"
+      ]
+    ],
+    "template": "拨快 {0} 刻。若赴约，抽 {2} 张牌。否则获得 {1} 点能量。消耗。",
+    "enTemplate": "Advance by {0}. If On Time, draw {2} cards. Otherwise, gain {1} Energy. Exhaust.",
+    "route": "续杯",
+    "flavor": "她把一分钟放到你手里，一句话也没催。",
+    "scene": "她摊开掌心，一枚小小的金色沙漏悬在掌心上方，沙子正往上流。",
+    "exhaust": true,
+    "partner": "R01",
+    "pick": "零刻开手补一费，或在两刻时接两张新牌。哪种都能把下一张送上赴约位。",
+    "skip": "手里没费又没牌时，只能选一种资源，不能靠这一张全补。",
+    "pool": "常规"
+  },
+  {
+    "id": "R05",
+    "name": "把表拨回去",
+    "en": "Turn It Back",
+    "rarity": "稀有",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "block",
+        9,
+        13
+      ],
+      [
+        "tick",
+        2,
+        2,
+        "date"
+      ]
+    ],
+    "template": "保留。获得 {0} 点格挡。若赴约，拨快 {1} 刻。",
+    "enTemplate": "Retain. Gain {0} Block. If On Time, advance by {1}.",
+    "route": "留座",
+    "flavor": "“再敲一次。”这回，她终于敢去开门了。",
+    "scene": "倒影里，刚刚碎裂的一只杯子从桌边飞回她手里，茶汤也一滴滴归位。",
+    "retain": true,
+    "partner": "R24",
+    "pick": "两刻打出后立即拨回两刻，下一张也能赴约。",
+    "skip": "从零刻打只有格挡，想连响就得先等。",
+    "pool": "常规"
+  },
+  {
+    "id": "R06",
+    "name": "返场",
+    "en": "One More Bow",
+    "rarity": "稀有",
+    "type": "能力",
+    "cost": 2,
+    "plusCost": 1,
+    "effects": [
+      [
+        "power",
+        1,
+        1
+      ]
+    ],
+    "template": "每回合首次赴约时，获得 {0} 点能量。",
+    "enTemplate": "The first time you arrive On Time each turn, gain {0} Energy.",
+    "route": "续杯",
+    "flavor": "谢过幕，身后却还有一双手在慢慢地拍。",
+    "scene": "帷幕缝里探出半张脸。她犹豫了一会儿，才迈出第一步。",
+    "powerDesc": "每回合首次赴约时，获得 {Amount} 点能量。",
+    "enPowerDesc": "The first time you arrive On Time each turn, gain {Amount} Energy.",
+    "partner": "R16",
+    "pick": "一轮只回第一次的费，升级便于赶在第一声之前铺好。",
+    "skip": "手里没牌可打，额外能量就浪费了。",
+    "pool": "常规"
+  },
+  {
+    "id": "R07",
+    "name": "不肯散席",
+    "en": "No One Goes Home",
+    "rarity": "稀有",
+    "type": "能力",
+    "cost": 2,
+    "plusCost": 2,
+    "effects": [
+      [
+        "power",
+        1,
+        2
+      ]
+    ],
+    "template": "每次赴约后，获得 {0} 点力量。",
+    "enTemplate": "Whenever you arrive On Time, gain {0} Strength.",
+    "route": "先手",
+    "flavor": "椅子少一把，她就去搬一把。楼梯少一阶，她就跨两阶。",
+    "scene": "雪夜里，她扛着一把深色木折椅走上破损的楼梯，表链朝后摆去。",
+    "powerDesc": "每次赴约，获得 {Amount} 点力量。",
+    "enPowerDesc": "Whenever you arrive On Time, gain {Amount} Strength.",
+    "partner": "U01",
+    "pick": "多次赴约养力量，双段牌很快就能收尾。",
+    "skip": "没有免费牌也没有稳定过牌时，它起得较慢。",
+    "pool": "常规"
+  },
+  {
+    "id": "R08",
+    "name": "晨钟",
+    "en": "Matins",
+    "rarity": "稀有",
+    "type": "能力",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "power",
+        1,
+        2
+      ]
+    ],
+    "template": "每回合开始时，拨快 {0} 刻。",
+    "enTemplate": "At the start of each turn, Advance by {0}.",
+    "route": "续杯",
+    "flavor": "一夜没睡。她终于等到一个比她先说早安的人。",
+    "scene": "晨光穿过绿色穹顶，巨大的钟舌上停着一只叉腰般挺胸啼鸣的发条鸟。",
+    "powerDesc": "每回合开始时，拨快 {Amount} 刻。",
+    "enPowerDesc": "At the start of each turn, Advance by {Amount}.",
+    "partner": "B03",
+    "pick": "升级后直接从两刻起，三费重牌也能赴约。",
+    "skip": "需要在零刻或一刻打出关键牌时，可以保留未升级版。",
+    "pool": "常规"
+  },
+  {
+    "id": "R09",
+    "name": "一桌之隔",
+    "en": "Across the Table",
+    "rarity": "稀有",
+    "type": "攻击",
+    "cost": 2,
+    "plusCost": 2,
+    "effects": [
+      [
+        "hit",
+        12,
+        16
+      ],
+      [
+        "echoSeat",
+        6,
+        8
+      ]
+    ],
+    "template": "造成 {0} 点伤害。手里每有 1 张《座签》，再造成 {1} 点伤害，最多 3 次。",
+    "enTemplate": "Deal {0} damage. For each Place Card in hand, deal {1} damage again, up to 3 times.",
+    "route": "留座",
+    "flavor": "桌子宽了一点。她的那句晚安只走到一半。",
+    "scene": "俯拍宴会长桌，座签像小小的路标，一直排向她的椅子。",
+    "partner": "U26",
+    "pick": "不收签，三张签能分成四段打。先打这张，再花掉手里的签。",
+    "skip": "没有供签或手里一张签也留不住时，两费底伤偏低。",
+    "pool": "常规"
+  },
+  {
+    "id": "R10",
+    "name": "整点报时",
+    "en": "On the Hour",
+    "rarity": "稀有",
+    "type": "攻击",
+    "cost": 2,
+    "plusCost": 2,
+    "effects": [
+      [
+        "all",
+        14,
+        19
+      ],
+      [
+        "tick",
+        2,
+        2,
+        "late"
+      ]
+    ],
+    "template": "对所有敌人造成 {0} 点伤害。若本回合此前已赴约过，拨快 {1} 刻。",
+    "enTemplate": "Deal {0} damage to ALL enemies. If an earlier card was On Time this turn, advance by {1}.",
+    "route": "续杯",
+    "flavor": "每个房间都响起了钟声，只有她手里这枚没响。",
+    "scene": "宴会厅的几座钟同时震动，她的手心安静得像一幅静物。",
+    "partner": "R24",
+    "pick": "先用《座签》赴约拿到一费，再报时，下一张免费牌就能敲第二声。",
+    "skip": "打出这张就是首次赴约时，表针会停在零刻。",
+    "pool": "常规"
+  },
+  {
+    "id": "R11",
+    "name": "回廊尽头",
+    "en": "End of the Gallery",
+    "rarity": "稀有",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        8,
+        11
+      ],
+      [
+        "vigil",
+        4,
+        5
+      ]
+    ],
+    "template": "造成 {0} 点伤害。本场战斗每有 1 个回合以 2 刻结束，伤害增加 {1} 点，最多计 4 回合。",
+    "enTemplate": "Deal {0} damage. Add {1} damage for each turn you ended at 2 ticks this combat (up to 4 turns).",
+    "route": "等候",
+    "flavor": "她说那条回廊不长。地毯上来回走过的那一段已经褪色。",
+    "scene": "橙色脚印沿青蓝长廊来回走过，在门口叠成一团。",
+    "partner": "U33",
+    "pick": "每次真正停在两刻，尽头就近一点。攒满后单次造成 24 点，力量只加一次。",
+    "skip": "夜莺唱得再多，也替不了真正的回合结束。前几轮伤害偏低。",
+    "pool": "常规"
+  },
+  {
+    "id": "R12",
+    "name": "赴宴须知",
+    "en": "House Rules",
+    "rarity": "稀有",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        10,
+        14
+      ],
+      [
+        "guestVuln",
+        1,
+        1
+      ],
+      [
+        "seat",
+        1,
+        1,
+        "wait"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。手里每有 1 张《座签》，给予目标 {1} 层易伤，最多 3 层。等候时，将 {2} 张《座签》加入手牌。消耗。",
+    "enTemplate": "Deal {0} damage. Apply {1} Vulnerable per Place Card in your Hand (up to 3 stacks). Waiting: add {2} Place Card to your Hand. Exhaust.",
+    "route": "留座",
+    "flavor": "最后一条被墨涂掉了。仔细看，是「不得带走主人」。",
+    "scene": "入席须知卷在一张座签上，一滴墨从扇尖滴下来。",
+    "partner": "R26",
+    "pick": "先把须知留给夜莺唱，等座签送到手，再打出这张给下一击开路。",
+    "skip": "没有签又急着挂易伤，就别指望这十点伤害能代替《失礼了》。",
+    "exhaust": true,
+    "pool": "常规"
+  },
+  {
+    "id": "R13",
+    "name": "SUSPENDED",
+    "en": "SUSPENDED",
+    "rarity": "稀有",
+    "type": "技能",
+    "cost": 3,
+    "plusCost": 3,
+    "effects": [
+      [
+        "suspend",
+        1,
+        1
+      ],
+      [
+        "seat",
+        1,
+        1,
+        "date"
+      ]
+    ],
+    "template": "选择一名敌人。直到本轮敌方回合结束，它对你造成的所有伤害和施加的减益改由它自己承受。若赴约，将 {1} 张《座签》加入手牌。消耗。",
+    "enTemplate": "Choose an enemy. Until the end of this enemy turn, redirect all damage and debuffs it would inflict on you back to it. If On Time, add {1} Place Card to your Hand. Exhaust.",
+    "route": "留座",
+    "flavor": "“……不是您的账号。”她把盖好红章的信翻过来。收件人那一栏，写的是寄件人自己。",
+    "scene": "请柬的地区栏写着中国大陆。她把红章旁的退件地址折向寄件人，敌人的黑羽箭齐齐调头。另一只手在桌下递出自己的座签。",
+    "partner": "C08",
+    "pick": "零费《倒数第二块糖》先拨到两刻，正好留三费退回通知。让最凶的那位自己接住整串攻击，顺便拿她的座签。",
+    "skip": "只能退回寄给你的那份。敌人给自己叠甲、强化或召唤，旁人出手，都不受影响。升级后可以保留，等它动真格。",
+    "exhaust": true,
+    "pool": "常规",
+    "plusRetain": true
+  },
+  {
+    "id": "R14",
+    "name": "剪影成双",
+    "en": "Twin Silhouettes",
+    "rarity": "稀有",
+    "type": "攻击",
+    "cost": 2,
+    "plusCost": 2,
+    "effects": [
+      [
+        "hit",
+        11,
+        14
+      ],
+      [
+        "block",
+        11,
+        14
+      ],
+      [
+        "hit",
+        8,
+        11,
+        "date"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。获得 {1} 点格挡。若赴约，再造成 {2} 点伤害。",
+    "enTemplate": "Deal {0} damage. Gain {1} Block. If On Time, deal {2} damage again.",
+    "route": "先手",
+    "flavor": "她一个人站在烛台前，墙上却有两个人在跳舞。",
+    "scene": "前后两束烛光把合扇与开扇的影子并在一面墙上。",
+    "partner": "B04",
+    "pick": "借一刻接它能把三点能量同时用到攻防上。",
+    "skip": "刚好只差一点点费用、又有很多两费牌时。",
+    "pool": "常规"
+  },
+  {
+    "id": "R15",
+    "name": "这桌我请",
+    "en": "On Me",
+    "rarity": "稀有",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "block",
+        8,
+        11
+      ],
+      [
+        "energy",
+        2,
+        2,
+        "cash"
+      ],
+      [
+        "nextDraw",
+        2,
+        2,
+        "cash"
+      ]
+    ],
+    "template": "获得 {0} 点格挡。收签后，获得 {1} 点能量，下回合多抽 {2} 张牌。消耗。",
+    "enTemplate": "Gain {0} Block. If you Cash In, gain {1} Energy and draw {2} extra next turn. Exhaust.",
+    "route": "留座",
+    "flavor": "你追到柜台，账已经结了。她在外面假装看雪。",
+    "scene": "柜台上一张折过的签压着两枚金币，玻璃外是她的背影。",
+    "partner": "U26",
+    "pick": "只收一张签，就能给当回合重牌腾费，还补下回合抽牌。",
+    "skip": "牌组缺签时只能拿甲，且会消耗。",
+    "exhaust": true,
+    "pool": "常规"
+  },
+  {
+    "id": "R16",
+    "name": "第三次敲门",
+    "en": "The Third Knock",
+    "rarity": "稀有",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "draw",
+        3,
+        4
+      ],
+      [
+        "energy",
+        1,
+        1,
+        "again"
+      ]
+    ],
+    "template": "抽 {0} 张牌。若这是本回合第 2 次或之后的赴约，获得 {1} 点能量。消耗。",
+    "enTemplate": "Draw {0}. If this is the second or later On Time play this turn, gain {1} Energy. Exhaust.",
+    "route": "续杯",
+    "flavor": "第一声听见了。第二声走到了门边。第三声才想好怎么说你好。",
+    "scene": "门闩抬起，外面敲门的手还没有来得及落下。",
+    "partner": "R05",
+    "pick": "把第二声留给它可以边换手边回费。需要找防御时也能提前打。",
+    "skip": "已经接近十张手牌时，先腾位置再敲门。",
+    "exhaust": true,
+    "pool": "常规"
+  },
+  {
+    "id": "R17",
+    "name": "夜里来信",
+    "en": "Letters at Night",
+    "rarity": "稀有",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "seat",
+        2,
+        2
+      ],
+      [
+        "nextDraw",
+        1,
+        2
+      ],
+      [
+        "nextEnergy",
+        1,
+        1,
+        "wait"
+      ]
+    ],
+    "template": "将 {0} 张《座签》加入手牌。下回合多抽 {1} 张牌。等候时，下回合获得 {2} 点额外能量。",
+    "enTemplate": "Add {0} Place Cards to your Hand. Draw {1} extra next turn. Waiting: gain {2} extra Energy next turn.",
+    "route": "等候",
+    "flavor": "她一共写了三封。送出去的那封只有一个字。",
+    "scene": "深蓝天光下三封信，最薄的一封已经贴好了蜡。",
+    "partner": "R09",
+    "pick": "急需座签就拆信，今天拿两张签，明天补手牌。若明天更缺能量，就让信封留在手里等候。",
+    "skip": "手里已经有签、明天又快抽满时，拆信会让本来能摸到的牌挤在抽牌堆里。",
+    "pool": "常规"
+  },
+  {
+    "id": "R18",
+    "name": "壁炉余温",
+    "en": "Last Embers",
+    "rarity": "稀有",
+    "type": "技能",
+    "cost": 2,
+    "plusCost": 2,
+    "effects": [
+      [
+        "block",
+        16,
+        20
+      ],
+      [
+        "nextBlock",
+        12,
+        16,
+        "wait"
+      ]
+    ],
+    "template": "获得 {0} 点格挡。等候时，下回合开始获得 {1} 点固定格挡。",
+    "enTemplate": "Gain {0} Block. Waiting: gain {1} fixed Block at the start of next turn.",
+    "route": "等候",
+    "flavor": "添柴的声音很轻。你假装一直没醒。",
+    "scene": "她蹲在壁炉前用火钳挪动一块炭，背后的毯子鼓起一角。",
+    "partner": "U22",
+    "pick": "手打挡今天，握住挡明天。打座钟时，提前给连击那一轮留甲。",
+    "skip": "敌人当前就要重击时，不能指望等候这张来挡。",
+    "pool": "常规"
+  },
+  {
+    "id": "R19",
+    "name": "请换一支舞",
+    "en": "Change Partners",
+    "rarity": "稀有",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "vuln",
+        2,
+        3
+      ],
+      [
+        "weakOthers",
+        2,
+        3
+      ]
+    ],
+    "template": "给予目标 {0} 层易伤。给予其他所有敌人 {1} 层虚弱。消耗。",
+    "enTemplate": "Apply {0} Vulnerable to the target and {1} Weak to all OTHER enemies. Exhaust.",
+    "route": "先手",
+    "flavor": "“这支曲子，两个人就够了。”她把整本舞单递给了别人。",
+    "scene": "她的扇尖只指向长阶上一人。其余舞伴隔着一层垂幕，脚踝上的缎带已悄然系在一起。",
+    "partner": "U02",
+    "pick": "选中准备先击倒的那位，剩下的人这一轮就打轻些。",
+    "skip": "单体首领不会被这支舞削弱。点错人，就把火力最猛的那位漏掉了。",
+    "exhaust": true,
+    "pool": "常规"
+  },
+  {
+    "id": "R20",
+    "name": "拂去肩雪",
+    "en": "Snow on Your Shoulder",
+    "rarity": "稀有",
+    "type": "技能",
+    "cost": 0,
+    "plusCost": 0,
+    "effects": [
+      [
+        "guard",
+        6,
+        9,
+        "wait"
+      ],
+      [
+        "block",
+        4,
+        6
+      ],
+      [
+        "nextTick",
+        2,
+        2,
+        "date"
+      ]
+    ],
+    "template": "获得 {1} 点格挡。若赴约，下回合开始时拨快 {2} 刻。等候时，获得 {0} 点固定格挡。消耗。",
+    "enTemplate": "Gain {1} Block. If On Time, Advance by {2} at the start of next turn. Waiting: gain {0} fixed Block. Exhaust.",
+    "route": "等候",
+    "flavor": "披肩上没有一片雪。她一路替你拂掉了。",
+    "scene": "一只手掸去深色羊绒上的最后几片雪。",
+    "partner": "R01",
+    "pick": "这轮免费赴约，下一轮三费牌也能直接踏准第三声。",
+    "skip": "若打算下轮用一刻攻击，预先拨满反而添乱。",
+    "exhaust": true,
+    "pool": "常规"
+  },
+  {
+    "id": "R21",
+    "name": "私藏的请帖",
+    "en": "Private Invitation",
+    "rarity": "稀有",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "draw",
+        2,
+        3
+      ],
+      [
+        "seatPlus",
+        1,
+        1,
+        "date"
+      ]
+    ],
+    "template": "保留。抽 {0} 张牌。若赴约，将 {1} 张已升级的《座签》加入手牌。",
+    "enTemplate": "Retain. Draw {0} cards. If On Time, add {1} upgraded Place Card to your Hand.",
+    "route": "留座",
+    "flavor": "她说客满了。裙侧的暗袋里，还有一张烫金的。",
+    "scene": "礼裙暗袋露出一截金边，动起来才看得见。",
+    "partner": "R17",
+    "pick": "等到第三声再拆。先补手牌，升级签可以提前打，让下轮再多看两张。",
+    "skip": "打出这张后只剩两个空位时，先抽的牌会挤掉签。想一口气囤签就用《夜里来信》。",
+    "pool": "常规",
+    "retain": true
+  },
+  {
+    "id": "R22",
+    "name": "缄默舞会",
+    "en": "Silent Ball",
+    "rarity": "稀有",
+    "type": "能力",
+    "cost": 3,
+    "plusCost": 3,
+    "effects": [
+      [
+        "power",
+        8,
+        11
+      ]
+    ],
+    "template": "每回合首次赴约后，攻击额外获得 {0} 点固定格挡，技能对全体造成 {0} 点固定伤害，能力兼得两项。",
+    "enTemplate": "On your first On Time play each turn, Attacks grant {0} fixed Block, Skills deal {0} fixed damage to ALL enemies and Powers grant both effects.",
+    "route": "续杯",
+    "flavor": "她没问你愿不愿意跳。只是把手搁在了你够得着的地方。",
+    "scene": "舞池边伸出一只手，克制地停在半步以外。",
+    "partner": "R08",
+    "pick": "铺下后让第一次赴约落在能力上，同时补攻防。",
+    "skip": "短战三费投入太慢。它也不会奖励自己登场的那一次。",
+    "powerDesc": "每回合首次赴约后，攻击额外获得 {Amount} 点固定格挡，技能对全体造成 {Amount} 点固定伤害，能力兼得两项。",
+    "enPowerDesc": "On your first On Time play each turn, Attacks grant {Amount} fixed Block, Skills deal {Amount} fixed damage to ALL enemies and Powers grant both effects.",
+    "pool": "常规"
+  },
+  {
+    "id": "R23",
+    "name": "窗还亮着",
+    "en": "Still Awake",
+    "rarity": "稀有",
+    "type": "能力",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "power",
+        1,
+        2
+      ]
+    ],
+    "template": "以 2 刻结束回合且手里有等候牌时，下回合获得 {0} 点额外能量。",
+    "enTemplate": "If you end your turn at 2 ticks with a Waiting card in your Hand, gain {0} extra Energy next turn.",
+    "route": "等候",
+    "flavor": "“只是忘了关灯。”灯芯刚换过。",
+    "scene": "雪已停了。她站在窗边，指间捏着刚换下来的灯芯。",
+    "partner": "C17",
+    "pick": "把《再等一会儿》留在手里，下一轮过牌和能量一起到账。",
+    "skip": "夜莺的歌声能触发手牌上的等候，不能代替以两刻收手。",
+    "powerDesc": "以 2 刻结束回合且手里有等候牌时，下回合获得 {Amount} 点额外能量。",
+    "enPowerDesc": "If you end your turn at 2 ticks with a Waiting card in your Hand, gain {Amount} extra Energy next turn.",
+    "pool": "常规"
+  },
+  {
+    "id": "R24",
+    "name": "掌声迟了半拍",
+    "en": "A Late Ovation",
+    "rarity": "稀有",
+    "type": "能力",
+    "cost": 1,
+    "plusCost": 0,
+    "effects": [
+      [
+        "power",
+        1,
+        1
+      ]
+    ],
+    "template": "每回合第 2 次赴约后，按本回合首次赴约的牌型，再领 {0} 次基础奖励（攻击追击 4、技能固定格挡 5、能力抽 1）。",
+    "enTemplate": "After your second On Time play each turn, repeat the first play’s base reward {0} time(s) (Attack: 4 fixed damage to the lowest-HP target, Skill: 5 fixed Block, Power: draw 1).",
+    "route": "续杯",
+    "flavor": "全场已经散了，门外才响起两下很轻的掌声。",
+    "scene": "落下的幕布底下透着灯光，门外一双刚刚合拢的手。",
+    "partner": "R05",
+    "pick": "先用《把表拨回去》赴约，接着出攻击。掌声追的是第一张技能，所以再得 5 点固定格挡。",
+    "skip": "每轮只赴约一次就没有掌声。它按牌型给基础奖励，即使怀表已移除也有效，先古回手效果不会重复。",
+    "powerDesc": "每回合第 2 次赴约后，按本回合首次赴约的牌型，再领 {Amount} 次基础奖励（攻击追击 4、技能固定格挡 5、能力抽 1）。",
+    "enPowerDesc": "After your second On Time play each turn, repeat the first play’s base reward {Amount} time(s) (Attack: 4 fixed damage to the lowest-HP target, Skill: 5 fixed Block, Power: draw 1).",
+    "pool": "常规"
+  },
+  {
+    "id": "R25",
+    "name": "等你很久了",
+    "en": "All This Time",
+    "rarity": "稀有",
+    "type": "能力",
+    "cost": 2,
+    "plusCost": 1,
+    "effects": [
+      [
+        "power",
+        1,
+        1
+      ]
+    ],
+    "template": "每回合首次亲手打出带有等候效果的牌后，触发那张牌的等候效果 {0} 次。",
+    "enTemplate": "After you manually play your first card with Waiting each turn, trigger that card’s Waiting effect {0} time(s).",
+    "route": "等候",
+    "flavor": "她说“刚到”。猫已经在她膝上睡完了一觉。",
+    "scene": "一只猫从她膝上睡醒，裙摆压出一圈浅浅的印子。",
+    "partner": "R18",
+    "pick": "把《壁炉余温》亲手打出去，今天挡 16，明天还留 12。无需停在两刻。",
+    "skip": "本回合先打出去的小防也可能占掉唯一一次机会。只留牌不打，能力就不会生效。",
+    "powerDesc": "每回合首次亲手打出带有等候效果的牌后，触发那张牌的等候效果 {Amount} 次。",
+    "enPowerDesc": "After you manually play your first card with Waiting each turn, trigger that card’s Waiting effect {Amount} time(s).",
+    "pool": "常规"
+  },
+  {
+    "id": "R26",
+    "name": "夜莺形态",
+    "en": "Nightingale Form",
+    "rarity": "稀有",
+    "type": "能力",
+    "cost": 3,
+    "plusCost": 3,
+    "effects": [
+      [
+        "power",
+        5,
+        8
+      ]
+    ],
+    "template": "每回合首次赴约后，对所有敌人造成 {0} 点固定伤害，再从左往右触发手中至多 2 张等候牌的等候效果。多张形态只叠加伤害。",
+    "enTemplate": "After your first On Time play each turn, deal {0} fixed damage to ALL enemies. Then trigger Waiting once on up to 2 cards with Waiting in your Hand, from left to right. Only damage stacks.",
+    "route": "等候",
+    "flavor": "钟声停了，她还在唱。发现你没走，她把脸藏进了翅膀里。“……听见多少？”",
+    "scene": "钟楼深处，合扇展开成一对乌铜色羽翼。她背对观众，黑缎带化作两根长尾羽，翅尖映出窗外唯一一个没走的人。",
+    "partner": "U15",
+    "pick": "让《把表拨回去》赴约，先唱一遍。表针回到两刻，停手就能再听一遍《隔窗听雨》。",
+    "skip": "先付三费，自己赴约的那次不唱。左边已有两张等候牌，第三张就只能等你停表。",
+    "powerDesc": "每回合首次赴约后，对所有敌人造成 {Amount} 点固定伤害，再从左往右触发手中至多 2 张等候牌的等候效果。多张形态只叠加伤害。",
+    "enPowerDesc": "After your first On Time play each turn, deal {Amount} fixed damage to ALL enemies. Then trigger Waiting once on up to 2 cards with Waiting in your Hand, from left to right. Only damage stacks.",
+    "pool": "常规"
+  },
+  {
+    "id": "A01",
+    "name": "把今天借给你",
+    "en": "Take My Day",
+    "rarity": "先古",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "block",
+        10,
+        14
+      ],
+      [
+        "tick",
+        2,
+        2
+      ],
+      [
+        "seat",
+        1,
+        1
+      ]
+    ],
+    "template": "获得 {0} 点格挡。拨快 {1} 刻。将 {2} 张《座签》加入手牌。",
+    "enTemplate": "Gain {0} Block. Advance by {1}. Add {2} Place Card to your Hand.",
+    "route": "留座",
+    "flavor": "“明天还我。”她把日历翻过去了。",
+    "scene": "日历翻起一张，雪后的整片天空从纸背透出来。",
+    "partner": "R13",
+    "pick": "由《借一刻》变来。无论开表还是赴约后，都能让下张牌准点。",
+    "skip": "先古替换，不从普通奖励出现。两刻打出要记得用掉新的一次赴约机会。",
+    "pool": "先古"
+  },
+  {
+    "id": "A02",
+    "name": "没有末页的名册",
+    "en": "The Endless Guestbook",
+    "rarity": "先古",
+    "type": "能力",
+    "cost": 3,
+    "plusCost": 2,
+    "effects": [
+      [
+        "power",
+        1,
+        1
+      ]
+    ],
+    "template": "每回合首次赴约后，将 {0} 张《座签》加入手牌。每次收签后，获得 {0} 点力量。",
+    "enTemplate": "After your first On Time play each turn, add {0} Place Card to your Hand. Whenever you Cash In, gain {0} Strength.",
+    "route": "留座",
+    "flavor": "最后一行被橡皮擦破了。她只好把你的名字写到自己旁边。",
+    "scene": "名册最后一行纸薄得透光，墨水瓶里浮着一枚白花。",
+    "partner": "U14",
+    "pick": "尘封魔典提供。先把第一声敲出来，之后用收签牌慢慢养多段攻击。",
+    "skip": "只会打出座签的牌组拿不到力量，早期花三费也很容易掉血。",
+    "powerDesc": "每回合首次赴约后，将 {Amount} 张《座签》加入手牌。每次收签后，获得 {Amount} 点力量。",
+    "enPowerDesc": "After your first On Time play each turn, add {Amount} Place Card to your Hand. Whenever you Cash In, gain {Amount} Strength.",
+    "pool": "先古"
+  },
+  {
+    "id": "M01",
+    "name": "伞往那边偏",
+    "en": "Share the Umbrella",
+    "rarity": "普通",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "allyBlock",
+        9,
+        12
+      ],
+      [
+        "guard",
+        5,
+        7,
+        "wait"
+      ]
+    ],
+    "template": "给予另一名队友 {0} 点格挡。等候时，自己获得 {1} 点固定格挡。",
+    "enTemplate": "Give another player {0} Block. Waiting: gain {1} fixed Block yourself.",
+    "route": "等候",
+    "flavor": "“我这边没下雨。”她右肩湿透了。",
+    "scene": "伞尖滴下雨水，一片肩头留在伞外。",
+    "partner": "R26",
+    "pick": "把伞递过去能替队友挡雨。自己要挨打，就握在手里等到两刻。",
+    "skip": "单人不入池。要同时照顾两边时，先开夜莺，等一声再把伞递走。",
+    "pool": "联机"
+  },
+  {
+    "id": "M02",
+    "name": "没写收件人",
+    "en": "No Addressee",
+    "rarity": "罕见",
+    "type": "技能",
+    "cost": 0,
+    "plusCost": 0,
+    "effects": [
+      [
+        "allySeat",
+        1,
+        2
+      ],
+      [
+        "nextDraw",
+        1,
+        1
+      ]
+    ],
+    "template": "将 {0} 张《座签》加入另一名队友的手牌。下回合你多抽 {1} 张牌。消耗。",
+    "enTemplate": "Add {0} Place Card to another player’s hand. Draw {1} extra next turn. Exhaust.",
+    "route": "留座",
+    "flavor": "她把信搁在桌边。留白拿走了，尾巴还在桌底晃。",
+    "scene": "一截银白尾尖偷偷卷走两张席签，桌旁只露一角黑扇。",
+    "partner": "M05",
+    "pick": "给队友送免费牌，接牌的人用自己的刻度。",
+    "skip": "队友手满会丢掉多余的签。先看对方的牌数。",
+    "exhaust": true,
+    "pool": "联机"
+  },
+  {
+    "id": "M03",
+    "name": "替我说一声",
+    "en": "Tell Them for Me",
+    "rarity": "普通",
+    "type": "攻击",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "hit",
+        7,
+        10
+      ],
+      [
+        "friendsDraw",
+        1,
+        1,
+        "one"
+      ]
+    ],
+    "template": "造成 {0} 点伤害。从 1 刻打出时，其他队友下回合各多抽 {1} 张牌。",
+    "enTemplate": "Deal {0} damage. If played at 1 tick, each other player draws {1} extra card next turn.",
+    "route": "续杯",
+    "flavor": "“谢谢。”她说得很轻。留白帮她喊给了整条街。",
+    "scene": "她在扇后低声说话，远处整排窗扇被回声推开。",
+    "partner": "C18",
+    "pick": "一句话请全桌人传下去。同伴下一轮开手就能多看一张。",
+    "skip": "单人不入池。急着帮同伴补今天的手牌时赶不上。",
+    "pool": "联机"
+  },
+  {
+    "id": "M04",
+    "name": "临时加座",
+    "en": "Make Room",
+    "rarity": "罕见",
+    "type": "技能",
+    "cost": 1,
+    "plusCost": 1,
+    "effects": [
+      [
+        "allyNextBlock",
+        10,
+        14
+      ],
+      [
+        "nextBlock",
+        7,
+        10,
+        "cash"
+      ]
+    ],
+    "template": "另一名队友下回合开始时获得 {0} 点固定格挡。收签后，自己下回合开始时也获得 {1} 点固定格挡。消耗。",
+    "enTemplate": "Another player gains {0} fixed Block at the start of their next turn. Cash In: gain {1} fixed Block at the start of your next turn. Exhaust.",
+    "route": "留座",
+    "flavor": "明明是临时的，椅背上却刻着名字。",
+    "scene": "新搬来的折椅漆面还没干，靠背已经刻好花纹。",
+    "partner": "M01",
+    "pick": "两张椅子靠在一起，给下一轮两边同时挨打提前存甲。",
+    "skip": "眼下要救急就把伞递给队友。这份格挡要到下回合才生效。",
+    "exhaust": true,
+    "pool": "联机"
+  },
+  {
+    "id": "M05",
+    "name": "别跟她说",
+    "en": "Between Us",
+    "rarity": "罕见",
+    "type": "技能",
+    "cost": 2,
+    "plusCost": 2,
+    "effects": [
+      [
+        "allyBlock",
+        12,
+        16
+      ],
+      [
+        "allyEnergy",
+        1,
+        1,
+        "cash"
+      ]
+    ],
+    "template": "给予另一名队友 {0} 点格挡。收签后，对方获得 {1} 点能量。",
+    "enTemplate": "Give another player {0} Block. If you Cash In, they gain {1} Energy.",
+    "route": "留座",
+    "flavor": "“我没特意带她喜欢的糖。”那包糖是单独包的。",
+    "scene": "两只手在桌底交换糖纸，扇面刚好挡住了脸。",
+    "partner": "C13",
+    "pick": "把自己的座签换成同伴当回合的能量。",
+    "skip": "队友已结束出牌时，留到下次有机会再给。",
+    "pool": "联机"
+  },
+  {
+    "id": "T01",
+    "name": "座签",
+    "en": "Place Card",
+    "rarity": "衍生",
+    "type": "技能",
+    "cost": 0,
+    "plusCost": 0,
+    "effects": [
+      [
+        "nextDraw",
+        1,
+        2,
+        "early"
+      ],
+      [
+        "energy",
+        1,
+        1,
+        "date"
+      ]
+    ],
+    "template": "保留。若此牌赴约，获得 {1} 点能量。否则下回合多抽 {0} 张牌。消耗。",
+    "enTemplate": "Retain. If On Time, gain {1} Energy. Otherwise draw {0} extra next turn. Exhaust.",
+    "route": "留座",
+    "flavor": "翻过来才看见，背面是她自己的名字。",
+    "scene": "白色座签插在银夹中，背面有一朵小小的橙花。",
+    "partner": "C19",
+    "pick": "缺一刻时直接打，缺能量时等它赴约，也能留在手里用来收签。",
+    "skip": "仅在战斗中生成。保留会占手牌位置，别留到下一轮没地方抽牌。",
+    "retain": true,
+    "exhaust": true,
+    "pool": "衍生"
+  }
+]

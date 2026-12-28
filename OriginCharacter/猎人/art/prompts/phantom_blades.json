@@ -1,0 +1,18 @@
+{
+  "id": "PHANTOM_BLADES",
+  "name": "幻影之刃",
+  "type": "能力",
+  "tool": "OpenAI image_gen",
+  "brief": "一柄真刀点破平静的水面，倒影却分裂成数柄依次偏转的幽蓝幻刃。",
+  "refs": [
+    "art/cards/footwork.png",
+    "art/cards/afterimage.png"
+  ],
+  "prompt": "Use case: stylized-concept. NEW standalone horizontal fantasy painting, full bleed, 25:19 aspect ratio about 1438x1094. References show only the exact tactile paint language, limited detail and supernatural sense of motion. Replace every subject and compose anew. An uncanny reflection. Painted riddle with a very strong silhouette.\nUPPER TWO FIFTHS: one real short throwing knife dropping at a steep angle from upper left, small black cloth grip with brass ring pommel, a very simple ivory-silver, broad triangular blade. Its sharp TIP just touches still black water a little left of center, forty percent down the picture. The contact point is one pinprick of pure cream. A single very compressed, hair-thin turquoise horizontal broken oval ripple spans nearly the whole width through this point.\nLOWER THREE FIFTHS: The impossible reflection. Where we expect ONE mirror reflection, THREE spectral upside-down knives spring away from the point of contact at different angles, like a threefold echo. All three phantom knives have their TIPS UP and handles BELOW, spooling away down and to the right from the same contact. Their profiles clearly echo the real knife above, including the little ring handles, but their edges drift away in long torn streaks of paint instead of metal. First a bold saturated ice-turquoise reflection, second a darker deep cobalt twin, last a faint violet afterimage, all separated by deep inky gaps. Make these reflected knives very large and unmistakable. Only FOUR knives in the entire artwork. Surreal triangular arrangement in one seamless space.\nDeep near-black plum above, midnight violet below, sweeping licks of cyan in the depths. Restrained, poetic, slightly sinister. Heavy impasto with bold planes dragged with a flat dry hog brush, palette knife edges, black ground peeking through. Striking at tiny thumbnail size. No many little details. No character, no limbs, no landscape, horizon or sky, no busy splashes, no particles, no glitter, no glows, no photorealism or glossy digital rendering. No symbols, no words, no card frame or border, no interface, no split screen, no watermark.",
+  "saved": "art/cards/phantom_blades.png",
+  "alt": "银色小刀从左上角落至水面，细窄的涟漪下浮出青、蓝、紫三重拖着残痕的刀影。",
+  "px": [
+    1438,
+    1094
+  ]
+}

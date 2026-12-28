@@ -1,0 +1,11 @@
+{
+  "id": "M02",
+  "prompt": "One finished full-bleed landscape illustration for Liubai's original deck, same wide 25:19 format. Hand-painted anime oil illustration faithful to this deck, bold directional bristle marks, pearl whites, restrained lavender shadows and luminous honey highlights. Strong negative space and simple dramatic shapes that read when tiny. Absolutely no captions, border, frame, lettering, watermark, collage, glossy 3D render or noisy sparks. Surgical edit of IMAGE 1, \"Cast the rope\". Keep EXACTLY its huge foreshortened golden rope loop flying through the air. This almost edge-to-edge elliptical lasso crossing in front of the moon, the white scaled tail holding it at the right, the little white dragon woman leaning forward in the top right with an outstretched empty human hand after throwing, the ruined bridge and the empty abyss inside the loop must all stay. Only replace the yellow hood at extreme bottom left. Here show Wanyin FROM BEHIND, her auburn flowing hair, dark bow, orange blossom and pair of ivory tassels, navy capelet with ivory collar as in image 2. The back of her head only occupies the lower left corner and must not cover any part of the big loop, one wavy wisp swept towards the passing rope. She looks up at Liubai. No yellow hood. Do NOT copy the short rope or layout of image 2. Preserve image one's vigorous throwing gesture, one taut unbroken golden arc!",
+  "paths": [
+    "../../GPT-mod/art/cards/M02.png",
+    "../../卡面复审/改稿/M02.png",
+    "../../../../../Claude-mod/art/cards/D01.png"
+  ],
+  "label": "M02",
+  "source": "exec-b962ae2b-82a8-401f-b5e3-1c1654803115.png"
+}

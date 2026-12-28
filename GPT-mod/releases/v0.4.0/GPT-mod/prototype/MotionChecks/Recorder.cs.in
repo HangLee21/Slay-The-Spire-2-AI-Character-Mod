@@ -1,0 +1,121 @@
+// Compile this adapter and the unmodified InkMotion.cs against .NET reference
+// assemblies only. Capture the arguments to Godot calls, never playback results.
+global using System;
+global using System.Collections.Generic;
+global using System.Linq;
+using System.IO;
+using System.Reflection;
+using System.Text.Json;
+
+namespace Godot
+{
+    public readonly record struct Vector2(float X, float Y)
+    {
+        public static Vector2 One => new(1, 1);
+        public static Vector2 operator *(Vector2 a, Vector2 b) => new(a.X * b.X, a.Y * b.Y);
+        public static Vector2 operator *(Vector2 a, float b) => new(a.X * b, a.Y * b);
+        public static Vector2 operator /(Vector2 a, Vector2 b) => new(a.X / b.X, a.Y / b.Y);
+        public static Vector2 operator /(Vector2 a, float b) => new(a.X / b, a.Y / b);
+    }
+
+    public sealed record Texture2D(string File, Vector2 Size)
+    {
+        public Vector2 GetSize() => Size;
+    }
+
+    public sealed class Animation
+    {
+        public enum TrackType { Value }
+        public enum LoopModeEnum { None, Linear }
+        public enum UpdateMode { Continuous, Discrete }
+
+        public sealed class Track
+        {
+            public string Path { get; set; } = "";
+            public bool Discrete { get; set; }
+            public List<object> Keys { get; } = new();
+        }
+
+        public float Length { get; set; }
+        public LoopModeEnum LoopMode { get; set; }
+        public List<Track> Tracks { get; } = new();
+
+        public int AddTrack(TrackType type)
+        {
+            Tracks.Add(new());
+            return Tracks.Count - 1;
+        }
+
+        public void TrackSetPath(int index, string path) => Tracks[index].Path = path;
+        public void ValueTrackSetUpdateMode(int index, UpdateMode mode)
+            => Tracks[index].Discrete = mode == UpdateMode.Discrete;
+
+        public void TrackInsertKey(int index, double time, object value)
+        {
+            object data = value switch
+            {
+                Texture2D art => art.File,
+                Vector2 point => new[] { point.X, point.Y },
+                _ => throw new NotSupportedException(value.GetType().FullName)
+            };
+            Tracks[index].Keys.Add(new { time, data });
+        }
+    }
+
+    public sealed class AnimationLibrary
+    {
+        public Dictionary<string, Animation> Clips { get; } = new();
+        public void AddAnimation(string name, Animation clip) => Clips.Add(name, clip);
+    }
+
+    public sealed class AnimationPlayer
+    {
+        public string Name { get; set; } = "";
+        public string Autoplay { get; set; } = "";
+        public Dictionary<string, AnimationLibrary> Libraries { get; } = new();
+        public Dictionary<string, string> Next { get; } = new();
+
+        public void AddAnimationLibrary(string key, AnimationLibrary value) => Libraries.Add(key, value);
+        public void AnimationSetNext(string name, string next) => Next.Add(name, next);
+    }
+}
+
+// The only interaction InkMotion has with the outer node is AddChild.
+namespace MegaCrit.Sts2.Core.Nodes.Combat
+{
+    public sealed class NCreatureVisuals
+    {
+        public Godot.AnimationPlayer? Child { get; private set; }
+        public void AddChild(Godot.AnimationPlayer player) => Child = player;
+    }
+}
+
+namespace Liubai
+{
+    internal static partial class Art
+    {
+        internal static Dictionary<string, int[]> Sizes = new();
+        internal static Godot.Texture2D Texture(string relative)
+        {
+            var raw = Sizes[relative];
+            return new(relative, new(raw[0], raw[1]));
+        }
+    }
+
+    internal static class Recorder
+    {
+        public static void Main(string[] args)
+        {
+            Art.Sizes = JsonSerializer.Deserialize<Dictionary<string, int[]>>(File.ReadAllText(args[0]))!;
+            var host = new MegaCrit.Sts2.Core.Nodes.Combat.NCreatureVisuals();
+            InkMotion.Attach(host);
+            var fields = typeof(InkMotion).GetFields(BindingFlags.Static | BindingFlags.NonPublic);
+            var poses = fields.Where(f => f.FieldType.Name == "Pose").Select(f => f.GetValue(null)).ToArray();
+            var times = fields.Where(f => f.IsLiteral && f.FieldType == typeof(int))
+                              .ToDictionary(f => f.Name, f => f.GetRawConstantValue());
+            var json = new { player = host.Child, poses, times };
+            File.WriteAllText(args[1], JsonSerializer.Serialize(json, new JsonSerializerOptions
+                { PropertyNamingPolicy = JsonNamingPolicy.CamelCase }));
+        }
+    }
+}

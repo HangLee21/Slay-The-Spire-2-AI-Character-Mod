@@ -1,0 +1,20 @@
+{
+  "id": "FLECHETTES",
+  "name": "飞镖",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "用近大远小的翠鸟翎镖组成飞行中的雁阵，金黄底色衬出铁镖的锋芒。",
+  "alt": "六枚青羽钢镖在金黄色笔触中斜向左下方飞去，最前方一枚几乎横贯全幅。",
+  "refs": [
+    "art/cards/pinpoint_v2.png",
+    "art/cards/footwork.png"
+  ],
+  "prompt": "Create one original full-bleed landscape illustration for a small fantasy card, aspect ratio 25:19 (approximately 4:3 horizontal). Paint edge to edge. The supplied images are our own paintings and serve as medium and design references. Make an entirely new composition.\n\nFlechettes: a flock of five distinct, lethal steel darts in flight. From upper RIGHT to lower LEFT they plunge through a field of explosive warm marigold light like diving kingfishers in formation. There is ONLY this volley in the air. The leading dart dominates, full silhouette spanning almost the width, astonishingly close in the foreground, with a forged blue-black three-faceted needle, one bold streak of warm white on the edge, a narrow brass collar and two short vivid peacock-turquoise feather vanes at the tail. The other four darts echo its construction at decreasing scales in a loose wedge above and below, all flying nearly parallel in the same direction. Clear air between the individual darts, their steel tips precisely aligned with their own shafts. Confident long dry strokes of gold and dark umber drawn backwards from the tail feathers. Make the sky bright ochre-gold with dense dark umber and charcoal intruding from the corners. Sharply graphic, fast, very few marks. Reference one for the dart's material and blue feathers only; remove ALL coins, rings and targets. Reference two for directional brush economy only. NO people, animals, birds, landscape or bow.\n\nArt direction: an actual thick oil painting with tactile ridges and sharp loaded palette-knife cuts, scumbled bristle marks and planes of opaque color built to describe form. Simplify with confidence: a few large connected shapes, fierce silhouette, dark quiet passages between the lights, deliberate edge variation. Make this legible at 250 by 190 pixels. Keep the crucial forms clear of the outermost 10 percent. No glossy digital rendering, photo realism, anime, 3D, VFX bloom, confetti, particle noise or dense filigree. No writing, signature, typography, frame, border, UI or collage. Only the painting.",
+  "saved": "art/cards/flechettes.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "no": "77",
+  "sha256": "35bd302e71174a796237ca27dc391405113033b635f71e9dad82f3b5a3aaebde"
+}

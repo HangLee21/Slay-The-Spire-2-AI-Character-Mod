@@ -1,0 +1,111 @@
+[
+  {
+    "id": "visages",
+    "file": "art/rig/visages.png",
+    "caption": "战斗表情。平视、闭眼、出手和收扇时偷偷笑。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/rig/visages.png",
+        "prompt": "Use case: stylized-concept. Original fantasy RPG character animation asset production. Make a high-definition set of clearly separated wearable costume sprites on REAL fully TRANSPARENT pixels, no backdrop or shadows. It belongs to the same character as the first illustration, the adult orange-haired human noblewoman Lady Claude. The style should match her exact clothes and colors and the strong silhouette, with painterly anime brushstrokes, small clear details, warm afternoon highlights from upper screen right, delicate ivory highlights and deep wine-colored ink outlines. These are independent pieces for assembling one rig. Do NOT make a whole figure. This one is an EXPRESSION ATLAS, four separate fully painted anime head sprites of the VERY SAME woman in a precise TWO BY TWO grid arrangement on a SQUARE 1:1 transparent canvas. All four show the hair and head in the same beautiful three-quarter RIGHT-facing profile as the first reference. Consistent size and silhouette across all four squares, centered with generous transparent margins, no overlap. Make her face and warm brown amber eyes expressive, the adult cheeks and jaw slender. The auburn-orange side-swept bangs, exactly one slim curled lock of hair to each side of the chin, and a hint of the small orange rosette on the far side like reference 1. She has much longer hair that is a SEPARATE back layer in the rig, so here paint only her VISIBLE face and a short cap of shoulder-length copper-red hair. Stop just below her chin with a short bare neck, no visible garment, chest or shoulders. ONLY heads, no fan. All four faces keep exactly the identical pose with nose toward viewer's right, NOT head-on. TOP LEFT: relaxed but aloof, eyes open, mouth closed, intent calm gaze directed slightly right. TOP RIGHT: the same as the first but eyes gently shut, lids lowered for an ordinary blink. BOTTOM LEFT: determined, brows focused and narrowed eyes for a fierce thrust, mouth slightly open. BOTTOM RIGHT: face still facing right but with ear blushing, glancing downward and an exquisitely small bashful smile after being thanked. Layout is all four expressions on the same one atlas with distinct fully transparent space in a large + between them. All requested pieces must be completely separated by EMPTY TRANSPARENT SPACE. Nothing cut off. No cross-contamination between pieces. No annotations, text, fingers except if specifically requested, magic circles, poses, swatches, outlines of missing parts, infographic, legend, rectangles, cast shadow, grid or background. Genuine 32-bit RGBA PNG. Clean edges and rich opacity inside each sprite.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/lady.png",
+          "art/cards/U15.png",
+          "art/cards/U25.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "couture",
+    "file": "art/rig/couture.png",
+    "caption": "衣身、上袖、靴与裙侧花结。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/rig/couture.png",
+        "prompt": "Use case: stylized-concept. Original fantasy RPG character animation asset production. Make a high-definition set of clearly separated wearable costume sprites on REAL fully TRANSPARENT pixels, no backdrop or shadows. It belongs to the same character as the first illustration, the adult orange-haired human noblewoman Lady Claude. The style should match her exact clothes and colors and the strong silhouette, with painterly anime brushstrokes, small clear details, warm afternoon highlights from upper screen right, delicate ivory highlights and deep wine-colored ink outlines. These are independent pieces for assembling one rig. Do NOT make a whole figure. A costume atlas of exactly FOUR pieces laid out in FOUR SEPARATE QUADRANTS of one square 1:1 PNG on transparency. The character always faces RIGHT, as in first reference. Same costumes and painterly detail. Make each large within its quadrant, with a generous clear empty cross separating them exactly in the center of the image. UPPER LEFT QUADRANT: her fitted ivory ruffle blouse seen from three-quarter right, complete from high frilled collar down through the bottom of her fitted pointed BLACK corset belt trimmed in brass buttons, the black cravat with orange flower pin against white ruffles. The torso garment only. Include the short ivory shoulder cape and the orange floral embroidery. NO head, hair, arms, sleeves, jewelry dangling below waist, or skirt. Leave the near arm socket covered by capelet, curve the garment naturally around its invisible wearer. UPPER RIGHT QUADRANT: ONE detached and isolated large ivory PUFFED UPPER SLEEVE from shoulder to elbow. Mounted vertically, shaped like a short full bell, with rounded closed gathered shoulder and a rounded gathered billow at elbow. A small white capelet flap with orange flower motif and border, as in reference, lies on top of the upper sleeve, giving a lovely silhouette. No forearm, no hand. LOWER LEFT: a single ivory lace-up high heel ankle boot, exact reference style, SIDE PROFILE TOE POINTING TO THE RIGHT, plus a little ivory stockinged straight vertical lower calf above, rounded at knee end. No thigh, skirt, or other shoe. LOWER RIGHT: a separate independent little trailing silk waist sash accessory like reference costume, black bow with an orange marigold clasp on top, one black ribbon with orange embroidered rosette and a fluttering orange triangular tail hanging below, small gold tassel. Keep four pieces distinct and evenly centered in quadrants, NO mannequin bodies. Four independent sprites. All requested pieces must be completely separated by EMPTY TRANSPARENT SPACE. Nothing cut off. No cross-contamination between pieces. No annotations, text, fingers except if specifically requested, magic circles, poses, swatches, outlines of missing parts, infographic, legend, rectangles, cast shadow, grid or background. Genuine 32-bit RGBA PNG. Clean edges and rich opacity inside each sprite.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/lady.png",
+          "art/poses/guard.png",
+          "art/poses/cast.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gauntlets",
+    "file": "art/rig/gauntlets.png",
+    "caption": "合扇、开扇、举表、摊掌。四次动作都从同一处袖口接起。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/rig/gauntlets.png",
+        "prompt": "Use case: stylized-concept. Original fantasy RPG character animation asset production. Make a high-definition set of clearly separated wearable costume sprites on REAL fully TRANSPARENT pixels, no backdrop or shadows. It belongs to the same character as the first illustration, the adult orange-haired human noblewoman Lady Claude. The style should match her exact clothes and colors and the strong silhouette, with painterly anime brushstrokes, small clear details, warm afternoon highlights from upper screen right, delicate ivory highlights and deep wine-colored ink outlines. These are independent pieces for assembling one rig. Do NOT make a whole figure. One square 1:1 two-by-two sprite atlas of FOUR SEPARATE fully painted right forearms WITH HANDS. Arrange one horizontal sprite per quadrant. All forearms emerge from an invisible elbow on the LEFT and extend HORIZONTALLY TO THE RIGHT, long ivory fitted sleeves with the distinctive dark gold criss-cross laces, a small ruffle at wrist as in the first reference. Every sleeve is complete to its rounded elbow end at the left, NO exposed arm stump, NO long puffed upper sleeve. Consistent hand size and pretty refined lifelike hands. We will pivot each of these forearm sprites at its elbow. Draw the following FOUR distinct variants, each on transparent, separated by generous completely empty gaps along both center lines. TOP LEFT quadrant only, her elegant hand grasping a CLOSED short black folding fan with orange emblem and gold tip, held up diagonally at about 50 degrees towards the upper right, like reference 1. TOP RIGHT quadrant, same hand with the fan spread all the way OPEN in a broad semicircle of dark indigo black lacquer, brass ribs and orange rising sun, as in reference 2; leave the entire semicircle visible with handle at bottom and part of forearm entering from the left side. LOWER LEFT quadrant, dainty cupped upturned palm holding her small open golden pocket watch as in image 3, brass chain gently drooping. LOWER RIGHT quadrant, an EMPTY relaxed exposed right hand, elegant fingers loosely extended as if to invite a dance, no item. Each sleeve and hand must be complete, with the ELBOW on the LEFT at the start of EACH separate sprite. Entirely separate silhouettes arranged in 2 columns by 2 rows. No heads, legs, torso, skirt, or extras. All requested pieces must be completely separated by EMPTY TRANSPARENT SPACE. Nothing cut off. No cross-contamination between pieces. No annotations, text, fingers except if specifically requested, magic circles, poses, swatches, outlines of missing parts, infographic, legend, rectangles, cast shadow, grid or background. Genuine 32-bit RGBA PNG. Clean edges and rich opacity inside each sprite.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/lady.png",
+          "art/poses/guard.png",
+          "art/poses/cast.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "silk",
+    "file": "art/rig/silk.png",
+    "caption": "静立与出手时的两片裙摆，两片后发。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/rig/silk.png",
+        "prompt": "Use case: stylized-concept. Original fantasy RPG character animation asset production. Make a high-definition set of clearly separated wearable costume sprites on REAL fully TRANSPARENT pixels, no backdrop or shadows. It belongs to the same character as the first illustration, the adult orange-haired human noblewoman Lady Claude. The style should match her exact clothes and colors and the strong silhouette, with painterly anime brushstrokes, small clear details, warm afternoon highlights from upper screen right, delicate ivory highlights and deep wine-colored ink outlines. These are independent pieces for assembling one rig. Do NOT make a whole figure. Make ONE square 1:1 texture atlas of precisely FOUR separated fashion sprites, a strict Two by Two grid, large near-square silhouettes, one sprite per quadrant. Leave a generous fully transparent OPEN CROSS around the exact horizontal and vertical center. It must be usable as four independent sprites. The TOP pair are two LONG SKIRTS only, no upper body, no corset, feet, hands or legs. Both start from the high natural waistband; view of her from three-quarter facing RIGHT. Ivory pleats, orange cascading front panel, beautiful flowing black sashes patterned with tangerine, ochre embroidered hem, white ruffle underskirt, exact same design as reference. TOP LEFT a bell silhouette at rest, slight high-left breeze lifting only the left edge like the first image. TOP RIGHT same full skirt but swirling out LEFT as she takes a large step right, like reference 2. BOTTOM pair are two full gorgeous back ONLY hair curtains (the long mane, without bangs, face, head, or hair accessories) in that same radiant copper color. BOTTOM LEFT quadrant: one flowing mass of loose gently wavy copper red tresses seen from the side, smooth rounded solid attachment at top right, falling in a graceful S down and a little to the LEFT, softly tapered curled ends. BOTTOM RIGHT quadrant: the same single connected mass of beautiful long copper red locks billowing to the left on the wind, with an extra long loose curl. The back hair layers should be mostly solid, with rich dark umber shaded depths streaked with brilliant orange-gold along the curls' edges. All four pieces fully inside their own quadrant; one single transparent sheet with NO lettering, NO body, head, shoes or face anywhere. All requested pieces must be completely separated by EMPTY TRANSPARENT SPACE. Nothing cut off. No cross-contamination between pieces. No annotations, text, fingers except if specifically requested, magic circles, poses, swatches, outlines of missing parts, infographic, legend, rectangles, cast shadow, grid or background. Genuine 32-bit RGBA PNG. Clean edges and rich opacity inside each sprite.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/lady.png",
+          "art/poses/guard.png",
+          "art/poses/cast.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "night",
+    "file": "art/rig/night.png",
+    "caption": "左翼、右翼、两根尾羽和飞向席间的夜莺。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/rig/night.png",
+        "prompt": "Use case: stylized-concept. Original fantasy RPG character animation asset production. Make a high-definition set of clearly separated wearable costume sprites on REAL fully TRANSPARENT pixels, no backdrop or shadows. It belongs to the same character as the first illustration, the adult orange-haired human noblewoman Lady Claude. The style should match her exact clothes and colors and the strong silhouette, with painterly anime brushstrokes, small clear details, warm afternoon highlights from upper screen right, delicate ivory highlights and deep wine-colored ink outlines. These are independent pieces for assembling one rig. Do NOT make a whole figure. Make a clean fantasy accessory atlas with exactly FOUR discrete isolated elements centered in four equal quadrants of a SQUARE transparent 1:1 image. Leave an empty cross of space between the elements. These belong to our adult Lady Claude's nightingale form in image 1. TOP LEFT: one LARGE beautifully arched raised bird wing in three-quarter view, with the small wing ROOT at the lower RIGHT reaching upward and gracefully fanning out to the LEFT, the OUTER tips at upper LEFT. A lush mantle of overlapping deep indigo and warm black sunlit copper-edged feathers like her wings in image 1. A few small orange-gold accents. NO body. TOP RIGHT: one similar, slightly more narrow FAR wing, root at LOWER LEFT, tips UP and to the RIGHT. No body. BOTTOM LEFT: two very long black satin streamer tail feathers with orange-gold fine embroidered edges, gathered at a tiny bronze clasp at top RIGHT, streaming down and rippling to lower LEFT in two natural tapering elegant curves. BOTTOM RIGHT: one tiny living nightingale with arched copper-rimmed wings flying to the RIGHT, like image 2 in action and profile. No character torso, no heads except the bird, no rays or halo, no text, all 4 isolated elements completely independent inside four equal cells with a transparent vertical and horizontal seam. Four textures for one costume in the original style. All requested pieces must be completely separated by EMPTY TRANSPARENT SPACE. Nothing cut off. No cross-contamination between pieces. No annotations, text, fingers except if specifically requested, magic circles, poses, swatches, outlines of missing parts, infographic, legend, rectangles, cast shadow, grid or background. Genuine 32-bit RGBA PNG. Clean edges and rich opacity inside each sprite.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/cards/R26.png",
+          "art/icons/R26.png",
+          "art/rig/couture.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cadence",
+    "file": "art/rig/cadence.png",
+    "caption": "刺击、落印、跨步和落座，各留一份衣料轮廓。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/rig/cadence.png",
+        "prompt": "Use case: stylized-concept. Original fantasy RPG character animation asset production. Make a high-definition set of clearly separated wearable costume sprites on REAL fully TRANSPARENT pixels, no backdrop or shadows. It belongs to the same character as the first illustration, the adult orange-haired human noblewoman Lady Claude. The style should match her exact clothes and colors and the strong silhouette, with painterly anime brushstrokes, small clear details, warm afternoon highlights from upper screen right, delicate ivory highlights and deep wine-colored ink outlines. These are independent pieces for assembling one rig. Do NOT make a whole figure. SECOND ACTION ATLAS. Match the exact same sprite style and quadrant alignment as image 1, but new action props. Four separate sprites in four equal quadrants, centered and each filling its own cell, a clear transparent cross in the middle. TOP LEFT quadrant: her single detached horizontal forearm, ivory cuff, hand and tightly closed black folding fan thrusting straight to the RIGHT pointing to 3 o'clock, a SINGLE STRAIGHT HORIZONTAL LINE from rounded cuff elbow end on the left to black fan's long gold tip on right, as in image 2. No upper sleeve. TOP RIGHT quadrant: same forearm pose horizontal to the right, but now firmly holding a vintage red rubber stamp by its short oxblood mahogany knob, the vermilion circular stamp base points DOWN at 6 o'clock as she is stamping the table, see image 3. No paper. BOTTOM LEFT quadrant: ONLY a wide long ivory pleated skirt from image 2 in a very low forward lunge, legs hidden by skirt. Left side stretched out behind and a high bulge over the bent right knee. Orange and black panels, orange embroidery. BOTTOM RIGHT quadrant: the same ivory skirt as a kneeling courtesy with the silk POOLING LOW on the floor around her knees in a wide soft mound. These two LOWER elements are only the two skirts, no legs, no boots, waistbands at top of both, no corset, NO torsos, no faces. All four objects entirely separate with generous transparency, all fully visible and nothing touching the outside edge. All requested pieces must be completely separated by EMPTY TRANSPARENT SPACE. Nothing cut off. No cross-contamination between pieces. No annotations, text, fingers except if specifically requested, magic circles, poses, swatches, outlines of missing parts, infographic, legend, rectangles, cast shadow, grid or background. Genuine 32-bit RGBA PNG. Clean edges and rich opacity inside each sprite.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/rig/gauntlets.png",
+          "art/poses/attack.png",
+          "art/cards/R13.png",
+          "art/rig/silk.png"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "id": "R03b",
+  "file": "art/review/proof-03/R03b.png",
+  "via": "built-in image_gen",
+  "prompt": "Use case: precise local paint correction to an existing fantasy oil illustration for a series. Image 1 is the exact painting to edit. Deliver the complete single full-bleed LANDSCAPE painting 1440x1094 pixels, 25:19 aspect. Preserve original hand-painted thick directional strokes, warm impasto, deep cool shadows, restrained anime facial rendering, proportions, clothing, color and existing details outside the edit. No text, lettering, borders, signatures, collage or UI. Change ONLY the star-lit hand under the tiny star. Everything else stays exactly in place. An exquisitely painted human RIGHT PALM held almost flat, catching a falling star. View slightly more from ABOVE so we can clearly see all FIVE separate digits as a beautiful silhouette against the dark sky. FOUR long slim fingers extend toward the left, slightly apart, almost straight and relaxed like a pianist: index, middle, ring, little finger in descending arcs, pinky shortest on near edge of palm. All FOUR delicate fingertips visible including the index. PLUS the distinct shorter thumb extends upward toward the star on the far side of the palm. No claws. Relax the fingertips, no sharp bends. Keep the hand small, palm tilted just enough to show the warm light caressing all the fingers. Preserve the lovely girl's wistful eyes, costume and background.",
+  "referenced_image_paths": [
+    "art/review/proof-03/R03.png"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "CLOAK_AND_DAGGER",
+  "name": "斗篷与匕首",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "让斗篷下摆重复匕首的弧线，手和护手都退进暗处。",
+  "alt": "绿斗篷被风掀出一道弧口，缠布的手握住短刀，刀锋从深紫色暗处水平探出。",
+  "refs": [
+    "art/cards/blade_dance.png",
+    "art/cards/survivor.png"
+  ],
+  "prompt": "Use case: style transfer from our approved series to a DIFFERENT illustration. A single full bleed HORIZONTAL 25:19 painted panel, near 1438×1093. No typography, letters, watermark, logo, card, UI, borders or signature. Use the oil paint handling of the references. Real painterly economy on dark underpaint. Loaded square hog-bristle strokes, occasional long stabs of a palette knife, broken scumble, big masses of dark and unpainted shadow. Irregular edges with different pressures. No texture filter, gradients, bloom, polished digital fantasy rendering, ornament or magical particles. A few big shapes that read vividly at 250px wide.\nNew painting, CLOAK AND DAGGER. An extreme closeup, as quiet and furtive as the previous knife paintings are loud. A single gloved brown fist with loose old ivory-linen wrappings round its knuckles, JUST visible in black shadow inside the fold of a billowing green cloak at left. It holds one short subtly sinuous dagger, partly concealed. Just beneath a great heavy lifted fold, the narrow point secretly protrudes towards the right, nearly horizontal, very slightly up. The pale frost-silver edge is a long thin crescent of light with a violet reflection below. Simple dark bronze guard, no other adornment. Blade in clear silhouette against the wedge of deep black-violet under the hem. Everything about concealment. Imagine only three strong graphic shapes when reduced: a great outward sweep of lighter jade-green cloak painted in generous curving turns of the brush from upper left all the way past the upper right, almost black shadow below it holding a single sliver of icy light, and a confident rich amethyst-purple negative shape occupying much of the lower right. No star glints. Little threads fraying off the cloak pick up a trace of reflected purple. Folds large, rough and minimal. No face or full body, no background story, no swirling magic. Ignore the specific subjects, composition, water and flying knives in the references.",
+  "saved": "art/cards/cloak_and_dagger.png",
+  "px": [
+    1438,
+    1093
+  ]
+}

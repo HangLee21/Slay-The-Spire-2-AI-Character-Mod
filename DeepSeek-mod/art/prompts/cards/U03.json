@@ -1,0 +1,12 @@
+{
+  "id": "U03",
+  "file": "art/cards/U03.png",
+  "via": "image_gen.imagegen",
+  "refs": [
+    "reference/deepseek.png",
+    "art/等一下，我在松了.png",
+    "art/那，鱼能进来吗.png"
+  ],
+  "scene": "窄饭盒搁在旁边，木槌在厚砧板上把发条小蟹砸成一张铜饼。",
+  "prompt": "Use case: illustration-story. Paint one completely new full-bleed fantasy card illustration, landscape aspect 1.313:1, very close to 4:3 (1344×1024). One unified view. All important silhouettes and the action within central 80%, edge-to-edge environment. Absolutely no lettering, calligraphy, glyphs, captions, border, UI, logo, watermark, panel layout or artificial margins.\nImage 1 is the user's original adult whale maid Shenshen design reference ONLY. Images 2 and 3 are approved paintings, authoritative for her face, outfit, acting and oil brushwork, NOT poses or setting. ONLY a single adult hand, dark fitted navy sleeve with her gold star cuff and white ruffle extends from off screen. No face, hair or other part of the woman, no other people. The mechanical crab is entirely made of brass, no living creature.\nNEW SCENE AND CAMERA: Extreme close-up, lens exactly level with the surface of an old butcher block in a tide mill kitchen. A massive cylindrical hardwood kitchen mallet has just come down flat from the upper right onto a small copper clockwork crab at the very center of the board. The crab is flattened into a gleaming copper pancake under this absurdly heavy wooden head; its unharmed wide stalk eyes pop out at the front, astonished, little articulated metal pincers splayed to either side. One brass spring flies out. On the left behind the impact, a tiny open red lacquer lunch box, clearly too shallow to have fitted the crab. On the right edge, one hand with Shenshen’s recognizable gold-star cuff grips the wooden mallet handle. Leave a sliver of hot white impact and orange splinters between wood and copper. Dark marine-blue pantry shadow above, hot late-afternoon beam across the chopping board below. A weighty visual joke, not gruesome.\nMaintain the distinct painterly anime oil look of images 2–3. Sculpt with thick, broad, directional bristle brush strokes and broken dry edges, warm high impasto ridges at the contact point, strong masses of luminous light and rich shadow, simplified atmospheric backdrop. Clear one-glance silhouette at tiny card size. No flat cel shading, plastic 3D, shiny airbrush, photographic realism, uniform grit or confetti."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "DeepSeekFish",
+  "name": "DeepSeek 深深 · 潮线饭铺",
+  "author": "DeepSeek-mod",
+  "description": "人，这把我带你！带上饭盆，分一半给你，少的我来补。新增可选角色深深、93 张牌、10 件遗物、3 瓶药水与 3 场奇遇。",
+  "version": "v0.1.0",
+  "has_pck": true,
+  "has_dll": true,
+  "min_game_version": "0.115.0",
+  "dependencies": [
+    {
+      "id": "BaseLib",
+      "min_version": "3.4.10"
+    }
+  ],
+  "affects_gameplay": true
+}

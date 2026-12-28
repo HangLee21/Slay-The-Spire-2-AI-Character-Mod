@@ -1,0 +1,21 @@
+{
+  "id": "UNTOUCHABLE",
+  "no": "91",
+  "name": "触不可及",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "feedback": "这个脸好奇怪",
+  "alt": "猎人侧首低眉，骨面收进高领，一线黄光从眼窝里透出，四支枪尖在紫色暗处的冰蓝弧光外崩断。",
+  "refs": [
+    "art/cards/untouchable.png",
+    "art/ancient/suppress_v2.png",
+    "art/cards/blur.png"
+  ],
+  "prompt": "Edit reference 1, the landscape purple painting UNTOUCHABLE, to fix the weird face. Keep its strong graphic idea of four spearpoints splintering at two thin pale ice-blue arcs against an inky violet field. Stay very close to this composition, preserving aspect ratio 25:19, framing, windblown white hair, dark moss cloak and angular thick gouache / oil impasto. Change the head and neck entirely. The original strangely exposed human mouth, lips, chin and thick neck must disappear COMPLETELY. Refer to the skull mask and silhouette of the SAME huntress in reference 2 (closeup) and 3 (profile). Repaint her with head bowed, turned slightly to the viewer's left in three-quarter view; a single continuous, elongated ivory animal skull with tapered pointed snout ending low, asymmetrical angular black socket containing a tiny yellow-green glint like a quick cut in the dark. The pointed bone muzzle naturally overlaps the upturned edge of the very high dark cloak collar, everything behind the bone is a single pool of velvet black. No human face visible at all, no jaw, no human nose, no bare skin, no lips or skin highlights, no smiling. Roots of two pale swept back forked antlers sit naturally under the close green hood. The hood lower and thornier than ref 1. Sweeps of chalk-white hair in the wind. Cold, silent, unreachable. Keep a dramatic stillness in her posture, blade tips literally snapping against the wards. Use hand-painted irregular broad expressive strokes with directional bristle ridges, not symmetry-tool polish. Deepen some purples toward black. No red, no embellishment. Full bleed landscape 25:19 illustration only. No words, border, card frame or watermark.",
+  "saved": "art/cards/untouchable_v2.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "sha256": "193085bbe32a597b99234c3baf0d99829eec156226e6bf4a8f52c8e36fcafc02"
+}

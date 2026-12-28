@@ -1,0 +1,183 @@
+[
+  {
+    "id": "camp",
+    "file": "art/world/camp.png",
+    "caption": "她倚着膝头睡着了，黑猫从格子毯底下露出两只耳朵。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/world/camp.png",
+        "prompt": "Use case: identity-preserve. ONE complete isolated seated character sprite. Square 1:1 canvas. GENUINE TRANSPARENT ALPHA BACKGROUND. Image 1 is the exact adult noblewoman, lighting and plaid blanket, no hearth or tongs. Image 2 is the same lady and her black cat, no armchair. Image 3 gives her warm plaid blanket and facial features, image 4 is costume reference only. Lady Claude is the original adult human noblewoman of the model sheet. Adult proportions, thick individual locks of waist-length copper-orange hair, sweeping bangs, almond amber eyes, normal ears, one orange many-petaled sunburst flower on a black ribbon bow and ivory tassels on HER OWN LEFT temple only. Ruffled high ivory collar, orange flower clasp on black cravat, short ivory capelet embroidered with orange flowers, full ivory sleeves with fitted crisscross-laced frilled cuffs, black high waist, fine gold watch chain, voluminous ivory dress trimmed in persimmon. Aloof composure with a shy undertone. No smile. \nCAMPFIRE, SOUND ASLEEP. Draw one NEW pose, from eye height with the seated character. She sits on the ground in three-quarter side view facing screen LEFT, knees gathered to one side to the left, legs comfortably folded underneath her full gown whose entire embroidered scalloped ivory and persimmon hem pools in an oval around her. A large warm woven checkered wool blanket with rusty orange, burgundy and honey squares and a short fringe lies OVER BOTH SHOULDERS, wraps snugly around her upper body and drapes across her lap and knees. Her face, tassels, ruffles and cuffs still visible. She has nodded off with her cheek on the backs of her folded hands over one raised knee. Face tilted gently toward viewer, eyes BOTH CLOSED, head inclined a little, a peaceful expression. ONE tiny sleeping black cat nestles under the blanket below her elbow; only its two triangular black ears and the fuzzy top of its head stick out from the plaid on the left of her lap. The heavy copper locks gather behind her at screen RIGHT. A warm fire is OFFSCREEN to the left, reflecting just on her cheek, a few folds and strands. Do not paint the fire, floor or room. Keep the whole sitting figure and plaid silhouette including the skirt inside the canvas.  Preserve her luminous anime storybook oil portrait style, large grouped shadows in deep plum blue, warm natural skin and rich copper locks. Deliberate thick, directional bristle marks turn fabric and hair, clean impasto highlights. Clear hand painted contour, no vector outlines. Full body only, single compact silhouette, entire figure and tips of hair and hem inside the image with 5 percent transparent margin on every edge. Clean RGBA cutout: all exterior pixels absolutely transparent alpha zero. No ground or base, furniture, outside glow, drop shadow, backdrop, haze, decorative border, noise, text, symbols, UI or watermark. No chibi, fantasy ears, horns, wings, extra limbs or duplicate woman.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/cards/R18.png",
+          "art/cards/R25.png",
+          "art/cards/U22.png",
+          "reference/claude.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "camp-peek",
+    "file": "art/world/camp-peek.png",
+    "caption": "她睁开一只眼偷看，怀里的黑猫还在睡。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/world/camp-peek.png",
+        "prompt": "Use case: identity-preserve. Make a precisely registered alternate frame of this one existing RGBA game sprite, same square 1:1 canvas and genuine transparent alpha. Edit ONLY the upper of the woman's two eyelids at the viewer's RIGHT, immediately beside the black bow. Open THAT SINGLE EYE to a half-open sleepy amber eye glancing out toward the viewer with a small warm golden glint. The LOWER eye nearest the resting hands stays completely closed. A very quiet peek, no change to her mouth. The sleeping cat is untouched.\nEvery other pixel of the original composition should be as identical as possible. Do not move her face or head. Preserve the exact positions and scale of hands, hair strands, orange flower, black bow, tassels, clothing, blanket, fringe, black cat ears, every skirt fold, oil texture and lighting. Preserve the complete outer silhouette and the full square transparent canvas exactly, no zoom, rotation, reframing, cropping, shadow, scenery or added details. Keep the entire background on true transparent alpha, all corners completely clear. No letters, borders or labels.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/world/camp.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shop",
+    "file": "art/world/shop.png",
+    "caption": "她托着朝露瓶，把瓶中仅剩的几颗气泡看得很仔细。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/review/stage/shop-first.png",
+        "prompt": "Use case: identity-preserve. A SINGLE full-body character sprite, genuine TRANSPARENT ALPHA. Portrait format 2:3, exactly the canvas proportions of image 1, 1024 wide by 1536 high. Image 1 guides the full standing figure's size and oil texture ONLY, omit fan, halo or aura. Image 2 is her character model. Image 3 is the EXACT little dew bottle. Image 4 for her face turned to our left, hair and ornament; no wind or background. Lady Claude is the original adult human noblewoman of the model sheet. Adult proportions, thick individual locks of waist-length copper-orange hair, sweeping bangs, almond amber eyes, normal ears, one orange many-petaled sunburst flower on a black ribbon bow and ivory tassels on HER OWN LEFT temple only. Ruffled high ivory collar, orange flower clasp on black cravat, short ivory capelet embroidered with orange flowers, full ivory sleeves with fitted crisscross-laced frilled cuffs, black high waist, fine gold watch chain, voluminous ivory dress trimmed in persimmon. Aloof composure with a shy undertone. No smile. \nSHOP. Just how much dawn fits in a bottle? One young adult lady of poised bearing stands with her full body and face turned in a gentle three-quarter view toward the LEFT of the image. The single orange flower, black bow and two ivory tassels are on the viewer's RIGHT side of her hair, beside a visible human ear. She is holding a small round glass bottle, exactly like image 3, a little to the LEFT of her face at chin height to examine it carefully. One palm beautifully cupping the flask underneath, other hand gently touching the brass neck. The small corked flask, about two thirds the height of her face, is clearly silhouetted, filled with jewel-bright turquoise dew with a tiny round bubble, white orange blossom and green leaves tied to its collar. No writing, no label. Her chin slightly lowered, eyes open, brows furrowed barely perceptibly; her amber gaze locked precisely DOWN AND LEFT on the shimmering potion in her hands. Lips very slightly pursed in solemn concentration. A cool turquoise reflection along her fingertips, warm soft window light on face and hair. Natural adult proportions about seven heads tall. Both cream heeled ankle boots with dark lacing FULLY VISIBLE and planted at the same baseline below the ivory hem. Legs and body balanced, weight on one foot, other foot turned out. Hair cascades in loose heavy curls down her back towards the right. Face and bottle clear of each other. No other items or people.  Preserve her luminous anime storybook oil portrait style, large grouped shadows in deep plum blue, warm natural skin and rich copper locks. Deliberate thick, directional bristle marks turn fabric and hair, clean impasto highlights. Clear hand painted contour, no vector outlines. Full body only, single compact silhouette, entire figure and tips of hair and hem inside the image with 5 percent transparent margin on every edge. Clean RGBA cutout: all exterior pixels absolutely transparent alpha zero. No ground or base, furniture, outside glow, drop shadow, backdrop, haze, decorative border, noise, text, symbols, UI or watermark. No chibi, fantasy ears, horns, wings, extra limbs or duplicate woman.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/lady.png",
+          "reference/claude.png",
+          "art/icons/P01.png",
+          "art/cards/U22.png"
+        ]
+      },
+      {
+        "saved": "art/world/shop.png",
+        "prompt": "Use case: background-extraction. Preserve the exact existing illustration in image 1 as a game sprite. Cleanly isolate ONLY the entire standing woman with the little mint-colored corked bottle. Use genuine RGBA transparency on every pixel of empty space all the way to all four corners. Erase any soft halo, backdrop, cast shadow, aura, matte or radiance outside her figure and between her hair locks or boots. Keep her own edge lighting. Real transparent background, no black fill, no white fill. Same portrait 1024 x 1536 canvas, no cropping or resizing.\nEverything about the character remains the same. Preserve all shapes and features exactly including both amber eyes staring intently downward to the left at the liquid, the bottle tied with a white flower, all fingers, copper locks, black ribbon with an orange flower and twin ivory tassels on screen right, clothes, fine orange embroidery and creamy boots entirely visible below the skirt. Preserve exact posture, size, light and oil brushwork. No text, no other changes.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/review/stage/shop-first.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shop-look",
+    "file": "art/world/shop-look.png",
+    "caption": "她从朝露瓶上抬起视线，看见顾客，耳尖微微泛红。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/world/shop-look.png",
+        "prompt": "Use case: identity-preserve. Alternate facial expression for the exact same transparent game sprite. Match image 1 precisely, same 2:3 portrait canvas 1024x1536 and GENUINE TRANSPARENT ALPHA. \nChange ONLY the direction of the two amber eyes and a trace of blush. Her eyes now lift from the bottle and look DIRECTLY OUT AT THE VIEWER who has just walked up, with a startled 'Oh!' in the eyes. Shift the irises noticeably toward screen right to meet our gaze and open her upper eyelids just a little. Leave her mouth composed. Her visible ear just below her orange hair ornament has flushed a subtle coral pink, pink toward the top, cheeks warm. A private shy glance. DO NOT move the head at all. Keep the camera position, head angle, nose, chin, hand grip, bottle, bangs, rosette, bow and ivory tassels, every hair curl, clothing, skirt, both boots and their positions as precisely registered to the first frame as possible. Original oil brush textures preserved. No scenery, other people, halo, shadows, airbrushed colors, text or extra objects. Outside of character and flask must be genuine transparent alpha, corners completely clear. No changes to composition, size, framing or silhouette.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/world/shop.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "calm",
+    "file": "art/emotes/calm.png",
+    "caption": "她端起茶杯，淡淡地看了你一眼。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/emotes/calm.png",
+        "prompt": "Use case: stylized-concept. ONE original fantasy game reaction emote, a stylized big-head chibi bust of an ADULT woman on TRUE TRANSPARENT ALPHA. Square 1:1. Image 1 is the character model, image 2 her painted copper hair, orange hair flower, costume and oil texture, image 3 only the ivory teacup design. Reimagine Lady Claude in cute, distinctly super-deformed emoji proportions, elegant and expressive. A rounded oversize head nearly filling the canvas, tiny shoulders and small hands. Large rich amber almond eyes, dark brown theatrical upper lashes, tiny dot nose, tiny flat mouth. Her thick copper-orange hair sweeps into chunky curls framing her face, with two little arcing forelocks on the crown. One large many-petalled orange sunburst flower on a black ribbon bow with ivory tassels on her own LEFT temple at SCREEN RIGHT. Small round human ears. Ruffled ivory collar, white capelet with orange embroidery, black neck ribbon with a little matching orange flower clasp.\nCALM. Looking straight at us through half-lowered eyelids, a dry unamused deadpan expression. A tiny raised brow. She holds a dainty gold-rimmed ivory teacup near her lips, tea inside, a single bold orange flower printed on its side and one loop handle by her little hand. The other hand supports the cup neatly. No saucer, steam, fan or other props. One clean compact silhouette. Dark chestnut contours of varying weight, broad simple chunky shapes, warm highlights, luminous storybook oil painting with restrained bristle strokes in the hair and folds, soft peach cheek color, deep plum shadows. Keep it clear and bold. No photorealism, plastic 3D, hats or fantasy features. Make the emotion and ONE prop immediately legible at 80 pixels. Oversized head about three quarters of the icon, tiny shoulders, no lower body. All hair tips, accessories and props fully within the square; a small transparent margin on every side. Let the bottom silhouette end naturally in the sleeves, curls and prop. No straight clipped edges. Real transparent background including between curls, four corners completely clear. No captions, words, letters, numbers, punctuation, symbols, stickers, white outline, circle, UI badge, panel, signature, shadow, floor, halo, glitter or backdrop.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "reference/claude.png",
+          "art/cards/C01.png",
+          "art/cards/U25.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shy",
+    "file": "art/emotes/shy.png",
+    "caption": "扇子举到了眼下，还是没遮住烧红的耳朵。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/emotes/shy.png",
+        "prompt": "Use case: stylized-concept. ONE original fantasy game reaction emote, a stylized big-head chibi bust of an ADULT woman on TRUE TRANSPARENT ALPHA. Square 1:1. Image 1 is the EXACT face, colors, consistent oversized head proportions, tiny shoulders and charming painterly game emote style to match. Keep her sweeping copper-orange bangs, two arcing forelocks, big expressive amber eyes with thick dark upper lashes, one large many-petalled orange rosette on a black ribbon bow with ivory tassels at her own LEFT temple, visible on SCREEN RIGHT, ruffled ivory capelet, black tie and orange flower clasp. Lady Claude is an adult human noblewoman. No tea or teacup from image 1. Use the same confident dark chestnut painted contours, broad warm oil brush highlights and grouped plum shadows. Image 2 defines only the black folded silk and gold rim of the fan. No spoon or drops.\nSHY. Her head turned just a little toward screen LEFT so her rounded human ear on screen RIGHT is visible and BLUSHING a brilliant pink. Her eyebrows rise anxiously in the middle, both eyes wide and shy with irises darting to the far LEFT trying to avoid eye contact, her cheeks and ears burning red. She hides behind ONE large completely OPEN semicircular folding fan held very high, covering the mouth and nose and nearly all the cheeks, up to just under her eyes. Only her mortified eyes and very red ear give her away. The black fan with broad scalloped gilt rim, bold orange sunburst design and golden ribs sweeping out from its hinge occupies the lower half in one unmistakable dark shape. Two tiny hands clasp the pivot of the fan at bottom center in front of her ruffled sleeves, shoulders hunched high in embarrassment. No mouth visible, no tears or other props. Make the emotion and ONE prop immediately legible at 80 pixels. Oversized head about three quarters of the icon, tiny shoulders, no lower body. All hair tips, accessories and props fully within the square; a small transparent margin on every side. Let the bottom silhouette end naturally in the sleeves, curls and prop. No straight clipped edges. Real transparent background including between curls, four corners completely clear. No captions, words, letters, numbers, punctuation, symbols, stickers, white outline, circle, UI badge, panel, signature, shadow, floor, halo, glitter or backdrop.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/emotes/calm.png",
+          "art/cards/B02-fan.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stamp",
+    "file": "art/emotes/stamp.png",
+    "caption": "她板起脸，攥紧拳头，朝你盖来一枚朱红大印。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/emotes/stamp.png",
+        "prompt": "Use case: stylized-concept. ONE original fantasy game reaction emote, a stylized big-head chibi bust of an ADULT woman on TRUE TRANSPARENT ALPHA. Square 1:1. Image 1 is the EXACT face, colors, consistent oversized head proportions, tiny shoulders and charming painterly game emote style to match. Keep her sweeping copper-orange bangs, two arcing forelocks, big expressive amber eyes with thick dark upper lashes, one large many-petalled orange rosette on a black ribbon bow with ivory tassels at her own LEFT temple, visible on SCREEN RIGHT, ruffled ivory capelet, black tie and orange flower clasp. Lady Claude is an adult human noblewoman. No tea or teacup from image 1. Use the same confident dark chestnut painted contours, broad warm oil brush highlights and grouped plum shadows. Image 2 defines ONLY the stamp with its bulbous polished ebony handle, thick rectangular brass mount and plain bright vermilion inking pad underneath. No writing of any kind, absolutely no papers, table, arrows, scene or letters.\nREFUSED. In the manner of a stern headmistress, she faces us with deeply V-shaped eyebrows slanting inwards, wide focused amber eyes staring straight at us, and a tiny sharply inverted U pout. Such deadly earnestness that it's funny. She has raised one huge stamp and is emphatically bringing it down and out towards the viewer in her small RIGHT fist in the foreground on SCREEN LEFT. The foreshortened stamp dominates the lower left, an unmistakable chunky shape with a broad boldly angled brilliant red flat underside plainly visible, no glyphs. Her opposite sleeve and tiny determined clenched fist are tucked against her chest on the right. Lively asymmetric silhouette. Do not cover her mouth with the stamp. Make the emotion and ONE prop immediately legible at 80 pixels. Oversized head about three quarters of the icon, tiny shoulders, no lower body. All hair tips, accessories and props fully within the square; a small transparent margin on every side. Let the bottom silhouette end naturally in the sleeves, curls and prop. No straight clipped edges. Real transparent background including between curls, four corners completely clear. No captions, words, letters, numbers, punctuation, symbols, stickers, white outline, circle, UI badge, panel, signature, shadow, floor, halo, glitter or backdrop.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/emotes/calm.png",
+          "art/cards/R13.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sleep",
+    "file": "art/emotes/sleep.png",
+    "caption": "她枕着黑猫打盹，猫把脸也埋进了尾巴里。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/emotes/sleep.png",
+        "prompt": "Use case: stylized-concept. ONE original fantasy game reaction emote, a stylized big-head chibi bust of an ADULT woman on TRUE TRANSPARENT ALPHA. Square 1:1. Image 1 is the EXACT face, colors, consistent oversized head proportions, tiny shoulders and charming painterly game emote style to match. Keep her sweeping copper-orange bangs, two arcing forelocks, big expressive amber eyes with thick dark upper lashes, one large many-petalled orange rosette on a black ribbon bow with ivory tassels at her own LEFT temple, visible on SCREEN RIGHT, ruffled ivory capelet, black tie and orange flower clasp. Lady Claude is an adult human noblewoman. No tea or teacup from image 1. Use the same confident dark chestnut painted contours, broad warm oil brush highlights and grouped plum shadows. Image 2 guides ONLY her soft little jet-black cat with triangular ears. Translate that cat to the endearing emote style of image 1. No room, windows or furniture.\nDROWSY. She's fallen sound asleep in the middle of a hug. Her whole head tilted deeply to screen LEFT at 28 degrees, cheek resting on the top of the curled black cat cuddled up into the crook of her tiny white sleeves in the lower LEFT. Her thin brows relax, eyelids droop into elegant downward curves with eyelashes closed tight and her tiny mouth slack, the slightest breath of a yawn. Soft sleepy cheeks. Give the curled black cat a clearly silhouetted little face with two triangle ears below her cheek, the cat's eyes shut just like hers, a tiny soft pink nose and a fluffy tail wrapping round her hands. Her two hands and sleeves loosely cradle the kitty, an organic rounded embracing shape. Soft copper curls droop over her shoulder on screen right. Unmistakable dozy slumped asymmetry. No sleep bubble, letters, marks, hearts or other effects. Make the emotion and ONE prop immediately legible at 80 pixels. Oversized head about three quarters of the icon, tiny shoulders, no lower body. All hair tips, accessories and props fully within the square; a small transparent margin on every side. Let the bottom silhouette end naturally in the sleeves, curls and prop. No straight clipped edges. Real transparent background including between curls, four corners completely clear. No captions, words, letters, numbers, punctuation, symbols, stickers, white outline, circle, UI badge, panel, signature, shadow, floor, halo, glitter or backdrop.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/emotes/calm.png",
+          "art/cards/R25.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alarm",
+    "file": "art/emotes/alarm.png",
+    "caption": "怀表一响，吓得橙发都竖了起来。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/emotes/alarm.png",
+        "prompt": "Use case: stylized-concept. ONE original fantasy game reaction emote, a stylized big-head chibi bust of an ADULT woman on TRUE TRANSPARENT ALPHA. Square 1:1. Image 1 is the EXACT face, colors, consistent oversized head proportions, tiny shoulders and charming painterly game emote style to match. Keep her sweeping copper-orange bangs, two arcing forelocks, big expressive amber eyes with thick dark upper lashes, one large many-petalled orange rosette on a black ribbon bow with ivory tassels at her own LEFT temple, visible on SCREEN RIGHT, ruffled ivory capelet, black tie and orange flower clasp. Lady Claude is an adult human noblewoman. No tea or teacup from image 1. Use the same confident dark chestnut painted contours, broad warm oil brush highlights and grouped plum shadows. Image 2 is her little gold heirloom watch. Match it closely, one black hand, three orange petal markers, one white orange blossom, no numbers. Reinterpret in emote style.\nALARM! The instant her pocket watch goes off, she nearly drops it. Exaggerate the comic shock. She recoils back toward screen RIGHT. Her two forelocks spring straight UP and her curls jump outward. Two enormous perfectly ROUND shocked open eyes with tiny round golden irises and very visible whites staring down in alarm at the watch on screen left. Brows arched high, mouth a wide open O of surprise. In the foreground, the single large watch knocked off balance is tipped steeply left just above her startled upturned palm at bottom LEFT, dial fully facing camera. Her other tiny hand flies up by her cheek at screen right with fingers spread wide. Show the ringing entirely through the diagonally tilted watch and her startled reaction, no drawn sound effects. Keep every part inside the square. Make the emotion and ONE prop immediately legible at 80 pixels. Oversized head about three quarters of the icon, tiny shoulders, no lower body. All hair tips, accessories and props fully within the square; a small transparent margin on every side. Let the bottom silhouette end naturally in the sleeves, curls and prop. No straight clipped edges. Real transparent background including between curls, four corners completely clear. No captions, words, letters, numbers, punctuation, symbols, stickers, white outline, circle, UI badge, panel, signature, shadow, floor, halo, glitter or backdrop.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/emotes/calm.png",
+          "art/icons/L01.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "joy",
+    "file": "art/emotes/joy.png",
+    "caption": "扇子一歪，没藏住的笑意弯了眉眼。",
+    "via": "built-in image_gen",
+    "steps": [
+      {
+        "saved": "art/emotes/joy.png",
+        "prompt": "Use case: stylized-concept. ONE original fantasy game reaction emote, a stylized big-head chibi bust of an ADULT woman on TRUE TRANSPARENT ALPHA. Square 1:1. Image 1 is the EXACT face, colors, consistent oversized head proportions, tiny shoulders and charming painterly game emote style to match. Keep her sweeping copper-orange bangs, two arcing forelocks, big expressive amber eyes with thick dark upper lashes, one large many-petalled orange rosette on a black ribbon bow with ivory tassels at her own LEFT temple, visible on SCREEN RIGHT, ruffled ivory capelet, black tie and orange flower clasp. Lady Claude is an adult human noblewoman. No tea or teacup from image 1. Use the same confident dark chestnut painted contours, broad warm oil brush highlights and grouped plum shadows. Image 2 defines ONLY the folding fan's black pleated silk, orange sunburst rays and scalloped gold edging. Omit the spoon and drops.\nDELIGHT. Her attempt at poise slips as she fails to suppress a small joyous giggle behind her fan. Her head tilts to screen RIGHT. Both eyes squeezed happily shut into bold upward curving happy crescent arcs like two little hills, lashes curving upward at the ends. She has warm rosy lifted cheeks and a very sweet small OPEN smiling mouth, like a little upward-curved pink half moon. Her smile must be plainly visible. Let the fan slip down just under her chin at a jaunty diagonal over the LEFT shoulder of the image. The HALF OPEN black fan forms a compact triangular wedge on screen LEFT, angled up to the left edge of her cheek but held away from her smile, orange sunburst broad and clear. One tiny hand grips its pivot near her chest, her other tiny hand curls up by her chin with mirth. Playful and demure, not an open-mouthed guffaw. Copper curls bounce outward. No hearts or effects. Make the emotion and ONE prop immediately legible at 80 pixels. Oversized head about three quarters of the icon, tiny shoulders, no lower body. All hair tips, accessories and props fully within the square; a small transparent margin on every side. Let the bottom silhouette end naturally in the sleeves, curls and prop. No straight clipped edges. Real transparent background including between curls, four corners completely clear. No captions, words, letters, numbers, punctuation, symbols, stickers, white outline, circle, UI badge, panel, signature, shadow, floor, halo, glitter or backdrop.",
+        "transparent_background": true,
+        "referenced_image_paths": [
+          "art/emotes/calm.png",
+          "art/cards/B02-fan.png"
+        ]
+      }
+    ]
+  }
+]

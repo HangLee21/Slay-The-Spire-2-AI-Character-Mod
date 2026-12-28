@@ -1,0 +1,20 @@
+{
+  "id": "MASTER_PLANNER",
+  "name": "谋划专家",
+  "type": "能力",
+  "tool": "OpenAI image_gen",
+  "brief": "把装备排成一盘棋，猎人用一枚骨雕鹿马将住黑王。",
+  "alt": "鹿角象牙棋子立在倒下的黑王旁边，棋盘后排是药水瓶和四角镖做成的棋子。",
+  "refs": [
+    "art/cards/neutralize.png",
+    "art/cards/the_hunt_v2.png"
+  ],
+  "prompt": "Create one original full-bleed landscape illustration for a small fantasy card, aspect ratio 25:19 (approximately 4:3 horizontal). Paint edge to edge. The supplied images are our own paintings and serve as medium and design references. Make an entirely new composition.\n\nThe master planner, portrayed through a brilliant chess endgame where a hunter has laid a trap. View the board at an intimate low angle across broad alternating deep pine green and muted sage chess squares in perspective. A LARGE pale warm ivory chess knight stands at center-left, carved as an elegant stag's head in profile with two delicate branching antlers, its long angular muzzle and recessed dark eye recalling the hunter's mask in reference two. The carving on a short turned chess base is bold, simplified and charismatic, lit with warm sidelight. A single ebony king with a simple bronze crown lies toppled across the squares in front of it to the right. Behind the knight, in two orderly rows receding into the quiet near-black shadows, the smaller chess pawns are cunning miniature corked jade potion flasks and little steel four-pointed throwing stars set upright on brass pawn bases. Only a handful of them visible. All the pieces feel deliberately arranged. Strong attached long cast shadows running to lower right. The warm bone knight and the fallen king must read first. The entire board fills the picture, no distant room, no humans, no hand, no lettering or numbers. Use image one for its still-life handling, darks and burnished bronze paint alone; image two only for the angular ivory carving. No scales, quill, actual hunter or loose knives.\n\nArt direction: an actual thick oil painting with tactile ridges and sharp loaded palette-knife cuts, scumbled bristle marks and planes of opaque color built to describe form. Simplify with confidence: a few large connected shapes, fierce silhouette, dark quiet passages between the lights, deliberate edge variation. Make this legible at 250 by 190 pixels. Keep the crucial forms clear of the outermost 10 percent. No glossy digital rendering, photo realism, anime, 3D, VFX bloom, confetti, particle noise or dense filigree. No writing, signature, typography, frame, border, UI or collage. Only the painting.",
+  "saved": "art/cards/master_planner.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "no": "81",
+  "sha256": "c9db8dd92d1a4831f450e49d746c1d0d433ee8850eb5cd540e8f9e4cff063946"
+}

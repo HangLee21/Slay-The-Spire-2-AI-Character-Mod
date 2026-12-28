@@ -1,0 +1,20 @@
+{
+  "id": "ASSASSINATE",
+  "name": "刺杀",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "短刃从叶片掩护下刺穿花妖的果核，用迸出的金色树液强调命中要害。",
+  "refs": [
+    "art/cards/pinpoint_v2.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Use case: stylized-concept. Create one original standalone full-bleed fantasy oil painting. Horizontal landscape, 25:19 ratio very close to 4:3. Clear and forceful even as a 250 x 190 thumbnail.\nAssassinate. Both images are brushwork and contrast references only. Invent a new dark botanical still life interrupted by a vicious action. No people. No coins, no arrows, no antlers. A monstrous night-blooming flower hangs upside down from the TOP RIGHT. Three dark broad curling leaves part like jaws to reveal its vulnerable luminous heart, a single pear-shaped muted coral and burnt orange seedpod hanging in the center. A very long tapered silver dagger, black leather grip and small angular brass guard at lower left, has been hurled diagonally upward through the seedpod and the gleaming sharp tip EMERGES on its upper right side. Keep the blade perfectly straight across the gap hidden inside the pod. One fierce spurting arc of golden sap follows the tip, and two torn petals tumble. Make every element as bold and simple as a woodcut, carved in thick pigment. Midnight cobalt blue background with an ultramarine smudge behind the pod. Verdigris on the leaves. High tension. No blood, no wound, no anatomical heart, no hands.\nMatch the attached references in physical paint handling. Heavily loaded palette knife, palpable broken ridges, coarse bristle scrapes and dry edges. Carve out angular planes with a few decisive strokes, deep quiet shadows and an unmistakable silhouette. A single punchy visual idea. Absolutely no letters, text, numerals, logos, frames, borders, interface, panels, collage, signatures or watermark. Avoid smooth vector outlines, airbrushing, photorealism, rendered CGI, fine clutter and cinematic special effects.",
+  "saved": "art/cards/assassinate.png",
+  "alt": "一柄银刃斜穿垂挂的橙红色花苞，金色汁液从另一侧溅出。",
+  "px": [
+    1438,
+    1094
+  ],
+  "no": "68",
+  "sha256": "b17876a55d03599c7be1e3a56736a7252c5061ed8d5d3eb300a886506d235f05"
+}

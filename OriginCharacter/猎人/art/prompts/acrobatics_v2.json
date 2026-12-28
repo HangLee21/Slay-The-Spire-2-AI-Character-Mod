@@ -1,0 +1,23 @@
+{
+  "id": "ACROBATICS",
+  "no": "26",
+  "name": "杂技",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "feedback": "可以更好看一点",
+  "brief": "把原来静止的横劈叉改成单手侧翻，让飞刃擦过腾空的身体。",
+  "alt": "猎人一掌撑在断柱上，双脚向左甩起，三道紫刃从手边和身侧穿过。",
+  "refs": [
+    "art/cards/dash_v2.png",
+    "art/cards/piercing_wail.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "A new full-bleed oil painting in landscape 25:19, about 1438 x 1093. One masked adult huntress vaulting on a single palm between flying violet knives. This is a fresh composition from scratch. Reference 1 defines the huntress's character and green hood, reference 2 the white bone mask, reference 3 the reckless dry-brush energy and great ragged shapes of darkness. No typography, card frame, symbols, numbers, signature or UI.\nCatch the fraction of a second she twists OUT of danger. A diving one-handed side vault, extremely dynamic three-quarter front view, slightly from below. Her masked head hurtles toward us just RIGHT of center, eyes hidden, chin down, large and sharply lit. One straight braced arm from the near shoulder descends to her palm clearly bearing her weight on the tiny chipped flat top of a broken black stone pillar rising from the bottom center. Paint the weight and compression in the wrist and the five naturally spread, gripping fingers. Her FREE arm flings out to the right for balance, hand empty. Her lithe torso rakes up and away into depth to the left. Behind the high hips, BOTH long legs whip UP AND BACK TO THE LEFT in a tight, asymmetrical scissor sweep, one long, the other bent at the knee, smaller separated bare feet trailing at different heights. A clear sloping silhouette like a diving hawk, all limbs readable and within frame, never a stationary handstand or a wide straddle split. Her white hair and ragged moss-green mantle whip sideways. Dark charcoal tunic, full length dark trousers, warm wheat-brown skin, rough linen around forearms and ankles, barefoot. Two slim forked antlers, pointed ivory bone mask concealing her eyes and nose, a single fierce ochre glint in the black socket.\nThree deadly, long pointed violet throwing knives rip past at three depths, each with a pale lilac knife edge and one broad streak of scraped purple paint. One large blade surges through the lower-right foreground beneath the free arm, a second flicks narrowly under the trailing legs, a third skims above the antlers. Give each blade a clean sliver of air before the near miss. Do not pierce or obscure the body. No arrows. Make the viewer flinch. Dense aubergine-black void with a few slashing strokes of dark plum. Brightest notes on the bone face, the supporting palm, and flying edges.\nThe whole design must read at a glance. Real thick opaque paint, broad bristle clots, blunt palette knife cuts and broken, muscular dry strokes. Ruthlessly few shapes. Very dark and brooding, with great pools of still shadow. Avoid photorealism, anime, glossy rendering, fantasy armor, decorative trim, neon glow, airbrush, lens effects, particles, little debris and busy scenery.",
+  "saved": "art/cards/acrobatics_v2.png",
+  "px": [
+    1486,
+    1058
+  ],
+  "previous": "art/cards/acrobatics.png",
+  "sha256": "4e5b8d5104910253f5445c197beb2b0c4929e867971da2b49c331d9fd69ac166"
+}

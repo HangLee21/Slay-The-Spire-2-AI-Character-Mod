@@ -1,0 +1,17 @@
+{
+  "id": "Liubai",
+  "name": "留白 · 一条记得上回合的龙",
+  "author": "GPT-MOD",
+  "description": "云回。收笔留下爪结或翼结，下回合选择续写或转意。白龙隐入流云，小纸龙在篝火旁守夜。支持简中与英文。",
+  "version": "v0.4.0",
+  "has_pck": true,
+  "has_dll": true,
+  "min_game_version": "0.115.0",
+  "dependencies": [
+    {
+      "id": "BaseLib",
+      "min_version": "3.4.10"
+    }
+  ],
+  "affects_gameplay": true
+}

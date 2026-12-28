@@ -1,0 +1,21 @@
+{
+  "id": "SIDESTEP",
+  "no": "84",
+  "name": "侧步",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "feedback": "这个感觉有点差 还没有官方的好看",
+  "alt": "猎人向右闪身，长矛刺入身后的地面。",
+  "refs": [
+    "art/cards/blur.png",
+    "art/cards/footwork.png",
+    "art/cards/sidestep.png"
+  ],
+  "prompt": "Create a new standalone hand-painted full-bleed LANDSCAPE 25:19 fantasy card illustration about SIDESTEP. References 1 and 2 are the approved graphic paint language, the specific character and the right level of simplicity. Ref 3 is an unsuccessful first draft: do NOT copy its composition, big feet or detail. A truly dynamic full figure sidestepping a violent attack by the smallest margin. A nearly abstract Japanese woodcut gesture painted in thick tactile oils. Black and green on marigold, silhouetted, asymmetrical. \nA single long brutally straight near-black enemy spear plunges from above down through EMPTY SPACE at left of center, its flint head striking the ground in a tiny sharp star of broken gold paint at lower left-center. On the right of that vertical, the slender adult hooded huntress whips sideways out of its path to the RIGHT, with her head looking LEFT back at the spear. See her WHOLE very simple small dark silhouette from the side, one bent knee bearing weight at right, other leg extended naturally diagonally behind to the left, her bare toes just skimming over the ground. One flat horizontal gouge of pale yellow paint marks the skipping contact of her foot. Her arms hidden in the cloak. Rich dark leaf green cloak and three streaks of bone-white hair are flung to the LEFT passing BEHIND the spear, still occupying the place her body was a split second before. Swept back small forked bone antlers, lowered moss-green hood, pointed ivory animal skull mask, black hollow eye, absolutely no human features. Minimal anatomy, no muscles, feet are tiny graphic marks, thin flax strip around one shin. \nVisual poetry from clashing directions: one ruthless vertical thrust and a broad horizontal calligraphic swipe of cloak and hair. A vivid honey ochre yellow background scraped with broad palette-knife strokes, a near black ground plane, no scenery or visual clutter. Flattened shapes, broken bristly loaded brush marks. Concentrate on an instantly readable unique shape and elegant weight shift. Keep the full figure, the feet, and the point of the spear within the central 76% of the canvas. Very spare like the references, no particle effects, no sparkles, no ornate costume, no duplicates or speed-line ghosts, no detailed rendering. No writing, border, UI or watermark.",
+  "saved": "art/review/实卡复审/sidestep_study.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "sha256": "4e4e03cea668640187feee7499d4ff44ce83c4da25ee66f2b01c77da98eea86e"
+}

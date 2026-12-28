@@ -1,0 +1,134 @@
+{
+  "visages": {
+    "source": "d782fd350edd75c76e966f16312261f3c6404d763a520ae8b73f395d57ecb239",
+    "webp": "1c1a0694fe772bcd397cd4e914a387c0e221efb49515151a67ea8757cae2bba9"
+  },
+  "gauntlets": {
+    "source": "7b816bb10da5c625c44b1f5e05612829bec8141edbddacc5a6704992f9d57c0c",
+    "webp": "1b27cd03bc6aef7aaae7a81bc8cdce82fc2af2ec082554d8614fac2f42975a34"
+  },
+  "couture": {
+    "source": "f4b4c8c4cdba390cb1ceaed2fd5b392d8dbf885c6261be366d3ecf376c158af7",
+    "webp": "d43815af28ac401e552d783015327c7247ba016a00bcc1c3682e92395341dae4"
+  },
+  "night": {
+    "source": "67637cb6ee7607b60a2eed2577fe12a87f55aa53b0e65af69dadfedbf4bd08a5",
+    "webp": "fded386daced144ffd018f7b8a16d058d37c48d94535cf3b07dd20d1bdf3009e"
+  },
+  "cadence": {
+    "source": "15f0f91197e5d0bc44a161dd3257da4fb26b4ee7296e723bcf52cbcd907780f0",
+    "webp": "6cc682d683b16822be5ab721c2175cf885ca2c66602c8ea9f6706faa6c484b10"
+  },
+  "silk": {
+    "source": "b484288dfdc3d2e202af765187c529bc46e9254b93d3464f0384b4d7f7655c0f",
+    "webp": "2d7d558a6bb7af17c06cf087d19ea93d7f85c12d16a779c327667a175fcc4e58"
+  },
+  "camp": {
+    "source": "eb4d2b6250494e8944d58064d7d400afa2cebab69b7474749cabbf9b83642f66",
+    "webp": "74aa3a2d6fd67ba87077db5ff51b652a8a78d0bfcec00bd7dde668b5f5bb9728"
+  },
+  "camp-peek": {
+    "source": "a5d1d5d6172a13f47f4983402c20b9aa806f0cde21bc129fd3f77f4d15d35358",
+    "webp": "ade384dab501ac69b3b31b88f0fcdacfe4493979ef76ca03573ccf61928d37da"
+  },
+  "shop": {
+    "source": "7b19764c9dfc97d6c92a394d42dfef03bb1e3ccf28f319ffe59e70de70249894",
+    "webp": "ac7149114fee1b518f69f8b31be6017346a109b6c539d9fbe0fb52cc13fab6cb"
+  },
+  "shop-look": {
+    "source": "fb3e06999a6c43afc83f5040c654f2fb0e176f9d5d35173faa072855f6894ded",
+    "webp": "5f5f2d9c77e71ff86652635dcbe4400590ca87201d28c2df0fd94778ab3e95e1"
+  },
+  "bird": {
+    "source": "540e7a4280e79d86243d99de8911f3381076dd143725449d8d613593ab19488e",
+    "webp": "554127d9088323de24965a78dcecd4788c477bdc7c9c30aa88431830e2549beb"
+  },
+  "bird-down": {
+    "source": "d4848c51446df8f1656b35e57a39ac33083e2f47a378792d10d8eb1af28bcca1",
+    "webp": "37f6b07de0552ed1c84512f50a0f0007102b00a1461e3e7f944922a480cf9cde"
+  },
+  "rehearsal": {
+    "source": "12c9ed1fd1f3c103b757bcbed2e4ba6bd9b989ecaf5c9ef9016283b39a514e33",
+    "webp": "13e2810ab3f39ce41cced73fd3eda7ab4cfed1abdea7c40fbbb8bac21057d1df"
+  },
+  "salon": {
+    "source": "79998d4e57aa6a5ed1bcc036bbc2ef5ae70f384a8cd4a808dcb790809903f184",
+    "webp": "3eb564e588c6e8ca9e3b4cfcacfff75dce3b3a56542b326c8f3db76472fa1696"
+  },
+  "select-blink": {
+    "source": "1bc12cd2f40a5ec116d0dfd7d503e9631c960c67fa2b50cc208704d574e2ee5d",
+    "webp": "23bed4a68e6351604637320a53be2780ce0ae59c4e6446e8ddb15930e2f7b5f6"
+  },
+  "select-fan": {
+    "source": "c9d34e458c3de66eb821146cef56722dc1709eea9ed0e267d22dd9404e355d23",
+    "webp": "ff79107be287414bbaf4e815f5cf08830476f835c9256a282cc3115b8c6ce1a3"
+  },
+  "select-listen": {
+    "source": "8326fa1997b8f3664a422274587db19666d5d78a71521b9ec53947736dee9ca6",
+    "webp": "f3051b2da6a48673c8c33cc3ba42b70eb7aae1ecf0cbb40d3aba10276e6094f9"
+  },
+  "select-shy": {
+    "source": "f54822638504f1d655e216f46efcbc62b19329afe93bd0dc4caa2481f1756322",
+    "webp": "9fa51c2d8f838d702e448ed5cb2fdb290e4542c06b11b9a02b5f3890db6e75c1"
+  },
+  "select-sip": {
+    "source": "9c88f5fce356461191136fc9693d67eeccf1131c09023ae7388529c7d8e737d4",
+    "webp": "1b73e444d97645b03251ed7d6ae20b3cdb9f4dc20b33e6972b4bc7ebca1e8230"
+  },
+  "joy": {
+    "source": "09cb8c7d68c6e1cf1d579ff8cba8123acde1b89f6ac9acc5dcf3ec3090dc48d4",
+    "webp": "159ba9cfc3cd423d7af1a6eb4a31c4be3f31ea52dde0e640676de70f438be458"
+  },
+  "calm": {
+    "source": "770ac90fe6148aabe5be696e4ddd8895d05a1adfaa5a9a7aa362c104ddd729b0",
+    "webp": "02a701bd3337c40b7f0f1221ae728ed068dfcbe53d278f3461c24003e6d46b0e"
+  },
+  "alarm": {
+    "source": "d9d3ea620ef08e565876a3a1fd9459de32a434dd2ae5a9a2f2e490666e0bd030",
+    "webp": "f5910a6208ed1d456b938ad17da8ba3ea4270a8bf85eeaa30761694909704397"
+  },
+  "sleep": {
+    "source": "f9dc64dd8838e37846188ae504cba71a09c1b443496e5d84dcbfde76212b2b54",
+    "webp": "61b06acc2d1de5c52f3be7c528ecc9b79836dbe87396c0d576832423db3d77ed"
+  },
+  "shy": {
+    "source": "dad28d7091ac219bc99ca2949235c41da00a0784dba7c637e4fcdbc7bb0fc949",
+    "webp": "73db023c87c1553b62957f76afa67ef60a130ff1666769c1904f0863c3158bd3"
+  },
+  "stamp": {
+    "source": "0733398ceea278a6a90e2c6e0192bcb5f9bdbea970e9f8bbb9a8f2f35cdccca0",
+    "webp": "95fbd7454e3bcd82c586d69197abbbfb362b386c7151be15f4ae8e8649f45bbb"
+  },
+  "select": {
+    "source": "4066f2740f884c2616716955a1283c4ee68ccdce440b3ba74445669b5fc3f9d6",
+    "webp": "7a4d87488591beffc3d196a8300c6777fb77ff164b95bad34a03512dc47ca692"
+  },
+  "cookie": {
+    "source": "40f8b95f7cb9ca87a18a5964fd54facdbb98fb6d08e697df7007e59184da5fef",
+    "webp": "384ac7dab75458b73535792af40fd5eee853cd8be03d3df29453768f41141188"
+  },
+  "map": {
+    "source": "45da1f4f556fa0688483c30684bf73cfbbaa67d5eeb5dd1c3fd110971f1ed4e5",
+    "webp": "514259bc4e0162216598eaadf2df480685ea16714626e2b62fef27a451ba627e"
+  },
+  "point": {
+    "source": "0a59263b6f698dafd1a27db1162a05081ca02d3f24dab59be0ce5001535fd3db",
+    "webp": "ad76fbb499ef562f0af15272e2cbaf573b9597f52933023c26c85cb1ffe19946"
+  },
+  "rock": {
+    "source": "0aea7bf78e20efdd435af20d4c8483bdb3ea6fb6c3df4126c10152b7f554f123",
+    "webp": "5949c7f1cd28373d767b42851e7a175f41d0bc267f86c1e3cb3f0caf3a01cdb6"
+  },
+  "paper": {
+    "source": "1bde334007c2a8c9778a421650baf9b46bb5398ee143c07d6686893a7659e31a",
+    "webp": "e2c08249b2caa73d59fcbd4abbea3dc18cc6f784ef364a3b5403a934e63561c8"
+  },
+  "scissors": {
+    "source": "68377881d5791023771ae8918dc77a30a8e12173ca2f8b832264efce113381ed",
+    "webp": "a5c0aeb5df0d725f9839ef73d29403189a7296dcb3543fe41b451abff385f418"
+  },
+  "portrait": {
+    "source": "f982cd0462568dd68372b7981408b042c4a860b64ee7c65d46e5f758a516e307",
+    "webp": "9beca43ce3fce8e991e44f5cf504664a2d39a993a259c0809683389120becd0e"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SHADOW_STEP",
+  "name": "暗影步",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "让脚尖和地上的黑影只差最后一点就要分开，影子里还留着她的角。",
+  "alt": "猎人在紫色斜光中向右跃起，后脚尖擦过一道分叉的黑影。",
+  "refs": [
+    "art/cards/piercing_wail.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "A fresh, very graphic hand-painted illustration in the attached small-card series. Single HORIZONTAL LANDSCAPE 25:19 (1438×1094), one full-bleed painting to all four edges, no lettering, symbols, numerals, borders, signatures, watermarks, card furniture or typography. Take ONLY the visual language and quality of PAINT from the references. Strongly simplified shapes and severe silhouettes with breathing room. Imperfect dragged strokes of an actual loaded flat bristle brush, broad thickly worked oil, contrasting sharp ridges of impasto in the highlights, dry scumbling over masses of almost black. Spare and powerful when reduced to 250 by 190. No lifelike or 3D rendering, airbrush, translucent digital glows, sparks, photorealism, fine decorative flecks or fussy details. Use large dark quiet areas as boldly as the light.\nSHADOW STEP. A single wild upward leap. The only subject is a small, thin adult female hunter with the chipped ivory BEAK-SHAPED SKULL MASK tucked low inside the hood, two slender forked antlers, silver white hair, tattered dark moss-green cape of reference 1, and the gestural ragged darkness of reference 2. Make a loose, fast and slightly unsettling painting. In the upper RIGHT she's JUST BREAKING OUT of her own pooled shadow, in a long low running bound towards the right, seen in profile slightly from behind. Left leg stretched far back down the diagonal, bare pointed foot just tearing away, right knee bent sharply forward, both slim feet BARE, dark loose trousers tucked into linen strips around shins. Compact bent arms. A single tiny pale knife held in reverse grip at hip. Cloak, white hair and frayed bandage lash backward to the left in strong dry strokes. Connected to her extended bare heel, a huge flat ragged ink-black cast shadow still stuck to the floor pours out left in a long raking triangular brushstroke. Let the torn tip of that discarded shadow echo her two antlers just ONCE, at the far left. Two-dimensional shape design; real graphic force and motion. No duplicate people. Background is a wedge of unexpectedly LIGHT lilac-periwinkle paint across the whole middle over soaked ultraviolet and midnight aubergine. Scrapings of deep purple carve into the black, breathing room ABOVE the mask. No scenery, no beams, no hill, no smoke, no stars. Hunter about half the width of the image, complete and utterly readable, lots of bare space. Defiant balance between tiny mask, negative space, the long deep shadow. Face ENTIRELY hidden in the hood, a tiny glint in the socket; no human features at all, no smile. No birds, no water, no boots, no shoes, no socks, no monster.",
+  "saved": "art/cards/shadow_step.png",
+  "px": [
+    1486,
+    1058
+  ]
+}

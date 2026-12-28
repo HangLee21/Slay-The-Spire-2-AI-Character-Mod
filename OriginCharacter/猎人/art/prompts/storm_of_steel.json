@@ -1,0 +1,18 @@
+{
+  "id": "STORM_OF_STEEL",
+  "name": "钢铁风暴",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "弃掉的纸牌卷进风眼，在翻折中化为钢刃，又被狂风甩向四方。",
+  "alt": "浅色纸牌在钴蓝旋风中逐渐折出银色尖刃，一把弯刀横过下方前景，另一把飞向右上。",
+  "refs": [
+    "art/cards/footwork.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Use case: stylized-concept. Create one new horizontal full-bleed dark fantasy illustration, 25:19 proportions, about 1438 x 1094. Both references are solely for our vehement broad, ridged palette knife strokes, flat angular forms and your use of empty darkness. No persons, legs, skulls, masks, antlers, costumes, lake or ground. Original object-only composition.\nSTORM OF STEEL. Look straight DOWN into a fierce tilted cyclone, with an ominous hollow black eye just off center. One enormous ribbon of broken, ragged cobalt and ice-white wind paint sweeps into a tight spiral around the dark hole. Freeze this one transformation: two or three plain unmarked warm ivory playing cards whipping IN from upper left start folding lengthwise into sharp triangles as the vortex takes them; sleek throwing knives fly OUT of the same sweep at different angles, tossed tangentially from the wind. At the transition show a single angular folded sheet of paper whose sharp corner has become a metal bevel. One near, oversized curved shiv tears across the lower foreground, pointing to the RIGHT, painted with one decisive dazzling blade stroke and a simple charcoal wrapped grip. Another smaller knife wheels toward the upper right and a third is almost lost in the shadow on the far side. Vary scale boldly; imply the rest with only a few knife-shaped dashes. Make us feel the furious rotation and the violence of flying steel. The visual shorthand is a sweeping spiral of dark and light, blank rectangular scraps turning into knives. Clearly NOT a radial star or a neat circle of identical objects.\nCobalt ultramarine, deep Prussian blue, pitching masses of near-black, cold white scraped metal highlights, warmer ochre paper. Flat and rough, almost abstract, generous black gaps, matte thick impasto, dry edges dragged out into long angular arcs. Strong silhouette readable at 250x190. No speckled particles, stars, glints, neon, aura, glow, clouds, realism, smooth effects, ornate details, decorative motifs, border, UI elements, writing, card suits, numbers, panels, logos, signature or watermark. The few physical paper cards in the wind are completely unmarked.",
+  "saved": "art/cards/storm_of_steel.png",
+  "px": [
+    1438,
+    1093
+  ]
+}

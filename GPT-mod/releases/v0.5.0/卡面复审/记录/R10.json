@@ -1,0 +1,11 @@
+{
+  "id": "R10",
+  "prompt": "Revise the FIRST artwork, a user-provided original illustration of the white dragon lady Liubai for her card deck. One finished landscape full-bleed painting, exactly the first image’s wide 25:19 aspect, no border, text, symbols, logos, marks, or split views. Preserve its handmade oil painting language and visual simplicity. Broad confident directional bristle strokes and solid planes of broken color, soft lavender-violet shadows, pearl-white and buttery warm light, strong silhouette at tiny card size. Only a few crisp edges at focus. No glossy digital polish, noise filter, busy sparkles or hard black outlines. Repair the anatomy and simplify the pose, retain the original idea of climbing bright cloud steps over a violet valley. A clean SIDE VIEW of the very same elegant adult Liubai stepping UP toward the right, a believable moment of poise. One leg leads, bent naturally at the knee so the entire leading white high-heeled shoe is planted on the NEXT higher small cloud step at right. The trailing leg extends back naturally from the other hip toward the lower cloud on the left with just the toe in contact. Long layered white skirt follows the pelvis, draping over and concealing most of the trailing leg. Show two distinct pearl shoes, one for each leg. A single pearly tapering scaled tail streams BACK left from behind her pelvis, two soft lavender bat wings from her shoulder blades. No extra limbs, no crossed knees. Let her long bell sleeve cover the hand lifting her skirt a little, let the other arm fall back behind the torso. Preserve her beautiful long silhouette, about 7 heads tall. Use reference 2 for accurate anatomy and dress, ref 3 for the simple energetic distant painting. Small sunlit clouds step up once more ahead towards a distant arched doorway, deep dark violet shapes in the sky. Additional images are ONLY reference for the identity, costume or brushwork as specified. Do not copy their scene or layout.",
+  "paths": [
+    "../../GPT-mod/art/cards/R10.png",
+    "../../GPT-mod/reference/gpt.png",
+    "../../GPT-mod/art/cards/R02.png"
+  ],
+  "label": "R10",
+  "source": "exec-8faa1049-b52b-42a3-b82b-da1655f9a8ae.png"
+}

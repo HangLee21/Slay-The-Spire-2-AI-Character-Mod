@@ -1,0 +1,28 @@
+{
+  "id": "SLICE",
+  "name": "切割",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "用两道交叉的刀光把带刺果实分成四瓣，以暖金切面映衬紫色果壳。",
+  "alt": "粗细两道白色刀光交错，带刺的紫果向四方裂开，金色果汁飞溅。",
+  "refs": [
+    "art/review/第三轮/过程稿/slice_86.png",
+    "art/cards/concoct.png"
+  ],
+  "prompt": "Paint a completely new, iconic variation on SLICE in this series. Use the reference paintings solely to learn their impasto, color, economy of detail and broad slanted dark background strokes. Entirely replace the motif and composition. This is one very fast CROSS-CUT. In mid-air against an inky purple void a SINGLE round armored nightshade fruit HAS JUST BEEN CUT INTO EXACTLY FOUR SEPARATE WEDGES. The fruit comes apart in four directions around the center, above, below, left and right. Two long ivory mint-white slashing knife streaks crossing like a shallow X in the gaps extend almost edge to edge. Large bold shapes. Its spiky skin is a midnight blue-black hard carapace with violet facets and a stem with two small curled sage leaves on top that fly apart with the top wedge. The exposed interior of each wedge is a vivid luminous saffron-yellow with just a few large dark seeds. A few bright droplets of yellow juice flick outwards toward upper right. Front 3/4 view, a sense of weight and a frozen instant of momentum, an assassin's playful casual skill. Four pieces separated by substantial thin bands of dark space as you look through the cuts. Make the two bright sweeping slash marks a forceful pair of knifed brushstrokes, one fat, one thin, with irregular bristled tails. Broken flat silhouettes, rough edges, raised paint. No faces, mask, human, hands, bowls, writing, logos, UI, type or border; no literal letter or symbol, only physically convincing brush marks. Full-bleed landscape 25:19.",
+  "saved": "art/cards/slice.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "prior_prompts": [
+    "Use case: illustration-story. Paint ONE completely new, borderless, landscape 25:19 (near 4:3) fantasy card illustration. Full bleed to all four edges.\nInput 1 only defines the bold texture of the paint and the clarity of the shapes. New visual metaphor for SLICE. A single slanting blade stroke has just sliced a hollow porcelain demon mask cleanly into two pieces. The mask has a severe frowning brow, two short blunt horns, almond shaped empty black eye sockets and a carved, snarling lower jaw with two little tusks. Close and almost head on. Keep its form iconic and simple, no decoration. The upper piece lifts a little to the left, the lower piece drops a little to the right. A clear diagonal band of negative space runs between them. One brilliant, razor-thin stroke of icy mint-white paint streaks up from lower left across the entire composition to upper right, extending cleanly through the gap well beyond both sides of the object. Include a few angular flecks of glaze. Show the two cut edges clean and dead straight. The mask is creamy bone ivory in the light, lavender in shadow, the cut edges glint pale mint, the ground is saturated bruised violet with very deep plum and a broad dark indigo sweep. Violently instant action conveyed with great economy of paint. No human, no wearer, no head or skin, no blood, no blade object or handle, no other action lines or markings.\nHand-painted physical impasto oils, thick palette-knife ridges and bristly dry paint skipping across coarse ground. Large angular planes, a few emphatic strokes, deep quiet shadow shapes, powerful graphic silhouette and selective hard edges. Very legible at 250 by 190 pixels, with the key action well within the crop. No text, letters, logos, signatures, symbols, UI, frame, typography or collage. No photo, polished CGI, anime, glow bloom or micro-detail."
+  ],
+  "prior_refs": [
+    [
+      "art/cards/blade_of_ink.png"
+    ]
+  ],
+  "no": "86",
+  "sha256": "8258fb6a750209092adcaccec4ef0b688993cbb9982bcec8fd100489128d9887"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "DODGE_AND_ROLL",
+  "name": "闪躲翻滚",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "猎人屈膝缩身贴地翻滚，白发和斗篷沿着翻滚弧线掠过飞箭下方。",
+  "refs": [
+    "art/cards/backflip_v2.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Use case: stylized-concept. Create one original standalone full-bleed fantasy oil painting. Horizontal landscape, 25:19 ratio very close to 4:3. Clear and forceful even as a 250 x 190 thumbnail.\nDodge and roll. Use the first picture only for the identity, clothing and anatomy of the adult huntress, the second for how to carve motion with paint. Entirely different pose and palette. A ground-level martial arts forward ROLL. Side view like a masterfully posed animation keyframe. The huntress is halfway through a forward shoulder roll BELOW two long nearly parallel enemy arrows flying low across the top from right to left. Her rounded cloak-covered BACK is on the ground. Knees tucked tightly up to her chest, both hands tucked in out of sight, both bare feet poised just off the ground to the right of her hips. Her masked head is lifted from the ground at the left, chin tucked toward chest, mask facing her knees. Her whole body forms a compact tumbling ball, clockwise, viewed in clean silhouette. A huge olive green circular cape sweeping up on the LEFT and over the top, white hair swooping along the floor. An ochre brush crescent of dust shows the force of the tumble. Masked adult woman with dark moss hood, long ivory pointed bird bone mask covering eyes and nose, two small fine forked antlers, tan jaw, mouth closed, dark loose trousers tucked into linen shin wraps, natural bare tan feet without socks or shoes. Anatomically exact adult proportions, two legs only. Keep the pose planted and grounded. Strong burnt orange background with a central golden ochre glow and almost black floor. No upward leap, no backbend, no arms stretched out, no floating in midair.\nMatch the attached references in physical paint handling. Heavily loaded palette knife, palpable broken ridges, coarse bristle scrapes and dry edges. Carve out angular planes with a few decisive strokes, deep quiet shadows and an unmistakable silhouette. A single punchy visual idea. Absolutely no letters, text, numerals, logos, frames, borders, interface, panels, collage, signatures or watermark. Avoid smooth vector outlines, airbrushing, photorealism, rendered CGI, fine clutter and cinematic special effects.",
+  "saved": "art/cards/dodge_and_roll.png",
+  "alt": "猎人屈膝贴地翻滚，斗篷和尘土卷成弧形，两支箭从上方掠过。",
+  "px": [
+    1438,
+    1093
+  ],
+  "no": "71",
+  "sha256": "2a41635dc3e402fc707714cd10312e22881d41258613a681a65ff62e3d2b75a5"
+}

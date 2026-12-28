@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>留白 · 接结试牌</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;color:#f2edf7;background:#12101d;font:15px/1.55 "Microsoft Yahei",sans-serif}
+body{margin:0;background:radial-gradient(ellipse at 70% 5%,#3c2c4b77,transparent 62%),radial-gradient(ellipse at 0 85%,#26525535,transparent 50%);min-height:100vh}
+main{max-width:1290px;padding:24px;margin:auto}
+header,.row,.nav,.controls,.hand,.metrics,.bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.bar{justify-content:space-between}
+h1,h2,p{margin:0}h1{font:600 33px SimSun,serif;letter-spacing:3px}h2{font:600 20px SimSun,serif}
+header{margin-bottom:22px}header small{display:block;margin-top:7px}
+small,.note,.label,summary{color:#bcb5d1;font-size:13px}.label{letter-spacing:2px}
+button,select{font:inherit;color:inherit;cursor:pointer;border:1px solid #ffffff25;border-radius:7px;background:#ffffff07;padding:7px 12px}
+button:hover:not(:disabled),button:focus-visible,select:hover{border-color:#ffdaa5;color:#ffdaa5}
+button:disabled{opacity:.56;cursor:default}button.active,button.primary{color:#241929;background:#ffddad;border-color:#ffdda9;font-weight:600}button.active:hover:not(:disabled),button.primary:hover:not(:disabled){color:#241929;background:#ffefce}
+.nav{gap:3px;padding:4px;border:1px solid #524961;border-radius:10px;background:#151320}.nav button{border-color:transparent;font-size:14px}
+.panel{padding:18px;background:#211e30d9;border:1px solid #52486093;border-radius:12px}
+.grid{display:grid;grid-template-columns:249px minmax(0,1fr);gap:16px;align-items:start}
+.stack{display:grid;gap:13px;min-width:0}
+select{width:100%;background:#312b45}
+label{display:flex;gap:6px;align-items:center;font-size:14px;cursor:pointer}input{accent-color:#f8dbaa;width:16px;height:16px}
+hr{margin:3px 0;border:none;border-bottom:1px solid #ffffff16}
+.hint{padding:11px;border-left:2px solid #dabb96;background:#ffedd507;color:#f6d4a2;font-size:14px}
+.state{display:grid;grid-template-columns:1fr auto 1fr auto 1fr 1fr;gap:10px;align-items:center;background:linear-gradient(120deg,#3d3652,#272236 55%,#29354a)}
+.metric{text-align:center}.metric strong{display:block;font:600 25px/1.5 SimSun,serif}
+b,.gold,.claw{color:#ffd296}.wing{color:#9be8ea}.neutral{color:#e3d6f7}
+.hand{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.card{position:relative;display:flex;flex-direction:column;padding:5px;border-radius:10px;overflow:hidden;background:linear-gradient(#3c3043,#292433);border-color:#907452;align-self:stretch;text-align:left;transition:transform .16s;isolation:isolate}
+.card.skill{background:linear-gradient(#263945,#252337);border-color:#56717c}
+.card:hover:not(:disabled){transform:translateY(-4px);color:white}
+.art{display:block;width:100%;aspect-ratio:1.5;background-size:cover;background-position:center;border-radius:5px;margin-bottom:3px}
+.cost{position:absolute;left:9px;top:9px;background:#191525ea;border:1px solid #f3d1ac;border-radius:50%;font-weight:600;font-size:17px;line-height:27px;width:29px;text-align:center;color:#ffe4bc}
+.title{font:600 18px/1.75 SimSun,serif;text-align:center;width:100%}.desc{color:#d8d0df;display:block;font-size:13px;line-height:1.5;padding:1px 7px 7px;flex:1}
+.effect{font-size:13px;display:block;text-align:center;padding:5px 1px;width:100%;background:#0002;border-radius:4px;line-height:1.45}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;text-align:center;white-space:nowrap;font-size:14px}
+th{color:#a9a2c0;font-weight:400;font-size:13px}td,th{padding:6px;border-bottom:1px solid #ffffff0c}td:first-child,th:first-child{text-align:left;padding-left:10px}
+tr.current{background:#ffdcad0e;color:#ffe3af}.tags{display:flex;gap:8px;flex-wrap:wrap;max-height:100px;overflow:auto}.tag{border-radius:6px;background:#ffffff08;border:1px solid #ffffff12;padding:4px 8px;font-size:13px}
+summary{cursor:pointer}details p{font-size:14px;line-height:1.7;margin:7px 0;color:#d5cee3}
+#log p{margin:3px 0;font-size:13px}#log{max-height:184px;overflow:auto}
+#message{color:#ffdbac}
+@media(max-width:950px){.grid{grid-template-columns:1fr}aside.panel{display:flex;flex-wrap:wrap;align-items:center;gap:10px}aside select{width:175px}aside hr{display:none}.hint,aside details{width:100%}main{padding:14px}.card{padding:4px}}
+@media(max-width:670px){.hand{grid-template-columns:repeat(3,minmax(0,1fr))}.state{grid-template-columns:1fr auto 1fr}.state .sep{display:none}.metric strong{font-size:21px}.nav button{font-size:13px;padding:6px 8px}.panel{padding:11px}.cost{font-size:14px;width:24px;line-height:22px}.desc,.effect{font-size:12px}.title{font-size:16px}.label{font-size:12px}.card{padding:2px}.hand{gap:6px}}
+/*ILLUSTRATIONS*/
+</style>
+<main>
+<header>
+<div><h1>留白 <span class="gold">·</span> 接结试牌</h1><small>云回 v0.3.9　 /　离线木偶场　 ·　设计试案</small></div>
+<nav class="nav" id="modes" aria-label="规则版本"></nav>
+</header>
+<div class="grid">
+<aside class="panel stack">
+<h2>摆一手牌</h2>
+<select id="preset" aria-label="场景"></select>
+<div id="knots" class="nav" aria-label="起手的结"></div>
+<p id="tip" class="hint"></p>
+<button id="demo" class="primary">示范牌序</button>
+<hr>
+<span class="label">预置效果</span>
+<label><input id="dragon" type="checkbox">白龙形态</label>
+<label><input id="night" type="checkbox">长夜将尽</label>
+<label><input id="twins" type="checkbox">双生龙结替换六瓣结</label>
+<hr>
+<label><input id="upgrade" type="checkbox">升级佯攻、翼下藏锋</label>
+<label><input id="upPower" type="checkbox">升级预置能力</label>
+<p class="note">切换预置效果或版本会重算牌序。若资源不足，将停在首个不可用步骤。</p>
+<details><summary>规则与例外</summary>
+<p>攻击按爪、技能按翼。与待解结同类就续写，爪追击 4、翼再挡 4。异类转意抽 1。主动打出攻击或技能才解结。</p>
+<p>试案中每个接结牌名每回合只能立即系一次。额外复制仍能解结，收笔时仍按牌文留结。白龙每回合只在第一次解结发动并成长。取消限制组去掉这两条，保留降低后的基础值。</p>
+<p>长夜每次转意加 6（升级 9）挡，收笔通常加 1 力量，本回合曾续写改为加 2（升级 3）。双生每次续写给 1 落鳞，转意加 1 费。</p>
+<p>白龙第 N 次发动，续写追击 3N（升级 4N），转意加 2N（升级 3N）挡。无收笔时留爪。</p>
+</details>
+</aside>
+<div class="stack">
+<div class="bar"><span id="turn"></span><div class="controls"><button id="undo">撤销</button><button id="reset">重开</button><button class="primary" id="end">结束回合</button></div></div>
+<section id="state" class="panel state" aria-live="polite"></section>
+<div id="line" class="note"></div>
+<div id="hand" class="hand"></div>
+<div id="message" role="status"></div>
+<section class="panel stack">
+<div class="bar"><h2>同一牌序</h2><small>选上方版本可换规则继续打</small></div>
+<div id="tags" class="tags"></div>
+<div class="scroll"><table><thead><tr><th>规则</th><th>伤害</th><th>格挡</th><th>解结</th><th>续写</th><th>转意</th><th>额外抽牌</th><th>余费</th><th>力量</th></tr></thead><tbody id="compare"></tbody></table></div>
+<p class="note">累计伤害与解结次数按整场统计。格挡、能量、力量显示当前值。额外抽牌不含回合初始抽牌。预设牌序固定，额外抽牌与洗牌会使后续手牌分叉。</p>
+<details><summary>查看结算记录和下一抽</summary><p id="next"></p><div id="log"></div></details>
+</section>
+</div>
+</div></main>
+<script>/*ENGINE*/</script><script>/*MODEL*/</script>
+<script>const cards=/*DATA*/;
+/*CLIENT*/</script>
+</html>

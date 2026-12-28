@@ -1,0 +1,11 @@
+{
+  "id": "C15",
+  "prompt": "Revise the FIRST artwork, a user-provided original illustration of the white dragon lady Liubai for her card deck. One finished landscape full-bleed painting, exactly the first image’s wide 25:19 aspect, no border, text, symbols, logos, marks, or split views. Preserve its handmade oil painting language and visual simplicity. Broad confident directional bristle strokes and solid planes of broken color, soft lavender-violet shadows, pearl-white and buttery warm light, strong silhouette at tiny card size. Only a few crisp edges at focus. No glossy digital polish, noise filter, busy sparkles or hard black outlines. Anatomically correct the dragon lady lifting off in this circular tower library; recast it as a striking low-angle portrait cropped AT THE WAIST. A SINGLE UPDRAFT. Liubai is turned three quarters left, chin lifted, eyes tracking a single loose page caught above her head in a shaft of warm light. Her two lilac bat wings flare up and out behind her shoulders with convincing leading edges and membranes, one nearer the viewer. Her white locks and detached sleeves stream downward in the updraft. Both upper arms relaxed alongside torso continuing out of the lower crop. Her rising movement is felt in the arc of the wing and the fluttering golden paper, not in posing legs. Keep elegant adult physique, ivory high-necked silk gown and silver knot. Absolutely no legs, hips, feet, hands or tail in crop. Preserve the dark circular library and purple-gold light of the first painting. Images 2-3 are identity and face. One striking page focal point; no other creatures. Additional images are ONLY reference for the identity, costume or brushwork as specified. Do not copy their scene or layout.",
+  "paths": [
+    "../../GPT-mod/art/cards/C15.png",
+    "../../GPT-mod/reference/gpt.png",
+    "../../GPT-mod/art/cards/C17.png"
+  ],
+  "label": "C15",
+  "source": "exec-d851db2f-986c-4d20-a1b8-b1f73e5d5b0c.png"
+}

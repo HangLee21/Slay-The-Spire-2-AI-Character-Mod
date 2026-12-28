@@ -1,0 +1,12 @@
+{
+  "id": "R24",
+  "prompt": "One finished full-bleed landscape illustration for Liubai's original deck, same wide 25:19 format. Hand-painted anime oil illustration faithful to this deck, bold directional bristle marks, pearl whites, restrained lavender shadows and luminous honey highlights. Strong negative space and simple dramatic shapes that read when tiny. Absolutely no captions, border, frame, lettering, watermark, collage, glossy 3D render or noisy sparks. Repaint the left part of image 1 \"Breathing clouds\" with a genuinely different face angle and expression. KEEP the wonderful single little white winged cloud-dragon floating to the right into the purple canyon and the big simple shapes. Replace the entire tall profile with the recognizable softly rounded, delicate anime face from image 2, turned THREE QUARTERS toward viewer, both open violet eyes visible watching the cloud creature with gentle fondness. A tiny softly indicated anime nose, softly rounded cheeks, minimal tiny pursed lips blowing a wisp of mist, no projecting lips, sharp profile, long chin or closed eyes. Silver-white fringe, forelock curl, matching paired ivory horns, white ornamental knot earring, shoulders in her white robe. Chest-up close crop on left. A very thin, curved breath from her lips into that single miniature floating cloud dragon on right. Keep her face unoccluded. Twilight violet negative space, warm light on her cheek.",
+  "paths": [
+    "../../卡面复审/改稿/R24.png",
+    "../../卡面复审/改稿/C01.png",
+    "../../卡面复审/改稿/R11.png",
+    "../../GPT-mod/reference/gpt.png"
+  ],
+  "label": "R24",
+  "source": "exec-450f1043-e460-4b88-8d30-fb9df54dd648.png"
+}

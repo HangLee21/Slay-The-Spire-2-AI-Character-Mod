@@ -1,0 +1,11 @@
+{
+  "id": "U11",
+  "prompt": "One finished full-bleed landscape illustration for Liubai's original deck, same wide 25:19 format. Hand-painted anime oil illustration faithful to this deck, bold directional bristle marks, pearl whites, restrained lavender shadows and luminous honey highlights. Strong negative space and simple dramatic shapes that read when tiny. Absolutely no captions, border, frame, lettering, watermark, collage, glossy 3D render or noisy sparks. Fix image 1 \"Lift the Curtain\". Keep the smile with eyes closed, charming head peeking past the right wooden doorpost and large rose-lavender drape at left. Redraw the entire skull and horn placement following the front view of image 2 and the pair in image 3. Her head is almost upright now, just a tiny playful tilt. TWO MATCHING little ivory horns sit anatomically on her crown just above each outer eyebrow and slightly inward from ears. Each BASE disappears into a parting of the hair, on the same anatomical arc, both identical in size, length and curvature, framing the curled forelock. Resolve the crooked horn issue by completely separating the horns from the cloth: the curtain blows UP and toward the left on a breeze and she peeks UNDER it, a wide clearly visible band of dark background air between both horn tips and the suspended fabric. Neither horn touches, holds or snags the curtain. A single clear crystal drop at far left. No hand.",
+  "paths": [
+    "../../卡面复审/改稿/U11.png",
+    "../../GPT-mod/reference/gpt.png",
+    "../../卡面复审/改稿/R01.png"
+  ],
+  "label": "U11",
+  "source": "exec-e7cdf906-c942-454b-ba43-ea41c6da9742.png"
+}

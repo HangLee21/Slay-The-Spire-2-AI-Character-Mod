@@ -1,0 +1,18 @@
+{
+  "id": "MIRAGE",
+  "name": "蜃景",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "把猎手的上半身画成悬在暮光里的倒影，长矛穿过时，披风像水面一样横向荡开。",
+  "alt": "赭色暮光里，戴骨面与分叉双角的白发猎手低着头，长矛斜穿过错开的披风虚影，淡色涟漪向外扩散。",
+  "refs": [
+    "art/cards/piercing_wail.png",
+    "art/cards/footwork.png"
+  ],
+  "prompt": "Use case: stylized-concept. Create one new standalone, unframed, full bleed landscape fantasy oil painting, 25:19 aspect ratio, about 1438 by 1094 pixels. Image 1 is our original character reference for the EXACT skull mask, hood, fine forked antlers, hair and brushwork. Image 2 is for the loose painted elliptical ripples only. Invent a new scene and pose. No birds or feet.\nMIRAGE. An enemy's spear sweeps through an illusion of the silent huntress and meets only ripples in the air. In warm dusty ochre dusk she appears as a single ominous floating bust, just right of center, in a three-quarter view facing down toward the left. Bowed head, a forest-green hood draped over a long, pointed ivory bird-beast skull mask, two slim, branching antlers rising from her hood. Mask sits low and close, covering forehead, eyes and nose, and the remaining face is FULLY HIDDEN by her high dark cowl. White hair blows a little to the right. No exposed skin, no arms or hands, no legs, no smile. Broad black-green shoulders. Her body is only a reflection hanging upright in thin air.\nIn the lower half, a single dark spear shaft with a pale steel, leaf-shaped pointed tip cuts diagonally UP FROM THE LOWER LEFT through the empty spot where her ribs should be, exiting to the right. Her cloak there splits into three staggered, almost horizontal sweeping strokes of petrol blue, malachite and black like the broken reflection of a figure in water. Two broad pale mint oval ripples twist around the shaft in midair. Show empty ochre ground in the gaps, a physical impossibility. The head stays intact and exquisitely still. No physical impact, no blood or injury. No second head or ghost clone.\nComposition built with a handful of dark masses on an abstract burnished apricot and smoky ochre field. Matte, rough, stark. Broad stiff flat bristle in generous ridges, sculpted highlights dragged with a palette knife, skipped edges, generous deep black shapes. All brushstrokes should have direction and force. Sparse, high contrast, immediately legible at 250 x 190. No glossy rendering or fine details. No glow effects, particles, digital glitch pixels or sparkles. No text, borders, signature, logo, UI or panels. Just the painting.",
+  "saved": "art/cards/mirage.png",
+  "px": [
+    1440,
+    1092
+  ]
+}

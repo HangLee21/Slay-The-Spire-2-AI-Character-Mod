@@ -1,0 +1,11 @@
+{
+  "id": "M01",
+  "prompt": "Revise the FIRST artwork, a user-provided original illustration of the white dragon lady Liubai for her card deck. One finished landscape full-bleed painting, exactly the first image’s wide 25:19 aspect, no border, text, symbols, logos, marks, or split views. Preserve its handmade oil painting language and visual simplicity. Broad confident directional bristle strokes and solid planes of broken color, soft lavender-violet shadows, pearl-white and buttery warm light, strong silhouette at tiny card size. Only a few crisp edges at focus. No glossy digital polish, noise filter, busy sparkles or hard black outlines. Keep the overhanging lavender wing used as an umbrella, tree nook, dripping raindrop, muted rain and warm pool of shelter. Keep Liubai at right exactly. Replace ONLY the hooded faceless yellow raincoat figure at LEFT with the second adult woman WAN YIN seen in images 2 and 3: petite elegant adult with long wavy auburn hair, distinctive orange flower and navy bow with ivory tassel, navy high-necked gown with cream collar and orange embroidery. Her pretty face is fully visible in three-quarter view looking up to the right at Liubai with slightly embarrassed grateful smile, warm amber eyes and soft blush. Her wet curled fringe drips. Their shoulders touch beneath one protective wing; nearly equal adult head sizes. A quiet conspiratorial exchange between friends, no umbrella prop, no hood, no yellow raincoat, no third person, no hands. Use image 1's soft painterly brushwork. Additional images are ONLY reference for the identity, costume or brushwork as specified. Do not copy their scene or layout.",
+  "paths": [
+    "../../GPT-mod/art/cards/M01.png",
+    "../../GPT-mod/art/cards/D01.png",
+    "../../../../../Claude-mod/art/cards/D01.png"
+  ],
+  "label": "M01",
+  "source": "exec-48a85e14-cfb8-4160-9314-0c69eb4d8ecb.png"
+}

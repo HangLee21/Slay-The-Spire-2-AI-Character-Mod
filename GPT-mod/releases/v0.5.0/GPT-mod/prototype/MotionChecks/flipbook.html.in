@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>留白的动作翻页册</title>
+<style>%%STYLE%%</style>
+</head>
+<body>
+<header>
+  <div class="wordmark"><svg width="39" height="39" viewBox="-22 -22 44 44" aria-hidden="true">
+    <defs><path id="strand" d="M0 0C-17-27 17-27 0 0C-17 27 17 27 0 0"/></defs>
+    <g fill="none" stroke="currentColor" stroke-width="2.4"><use href="#strand"/><use href="#strand" transform="rotate(60)"/><use href="#strand" transform="rotate(120)"/></g>
+    <circle r="4.7" fill="#c4864b" stroke="#faf7f2" stroke-width="2"/>
+  </svg><h1>留白的动作翻页册</h1></div>
+  <span class="intro">十二段动作　·　十八幅姿势</span>
+  <button id="source" class="bare">回放说明 <span aria-hidden="true">↗</span></button>
+</header>
+<main aria-busy="true">
+  <section id="player" aria-label="动作回放">
+    <div id="place">
+      <canvas id="view" width="1728" height="864" aria-label="藤花庭院中的留白"></canvas>
+      <div class="scene-tag" id="state">翻开画册…</div>
+      <select id="mobile" aria-label="切换动作"></select>
+      <noscript>需要启用浏览器脚本播放这本翻页册。</noscript>
+    </div>
+    <div id="transport">
+      <div class="time"><span id="stamp">000</span><div class="track"><div id="dots"></div>
+      <input type="range" min="0" max="769" value="188" step="1" id="scrub" aria-label="动作时间，毫秒"></div><span id="duration">770 ms</span></div>
+      <div class="tools">
+        <div class="cluster">
+          <button class="icon" id="prev" aria-label="上一幅" title="上一幅（←）"><svg viewBox="0 0 24 24"><path d="M6 5v14M18 6l-9 6 9 6Z"/></svg></button>
+          <button class="icon" id="play" aria-label="播放" title="播放（空格）"><svg viewBox="0 0 24 24"><path d="M7 4L20 12 7 20Z" fill="currentColor"/></svg></button>
+          <button class="icon" id="next" aria-label="下一幅" title="下一幅（→）"><svg viewBox="0 0 24 24"><path d="M18 5v14M6 6l9 6-9 6Z"/></svg></button>
+          <select id="rate" aria-label="播放速度"><option value="1">原速</option><option value=".5">½ 倍速</option><option value=".25" selected>¼ 倍速</option><option value=".1">⅒ 倍速</option></select>
+          <label><input type="checkbox" id="loop" checked>循环</label>
+        </div>
+        <div class="cluster inspect">
+          <select id="back" aria-label="背景与轮廓"><option value="court">庭院</option><option value="paper">素纸</option><option value="shape">剪影</option></select>
+          <label><input type="checkbox" id="ghost">前后帧</label>
+          <label><input type="checkbox" id="ground">落脚点</label>
+          <label><input type="checkbox" id="lens">放大镜</label>
+        </div>
+      </div>
+    </div>
+  </section>
+  <aside>
+    <div class="count"><span id="number">01 ／ 12</span><span id="total"></span></div>
+    <h2 id="caption">探爪接扫尾</h2>
+    <p id="lead">先递爪尖，等你一低头，尾巴悄悄跟了过来。</p>
+    <div id="marks" aria-label="跳到关键时刻"></div>
+    <nav id="actions" aria-label="选择动作"></nav>
+  </aside>
+  <section id="strip">
+    <div class="row"><h3>逐幅看</h3><span id="which"></span><span class="hint">点选一幅停住　·　按左右键翻页</span></div>
+    <div id="frames" role="group" aria-label="关键姿势"></div>
+  </section>
+</main>
+<footer><span>留白　/　藤花庭院</span><span>独立 Godot 采样　·　浏览器回放</span></footer>
+<dialog id="about" aria-labelledby="abouttitle">
+  <form method="dialog"><button class="bare" aria-label="关闭说明">关闭 ×</button></form>
+  <h2 id="abouttitle">翻到她出手的那一刻</h2>
+  <p>点播放键开始或暂停。左右键翻到相邻姿势，时间轴获得焦点时可用左右键逐毫秒移动。点动作名下的时间可直达出招那一刻。选中放大镜后，鼠标移到画上或用手指拖动就能看局部。</p>
+  <p>前后帧用淡影标出相邻两幅的起始位置。落脚点会画出地面、脚底参考点和固定的角色交互框。剪影能帮你检查缩小以后还看不看得清动作。</p>
+  <p>动作从原型的 C# 时间轴读出，在独立的 Godot 里用 AnimationPlayer 驱动战斗场景。人物和庭院来自同一份模组资源包。这里按整毫秒回放位置和姿势，结束时保留最后一帧。循环与慢放只用于看画。</p>
+  <p>本页是离线复核工具。连击和欢呼可在这里单独看。出牌时，追击按战斗结果另行触发。游戏没有启动，实际的打断、特效和伤害结算仍待确认。</p>
+  <dl id="meta"></dl>
+</dialog>
+<script id="ink" type="application/json">%%DATA%%</script>
+<script>%%PROGRAM%%</script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "id": "DAGGER_THROW",
+  "no": "31",
+  "name": "投掷匕首",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "feedback": "可以再嚣张一点",
+  "brief": "刀已经飞到眼前，她却扭过头去了。",
+  "alt": "猎人收腕转身，一柄带铜环的银紫飞刀沿对角线冲向左下角。",
+  "refs": [
+    "art/review/第二轮/过程稿/31-投掷匕首.png",
+    "art/cards/blade_dance.png"
+  ],
+  "prompt": "Use case: precise-object-edit. Image 1 is the horizontal illustration being corrected. Retain this insolent no-look throw and the aubergine background. Use Image 2 ONLY for the character of the fast flying slender metal blade and the wild scrape of paint along a cutting edge. Paint one dramatic and unmistakable STRAIGHT steel throwing dagger flying from upper right towards the lower left. Fix the over-wide, bent petal-shaped object in the left two-thirds of Image 1: completely replace it with an AGGRESSIVELY diagonal, long and narrow, perfectly aligned steel shiv that is travelling so fast it almost slices the painting open. The ring pommel at x66%,y27%, the slim wrapped grip, small bronze collar, raised blade ridge and the point at x6%,y83% must all be on ONE CONTINUOUS perfectly straight axis, like a javelin. Thin needle-like steel, silver on one facet, purple on the other. Blade width about one-fifth its length, taper straight to the dangerously sharp tip still inside the canvas. A few long angled broken lavender impasto drag marks race along behind the edge. Nothing else flying. Preserve the purple negative space and the hunter on the far right completely: her turning AWAY, slight lift of chin, white hair, narrowed golden eye in a bone bird mask, olive cowl, forked antlers, cool lazy gesture with a relaxed wrist and black glove, body cut off by the right border. No smile. Heavy, broken-edged brushstrokes in broad planes of oil as both images. Graphic at a glance. NO extra knives or trails, no text, no frame, no watermark. Single 1439×1093 landscape painting.",
+  "prior_prompts": [
+    "Use case: style-transfer. Draw one new bold full-bleed HORIZONTAL 25:19 painting (1438 x 1093), a redesign of Image 1, Dagger Throw. Image 1 provides the purple palette and the single ring-pommel throwing knife. Image 2 supplies only the hunter's skull hood, slim antlers, white hair, wrapped forearm and angular hand-painted style. Theme: almost insolent, absolute confidence. Dramatically change the camera: we are the target. A GIANT single thrown silver knife with a brash foreshortened triangular tip hurtles almost into the viewer, tip aimed toward lower left, just inside the frame, deep lilac shadow on one plane, a hot white dragged stroke on the edge, handle and small brass ring receding toward center right. It should take up half the picture. Pull two decisive jagged violet speed strokes BEHIND the flight. Beyond the ring with a clear air gap, in the right third, the small but striking masked adult hunter has flicked this blade at us casually over one shoulder as she turns away, chin raised with a single contemptuous golden eye glancing back, face in pitch shadow, no smile. Her bandage-wrapped arm follows through with a relaxed downward flick of a dark gloved hand, fingers held loosely together, no pointing. Tousled chalk white hair, two slim bone antlers, moss hood. Three clear scales: huge knife, midground gesture, distant smaller head. Negative space is dark aubergine. FEW shapes. Thick visible strokes of a wide oil-loaded flat brush and scuffed dry strokes in the darks as in image 2, clean angular cut-paper silhouettes, graphic fantasy illustration that reads at 250px. No realistic face or skin, no grain overlay, no glitter or typography, no frame, no glow, no duplicate dagger, no target symbol."
+  ],
+  "prior_refs": [
+    [
+      "art/cards/dagger_throw.png",
+      "art/cards/dash_v2.png"
+    ]
+  ],
+  "saved": "art/cards/dagger_throw_v2.png",
+  "px": [
+    1487,
+    1058
+  ],
+  "previous": "art/cards/dagger_throw.png",
+  "sha256": "3edc5563dfb8ef80e9c54e3eb5ee46da8a31d9014b028659fac5aeea25a6d53d"
+}

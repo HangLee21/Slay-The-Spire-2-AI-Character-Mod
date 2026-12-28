@@ -1,0 +1,20 @@
+{
+  "id": "LEADING_STRIKE",
+  "name": "先制打击",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "一把飞刀先于猎人冲出芦苇丛，腰边已备好下一把。",
+  "alt": "晨雾里，猎人从草丛中掷出带铜环的飞刀，另一只手握着第二把刀。",
+  "refs": [
+    "art/cards/acrobatics_v2.png",
+    "art/cards/neutralize.png"
+  ],
+  "prompt": "Create one original full-bleed landscape illustration for a small fantasy card, aspect ratio 25:19 (approximately 4:3 horizontal). Paint edge to edge. The supplied images are our own paintings and serve as medium and design references. Make an entirely new composition.\n\nFirst strike at daybreak. A single silver throwing knife with a hooked leaf-shaped edge, short dark wrapped grip and open brass ring pommel has just left the huntress's hand. Extreme forced perspective. The knife comes blazing toward us from deep on the LEFT, enlarged in the immediate RIGHT foreground, its bright steel tip directed to lower right, fully inside the image. Farther back at middle left, an athletic adult woman chest-up is lunging forward from silhouetted reeds in profile, one arm stretched in the direction of the throw with a natural open hand in follow-through, palm down and fingers tapering toward the ring. Leave clear air between hand and pommel. Her other hand still at waist in shadow holds a smaller matching shiv ready to throw next. The first strike should feel sudden, a split second ahead. Compose the silhouettes against a luminous bank of mist over a pale butter-yellow dawn with a pale disk of sun at upper left. Flat strokes of dark reeds from the bottom, just a few blades. Forceful horizontal wind, moss green cape and long white hair streaming to the left. Nearly black pine and muted olive shadows. No enemy, no wounds. Use the woman's features from image one: a deep moss hood, two slender forked antlers, ivory elongated animal skull mask tapering over eyes and nose, stern unsmiling mouth, linen wrappings on forearms. Use image two only for the design of the small dagger. No balance scales or feather. No magic. Keep the leading knife and hunter distinct in silhouette.\n\nArt direction: an actual thick oil painting with tactile ridges and sharp loaded palette-knife cuts, scumbled bristle marks and planes of opaque color built to describe form. Simplify with confidence: a few large connected shapes, fierce silhouette, dark quiet passages between the lights, deliberate edge variation. Make this legible at 250 by 190 pixels. Keep the crucial forms clear of the outermost 10 percent. No glossy digital rendering, photo realism, anime, 3D, VFX bloom, confetti, particle noise or dense filigree. No writing, signature, typography, frame, border, UI or collage. Only the painting.",
+  "saved": "art/cards/leading_strike.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "no": "80",
+  "sha256": "a47b5edb1da274b392ab0f27a3e3e2a85e7c9844695ee3d6be0d668e07719f99"
+}

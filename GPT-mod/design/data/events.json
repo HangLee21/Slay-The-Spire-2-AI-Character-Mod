@@ -1,0 +1,685 @@
+[
+  {
+    "id": "BRAIN_LEECH",
+    "title": "脑蛭",
+    "area": [
+      "共享"
+    ],
+    "model": "BrainLeech",
+    "kind": "牌池",
+    "role": "本色与无色奖励来自不同池。",
+    "test": "选本色时检查三档常规牌，切到无色后不应强行塞入留白牌。用无色攻击也能解爪结。"
+  },
+  {
+    "id": "CRYSTAL_SPHERE",
+    "title": "水晶球",
+    "area": [
+      "共享"
+    ],
+    "model": "CrystalSphere",
+    "kind": "流程",
+    "role": "诅咒与预知地图沿用原事件。",
+    "test": "得到的诅咒可供蜕衣尝试消耗，回合结束仍不能写结。核对地图线索读档后保持。"
+  },
+  {
+    "id": "DOLL_ROOM",
+    "title": "玩偶室",
+    "area": [
+      "共享"
+    ],
+    "model": "DollRoom",
+    "kind": "流程",
+    "role": "保留原版玩偶候选与生命代价。",
+    "test": "受损后再选玩偶，不能触发战斗中才生效的鳞、格挡与耗牌收益。"
+  },
+  {
+    "id": "FAKE_MERCHANT",
+    "title": "商人？？？",
+    "area": [
+      "共享"
+    ],
+    "model": "FakeMerchant",
+    "kind": "流程",
+    "role": "假商店会转入事件战斗。",
+    "test": "核对战斗开始空结、一次性遗物重置，以及假货打击木偶与真品识别同一标签。"
+  },
+  {
+    "id": "MUSEUM_OF_TORTURE",
+    "title": "酷刑博物馆",
+    "area": [
+      "共享"
+    ],
+    "model": "MuseumOfTorture",
+    "kind": "流程",
+    "role": "随机展品中可能有拇指夹、黑曜石钳子或苦痛项圈。",
+    "test": "拇指夹让同一次攻击指令的飞剪加一段。苦痛项圈在精英战开场给全体2层虚弱，第一张裂冰即可挂易伤。带诅咒离开后，战斗中的消耗不永久删牌。"
+  },
+  {
+    "id": "POTION_COURIER",
+    "title": "药水快递员",
+    "area": [
+      "共享"
+    ],
+    "model": "PotionCourier",
+    "kind": "药水池",
+    "role": "随机罕见药水会合并角色与共享池。",
+    "test": "用固定候选验证倒流沙可以入池，鳞光露和明日酿不能出现在罕见专选。"
+  },
+  {
+    "id": "RANWID_THE_ELDER",
+    "title": "长者兰伟德",
+    "area": [
+      "共享"
+    ],
+    "model": "RanwidTheElder",
+    "kind": "遗物池",
+    "role": "献出药水或随机可交易遗物。",
+    "test": "交出倒流沙后槽位清空。六瓣结、双生龙结与半张船票不进可交易候选。"
+  },
+  {
+    "id": "RELIC_TRADER",
+    "title": "遗物交换商",
+    "area": [
+      "共享"
+    ],
+    "model": "RelicTrader",
+    "kind": "遗物池",
+    "role": "各人至少5件可交易遗物才满足入口，各抽至多3件候选。",
+    "test": "换走小银秤后主动弃牌不再给4格挡。测试4件、5件边界及交易后读档。"
+  },
+  {
+    "id": "ROOM_FULL_OF_CHEESE",
+    "title": "满屋芝士",
+    "area": [
+      "共享"
+    ],
+    "model": "RoomFullOfCheese",
+    "kind": "牌池",
+    "role": "从8张普通牌中取2张。",
+    "test": "只取常规普通牌，查无基础、先古和衍生。可同选削鳞与蜕衣，当场获得两种用法。"
+  },
+  {
+    "id": "SELF_HELP_BOOK",
+    "title": "自助指南",
+    "area": [
+      "共享"
+    ],
+    "model": "SelfHelpBook",
+    "kind": "附魔",
+    "role": "按攻击、技能和能力分别检查对应附魔。技能路线的灵巧还要求能直接获得格挡。",
+    "test": "可附魔的侧身为正例，鳞雨只生成落鳞，不通过这项检查。无能力时禁用对应选项。收笔改结不改变牌型。"
+  },
+  {
+    "id": "SLIPPERY_BRIDGE",
+    "title": "滑脚木桥",
+    "area": [
+      "共享"
+    ],
+    "model": "SlipperyBridge",
+    "kind": "删改",
+    "role": "检查可移除条件、重抽排除及候选不足时的回退。",
+    "test": "核对永恒牌不可移除。若失去最后一张翼下藏锋，刷新古老牙齿资格。"
+  },
+  {
+    "id": "STONE_OF_ALL_TIME",
+    "title": "永恒之石",
+    "area": [
+      "共享"
+    ],
+    "model": "StoneOfAllTime",
+    "kind": "附魔",
+    "role": "交药水或为攻击附魔。",
+    "test": "使用鳞光露做交易只移除药水，不在非战斗中生成落鳞。检查多段攻击附魔预览。"
+  },
+  {
+    "id": "SYMBIOTE",
+    "title": "共生体",
+    "area": [
+      "共享"
+    ],
+    "model": "Symbiote",
+    "kind": "附魔",
+    "role": "攻击附魔或变化。",
+    "test": "佯攻仍属攻击，翼下藏锋仍属技能。若选择变化，旧牌的收笔特性不附到新牌上。"
+  },
+  {
+    "id": "TEA_MASTER",
+    "title": "茶艺大师",
+    "area": [
+      "共享"
+    ],
+    "model": "TeaMaster",
+    "kind": "流程",
+    "role": "茶效果按原事件结算。",
+    "test": "所选茶的遗物效果与压信石并存，核对开局加成与回合结束保留的先后顺序。"
+  },
+  {
+    "id": "THE_FUTURE_OF_POTIONS",
+    "title": "药水的未来？",
+    "area": [
+      "共享"
+    ],
+    "model": "TheFutureOfPotions",
+    "kind": "牌池",
+    "role": "按药水稀有度及抽中的牌型给3张已升级候选。普通不抽能力。",
+    "test": "检查普通攻技、罕见与稀有攻技能共8格，每格至少3种。遗物与衍生均不得混入。"
+  },
+  {
+    "id": "THE_LEGENDS_WERE_TRUE",
+    "title": "传说是真的",
+    "area": [
+      "共享"
+    ],
+    "model": "TheLegendsWereTrue",
+    "kind": "药水池",
+    "role": "药水分支使用合并池，藏宝图沿用原路线。",
+    "test": "药水满槽时走原版取舍，不挤掉已有药水。地图分支不修改首回合状态。"
+  },
+  {
+    "id": "THIS_OR_THAT",
+    "title": "这个还是那个？",
+    "area": [
+      "共享"
+    ],
+    "model": "ThisOrThat",
+    "kind": "流程",
+    "role": "在诅咒加遗物与损血加金币间取舍。",
+    "test": "选择拿诅咒后，抖落可将它转成战斗资源。获得遗物不得绕过稀有度。"
+  },
+  {
+    "id": "WAR_HISTORIAN_REPY",
+    "title": "战史学家 付袭",
+    "area": [
+      "共享"
+    ],
+    "model": "WarHistorianRepy",
+    "kind": "流程",
+    "role": "延续灯火钥匙事件链。",
+    "test": "有钥匙与无钥匙各检查一次。交钥匙后只移除该任务物品，船票状态不变。"
+  },
+  {
+    "id": "WELCOME_TO_WONGOS",
+    "title": "欢迎来到旺购百货",
+    "area": [
+      "共享"
+    ],
+    "model": "WelcomeToWongos",
+    "kind": "遗物池",
+    "role": "售价与可售遗物按原版过滤，另有随机降级。",
+    "test": "普通位测蜕下的尾尖，稀有位测逆水梭。随机降级后费用及数值都还原，不能卖初始和先古物。"
+  },
+  {
+    "id": "BATTLEWORN_DUMMY",
+    "title": "战痕累累的训练假人",
+    "area": [
+      "荣耀"
+    ],
+    "model": "BattlewornDummy",
+    "kind": "药水池",
+    "role": "事件战测试药水、随机升级和遗物三种战后奖励。",
+    "test": "短战与长战均从空结开始，升级两张时不能抽到战斗中生成的落鳞。"
+  },
+  {
+    "id": "GRAVE_OF_THE_FORGOTTEN",
+    "title": "遗忘之墓",
+    "area": [
+      "荣耀"
+    ],
+    "model": "GraveOfTheForgotten",
+    "kind": "附魔",
+    "role": "取得腐朽并选灵魂之力可移除一张合格牌的消耗。另一项遗忘之魂关注消耗。",
+    "test": "去掉偷闲或登云梯的消耗后会有薄牌组循环，见回合推演。遗忘之魂与回合末虚无另测，小银秤只认出牌阶段。"
+  },
+  {
+    "id": "HUNGRY_FOR_MUSHROOMS",
+    "title": "蘑菇饥渴",
+    "area": [
+      "荣耀"
+    ],
+    "model": "HungryForMushrooms",
+    "kind": "流程",
+    "role": "蘑菇分支给予自身专属物品。",
+    "test": "选完到下一场战斗确认事件物品和留白遗物都可见，消耗记录按战斗清空。"
+  },
+  {
+    "id": "REFLECTIONS",
+    "title": "镜中倒影  影倒中镜",
+    "area": [
+      "荣耀"
+    ],
+    "model": "Reflections",
+    "kind": "删改",
+    "role": "复制整副牌组或先降后升。",
+    "test": "复制两张翼下藏锋后，古老牙齿只变第一张合格实例。检查升级、附魔、保留标记互不串联。"
+  },
+  {
+    "id": "ROUND_TEA_PARTY",
+    "title": "圆桌茶会",
+    "area": [
+      "荣耀"
+    ],
+    "model": "RoundTeaParty",
+    "kind": "流程",
+    "role": "生命门槛及喝茶分支由原事件处理。",
+    "test": "各人当前生命11与12时核对入口。回血不等于进入休息处，不消费船票。"
+  },
+  {
+    "id": "SHRINE_OF_THE_WARLORD",
+    "title": "战将神龛",
+    "area": [
+      "荣耀"
+    ],
+    "model": "ShrineOfTheWarlord",
+    "kind": "跨色",
+    "role": "原事件给武器、防具或带代价的遗物。",
+    "test": "主动打出的外来攻击或技能按实际类别响应。笨拙不解结，越过虚无阶段不触发小银秤。"
+  },
+  {
+    "id": "THERMAE_NONUPEIPE",
+    "title": "诺奴佩普的浴场",
+    "area": [
+      "荣耀"
+    ],
+    "model": "ThermaeNonupeipe",
+    "kind": "流程",
+    "role": "检查交钱、受伤和负面牌分支。",
+    "test": "多张愧疚可给换骨提供材料。离开战斗后这些牌仍在，不能永久净化。"
+  },
+  {
+    "id": "TINKER_TIME",
+    "title": "打造时间",
+    "area": [
+      "荣耀"
+    ],
+    "model": "TinkerTime",
+    "kind": "跨色",
+    "role": "自制牌采用最终的攻击、技能或能力类型。",
+    "test": "三种造物逐一试，自动打出的内层牌不能抢收笔。未完之书复制时要保留定制参数。"
+  },
+  {
+    "id": "TRIAL",
+    "title": "审判",
+    "area": [
+      "荣耀"
+    ],
+    "model": "Trial",
+    "kind": "牌池",
+    "role": "判决可触发多次卡牌奖励、升级或变化。",
+    "test": "连续两次选牌各走角色池。诅咒和变化加入主牌组后读档，检查事件阶段不重复。"
+  },
+  {
+    "id": "AMALGAMATOR",
+    "title": "熔合者",
+    "area": [
+      "巢穴"
+    ],
+    "model": "Amalgamator",
+    "kind": "标签",
+    "role": "每人需至少2张可移除的基础打击和2张可移除的基础防御。",
+    "test": "只认打击与防御。非基础叩门打击、余响打击不能替代材料。验证仅1张时不出现。"
+  },
+  {
+    "id": "BUGSLAYER",
+    "title": "害虫杀手",
+    "area": [
+      "巢穴"
+    ],
+    "model": "Bugslayer",
+    "kind": "跨色",
+    "role": "选择事件专有卡牌。",
+    "test": "两张事件牌不进留白战后奖励池。手打看真实牌型，重复结算不可多解一次结。"
+  },
+  {
+    "id": "COLORFUL_PHILOSOPHERS",
+    "title": "色彩哲学家",
+    "area": [
+      "巢穴"
+    ],
+    "model": "ColorfulPhilosophers",
+    "kind": "颜色扩展",
+    "role": "原版颜色顺序固定六池，随机删减到最多3个颜色选项。",
+    "test": "模组在抽样前追加银紫色。用留白检查她只能取其他颜色。换角色检查银紫色至多出现一次，入选后可依次选普通、罕见、稀有牌各1张。"
+  },
+  {
+    "id": "COLOSSAL_FLOWER",
+    "title": "巨大花卉",
+    "area": [
+      "巢穴"
+    ],
+    "model": "ColossalFlower",
+    "kind": "流程",
+    "role": "逐层损血换金币或遗物。",
+    "test": "每次继续只结算本层代价。若触发生命保护，检查角色文案与下一层选择，战斗外无格挡。"
+  },
+  {
+    "id": "FIELD_OF_MAN_SIZED_HOLES",
+    "title": "人形洞穴之地",
+    "area": [
+      "巢穴"
+    ],
+    "model": "FieldOfManSizedHoles",
+    "kind": "附魔",
+    "role": "完美契合与删牌加诅咒沿用原条件。",
+    "test": "检查原版可附魔判断。若删掉两张初始特殊牌，六瓣结仍能靠普通攻击与技能工作。"
+  },
+  {
+    "id": "INFESTED_AUTOMATON",
+    "title": "被寄生的自动机械",
+    "area": [
+      "巢穴"
+    ],
+    "model": "InfestedAutomaton",
+    "kind": "牌池",
+    "role": "研究分支取能力，触碰核心分支查原始费用0且非X。",
+    "test": "用逆鳞和贴地检查正例。倾盆、临时免费裂谷、升级后才到0费的留白均不能按基础0费入选。"
+  },
+  {
+    "id": "LOST_WISP",
+    "title": "迷失鬼火",
+    "area": [
+      "巢穴"
+    ],
+    "model": "LostWisp",
+    "kind": "流程",
+    "role": "诅咒或金币分支有生命相关限制。",
+    "test": "生命不足时保留原版限制，拿到的诅咒不触发六瓣结，不能被压信石误当作已打出。"
+  },
+  {
+    "id": "SPIRIT_GRAFTER",
+    "title": "灵魂嫁接者",
+    "area": [
+      "巢穴"
+    ],
+    "model": "SpiritGrafter",
+    "kind": "跨色",
+    "role": "羽化或升级一张牌。",
+    "test": "羽化等外来牌使用原有类别。升级佯攻后只改变伤害，收笔仍留翼结。"
+  },
+  {
+    "id": "THE_LANTERN_KEY",
+    "title": "灯火钥匙",
+    "area": [
+      "巢穴"
+    ],
+    "model": "TheLanternKey",
+    "kind": "流程",
+    "role": "进入事件战、取得或放弃钥匙。",
+    "test": "验收钥匙持有状态和付袭后续。选择战斗时应重置双生龙结和褪色书签的战斗标记。"
+  },
+  {
+    "id": "ZEN_WEAVER",
+    "title": "修禅织网者",
+    "area": [
+      "巢穴"
+    ],
+    "model": "ZenWeaver",
+    "kind": "删改",
+    "role": "付费删除或获取外来牌。",
+    "test": "移除最后一张翼下藏锋不补发先古牌，开悟影响现费但不改变原费判定。"
+  },
+  {
+    "id": "AROMA_OF_CHAOS",
+    "title": "混沌芳香",
+    "area": [
+      "密林"
+    ],
+    "model": "AromaOfChaos",
+    "kind": "文案",
+    "role": "读取留白专属 aromaPrinciple。",
+    "test": "两条路线都有角色独白。变化翼下藏锋应丢失牙齿资格，升级它则保留资格和升级状态。"
+  },
+  {
+    "id": "BYRDONIS_NEST",
+    "title": "多尼斯异鸟巢",
+    "area": [
+      "密林"
+    ],
+    "model": "ByrdonisNest",
+    "kind": "跨色",
+    "role": "加最大生命或取得原事件牌。",
+    "test": "事件牌按原规则进出牌组，不加入常规奖励。确认召唤与额外动作均不改主动打牌记录。"
+  },
+  {
+    "id": "DENSE_VEGETATION",
+    "title": "茂密的植被",
+    "area": [
+      "密林"
+    ],
+    "model": "DenseVegetation",
+    "kind": "流程",
+    "role": "回复后进入事件战，或用生命换钱。",
+    "test": "战斗前先结清生命变化，第一回合不继承上一场结。另一分支不触发战后遗物。"
+  },
+  {
+    "id": "JUNGLE_MAZE_ADVENTURE",
+    "title": "丛林迷宫奇遇",
+    "area": [
+      "密林"
+    ],
+    "model": "JungleMazeAdventure",
+    "kind": "流程",
+    "role": "单人与多人使用原版分歧和生命条件。",
+    "test": "不同玩家的选择互不覆盖。联机同步时分别检验金币与生命，不能共享留白标记。"
+  },
+  {
+    "id": "LUMINOUS_CHOIR",
+    "title": "冷光合唱团",
+    "area": [
+      "密林"
+    ],
+    "model": "LuminousChoir",
+    "kind": "删改",
+    "role": "随机遗物或移除两张后取得特殊牌。",
+    "test": "删任意两张的选择中不能出现落鳞。新牌使用原有池与实际牌型。"
+  },
+  {
+    "id": "MORPHIC_GROVE",
+    "title": "变形灵林谷",
+    "area": [
+      "密林"
+    ],
+    "model": "MorphicGrove",
+    "kind": "删改",
+    "role": "每人至少100金币且有2张可变化的牌才通过入口。",
+    "test": "验证99与100金币边界。变化后用新牌真实类型，旧牌的改结效果不能残留。"
+  },
+  {
+    "id": "SAPPHIRE_SEED",
+    "title": "蓝宝石种子",
+    "area": [
+      "密林"
+    ],
+    "model": "SapphireSeed",
+    "kind": "附魔",
+    "role": "升级或附魔。",
+    "test": "对同一张特殊初始牌先升级再遇古老牙齿，核对预览与实际保留的附魔。"
+  },
+  {
+    "id": "SUNKEN_STATUE",
+    "title": "沉没雕像",
+    "area": [
+      "密林",
+      "暗港"
+    ],
+    "model": "SunkenStatue",
+    "kind": "流程",
+    "role": "密林和暗港共用同一事件。",
+    "test": "只登记一次事件标识，两个地区分别测试受伤和遗物。不能给共享事件重复加权。"
+  },
+  {
+    "id": "TABLET_OF_TRUTH",
+    "title": "真理石板",
+    "area": [
+      "密林"
+    ],
+    "model": "TabletOfTruth",
+    "kind": "删改",
+    "role": "随机或全牌组升级。",
+    "test": "检查降费型和数值型的升级各一次。已升级不能再叠数值，落鳞不在永久牌组。"
+  },
+  {
+    "id": "UNREST_SITE",
+    "title": "无休之处",
+    "area": [
+      "密林"
+    ],
+    "model": "UnrestSite",
+    "kind": "流程",
+    "role": "承受上限损失或回复。",
+    "test": "事件即便回复满血也不当作正式休息处，半张船票保留。"
+  },
+  {
+    "id": "WELLSPRING",
+    "title": "泉水",
+    "area": [
+      "密林"
+    ],
+    "model": "Wellspring",
+    "kind": "药水池",
+    "role": "删牌带入诅咒或领取随机药水。",
+    "test": "允许出现三类专属药水。删除翼下藏锋后不再把其他基础技能冒充目标。"
+  },
+  {
+    "id": "WHISPERING_HOLLOW",
+    "title": "低语空谷",
+    "area": [
+      "密林"
+    ],
+    "model": "WhisperingHollow",
+    "kind": "药水池",
+    "role": "金币换药水或失去生命变化牌。",
+    "test": "两瓶药水逐一进槽。变化后不继承旧结，检查再次打开牌组与读档。"
+  },
+  {
+    "id": "WOOD_CARVINGS",
+    "title": "木雕",
+    "area": [
+      "密林"
+    ],
+    "model": "WoodCarvings",
+    "kind": "删改",
+    "role": "两类变化会选可变化的基础牌，另一路按蛇行附魔筛选。",
+    "test": "翼下藏锋和佯攻均可作为基础牌候选。非基础打击不能仅因有打击标签入选。"
+  },
+  {
+    "id": "ABYSSAL_BATHS",
+    "title": "深渊浴场",
+    "area": [
+      "暗港"
+    ],
+    "model": "AbyssalBaths",
+    "kind": "流程",
+    "role": "升生命上限并损血，或回复。",
+    "test": "按72初始生命测试多次分支。生命改变不触发逆鳞，回复不消耗船票。"
+  },
+  {
+    "id": "DROWNING_BEACON",
+    "title": "淹水灯塔",
+    "area": [
+      "暗港"
+    ],
+    "model": "DrowningBeacon",
+    "kind": "流程",
+    "role": "发光水消耗全部手牌再抽10。另一项失去13点最大生命换菲涅耳透镜。",
+    "test": "发光水能触发旧伤成甲与白龙过隙，核对上限3次与4次。透镜可给符合原条件的侧身附魔。只生成落鳞的削鳞和鳞雨不会直接给格挡。"
+  },
+  {
+    "id": "ENDLESS_CONVEYOR",
+    "title": "无尽传送带",
+    "area": [
+      "暗港"
+    ],
+    "model": "EndlessConveyor",
+    "kind": "药水池",
+    "role": "连续购买中可获得共享药水、本色药水或无色牌。",
+    "test": "药水按合并池，随机无色牌不从留白池抽。连续购买后存档不重复结算。"
+  },
+  {
+    "id": "PUNCH_OFF",
+    "title": "重拳出击",
+    "area": [
+      "暗港"
+    ],
+    "model": "PunchOff",
+    "kind": "流程",
+    "role": "事件战或获得受伤和遗物。",
+    "test": "用细嚼慢咽消耗受伤，战后主牌组仍应有受伤。核对无战斗分支不刷新计数。"
+  },
+  {
+    "id": "SPIRALING_WHIRLPOOL",
+    "title": "螺旋漩涡",
+    "area": [
+      "暗港"
+    ],
+    "model": "SpiralingWhirlpool",
+    "kind": "标签",
+    "role": "涡旋只给合规的基础打击或防御，赋予额外重放。",
+    "test": "打击重放造成两段本体伤害，爪结仅追加一次4。佯攻和叩门打击都不符合。"
+  },
+  {
+    "id": "SUNKEN_TREASURY",
+    "title": "淹水金库",
+    "area": [
+      "暗港"
+    ],
+    "model": "SunkenTreasury",
+    "kind": "文案",
+    "role": "读取留白专属 goldMonologue。",
+    "test": "检查大小宝箱与贪婪分支，独白不泄漏键名。诅咒不能改写结。"
+  },
+  {
+    "id": "DOORS_OF_LIGHT_AND_DARK",
+    "title": "光与暗的门扉",
+    "area": [
+      "暗港"
+    ],
+    "model": "DoorsOfLightAndDark",
+    "kind": "删改",
+    "role": "删牌或升级。",
+    "test": "分别试升级翼下藏锋和删除它，检查古老牙齿预览随实例变化。"
+  },
+  {
+    "id": "TRASH_HEAP",
+    "title": "垃圾堆",
+    "area": [
+      "暗港"
+    ],
+    "model": "TrashHeap",
+    "kind": "跨色",
+    "role": "旧日遗物或卡牌归原事件。",
+    "test": "主动打出的旧日攻技能解结。特殊代价按原规则，不往留白牌池永久增项。"
+  },
+  {
+    "id": "WATERFALL_OF_OBVIOUS_SECRETS",
+    "title": "明显有秘密的瀑布",
+    "area": [
+      "暗港"
+    ],
+    "model": "WaterfallOfObviousSecrets",
+    "kind": "牌池",
+    "role": "付费分支能给随机稀有牌。",
+    "test": "按剩余金币和角色池取候选，单人无联机牌。旧物与诅咒路线不额外发稀有。"
+  },
+  {
+    "id": "WATERLOGGED_SCRIPTORIUM",
+    "title": "水漫缮写室",
+    "area": [
+      "暗港"
+    ],
+    "model": "WaterloggedScriptorium",
+    "kind": "附魔",
+    "role": "稳定附魔和生命分支沿用原判定。",
+    "test": "多张牌同时附魔后保留各自费用与收笔规则。读档验证同名不同实例。"
+  },
+  {
+    "id": "WUPPY_IN_TROUBLE",
+    "title": "落难瓦皮",
+    "area": [
+      "暗港"
+    ],
+    "model": "WuppyInTrouble",
+    "kind": "药水池",
+    "role": "分支包含同伴、受伤和药水。",
+    "test": "瓦皮自身行动不能记作玩家手动攻击，选药水时可走留白池，联机目标仍按原版。"
+  }
+]

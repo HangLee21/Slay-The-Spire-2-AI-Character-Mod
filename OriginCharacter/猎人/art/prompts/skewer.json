@@ -1,0 +1,20 @@
+{
+  "id": "SKEWER",
+  "name": "串刺",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "一根银色长刺贯穿三只展翅的金蓝甲虫，用由近到远的大小变化表现连续攻击。",
+  "alt": "一根带倒钩的银色长刺斜穿三只蓝甲金翅的飞虫，碎甲落向赭色背景。",
+  "refs": [
+    "art/cards/blade_of_ink.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Use case: illustration-story. Paint ONE completely new, borderless, landscape 25:19 (near 4:3) fantasy card illustration. Full bleed to all four edges.\nBoth inputs are strictly references for brushwork, bold simplified silhouette and kinetic force. No hunter, human, cloth or hands. New composition for SKEWER. An emblematic action still life. ONE long cold silver barbed hunting spike, with just a glimpse of a dark shaft, shoots diagonally from the right lower edge toward upper left. It has violently skewered THREE flying fantasy scarabs in succession. The wide triangular blade protrudes clearly past the leading beetle at upper left and all three armored insects are visibly threaded in a row on the same strong straight axis, small in front, large toward the right. Each beetle reads as a bold oval lapis and petrol-black enamel shell with two small horns and a pair of sweeping golden ochre wings thrown open by impact. Show the spike between them. Crop the shaft, keep the spearhead and beetles inside the frame. A few big chips of carapace and a broken gold brushstroke trailing toward bottom right. Visceral and forceful but no blood or injury detail. Limit palette to saturated deep peacock blue, warm yellow ochre, oily blacks and a few strokes of ice white on the metal. Background is one monumental diagonal slab of mustard gold against very dark burnt sienna. No scenery, no intricate insect hairs, no extra spears or blades.\nHand-painted physical impasto oils, thick palette-knife ridges and bristly dry paint skipping across coarse ground. Large angular planes, a few emphatic strokes, deep quiet shadow shapes, powerful graphic silhouette and selective hard edges. Very legible at 250 by 190 pixels, with the key action well within the crop. No text, letters, logos, signatures, symbols, UI, frame, typography or collage. No photo, polished CGI, anime, glow bloom or micro-detail.",
+  "saved": "art/cards/skewer.png",
+  "px": [
+    1439,
+    1093
+  ],
+  "no": "85",
+  "sha256": "6b634d6f86754cd628825a2b73f4c340bf4f40698c617708dc81d44834214a06"
+}

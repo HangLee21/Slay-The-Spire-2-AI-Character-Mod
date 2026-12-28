@@ -1,0 +1,35 @@
+{
+  "id": "DAGGER_THROW",
+  "name": "投掷匕首",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "保留紫底和前景放大的飞刀。调整肩肘方向与左手的朝向，表现指尖刚松开刀柄的瞬间。",
+  "alt": "猎人转肩向左送出缠臂的手，银紫色匕首脱离指尖，沿着两笔紫光飞向左下方。",
+  "refs": [
+    "art/review/第三轮/过程稿/dagger_throw_31b.png"
+  ],
+  "prompt": "Extremely precise local correction to the PAINTED THROWING HAND ONLY of our illustration. Keep the exact vivid plum-black and olive horizontal composition, paint, angle, elbow, bandages, knife, face, hood and hair untouched. The near arm is HER LEFT ARM. The viewer sees the BACK of her LEFT HAND in a black fabric glove. Replace the hand with one well-proportioned elegant normal adult human LEFT hand anatomically connected to the same wrist in the same diagonal heading down-left. Critical: as we see the back of this left hand pointing left, the thumb belongs on the UPPER LEFT contour of the hand, angled a little upward away from index finger, forming a clear small open V after release. FOUR fingers visible below it, naturally close together in a loose relaxed fan, index and middle fingers pointing lower left in line with forearm and knife, ring and pinky slightly curled under and visibly shorter toward the right, little finger on LOWER RIGHT (where the thumb wrongly is in the source). Five clearly readable human digits total, proper short proportions including palm. A bit smaller, graceful and less bony than the hand in the source. Dramatic dark graphic hand silhouette in a black glove, simple planes of paint with very restrained edge lighting, no nails or skin, no realistic knuckles. A clean gap of plum behind the fingertips separates them from the gold pommel. Preserve hand-painted impasto texture. Keep every other part of this 25:19 landscape card painting unchanged.",
+  "prior_prompts": [
+    "Repaint Dagger Throw from reference ONE. Keep exactly the same alluring aubergine palette, expressive fuchsia speed swipes, single oversized silver knife streaking point-first toward the lower left foreground, sharp white hair and olive-cloaked adult huntress on right. Fix the entire pose organically so that the THROW makes physical sense and feels deadly confident. Reference TWO is for character and painted simplicity only. \nNew natural pose: camera looks slightly up at her, chest-up on the right side, three-quarter view facing LEFT toward her target. Body including the head, shoulder, fingers and knife all aim to the LEFT. Tilt her chin down a bit as she coolly watches the knife fly. White ponytail streams off to the RIGHT. Ominous ivory antlered, beaked bird skull fitted under her green hood, tiny sliver of gold eye. Near shoulder has rotated forward leading her chest. Show just ONE throwing arm extending from this shoulder ACROSS the picture toward the left in easy athletic follow-through: dark upper sleeve up to the slightly bent elbow, ivory cloth bound around her tapered forearm only, dark gloved hand relaxed in line with forearm reaching to the left. See hand almost edge-on with fingers naturally staggered, index and middle leading toward release, thumb lower, remaining fingers gently curled closer. Normal five finger anatomy, no extreme wrist bend, no limp dangling gesture. Other arm hidden behind body. Maintain a dramatic clear gap between fingers and the ring pommel of the one dagger already well away from her, flying diagonally down-left, purple speedmarks whipping past blade. Blade is the large foreshortened bright foreground focus. A single energetic diagonal eye-to-hand-to-blade gesture, strong simple silhouette as if a raptor had just struck. \nLarge angular masses of thick pigment, tactile spontaneous dry strokes on plum black, economy of shapes, not rendered anatomy or gradients. No fan, no scenery or added props, no text or border, no photorealism. Landscape 25:19 full bleed painting.",
+    "Please refine the first illustration with a more natural athletic knife-throwing arm. Keep the exciting single knife, dark plum, confident cold expression, olive green hood, stark white hair, fuchsia paint streaks, body and head looking left from the right side of the composition. The second image serves ONLY for expressive broken brushwork and quality of hands, no change to wardrobe or pose idea. Focus on the follow-through hand: currently too long and rigidly straight. Use natural foreshortening. Bend the elbow slightly in the upper middle of the painting and have the wrapped forearm and gloved hand slanting diagonally LEFT AND DOWN toward the pommel, just behind a knife that has already left her hand. The knife must be in free flight with visible negative space between the fingers and it. Bring the elegant human hand closer to the aligned path of the dagger, without touching. Relaxed wrist, the dark gloved palm seen at an angle, one slightly apart thumb, four long tapering fingers with index and middle together following the knife, little finger and ring finger slowly curl towards palm. Athletic easy snap like an expert archer's release in motion. Do not make her point a finger, cast a spell or grab the knife. Clear, muscular sense of direction from the rolling shoulder and elbow through fingers to weapon point. Stream the hair and scarf out to RIGHT. Keep only one arm visible. Hand-painted limited palette, scumbled flecks and facets, chunky ridged oil paint strokes across cloak and skull mask. Sharp simple organic shapes. No added objects or details. Full bleed 25:19 landscape, no lettering or frame."
+  ],
+  "prior_refs": [
+    [
+      "art/cards/dagger_throw_v2.png",
+      "art/cards/fan_of_knives_v2.png"
+    ],
+    [
+      "art/review/第三轮/过程稿/dagger_throw_31.png",
+      "art/cards/acrobatics_v2.png"
+    ]
+  ],
+  "saved": "art/cards/dagger_throw_v3.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "no": "31",
+  "sha256": "71e48c586832869077b1ca1e0f71bee1a51e0ebc43192e712acb3f8a1ee9c477",
+  "feedback": "新版好看但是好像不符合人体工学",
+  "previous": "art/cards/dagger_throw_v2.png"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "UNTOUCHABLE",
+  "name": "触不可及",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "让猎人迎面静立，弧形冷光截住两侧袭来的枪尖，突出近在咫尺却无法触及。",
+  "alt": "戴鹿角骨面、披苔绿斗篷的猎人正面静立，四支枪尖在两道冰蓝弧光外崩断。",
+  "refs": [
+    "art/cards/piercing_wail.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Use case: illustration-story. Paint ONE completely new, borderless, landscape 25:19 (near 4:3) fantasy card illustration. Full bleed to all four edges.\nNew painting for UNTOUCHABLE. Image 1 supplies the hunter's costume, mask and bone-white hair. Image 2 supplies the intensity of the brushwork. Change the pose and color radically. A frontal, nearly symmetrical, chest-up heraldic portrait of an utterly still adult woman hunter in the center. Shoulders draped in a dark moss-green cloak, hood drawn up, two thin gently forked ivory antlers, long white hair drifting softly upward on both sides, a narrow pointed bird-beast skull mask over the eyes and nose, a small unsmiling mouth in shadow. Jaw lowered in cold serenity. No visible hands. Coming from the left and right edges, four large iron spearheads on cropped dark shafts point straight at her, but each has snapped or been turned aside just an inch OUTSIDE a thin crescent of pale ice-blue protective light on either side of her. The tips can't touch her. Sharp glints at the broken points, a few steel fragments suspended in the air beyond the protective curve. Preserve a dark moat of negative space around the mask, absolutely no weapon crossing her face or body. Think two curved palette knife strokes of moonlight interrupted here and there at the point of contact, leaving an opening at the top and bottom. No literal sphere, bubble, frame, birds or glyphs. Smoky periwinkle and saturated dusk violet behind the dark, almost black cloak. Restrained silver-blue, lavender, bone and muted moss, no gold. A monumental calm silhouette amidst the violence.\nHand-painted physical impasto oils, thick palette-knife ridges and bristly dry paint skipping across coarse ground. Large angular planes, a few emphatic strokes, deep quiet shadow shapes, powerful graphic silhouette and selective hard edges. Very legible at 250 by 190 pixels, with the key action well within the crop. No text, letters, logos, signatures, symbols, UI, frame, typography or collage. No photo, polished CGI, anime, glow bloom or micro-detail.",
+  "saved": "art/cards/untouchable.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "no": "91",
+  "sha256": "82d5566f9b9dc647b2a215fc39070be58b8ae68d3af9c0227977426357a4144c"
+}

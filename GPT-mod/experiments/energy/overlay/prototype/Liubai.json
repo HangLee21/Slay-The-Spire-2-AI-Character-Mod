@@ -1,0 +1,17 @@
+{
+  "id": "Liubai",
+  "name": "留白 · 一条记得上回合的龙",
+  "author": "GPT-MOD",
+  "description": "留白的回能试用版。换气花格挡，换鳞消耗另一张手牌。更新打击与防御的插画。白龙形态沿用 v0.3.3。",
+  "version": "v0.3.4",
+  "has_pck": true,
+  "has_dll": true,
+  "min_game_version": "0.115.0",
+  "dependencies": [
+    {
+      "id": "BaseLib",
+      "min_version": "3.4.10"
+    }
+  ],
+  "affects_gameplay": true
+}

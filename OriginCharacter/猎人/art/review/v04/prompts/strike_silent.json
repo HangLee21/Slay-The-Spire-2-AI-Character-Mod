@@ -1,0 +1,18 @@
+{
+  "id": "STRIKE_SILENT",
+  "name": "打击",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "保留向左下突刺的曲刃，让刀直接刮开一整层朱红油彩。",
+  "alt": "黄铜环首的绿柄匕首斜向左下，银刃两边掀起猩红的厚颜料。",
+  "refs": [
+    "art/cards/neutralize.png",
+    "art/cards/blade_dance.png"
+  ],
+  "prompt": "Use case: style transfer from our approved series to a DIFFERENT illustration. A single full bleed HORIZONTAL 25:19 painted panel, near 1438×1093. No typography, letters, watermark, logo, card, UI, borders or signature. Use the oil paint handling of the references. Real painterly economy on dark underpaint. Loaded square hog-bristle strokes, occasional long stabs of a palette knife, broken scumble, big masses of dark and unpainted shadow. Irregular edges with different pressures. No texture filter, gradients, bloom, polished digital fantasy rendering, ornament or magical particles. A few big shapes that read vividly at 250px wide.\nA different subject. STRIKE. Make a weapon cutting THROUGH PAINT. One unadorned, compact, wide fighting dagger plummeting blade-first towards the low left at speed, from the high right. Dark petrol green wrapped grip, small battered dull-brass guard and open brass pommel ring, the whole silhouette including tip and ring just inside the picture. Highlight the cutting edge in one calligraphic bend of moon-bright, very pale icy blue, the spine and lower facet almost ink-black. The blade has a single shallow serpentine recurve and a very sharp point. Not an ornate sword. Diagonal design like a sharp forward slash /. It cuts a single long dark gash through a great slab of dense vermilion paint. A bank of solid scarlet scrapes up into a thick ridge along the leading edge, pigment snarled where the point breaks out. Let the brush marks fly back to upper right, let two large corners sink to quiet oxblood. Red is dry pigment. Nothing literal in the background. Arresting flat simple shape, tactile paint with a sense of danger. No other objects, no hands, figure, weapons in background, no trails of light or blood. Ignore scales, cloth, anatomy and scenery in references.",
+  "saved": "art/cards/strike_silent.png",
+  "px": [
+    1438,
+    1093
+  ]
+}

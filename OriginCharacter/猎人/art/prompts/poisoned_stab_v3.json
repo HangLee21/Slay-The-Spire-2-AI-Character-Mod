@@ -1,0 +1,24 @@
+{
+  "id": "POISONED_STAB",
+  "name": "带毒刺击",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "参照两次画稿，把护手移到约三分之一的位置，缩短细刃，保留原来的甲缝和毒液。",
+  "alt": "铜环绿柄的匕首斜刺入两片蓝甲的接缝，一道黄绿毒液在右侧弯成尖钩。",
+  "refs": [
+    "art/cards/poisoned_stab_v2.png",
+    "art/cards/poisoned_stab.png"
+  ],
+  "prompt": "Produce one carefully adjusted middle version between these two paintings of a poison stab. Same exact impasto painted palette knife style, same near-black plum negative space with a single muted copper diagonal, same overlapping two ink-blue carapace plates, same brilliant yellow-green curl of airborne poison springing up at the right. Only change the dagger proportions. The first reference blade is far too long and thin, the second is too short and blocky. Interpolate halfway, an exquisitely balanced practical medium-length pointed double bevel dagger. Make the blade about 1.6 times the length of the wrapped grip, medium width base, visibly tapering, a simple hand painted silver cutting edge against dark gunmetal bevel. Show the whole round bronze ring pommel tucked just inside the upper left at x=8% y=9%. Moss green tightly bound grip. Important: the small curved bronze crossguard sits almost exactly one third across and one third down the canvas. Straight aligned blade thrust diagonally down-right from that guard, its point disappears into the armor seam at x=65% y=71% where the poison springs up. A single weapon, unchanged contact point, visually intermediate between the two reference blades. Keep broad angular broken paint strokes and convincing raised paint ridges. Strong clear value shapes readable at 250x190. Landscape 25:19 single full-bleed card illustration, absolutely no text, people, hand, border, numerals, diagrams or other objects.",
+  "prior_prompts": [],
+  "prior_refs": [],
+  "saved": "art/cards/poisoned_stab_v3.png",
+  "px": [
+    1439,
+    1093
+  ],
+  "no": "61",
+  "sha256": "1570767d96aee60c825013d020d867c53b8bc24caaebbe4054c84ecb6d46ab0f",
+  "feedback": "刀又太长了",
+  "previous": "art/cards/poisoned_stab_v2.png"
+}

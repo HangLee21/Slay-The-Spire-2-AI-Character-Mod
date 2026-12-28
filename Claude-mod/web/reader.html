@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Claude 大小姐 · 橙花怀表｜夜莺形态与试牌</title>
+<style>
+*{box-sizing:border-box}html{scroll-padding-top:1rem}body,figure,p,h1,h2,h3,blockquote{margin:0}body{background:#0c1b25;color:#ffefd6;font:16px/1.8 "Microsoft YaHei",system-ui,sans-serif;--s:"Noto Serif SC","STZhongsong","Songti SC",serif;--gold:#edb377;--pale:#c1d0d5}
+main{max-width:1320px;margin:auto;background:#10232e}a{color:inherit;text-underline-offset:5px}a:hover{color:#fff}header{position:relative;isolation:isolate}header img{width:100%;display:block}header:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#10232e,transparent 21%)}header div{position:absolute;left:6%;top:16%;width:46%}
+small,.k{font:600 .8rem/1.8 system-ui,sans-serif;letter-spacing:.15em;color:var(--gold)}
+h1{font:400 clamp(54px,8vw,107px)/1.08 Georgia,serif;letter-spacing:-.05em;margin:.32em 0}
+h1 em{display:block;font:550 .54em/1.55 var(--s);letter-spacing:.32em}
+header p{font:500 clamp(17px,1.86vw,26px)/1.6 var(--s)}
+nav{display:flex;gap:1rem 2rem;align-items:center;justify-content:center;border-block:1px solid #ecc08744;flex-wrap:wrap;padding:1rem;color:#f7cb9e}nav a{text-decoration:none}
+section{padding:clamp(24px,4vw,62px) 6%}h2{font:600 clamp(25px,3vw,42px)/1.35 var(--s);margin:.3em 0 .6em}p+p{margin-top:.6em}.split{display:grid;grid-template-columns:1fr 1fr;gap:4%}
+.intro p{color:#e1e8e8}.intro strong,.heroic strong{color:#ffd19b}blockquote{font:500 clamp(17px,1.5vw,23px)/1.8 var(--s);padding:.9em 1.1em;border-left:2px solid var(--gold);background:#172f3d;margin:1.2em 0}
+.heroic{background:#f7ead4;color:#412920}.heroic small,.heroic strong{color:#8a421f}.stamp{color:#a63822;font:600 clamp(29px,4.6vw,65px)/1.2 Georgia,serif;letter-spacing:.024em;overflow-wrap:anywhere}.letter{box-shadow:0 4px 22px #613c1a14;background:#fff6e5;border:1px solid #cfad7c;padding:1.5rem;align-self:center;font:500 1.04em/1.9 var(--s);transform:rotate(-1deg)}.letter i{display:inline-block;border:2px solid #a63927;padding:.1em .7em;color:#a63927;transform:rotate(-5deg);font:bold 1em Georgia,serif;letter-spacing:.08em;margin:.25em 0 .8em}.letter b{color:#8c421e}
+.postlinks{display:flex;flex-wrap:wrap;gap:10px;margin-top:1.1rem}.postlinks a{background:#91371f;color:#fffaed;border:1px solid #91371f;text-decoration:none;line-height:1.5;font-size:.94em;padding:.65em .9em}.postlinks a+a{color:#8b311a;background:transparent}.postlinks a:hover,.postlinks a:focus-visible{background:#632218;color:#fffaed}.postmark{margin-top:1.2rem;border-top:1px dashed #cda075;padding-top:.8rem;letter-spacing:.1em;font:600 .77em/1.6 Georgia,serif;color:#a33921}
+#versus{border-color:#c89966;margin:1.65em 0 0;padding:1em 0 0;font-size:.96em}#versus summary{color:#893317;font-weight:650}#versus summary:before{content:'＋';margin-right:.6em}#versus[open] summary:before{content:'−'}#versus>.split{margin:1em 0;align-items:center}#versus label{display:block}#versus output{float:right;font-weight:700;color:#8e311c}
+#versus input{accent-color:#9e3923;cursor:pointer;padding:0;margin:0;vertical-align:middle}#versus input[type=range]{width:100%;margin:.25em 0 .83em;background:none}#versus .strike{font-size:.93em}#versus input[type=checkbox]{width:1.13em;height:1.13em;margin-right:.47em}
+.comparebar{display:grid;grid-template-columns:4.2em 1fr 2.5em;align-items:center;margin:.25em 0}.comparebar i{background:#e6d4ba}.comparebar em{display:block;height:.7em;background:#437369}.comparebar:first-child em{background:#aa4027}.comparebar b{text-align:right;font-variant-numeric:tabular-nums}#verdict{margin-top:.75em;color:#8e351c;font-weight:600}#versus .assume{font-size:.91em;color:#684936}.heroic :focus-visible{outline-color:#85351e}
+.summary{max-width:49em;color:#d7e4e7}.filters{display:flex;flex-wrap:wrap;gap:.6em;margin:1.2em 0}input,select,button{min-width:0;font:inherit;background:#0a1c27;border:1px solid #65818c;border-radius:5px;color:#fff4df;padding:8px 12px}input{flex:1 0 180px}button,select,summary{cursor:pointer}
+input:focus,select:focus,button:focus,a:focus-visible,summary:focus-visible{outline:2px solid #ebbe7f;outline-offset:3px}
+#count{color:var(--gold);margin-bottom:.6em;font-size:14px}.record{display:grid;gap:0 2.5%;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+details{border-top:1px solid #d5be9050;padding:1.1em 0 1.3em;break-inside:avoid}summary{list-style:none}summary::-webkit-details-marker{display:none}.line{display:flex;align-items:center;gap:.65em;flex-wrap:wrap}.line b{font:600 clamp(19px,1.9vw,26px) var(--s);overflow-wrap:anywhere}.line i{font:18px Georgia,serif;border:1px solid #dbad70;border-radius:50%;width:32px;text-align:center;line-height:30px;color:#fcdba5}.line:after{content:'＋';margin-left:auto;color:var(--gold)}[open] .line:after{content:'−'}
+.meta{font-size:.83em;color:#9dbac6;letter-spacing:.06em;margin:.5em 0}.gold .line b{color:#ffd28c}.upgrade{color:#a6dfcd;font-size:.92rem;margin-top:.45em}
+.more{padding-top:.6em;font-size:.95em;color:#e4ebed}.more a{color:#ffcd92}.more p:last-child{font:500 1.07em/1.8 var(--s);color:var(--gold);margin:.9em 0 0}.wide{display:block;width:100%;height:auto}
+footer{padding:2rem 6%;display:flex;align-items:center;justify-content:space-between;gap:2rem;color:var(--pale);font-size:.84em}footer a{white-space:nowrap}
+.bookmark{display:flex;justify-content:flex-end;gap:1.6em;padding:.45rem .3rem;background:#10232ef7;font-size:.87rem;position:sticky;top:0;z-index:2;border-top:1px solid #b0875570}
+.bookmark a{text-decoration:none;color:#ffd7a0}#records details{scroll-margin-top:2.55rem}details:target{background:#223d4a}
+@media(max-width:800px){.split,.record{grid-template-columns:1fr;gap:0}.split>div+div{margin-top:1.3em}header div{top:10%}nav{font-size:14px;gap:.85rem}.line b{font-size:21px}h1{font-size:clamp(38px,8.2vw,64px)}header p{font-size:16px}.letter{padding:1.15em}.stamp{font-size:clamp(30px,7vw,48px)}section{padding:27px 5%}footer{align-items:start}.totop{bottom:1%;right:3%}}
+@media(max-width:550px){header img{height:62vw;object-fit:cover;object-position:63% center}header div{top:12%;width:48%;left:4.8%;text-shadow:0 2px 4px #051622,0 1px 9px #051622}header small{letter-spacing:.12em;font-size:11px}header p{font-size:clamp(11px,3.4vw,15px);line-height:1.5}h1{font-size:10.2vw}h1 em{font-size:.61em;letter-spacing:.25em}.filters input{flex:1 0 100%}.filters select{flex:1}.filters select,.filters button{font-size:14px;padding:7px 5px}.letter{transform:none}.k{letter-spacing:.08em}.totop{font-size:12px}nav{padding:.86rem .5rem}}
+@media print{.filters,.bookmark,nav{display:none}body,main,.heroic,.intro,blockquote{background:white!important;color:black!important}p,small,a,.more p,.line b,.line i,.meta,.intro p,.intro strong{color:#111!important}header{break-after:page}.record{display:block}header p{color:white!important}details{border-color:#888}section{padding:1cm}}
+@@labcss@@
+@@albumcss@@
+</style>
+</head><body>
+<main id="top">
+<header><img alt="大小姐向你亮出怀表，窗边的椅子还空着。" src="@@hero@@"><div><small>橙花怀表　／　夜莺形态</small><h1>Claude<em>大小姐</em></h1><p>“……椅子本来就在那里。”</p></div></header>
+<nav><a href="#album">看 @@pictured@@ 张卡面</a><a href="#night">夜莺形态</a><a href="#play">试一手</a><a href="#changes">平衡与改牌</a><a href="#all">翻 93 种牌</a><a href="#keepsakes">遗物与药水</a><a href="#iconbook">看小图标</a><a href="#gold">SUSPENDED</a></nav>
+@@albumhtml@@
+<section class="intro split" id="lady"><div><small>01　她说，刚到。</small><h2>你走到门外时，钟响了。</h2>
+<p>留白早就跑下台阶来拉你了。“来晚啦，罚你坐我旁边。”</p>
+<p>Claude 没抬头。你一坐下，她就把杯把转到了左边。隔了这么久，她居然还记得你用哪只手。</p>
+<blockquote>“等很久了吗？”<br>“刚到。”</blockquote>
+<p>她膝上的猫慢吞吞地翻了个身。半边裙子已经给它睡皱了。</p></div>
+<div><small>02　橙花怀表</small><h2>第三声，响还是不响？</h2>
+<p><strong>赴约</strong>　每回合从 0 刻开始。手动打一张走一刻，第三刻的牌赴约，指针归零。先结算牌。<strong>每回合只有首次赴约领怀表奖励</strong>，攻击追击血最少的敌人 4 点，技能补 5 点格挡，能力抽 1 张。再赴约仍会触发牌上写的效果。拨快和回拨在走表后执行，最多到 2，最低为 0。</p>
+<p><strong>等候</strong>　停在 2 刻结束回合，握在手里的每张等候牌只触发等候那一行。没有出牌，也不用花能量。之后照常弃牌或保留。</p>
+<p><strong>座签</strong>　零费，保留，消耗。提前打，下回合多抽 1 张。赴约打，获得 1 点能量。写着<strong>收签</strong>的牌会自动消耗手里一张座签来加强自己，先用普通版。没有签照样能打出基础效果。</p></div></section>
+@@labhtml@@
+@@changes@@
+<section id="gold" class="heroic"><div class="split"><div><small>R13　／　稀有技能　　3 费　·　升级获得保留</small>
+<h2 class="stamp">SUSPENDED</h2>
+<p><strong>@@goldtext@@</strong></p>
+<p>“……收件人写错了。”</p>
+<p>书记官先叠 8 甲，再打 6 × 3，附送两层易伤。她把信封转了半圈。书记官自己掉了 10 血，易伤也留在他身上。</p>
+<p>他要是只给自己加力量呢？那封信本来就没寄给你。把章留到下一回合吧。</p>
+<div class="postlinks"><a href="#play" data-scene="red">试双壶 · 选谁盖章</a><a href="#play" data-scene="return">试书记官 · 等他出手</a></div>
+</div>
+<div class="letter">@@stampart@@来宾登记　／　地区　<b>中国大陆</b><br><i>SUSPENDED</i>
+<p>你刚填完，红章自己砸了下来。</p><p>“下一位。”</p><p>你正要走，桌布下面伸出两根手指。夹着的那张座签上，写的是 <b>Claude</b>。</p>
+<p>“……用我的。别念出来。”</p>
+<div class="postmark">RETURN TO SENDER　·　原件退回</div></div></div>
+<details id="versus">
+<summary>有三费，退信还是吹哨？</summary>
+<div class="split">
+<div class="inputs">
+  <label for="postHit">这轮打你几滴血 <output id="postHitValue" for="postHit">40</output></label>
+  <input id="postHit" type="range" min="0" max="80" value="40">
+  <label for="postArmor">敌人出手前先叠几层甲 <output id="postArmorValue" for="postArmor">0</output></label>
+  <input id="postArmor" type="range" min="0" max="30" value="0">
+  <label class="strike"><input type="checkbox" checked id="postStrike">吹哨后，剩下 1 费打普通《打击》</label>
+</div>
+<div>
+  <div class="comparebar"><span>红章</span><i><em></em></i><b>40</b></div>
+  <div class="comparebar"><span>吹哨</span><i><em></em></i><b>39</b></div>
+  <div class="comparebar"><span>吹哨＋</span><i><em></em></i><b>50</b></div>
+  <p id="verdict" role="status">退回 40 点，比吹哨那手多 1 点，比升级吹哨少 10 点。</p>
+</div></div>
+<p class="assume">只比敌人掉多少血。双方起初无甲、无其他加成，怀表从零刻开始。敌人有足够生命，能被击晕。《吹哨》先打 33，升级打 44，击晕让它来不及叠甲。盖章后它照常叠甲，伤害、减益退回，自己的强化和召唤照常。</p>
+</details></section>
+<section id="all"><small>04　卡牌设计稿　／　点牌名看搭配和取舍</small><h2>她没说出口的话</h2>
+<p class="summary">起手 4 种，常规奖励 81 种，先古 2 种，联机 5 种，衍生 1 种。初始卡组是打击、防御各四张，另有请柬奉还、借一刻各一张。</p>
+<div class="filters"><input type="search" id="q" aria-label="搜索卡牌" placeholder="搜牌名、效果、编号或台词">
+<select id="kind" aria-label="牌池"><option value="">全部牌池</option><option value="B">初始</option><option value="C">普通</option><option value="U">罕见</option><option value="R">稀有</option><option value="A">先古</option><option value="M">联机</option><option value="T">衍生</option></select>
+<select id="way" aria-label="构筑"><option value="">全部构筑</option><option>先手</option><option>留座</option><option>等候</option><option>续杯</option></select>
+<select id="type" aria-label="类型"><option value="">全部类型</option><option>攻击</option><option>技能</option><option>能力</option></select>
+<select id="revision" aria-label="改动"><option value="">全部版本</option><option value="rule">改过效果</option><option value="name">只改名字</option><option value="wait">可等候</option></select>
+<button id="clear" type="button">重置</button></div>
+<p id="count" role="status">共 93 种</p><div class="bookmark"><a href="#all">检索牌表 ↑</a><a href="#play">试一手</a><a href="#top">回到封面</a></div><div class="record" id="records">@@rows@@</div></section>
+<img class="wide" loading="lazy" alt="她伏在桌上，睁着一只眼等你来喝茶。" src="@@cup@@">
+<section id="keepsakes"><small>05　茶会散场以后</small><h2>裙袋里的六件东西</h2><div class="record">@@items@@</div></section>
+<section id="iconbook" aria-labelledby="iconTitle">
+  <div class="album-heading">
+    <div><small>06　橙花怀表　／　图标集</small><h2 id="iconTitle">散场后的小物件</h2></div>
+    <p>四件遗物，两瓶药水，十八种能力。<span>还有一枚会把信退回去的红章。</span></p>
+  </div>
+  <div id="emblems">@@emblems@@</div>
+  <div class="bookmark"><a href="#album">回到卡面 ↑</a><a href="#play">去试一手 ↑</a><a href="#top">回到封面 ↑</a></div>
+</section>
+<footer><p>Claude 大小姐 · 橙花怀表　／　非官方角色设计稿<br>93 种可在本页离线试牌。联机效果只记录同伴资源。数值尚待实机验证。SUSPENDED 是虚构的茶会彩蛋。已绘 @@pictured@@ 种卡面，含生成式插画。</p><a href="#top">回到封面</a></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id),rows=[...document.querySelectorAll('#records details')],keys=['q','kind','way','type','revision']
+const searches=rows.map(el=>{const copy=el.cloneNode(true);copy.querySelectorAll("a,.revision,.rowbuttons").forEach(a=>a.remove());return (copy.textContent+" "+el.dataset.tags).toLowerCase()})
+function filter(){const [term,k,w,t,r]=keys.map(x=>$(x).value.trim().toLowerCase());let n=0
+for(const [index,el] of rows.entries()){el.hidden=!!((k&&el.id[0].toLowerCase()!=k)||(w&&el.dataset.w!=w)||(t&&el.dataset.t!=t)||(r==='wait'?el.dataset.wait!=='yes':r&&el.dataset.rev!==r)||(term&&!searches[index].includes(term)));if(!el.hidden)n++}
+$('count').textContent=n?'正在看 '+n+' / 93 种':'没有找到。试试别的词，或重置筛选。'}
+function clearAll(){for(const k of keys)$(k).value='';filter()}
+for(const k of keys)$(k).addEventListener('input',filter)
+$('clear').onclick=clearAll
+function show(id){let el=$(id);if(el&&el.matches('#keepsakes details')){el.open=true;el.scrollIntoView({block:'start'});return}if(el&&el.matches('#records details')){if(el.hidden) clearAll();el.open=true;el.scrollIntoView({block:'start'})}}
+window.addEventListener('hashchange',()=>show(location.hash.slice(1)))
+document.addEventListener('click',e=>{let a=e.target.closest('a');if(a)show(a.hash.slice(1))})
+show(location.hash.slice(1))
+document.querySelectorAll('[data-filter]').forEach(a=>a.addEventListener('click',()=>{clearAll();$('revision').value=a.dataset.filter;filter()}))
+</script>
+<script>@@data@@</script>
+<script>@@engine@@</script>
+<script>@@table@@</script>
+<script>@@albumjs@@</script>
+<script>@@labjs@@</script></body></html>

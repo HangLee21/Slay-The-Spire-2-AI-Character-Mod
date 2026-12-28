@@ -1,0 +1,109 @@
+<template id="LIUBAI_TABLE">
+<div class="widget active" id="fork" aria-label="第一手怎么收笔" role="group">
+<div class="kicker">试牌 01　／　选择本轮收笔</div>
+<h3>换一张奖励，再看第二手。</h3>
+<p class="note">第一手都打 14、挡 11。第二手的目标由你定。只给玩家他当时能看到的牌。</p>
+<div class="options" role="group" aria-label="拿一张奖励" data-group="reward"><span>这次拿</span>
+<button value="C10" aria-pressed="true">霜牙</button><button value="C03" aria-pressed="false">抢白</button><button value="C01" aria-pressed="false">追问</button><button value="skip" aria-pressed="false">跳过</button></div>
+<div class="options" role="group" aria-label="第二手的目标" data-group="goal"><span>第二手的目标</span>
+<button value="pressure" aria-pressed="true">无伤打 10</button><button value="tighter" aria-pressed="false">无伤打 11</button>
+<button value="higher" aria-pressed="false">无伤打 13</button><button value="burst" aria-pressed="false">只求打 19</button></div>
+<div id="odds" aria-live="polite" aria-atomic="true"></div>
+<details><summary>允许提前看到五张，结果会差多少？</summary><p class="note" id="peek"></p></details>
+</div>
+</template>
+
+<template id="NIGHTINGALE_TABLE">
+<div class="widget active amber" id="song" role="group" aria-label="最后一费的三种结果">
+<div class="kicker">试牌 02　／　花掉还是留下</div>
+<h3>只敲一张，谁会赢回这一费？</h3>
+<p class="note">形态已开。借一刻、把表拨回去都已结算，夜莺唱过一次。升级只改第二手里选中的那一张。</p>
+<div class="options" role="group" aria-label="火堆只升级一张" data-group="up"><span>升级</span>
+<button value="none" aria-pressed="true">先不敲</button><button value="U15" aria-pressed="false">隔窗听雨</button>
+<button value="C17" aria-pressed="false">再等一会儿</button><button value="B01" aria-pressed="false">打击</button></div>
+<div class="options" role="group" aria-label="发条鸟的状态" data-group="mode"><span>发条鸟</span>
+<button value="standard" aria-pressed="true">36 血打 6</button><button value="lethal" aria-pressed="false">16 血打 6</button><button value="heavy" aria-pressed="false">36 血打 21</button></div>
+<div id="songresult" aria-live="polite" aria-atomic="true"></div>
+<details><summary>怎样读这三行？</summary><p class="note">伤害与格挡都从第二回合开始算。实际手牌包含通常摸到的 5 张，上限 10 张。击杀后不再模拟下一回合。这里只改敌人回合开始时的血量或来袭，最后两种敌情用来做对照。</p></details>
+</div>
+</template>
+
+<template id="ORDER_TABLE">
+<div class="widget active amber" id="seat" role="group" aria-label="三张等候的发牌顺序">
+<div class="kicker">试牌 03　／　同样三张等候</div>
+<h3>让谁排在第三张？</h3>
+<p class="note">点一张牌让它排在最右边，另两张保持相对顺序。夜莺从左唱两张，停手再读三张。这里换的是发牌顺序。</p>
+<div class="options" role="group" aria-label="排在第三张" data-group="last">
+<button value="U15" aria-pressed="false">隔窗听雨</button><button value="C17" aria-pressed="false">再等一会儿</button><button value="U25" aria-pressed="true">把话咽回去</button>
+<button id="swap" type="button" class="lineBtn">交换前两张 ↔</button></div>
+<div aria-live="polite" aria-atomic="true" id="orderresult"></div>
+</div>
+</template>
+
+<template id="AUDITION_TABLE">
+<div class="widget active amber" id="try" role="group" aria-label="四种赴约试唱">
+<div class="kicker">试牌 04　／　试唱的小样</div>
+<h3>哪两张牌会亮？</h3>
+<p class="note">刚出完借一刻，2 刻，2 费，6 格挡。点一张赴约，再点同一张取消。金色牌角标出夜莺会唱的两行。</p>
+<div id="choir" role="group" aria-label="选一张牌试唱">
+<button value="R05" aria-pressed="false"><span>1 费</span><b>把表拨回去</b><small>技能</small><em>无等候</em></button>
+<button value="U15" aria-pressed="false"><span>2 费</span><b>隔窗听雨</b><small>等候 · 打 5</small><em>唱 ①</em></button>
+<button value="C17" aria-pressed="false"><span>1 费</span><b>再等一会儿</b><small>等候 · 抽 2</small><em>唱 ②</em></button>
+<button value="U25" aria-pressed="false"><span>0 费</span><b>把话咽回去</b><small>等候 · 1 费</small><em>未唱</em></button></div>
+<div id="audition" aria-live="polite" aria-atomic="true"></div>
+<p class="note">只演到这一声钟结束。预存的抽牌和能量要等下回合才拿到。这里是手记里的交互小样。</p>
+</div>
+</template>
+<template id="ART_TEST">
+<div class="widget active" id="art" role="group" aria-label="四张卡面盲测">
+<div class="kicker">卡面盲测　／　只看轮廓</div>
+<h3>找出两张防御。</h3>
+<p class="note">先看小图，点两张再揭晓。揭晓后可以放大看细节。</p>
+<div class="blind" id="prints">
+<button value="C1" aria-label="甲，合拢的黑扇斜向右上，金色扇头触到发条鸟" aria-pressed="false"><img src="%%CLOSED%%" loading="lazy" alt=""><span>甲</span></button>
+<button value="D2" aria-label="乙，淡蓝的银翼拱起，一支箭落在翼缘" aria-pressed="false"><img src="%%WING%%" loading="lazy" alt=""><span>乙</span></button>
+<button value="D1" aria-label="丙，系银结的手腕向右伸，拳头敲在石壁" aria-pressed="false"><img src="%%FIST%%" loading="lazy" alt=""><span>丙</span></button>
+<button value="C2" aria-label="丁，金边黑扇张开，银茶匙旁飞起两滴茶" aria-pressed="false"><img src="%%OPEN%%" loading="lazy" alt=""><span>丁</span></button>
+</div>
+<div class="options action"><button id="reveal" disabled>揭晓牌名</button><button id="reshuffle" class="lineBtn">打乱重试</button><button id="enlarge" aria-pressed="false">放大四张</button></div>
+<p id="artmsg" class="note" role="status">已选 0 张。</p>
+</div>
+</template>
+
+<template id="BODY_TEST">
+<div class="diptych">
+<figure><a href="outputs/01a2b030-759f-7ff0-b2a3-fcf665cf1a74/换气试打/打击手部对照.png"><img src="%%HANDS%%" width="800" height="348" alt="左右分别是旧稿和修正后的拳头，右侧的拇指压回弯曲的指节。" loading="lazy"></a><figcaption>看拇指与拳峰。右图的受力点落回关节。</figcaption></figure>
+<figure><a href="outputs/01a2b030-759f-7ff0-b2a3-fcf665cf1a74/银痕初醒版/晨练对照.png"><img src="%%TAIL%%" width="1440" height="910" loading="lazy" alt="左右是晨练改前与改后。右图鞋尖朝右，卷着壶铃的尾巴在身后。"></a><figcaption>看鞋尖。两脚朝向一变，尾巴的位置就读对了。</figcaption></figure>
+</div>
+</template>
+
+<template id="KNOT_ART">
+<figure class="silver"><img src="%%KNOT%%" width="1280" height="720" alt="深色、中等亮度、浅色和战斗场景中，银结的爪、翼以及八种收笔状态。已解开的结带勾，小结预告下一手。" loading="lazy"><figcaption>把同一对结放在深浅不同的场景里。颜色相近时，看尾端的分叉，再看它有没有勾。</figcaption></figure>
+</template>
+
+<template id="HIGHWATER">
+<figure class="film" id="tide">
+<video aria-label="潮生。五张牌的十三秒无声战斗演示" aria-describedby="moment" muted playsinline controls preload="none" poster="%%BOAT%%" src="%%FILM%%">请在工程中打开留白的潮生短片。</video>
+<div class="slices active" role="group" aria-label="停在关键帧">
+<button value="65">白龙形态</button><button value="220">白虹贯日</button><button value="378">倾盆</button><button value="513">溃堤</button><button value="666">长夜将尽</button></div>
+<figcaption id="moment" role="status">潮生 · 13 秒无声演示。点牌名停在关键帧，用播放键继续。木桩与出牌次序仅供离线排练。</figcaption>
+</figure>
+</template>
+
+<template id="WORKPAD">
+<div class="widget active" role="group" id="pad" aria-label="可保存的试牌便笺">
+<div class="kicker">试牌便笺　／　写给下一局</div>
+<h3>给一张犹豫的牌，写两个局面。</h3>
+<div class="ruled">
+<label>角色与牌名<input id="who" autocomplete="off" placeholder="例如　大小姐 · 隔窗听雨"></label>
+<label>我会拿它，因为<input id="take" autocomplete="off" placeholder="手里经常能留到两刻"></label>
+<label>什么时候跳过<input id="pass" autocomplete="off" placeholder="这一幕需要当场收掉敌人"></label>
+<label>只改哪一处，答案就反过来<input id="flip" autocomplete="off" placeholder="让发条鸟的生命从 26 变成 6"></label>
+<label>升级替我解决了什么<input id="forge" autocomplete="off" placeholder="等候响两次，多打 4 点"></label>
+<label>没有专属遗物，还能做什么<input id="outside" autocomplete="off" placeholder="两费打全体 10 点"></label>
+</div>
+<div class="options action"><button id="save" disabled>下载便笺 .txt</button><button id="copy" disabled class="lineBtn">选取全文</button></div>
+<textarea id="excerpt" aria-label="可复制的便笺" readonly hidden rows="7"></textarea>
+<p class="note" role="status" id="padmsg">只在这一页里填写。关闭或刷新前请下载，页面不会上传，也不会改动任何一张牌。</p>
+</div>
+</template>

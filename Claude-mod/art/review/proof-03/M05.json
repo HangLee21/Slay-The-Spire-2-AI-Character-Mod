@@ -1,0 +1,9 @@
+{
+  "id": "M05",
+  "file": "art/review/proof-03/M05.png",
+  "via": "built-in image_gen",
+  "prompt": "Precise localized correction of the supplied original painting. Output one full-bleed landscape card illustration in exactly 25:19 aspect ratio, about 1440 x 1094. Image 1 is the edit target. Preserve the painter's style exactly, the bold directional impasto oil-brush marks, copper-orange light against deep cool shadows, deliberate strokes and crisp small silhouette accents. No borders, lettering, frames, watermarks or UI. Preserve the scene, colors, subject identity, scale, expression, crop and all unstated details as closely as possible. Only retouch the specified hand, keeping a single anatomically correct thumb and four fingers, natural joint bends, finger lengths, gravity and occlusion. Surgically adjust the OUTERMOST foreground pinky of the receiving hand below the candy at lower left. Gently curl that existing pinky a little towards the open palm, just enough to separate it from the finger directly behind it. Retain the ORIGINAL digit count, unchanged. Exactly four fingertips on the right edge of this cupped hand, PLUS ONE distinct thumb extended on the left closer to the wrist. No new fingers or new hand. Keep the other three raised fingers close together with the same proportions and spacing. Check manually that exactly four curved fingers point up and right from the open cupped palm. Preserve everything else including the upper right hand hovering just above it, the twist of the candy wrapper, creamy bow, glowing amber sweet, white knotted cuff and tassel, the tablecloth, the fan, orange embroidery, the gap between hands. Keep all the thick strokes in the attached original painting.",
+  "referenced_image_paths": [
+    "art/cards/M05.png"
+  ]
+}

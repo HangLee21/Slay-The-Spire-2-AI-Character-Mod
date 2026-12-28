@@ -1,0 +1,18 @@
+{
+  "id": "OUTBREAK",
+  "name": "毒性爆发",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "前后两具头盔在同一瞬间冒出毒焰，同一阵风把火舌吹向一处。",
+  "alt": "一近一远两名披青黑斗篷的卫兵垂下头，盔缝中涌出玫紫色的毒焰。",
+  "refs": [
+    "art/ancient/wraith_form.png",
+    "art/cards/strike_silent.png"
+  ],
+  "prompt": "Use case: style-transfer. Make ONE original horizontal landscape illustration in our established small card painting series. Full bleed to all four edges, landscape 25:19, 1438 by 1094. Use the supplied paintings for the quality of the paint and character continuity only. Design for a tiny 250 x 190 viewing size. Large blocky shadows, sharp stylized silhouettes cut from fields of directional brushwork. A real loaded broad flat brush, thick raised palette-knife streaks, dry bristle breaks, scratched negative edges like woodcut, two or three rich colors against almost black. Bold brushstrokes can lose whole contours. Very few small accents, almost unfinished in the shadows. No text, borders, UI, frames, typography, logos, signatures or symbols. No photographic anatomy, 3D, airbrush, photorealism, digital glows, clutter, sparkles, particle effects or smooth generic fantasy art.\nOUTBREAK. In a single instant the sleeping poison blossoms in each enemy. Make one ferocious asymmetrical shape rising up through the picture, like a thistle bursting into flame. Two anonymous hunched sentries in near-black blue-green robes and empty cracked verdigris helmets. The larger bowed upper body rising across the left foreground, a second smaller echo back at the right in shadow. No faces: each helmet like a strange hollow bronze seedpod with three very broad ridges and a black slit. From the seams of the nearest one a short, explosive upward bouquet of jagged WILD ORCHID-PINK and near-white poison vapour, thick cut impasto wedges, the spurts fork and whip like noxious petals, all flung by the same gust. A smaller deep mulberry eruption echoes it further behind. One or two dry sweeping edges in sea-green, the rest swallowed by a ground of near-black dark petrol. Let the black wedge between the two helmets speak. Not flames on a battlefield, it is a sudden simultaneous inward curse flowering out of the helmets; ominous, blown sideways, very graphic. A powerful, simple diagonal lift out of two heavy bowed silhouettes. No literal flowers or plants. No human skin, no hands, no skulls or antlers, no knives, no birds, no blood, injury, body horror, gore, flames, sparks or debris. Ref 1 provides the frantic, half-broken brush energy, ref 2 the sculptural oil cuts. No characters or specific items from the reference paintings.",
+  "saved": "art/cards/outbreak.png",
+  "px": [
+    1437,
+    1095
+  ]
+}

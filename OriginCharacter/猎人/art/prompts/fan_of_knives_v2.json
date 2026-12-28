@@ -1,0 +1,21 @@
+{
+  "id": "FAN_OF_KNIVES",
+  "no": "52",
+  "name": "刀扇",
+  "type": "能力",
+  "tool": "OpenAI image_gen",
+  "feedback": "手部有点奇怪",
+  "brief": "用铜轴将五刃合成一柄折扇，手指只需稳住扇根。",
+  "alt": "黑手套扣住刀扇的铜轴，五片银绿刀刃展开，弧形反光掠过刀面。",
+  "refs": [
+    "art/cards/fan_of_knives.png"
+  ],
+  "prompt": "Use case: precise-object-edit. Revise Image 1 in place. Keep the vibrant existing composition of this 25:19 full bleed horizontal impasto panel. Fix just the hand and the short black stems converging in the lower left corner of the fan. Replace the strange orange block fingers entirely. The five bright knives form one functional folding war fan with a single small aged brass pivot at the base and a dark handle beneath it. In the lower left corner paint the side view of a single elegant, naturally proportioned adult woman's gloved hand gripping that common base. A fitted charcoal-black glove covers the entire hand and fingertips, no exposed skin. Her one thumb, bent, rests visibly across the front of the fan just under the small round brass hinge, the other fingers naturally curl around the base BEHIND the fan, slight sliver of a folded index finger, relaxed and firmly supported. Show the connection to the cropped wrist and one pale linen wrap entering from the lower left. The grip must read at thumbnail size as one graceful shape. Keep the hand small and low. Retain FIVE large leaf-shaped silver and malachite blades in precisely this formation with the continuous broken cream highlight. Keep the hunter, yellow eye, green cowl, white hair and bone antlers untouched. Preserve the original vermilion and plum background strokes. Use the same bold, flat, angular dry brush oil painting with light and dark planes. No individual bare fingers laid along blades, no extra handles, no floating fingers, no marks, borders, type, or logo.",
+  "saved": "art/cards/fan_of_knives_v2.png",
+  "px": [
+    1438,
+    1094
+  ],
+  "previous": "art/cards/fan_of_knives.png",
+  "sha256": "89a5cb06692660c48baa9f4511820d6644d44b40f89ca79bec674ff994ea3003"
+}

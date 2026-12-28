@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>留白 · 五官修画对照</title>
+<link rel="icon" href="画稿/knot.png"><link rel="stylesheet" href="src/style.css">
+</head>
+<body class="portraits">
+<header class="nav shell">
+ <div class="brand"><img alt="" src="画稿/knot.png"><b>留白</b><span>五官修画对照</span></div>
+ <nav><button id="ref">三视图</button><a href="白龙形态试打.html" target="_blank" rel="noopener">白龙试牌桌 ↗</a></nav>
+</header>
+<main class="shell">
+ <div class="spread films"><div id="thumbs"></div><button id="all">全部复核 <b>133</b> ↗</button></div>
+ <div class="spread folio">
+   <div><div class="spread focus-head"><h1 id="title"></h1><span id="tag"></span></div><p id="caption"></p></div>
+   <div class="pic-tools">
+    <button aria-pressed="true" id="focus">看五官</button><button aria-pressed="false" id="whole">看全画</button>
+    <button id="mini" aria-pressed="false">手牌大小</button>
+   </div>
+ </div>
+ <div id="pair">
+  <figure><button id="old" class="picture" title="点图原位切换"><img alt=""></button><figcaption>原稿 <small>v0.3.3</small></figcaption></figure>
+  <figure><button id="new" class="picture" title="点图原位切换"><img alt=""></button><figcaption>修画稿 <small>仅供比较</small></figcaption></figure>
+ </div>
+ <div class="spread footnote"><button id="prior">← 上一幅</button><div><b id="look"></b><span>点图放大并切换新旧　·　方向键翻页</span></div><button id="next">下一幅 →</button></div>
+ <footer><span>5 幅建议调整　·　6 幅细节备选　·　正式卡面未替换</span><a href="逐幅复核.md">复核记录</a><a href="修画记录.json">创作记录</a></footer>
+</main>
+<dialog id="library"><div class="spread dialog-title"><h2>逐幅复核</h2><button aria-label="关闭" class="close">×</button></div>
+<div class="list-tools"><input type="search" id="query" placeholder="按卡名、编号或细节查找" aria-label="搜索画稿"><select id="kind" aria-label="复核结论"><option value="">全部 133 幅</option><option>确定应修</option><option>可斟酌</option><option>保留</option><option value="无脸">无可判面部</option></select></div><div id="libraryList"></div></dialog>
+<dialog id="viewer"><div class="spread dialog-title"><h2 id="zoomTitle"></h2><button aria-label="关闭" class="close">×</button></div>
+<button id="big"><img alt=""></button><div class="spread" id="bar"><button id="zoomPrior">← 上一幅</button><button id="zoomFocus">看五官</button><button id="flip">切换新旧</button><button id="zoomNext">下一幅 →</button></div><p id="review"></p></dialog>
+<script src="src/annotations.js"></script>
+<script src="src/faces.js"></script>
+</body></html>

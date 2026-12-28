@@ -1,0 +1,10 @@
+{
+  "id": "M02-layout",
+  "method": "image_gen",
+  "refs": [
+    "art/review/v032/M02.png",
+    "art/review/v032/M02-step.png"
+  ],
+  "prompt": "Use case: stylized-concept. Edit original fantasy oil painting #1, not its style, using #2 ONLY as the example of the tail shape to borrow. Maintain EXACT canvas 25:19. Keep #1's gold lasso route perfectly complete in front of her whole skirt: a CLOSED LOOP of gold rope from the knot up the right side to the top and around the left. Keep #1's prone adult woman with her entire lower body in the long white draped skirt EXTENDING THROUGH THE RIGHT EDGE as in #1, continued all the way across, no cut off body, do NOT replace any of her legs with the tail. The dress and rope must still be there, the tail is behind the dress and passes behind the gold. Adjust the white scaled tail on the RIGHT: just ONE continuous compact arc. Instead of going off the right edge it should return behind the gold rope, above her skirt, tapering to a tip which curls around the existing knot from above and hangs a little below the knot. Preserve her face, hair, two wings, hands holding onto stone, the tower, moon, broken bridge, the lower-left tiny friend's hood, brushwork, light, and violet palette EXACTLY as in #1. It is essential the gold rope connects to the knot in both directions. No border, no text. Horizontal 25:19.",
+  "saved": "art/review/v032/M02-layout.png"
+}

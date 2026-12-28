@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'">
+<title>深深 · 你那份是三｜DeepSeek 卡牌设计册</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#book" aria-label="深深的牌册首页">
+      <svg viewBox="0 0 58 40" width="48" height="36" aria-hidden="true"><path d="M3 33 Q14 39 28 33 T55 33 M7 26 Q15 30 24 26 C24 19 9 24 5 7 Q22 6 28 17 Q35 5 51 7 C47 24 33 19 33 26 Q43 30 51 26 M27 3 l0 5 M20 2 l2 3 m13-3 -2 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <b>深深</b><span>DeepSeek</span>
+    </a>
+    <nav aria-label="设计册"><a href="#book">牌册</a><a href="#gallery">画廊</a><a href="#play">试牌桌</a><a href="#build">组牌<i id="num"></i></a><a href="#adventure">奇遇</a><a href="#story">人物</a><a href="#notes">规则</a></nav>
+  </div>
+</header>
+<main>
+ <section id="book" class="wrap view">
+  <div class="hero">
+    <button class="paint" data-photo="egg" aria-label="放大选角气氛稿"><img id="egg" src="@EGG@" alt="深深把最后一只煎蛋连碗推给你，手指还勾着碗沿"></button>
+    <div class="lead">
+      <div class="eyebrow">“深深，五的一半是多少？”</div>
+      <h1>你那份是三<span>。</span></h1>
+      <p>“做数学题还看人啊？”<br>“做题不看。分饭看。”</p>
+      <div class="row"><a class="btn prime" href="#play/half">试分一碗饭 <b>↗</b></a><a class="quiet" href="#gallery">翻看原画　→</a><a class="quiet" href="#adventure/E01">敲两下饭盆　→</a></div>
+    </div>
+  </div>
+  <div class="catalog">
+    <div class="index" id="index">
+      <div class="row space"><h2>查牌 <small id="matches" aria-live="polite"></small></h2><button class="link" id="resetFilters">清空筛选</button></div>
+      <div class="filters">
+        <input id="search" type="search" aria-label="搜索" placeholder="搜牌名、编号、关键词或台词">
+        <select id="rarity" aria-label="来源或稀有度"><option value="">全部来源</option><option>常规</option><option>普通</option><option>罕见</option><option>稀有</option><option>初始</option><option>先古</option><option>联机</option><option>衍生</option></select>
+        <select id="route" aria-label="拿牌思路"><option value="">全部路线</option><option>分饭</option><option>补漏</option><option>打捞</option><option>收桌</option><option>通用</option></select>
+        <select id="cost" aria-label="基础费用"><option value="">费用</option><option>0</option><option>1</option><option>2</option><option>3</option><option>X</option></select>
+      </div>
+      <div class="row space line">
+        <div class="types row" id="types"><button data-type="" aria-pressed="true">全部</button><button data-type="攻击">攻击</button><button data-type="技能">技能</button><button data-type="能力">能力</button></div>
+        <label class="check"><input id="halves" type="checkbox">能分饭</label>
+      </div>
+      <div class="list" id="results" aria-label="卡牌索引"></div>
+    </div>
+    <aside id="detail" aria-label="当前牌的设计说明" class="paper"></aside>
+  </div>
+ </section>
+ <section id="gallery" class="wrap view" hidden>
+   <div class="pageHeading"><div class="eyebrow">深深的画簿　/　潮线饭铺</div><h1>“这张可别给姐姐看。”</h1></div>
+   <div class="row space arttools">
+     <div id="galleryTabs" class="row types"></div>
+     <input type="search" placeholder="搜画名、牌名、台词或编号" aria-label="在画廊里找" id="artSearch">
+   </div>
+   <div class="row space gallerysub"><div id="categories" class="row"></div><small id="artCount" aria-live="polite"></small></div>
+   <div class="row" id="artModes">
+    <div class="types row"><button data-do="mode/plain" aria-pressed="true">原画</button><button data-do="mode/face" aria-pressed="false">牌面</button></div>
+    <label class="check" id="upgradeSwitch" hidden><input type="checkbox" id="printPlus">看升级版</label>
+   </div>
+   <div class="wall" id="wall"></div>
+ </section>
+ <section id="adventure" class="wrap view" hidden>
+   <div class="pageHeading row space"><h1>跟着深深走</h1>
+    <div class="row types" id="chapter"><a class="btn" href="#adventure/E01">饭铺奇遇</a><a class="btn" href="#adventure/N01">先古之民</a></div>
+   </div>
+   <div class="row" id="stops"></div><div id="journey"></div>
+ </section>
+ <section id="play" class="wrap view" hidden>
+   <div class="pageHeading row space">
+     <h1>试牌桌</h1>
+     <div class="row tools">
+       <select id="case" aria-label="选择题目和预组"></select>
+       <button id="restart">重开</button>
+       <button id="shuffle">洗牌重开</button>
+       <button id="undo">撤回</button>
+     </div>
+   </div>
+   <div id="table"></div>
+ </section>
+ <section id="build" class="wrap view" hidden>
+   <div class="pageHeading row space">
+     <h1>组一副牌</h1>
+     <div class="row tools">
+      <select id="loadDeck" aria-label="载入预组"></select><button id="load">载入预组</button><button id="clearDeck">清空</button>
+     </div>
+   </div>
+   <div class="buildgrid">
+     <div>
+       <div class="row space"><h2>背包 <small id="size"></small></h2><button class="prime" id="startDeck">带上桌 ↗</button></div>
+       <p id="composition"></p>
+       <details id="gear"><summary>随身遗物与药水 <small id="equipped"></small></summary>
+         <div id="lunchrow" class="row"><label for="lunch">用哪只饭盆</label><select id="lunch" aria-label="起始遗物"><option value="L01">不锈钢饭盆</option><option value="L02">双层饭盒</option><option value="">不带饭盆</option></select></div>
+         <div id="lunchdetail"></div><div id="gearList"></div>
+         <p>每种药水各带一瓶，使用后本场消失。导出的编号只包含卡牌。</p>
+         <div class="row"><button id="bring">带着背包去饭铺 ↗</button><button id="plainGear" class="link">只留饭盆</button></div>
+       </details>
+       <div id="bag"></div>
+       <details><summary>用编号保存或导入</summary>
+         <p>可以复制到本地。空格或换行分隔，编号后加 + 代表升级。前五张先入手，最后一张在堆底。刷新会还原预组。</p>
+         <textarea id="code" rows="4" aria-label="牌组文本"></textarea>
+         <div class="row"><button id="import">读入编号</button><button id="selectCode">选中文本</button></div>
+       </details>
+     </div>
+     <div><h2>添牌</h2><input type="search" aria-label="从全部卡牌添加" id="bagSearch" placeholder="输入编号、名称或效果"><div id="pool" class="list"></div></div>
+   </div>
+ </section>
+ <section id="story" class="wrap view" hidden>
+   <div class="pageHeading"><div class="eyebrow">人物手记　/　DeepSeek</div><h1>人，这把我带你！</h1></div>
+   <article class="narrative">
+     <div class="prose"><p>自己报名字时，她把 DeepSeek 念得字正腔圆。你喊深深，她的鳍耳就抬起来。你喊大傻鱼，她要跟你吵到饭点。</p>
+     <p>今天她把围裙系得特别紧，说从这顿早饭起，大家的事都归她管。背后的蝴蝶结是大小姐帮她打的。留白蹲在旁边，把夹在结里的尾巴一点一点往外抽。</p></div>
+     <div id="breakfast"></div>
+     <div class="prose">
+       <h2>五个煎蛋</h2><p>一人吃了两个。最后一个金灿灿的，边上焦得刚好。</p>
+       <p>“深深，五的一半是多少？”<br>“你那份是三。”<br>“做数学题还看人啊？”<br>“做题不看。分饭看。”</p>
+       <p>她把碗推过来。你接住了，没接动。</p>
+       <p>“深深，松手呀。”<br>“等一下，我在松了。”</p>
+       <p>她真在松。一根指头，一根指头地松。</p>
+       <h2>水车上那位天才</h2><p>嫌洗两只碗麻烦，她忙了一下午，把水车、井绳和半根竹筒拼成了洗碗机。试机那会儿，一整条街的水龙头都拧不出水。</p>
+       <p>“人！我成功啦！”<br>“那两只碗呢？”<br>“你先帮我洗一下，我得下去关总闸！”</p>
+     </div>
+     <button class="wideart" data-photo="door" aria-label="放大门外气氛稿"><img src="@DOOR@" id="door" alt="深深抱着枕头坐在门外，一条不听话的尾巴敲响房门。"></button>
+     <div class="prose">
+       <h2>要是打不过呢？</h2><p>“人，这把我带你！”<br>“万一打不过呢？”<br>“打不过就……哐哐！”</p>
+       <p><a href="#adventure/E01">去饭铺，看看哪两扇窗先打开　→</a></p>
+       <h2>一个人，和一条鱼</h2>
+       <p>你说想一个人待一会儿。她抱着枕头出去，把门轻轻带上。</p>
+       <p>笃，笃。</p><p>“刚才那两下是尾巴敲的。”</p>
+       <p>门外安静了一小会儿。</p>
+       <p>“人，我问一下啊。一个人待着的时候，鱼能进来吗？”</p>
+       <div class="row"><button id="yes">能。</button><button id="wait">再等一会儿。</button></div>
+       <p id="reply" aria-live="polite"></p>
+       <h2>原来她有这么大</h2>
+       <p>她把闸门合拢前能走的捷径算得分毫不差。人过去了，门关了，夹了一截尾巴。她只算了你的身量。你撬开门，顺口说了句“算了，下一段我自己来”。</p>
+       <p>夜里，你被沙沙声吵醒。图纸从桌上铺到了地板，每条路的尽头都有两个小圈。只有一个圈的那些，她全划掉了。</p>
+       <p>“人，你画一下你坐船的时候，脚要伸到哪儿。”</p>
+       <p>天亮，你坐进一条很小的船。等了半天，没等到她上来。你往船底敲了两下。</p>
+       <blockquote>整片海也回了两下。</blockquote>
+       <p>码头的灯一盏盏矮下去。原来你一直坐在她背上。</p>
+       <p>“人，坐稳哦。我要打喷嚏了。”</p>
+       <div class="row"><a class="btn prime" href="#play/whale">试一次蓝鲸形态 ↗</a><a class="quiet" href="#book/R26">看形态的卡面</a></div>
+     </div>
+   </article>
+ </section>
+ <section id="notes" class="wrap view" hidden>
+   <div class="pageHeading"><div class="eyebrow">出牌和取舍　/　离线试算</div><h1>这一费，分不分？</h1></div>
+   <div class="prose notes" id="study"></div>
+ </section>
+</main>
+<footer class="wrap"><span>深深　·　卡牌与旅途画册</span><span>离线纸面演练　/　未接入游戏</span></footer>
+<dialog id="modal"><div id="inside"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script>/*ENGINE*/</script>
+<script>const ARCHIVE=/*DATA*/;</script>
+<script>/*UI*/</script>
+</body>
+</html>

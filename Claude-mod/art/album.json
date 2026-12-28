@@ -1,0 +1,560 @@
+[
+  {
+    "id": "R26",
+    "file": "cards/R26.png",
+    "caption": "翅尖停在唇边。远处的石栏旁，还有一位听众。"
+  },
+  {
+    "id": "R13",
+    "file": "cards/R13.png",
+    "caption": "她提起红章，偷偷别开视线。通知下面压着一张座签。",
+    "label": "正面",
+    "alternative": {
+      "label": "侧脸初稿",
+      "file": "review/tea-02/R13-side.png",
+      "caption": "她抬起下巴，黑羽箭在红章边拐了个弯。"
+    }
+  },
+  {
+    "id": "T01",
+    "file": "cards/T01.png",
+    "caption": "金边座签别在银夹上。白橙花旁，一把蓝椅子还空着。"
+  },
+  {
+    "id": "B01",
+    "file": "cards/B01-fan.png",
+    "caption": "合扇的金头碰上发条鸟的尖喙，方糖飞了起来。",
+    "label": "合扇",
+    "alternative": {
+      "label": "人物旧稿",
+      "file": "cards/B01.png",
+      "caption": "她用合扇敲了一下发条鸟的喙。"
+    }
+  },
+  {
+    "id": "B02",
+    "file": "cards/B02-fan.png",
+    "caption": "茶匙撞上黑扇的金边，两滴茶停在半空。",
+    "label": "开扇",
+    "alternative": {
+      "label": "人物旧稿",
+      "file": "cards/B02.png",
+      "caption": "她躲在扇后弯起眼角。"
+    }
+  },
+  {
+    "id": "B03",
+    "file": "cards/B03.png",
+    "caption": "她退回了红信封，领口却藏着画了小花的一角信纸。"
+  },
+  {
+    "id": "B04",
+    "file": "cards/B04.png",
+    "caption": "两指轻拨表冠，表针的影子先走了一步。"
+  },
+  {
+    "id": "C01",
+    "file": "cards/C01.png",
+    "caption": "她规矩地行着礼，一顶瘪了两道的礼帽还在地上打转。"
+  },
+  {
+    "id": "C08",
+    "file": "cards/C08.png",
+    "caption": "银夹夹起一块方糖。倒扣的糖罐盖里，蜂蜜还黏着一块。"
+  },
+  {
+    "id": "R05",
+    "file": "cards/R05.png",
+    "caption": "手还没接到碎瓷，桌面上已经映出了完整的茶杯。"
+  },
+  {
+    "id": "U15",
+    "file": "cards/U15.png",
+    "caption": "隔着挂满水珠的窗，她闭着眼听雨。"
+  },
+  {
+    "id": "C17",
+    "file": "cards/C17.png",
+    "caption": "她背对你扫着雪，石阶上留下两串脚印。"
+  },
+  {
+    "id": "C04",
+    "file": "cards/C04.png",
+    "caption": "她看着别处，合扇的尖端正好挑开面甲扣。"
+  },
+  {
+    "id": "C05",
+    "file": "cards/C05.png",
+    "caption": "黄铜门环轻响，黑猫从门缝里探出一只琥珀色的眼睛。"
+  },
+  {
+    "id": "C14",
+    "file": "cards/C14.png",
+    "caption": "白色短靴卡在门槛上，门外正下着雪。"
+  },
+  {
+    "id": "C16",
+    "file": "cards/C16.png",
+    "caption": "一只用餐巾叠成的天鹅，喙下夹着小签。"
+  },
+  {
+    "id": "C18",
+    "file": "cards/C18.png",
+    "caption": "她用指尖抚平象牙白袖口的褶，腰间的表针泛着一点光。"
+  },
+  {
+    "id": "U25",
+    "file": "cards/U25.png",
+    "caption": "她望着杯底最后一滴茶，一时忘了要说什么。"
+  },
+  {
+    "id": "C02",
+    "file": "cards/C02.png",
+    "caption": "银托盘横扫长桌，三把餐刀齐齐贴在了盘底。",
+    "batch": 3
+  },
+  {
+    "id": "C03",
+    "file": "cards/C03.png",
+    "caption": "她挑起一角绣花裙边，针眼里的橙线还连着花枝。",
+    "batch": 3
+  },
+  {
+    "id": "C06",
+    "file": "cards/C06.png",
+    "caption": "她在旋梯的最后一级停下，手扶着钟楼的门，回头望向楼下。",
+    "batch": 3
+  },
+  {
+    "id": "C07",
+    "file": "cards/C07.png",
+    "caption": "箭钉进了椅背，蓝绒坐垫上的浅窝还没散。",
+    "batch": 3
+  },
+  {
+    "id": "C09",
+    "file": "cards/C09.png",
+    "caption": "两只壶争着给你添热茶，她悄悄挪走了凉的那杯。",
+    "batch": 3
+  },
+  {
+    "id": "C10",
+    "file": "cards/C10.png",
+    "caption": "她把格纹披肩整个举过你头顶，流苏上还挂着一片雪。",
+    "batch": 3
+  },
+  {
+    "id": "C11",
+    "file": "cards/C11.png",
+    "caption": "连门环都还没松开，她就靠在门边，轻轻补了一句“明早见”。",
+    "batch": 3
+  },
+  {
+    "id": "C12",
+    "file": "cards/C12.png",
+    "caption": "白手套接住了小墨团，袖口沾上一点蓝黑。",
+    "batch": 3
+  },
+  {
+    "id": "C13",
+    "file": "cards/C13.png",
+    "caption": "两张座签的墨迹一模一样。她用笔尖悄悄推开上面那张。",
+    "batch": 3
+  },
+  {
+    "id": "C15",
+    "file": "cards/C15.png",
+    "caption": "金边黑扇横过石阶，雪地里歪歪扭扭的脚印就排成了一条直线。",
+    "batch": 3
+  },
+  {
+    "id": "C19",
+    "file": "cards/C19.png",
+    "caption": "她托着两只碟子停了停，最下头还压着一张小花座签。",
+    "batch": 3
+  },
+  {
+    "id": "C20",
+    "file": "cards/C20.png",
+    "caption": "门廊上，两个影子同时往左一让，又险些撞在一起。",
+    "batch": 3
+  },
+  {
+    "id": "U01",
+    "file": "cards/U01.png",
+    "caption": "雨点打着窗子。她垂下眼，蓝椅子的四条腿都陷进了地砖。",
+    "batch": 3
+  },
+  {
+    "id": "U02",
+    "file": "cards/U02.png",
+    "caption": "黄铜钟摆贴地扫过，三只发条鸟一齐收起了脚。",
+    "batch": 3
+  },
+  {
+    "id": "U03",
+    "file": "cards/U03.png",
+    "caption": "蓝信封才拆开，里面的小金信就展开了纸翅膀。",
+    "batch": 3
+  },
+  {
+    "id": "U04",
+    "file": "cards/U04.png",
+    "caption": "短竹签刚离指尖，就扎中了晃动的红樱桃。",
+    "batch": 3
+  },
+  {
+    "id": "U05",
+    "file": "cards/U05.png",
+    "caption": "铜剪一合，墙上巨狼的影子缩成了小狗。",
+    "batch": 3
+  },
+  {
+    "id": "U06",
+    "file": "cards/U06.png",
+    "caption": "门只开了一掌宽。白手套递回半张座签，焦边还冒着烟。",
+    "batch": 3
+  },
+  {
+    "id": "U07",
+    "file": "cards/U07.png",
+    "caption": "银叉和银匙从蕾丝袖口滑下，正好落进叠好的餐巾袋。",
+    "batch": 3
+  },
+  {
+    "id": "U08",
+    "file": "cards/U08.png",
+    "caption": "白靴悄悄往回缩，舞伴的黑皮鞋上留下了一弯白印。",
+    "batch": 3
+  },
+  {
+    "id": "U09",
+    "file": "cards/U09.png",
+    "caption": "银盘才刚端稳，黄铜小爪和红漆蟹钳就一齐伸向了奶油。",
+    "batch": 3
+  },
+  {
+    "id": "U10",
+    "file": "cards/U10.png",
+    "caption": "椅背上系着端正的橙缎结，风雪绕着缎带打了个弯。",
+    "batch": 3
+  },
+  {
+    "id": "U11",
+    "file": "cards/U11.png",
+    "caption": "她踮起脚尖转到第三圈，蓝白碎瓷也旋成了一道裙摆。",
+    "batch": 3
+  },
+  {
+    "id": "U12",
+    "file": "cards/U12.png",
+    "caption": "茶汤落进杯中，那扇熄了灯的窗又亮了起来。",
+    "batch": 3
+  },
+  {
+    "id": "U13",
+    "file": "cards/U13.png",
+    "caption": "她转过脸望向空荡荡的长廊，只有发红的耳尖还留在灯下。",
+    "batch": 3
+  },
+  {
+    "id": "U14",
+    "file": "cards/U14.png",
+    "caption": "两只手把名单撕向两边，正中留下一行完整的墨迹。",
+    "batch": 3
+  },
+  {
+    "id": "U16",
+    "file": "cards/U16.png",
+    "caption": "门缝里，两双鞋尖隔着门槛相对。那只手一直没敲下去。",
+    "batch": 3
+  },
+  {
+    "id": "U17",
+    "file": "cards/U17.png",
+    "caption": "她欠身说了声“请进”。骑士手里还攥着门把，门却没了。",
+    "batch": 3
+  },
+  {
+    "id": "U18",
+    "file": "cards/U18.png",
+    "caption": "黑漆扇骨折开一道缝，银白的截面透出冷光。",
+    "batch": 3
+  },
+  {
+    "id": "U19",
+    "file": "cards/U19.png",
+    "caption": "门后只露出半幅裙摆，穿堂风把一排帽子全掀了起来。",
+    "batch": 3
+  },
+  {
+    "id": "U20",
+    "file": "cards/U20.png",
+    "caption": "笔尖顿住，墨滴里映出她垂下的眼。",
+    "batch": 3
+  },
+  {
+    "id": "U21",
+    "file": "cards/U21.png",
+    "caption": "合扇轻点空杯，长桌那头的茶壶探出了头。",
+    "batch": 3
+  },
+  {
+    "id": "U22",
+    "file": "cards/U22.png",
+    "caption": "风把桌布掀了起来。她一手压着裙摆，另一手还按着你椅背上的披肩。",
+    "batch": 3
+  },
+  {
+    "id": "U23",
+    "file": "cards/U23.png",
+    "caption": "一排茶杯看着都一样，只有最末那只垫了两层软木。",
+    "batch": 3
+  },
+  {
+    "id": "U24",
+    "file": "cards/U24.png",
+    "caption": "白靴比黑皮鞋快了半步，石廊上的影子却已经并肩。",
+    "batch": 3
+  },
+  {
+    "id": "U26",
+    "file": "cards/U26.png",
+    "caption": "深色大衣下面，两枚黄铜寄存牌轻轻碰到了一起。",
+    "batch": 3
+  },
+  {
+    "id": "U27",
+    "file": "cards/U27.png",
+    "caption": "她把蓝椅子推到窗边，让午后的阳光落在坐垫上。",
+    "batch": 3
+  },
+  {
+    "id": "U28",
+    "file": "cards/U28.png",
+    "caption": "一排窗里只亮着一盏灯。窗台上的茶杯已经盛满了雪。",
+    "batch": 3
+  },
+  {
+    "id": "U29",
+    "file": "cards/U29.png",
+    "caption": "月光在茶里碎开，银匙把它一点点搅圆。",
+    "batch": 3
+  },
+  {
+    "id": "U30",
+    "file": "cards/U30.png",
+    "caption": "她凑到邻座耳边，金边黑扇替两个人挡住了满厅的目光。",
+    "batch": 3
+  },
+  {
+    "id": "U31",
+    "file": "cards/U31.png",
+    "caption": "扇沿遮住了脸，红透的耳尖和衣领上的小金扣还在光里。",
+    "batch": 3
+  },
+  {
+    "id": "U32",
+    "file": "cards/U32.png",
+    "caption": "晨光顺着餐刀亮起来，她把多摆的那一副又往外推了一点。",
+    "batch": 3
+  },
+  {
+    "id": "U33",
+    "file": "cards/U33.png",
+    "caption": "你回头时帘子已落下，只有一绺橙发还在和门廊灯打招呼。",
+    "batch": 3
+  },
+  {
+    "id": "U34",
+    "file": "cards/U34.png",
+    "caption": "纸沿着旧折痕翘起来，四个方块分到了四种颜色的夕阳。",
+    "batch": 3
+  },
+  {
+    "id": "U35",
+    "file": "cards/U35.png",
+    "caption": "她目不斜视，白靴尖已经抵住了花坛的矮墙。",
+    "batch": 3
+  },
+  {
+    "id": "R01",
+    "file": "cards/R01.png",
+    "caption": "塔顶的束带断开了。铜钟向雪城坠去，两圈金色声浪惊起白鸽。",
+    "batch": 3
+  },
+  {
+    "id": "R02",
+    "file": "cards/R02.png",
+    "caption": "她踮起脚，耳朵贴在老座钟的木壳上，等第十三响。",
+    "batch": 3
+  },
+  {
+    "id": "R03",
+    "file": "cards/R03.png",
+    "caption": "她坐在覆雪的石栏上，对着掌心的一颗星，轻轻练习那句挽留。",
+    "batch": 3
+  },
+  {
+    "id": "R04",
+    "file": "cards/R04.png",
+    "caption": "她把沙漏托到你面前。金砂一粒粒向上落，重新积满了那一分钟。",
+    "batch": 3
+  },
+  {
+    "id": "R06",
+    "file": "cards/R06.png",
+    "caption": "听见最后那几声掌声，她拨开红幕，悄悄探出半张脸。",
+    "batch": 3
+  },
+  {
+    "id": "R07",
+    "file": "cards/R07.png",
+    "caption": "她扛着折椅跨上风雪里的断阶，表链和长发一起甩向身后。",
+    "batch": 3
+  },
+  {
+    "id": "R08",
+    "file": "cards/R08.png",
+    "caption": "绿穹顶漏下第一束晨光，发条鸟已经站在钟舌上挺胸报早。",
+    "batch": 3
+  },
+  {
+    "id": "R09",
+    "file": "cards/R09.png",
+    "caption": "座签沿着长桌排到她面前。隔着这么远，一声晚安到了桌子中央就听不清了。",
+    "batch": 3
+  },
+  {
+    "id": "R10",
+    "file": "cards/R10.png",
+    "caption": "三座钟一齐敲响，烛焰都歪向一边。她掌心的橙花怀表纹丝不动。",
+    "batch": 3
+  },
+  {
+    "id": "R11",
+    "file": "cards/R11.png",
+    "caption": "几行深浅不一的橙色脚印挤在门前，蓝地毯已经磨白了一道。",
+    "batch": 3
+  },
+  {
+    "id": "R12",
+    "file": "cards/R12.png",
+    "caption": "入席须知卷在座签上，最后一条已经涂黑了。扇尖还悬着一滴墨。",
+    "batch": 3
+  },
+  {
+    "id": "R14",
+    "file": "cards/R14.png",
+    "caption": "她独自站在烛台前。墙上的两道影子，一把合扇，一把开扇，指尖刚好碰到。",
+    "batch": 3
+  },
+  {
+    "id": "R15",
+    "file": "cards/R15.png",
+    "caption": "折起的座签底下压着两枚金币。隔着结霜的玻璃，她正背对你看雪。",
+    "batch": 3
+  },
+  {
+    "id": "R16",
+    "file": "cards/R16.png",
+    "caption": "门开了一线。她还捏着黄铜把手，门外沾雪的手套正要叩下第三声。",
+    "batch": 3
+  },
+  {
+    "id": "R17",
+    "file": "cards/R17.png",
+    "caption": "两封厚信还敞着口。唯独最薄的那一封，已经封上了橙花印。",
+    "batch": 3
+  },
+  {
+    "id": "R18",
+    "file": "cards/R18.png",
+    "caption": "她用火钳把余炭拨近了些。格子毯后面，黑猫的耳朵竖了起来。",
+    "batch": 3
+  },
+  {
+    "id": "R19",
+    "file": "cards/R19.png",
+    "caption": "她把合扇指向长阶上那一人。幕布下，其余舞伴的脚踝已让橙缎系在了一起。",
+    "batch": 3
+  },
+  {
+    "id": "R20",
+    "file": "cards/R20.png",
+    "caption": "她的指尖掠过深色羊绒，把肩上最后几片雪也拂了去。",
+    "batch": 3
+  },
+  {
+    "id": "R21",
+    "file": "cards/R21.png",
+    "caption": "她一转身，裙侧暗袋里闪过请帖的金边和半枚红封蜡。",
+    "batch": 3
+  },
+  {
+    "id": "R22",
+    "file": "cards/R22.png",
+    "caption": "灯还没灭，长阶上的人已经下来了。她把手伸到离你半步的地方。",
+    "batch": 3
+  },
+  {
+    "id": "R23",
+    "file": "cards/R23.png",
+    "caption": "她说忘了关灯，指间的旧灯芯还冒着烟，脸颊上也沾了一点黑。",
+    "batch": 3
+  },
+  {
+    "id": "R24",
+    "file": "cards/R24.png",
+    "caption": "红幕垂到底了。门外那双手这才轻轻合拢，台沿还留着一朵白花。",
+    "batch": 3
+  },
+  {
+    "id": "R25",
+    "file": "cards/R25.png",
+    "caption": "她抬起脸，手还搭在猫背上。黑猫半睁着一只金眼睛，慢吞吞地伸了个懒腰。",
+    "batch": 3
+  },
+  {
+    "id": "A01",
+    "file": "cards/A01.png",
+    "caption": "两只燕子从日历背面飞到窗前，纸页抖落的雪还堆在桌上。",
+    "batch": 3
+  },
+  {
+    "id": "A02",
+    "file": "cards/A02.png",
+    "caption": "最后一行擦得透了光，白花正浮在墨水里。",
+    "batch": 3
+  },
+  {
+    "id": "M01",
+    "file": "cards/M01.png",
+    "caption": "伞尖往黄斗篷那边偏。她转脸说没下雨，肩头的橙花却挂满水珠。",
+    "batch": 3
+  },
+  {
+    "id": "M02",
+    "file": "cards/M02.png",
+    "caption": "两张座签都没署名。银白尾巴一卷，桌上的黑扇往上抬了抬。",
+    "batch": 3
+  },
+  {
+    "id": "M03",
+    "file": "cards/M03.png",
+    "caption": "她只说了一句“谢谢”。留白替她喊出了声，整条街的窗子都开了。",
+    "batch": 3
+  },
+  {
+    "id": "M04",
+    "file": "cards/M04.png",
+    "caption": "椅背上的白结挨着橙花。漆还在滴，座上落着刚刨下的木花。",
+    "batch": 3
+  },
+  {
+    "id": "M05",
+    "file": "cards/M05.png",
+    "caption": "桌布下，绣着橙花的袖口递出一颗糖。留白已经摊开了手。",
+    "batch": 3
+  }
+]

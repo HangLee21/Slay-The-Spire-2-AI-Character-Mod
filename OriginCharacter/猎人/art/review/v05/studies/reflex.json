@@ -1,0 +1,15 @@
+{
+  "id": "REFLEX",
+  "name": "本能反应",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "猎人本能地仰身后撤，爪尖只截下一小缕白发，与骨面具擦肩而过。",
+  "alt": "三根金色弯爪自左上探下，最前一根和右下方猎人仰起的骨面具几乎碰到，白发朝左飞扬。",
+  "refs": [
+    "art/cards/piercing_wail.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Use case: illustration-story. One new, original, static hand-painted dark fantasy illustration. Entire landscape canvas 25:19 (around 1438 x 1094), full bleed. The supplied paintings are our references ONLY for brushwork and shape language. Invent this entirely new composition.\nREFLEX. A savage near-miss. New pose from scratch. The first painting identifies our masked huntress; the second gives the raw speed and ragged brushwork. An extreme cinematic side-on view, tilted horizon, cropped at the chest. A monster's enormous near-black forepaw lunges from the UPPER LEFT edge with THREE long, sharply hooked, sulfur-yellow talons swept in parallel diagonally downwards. Our huntress on the right has just snapped backwards to the RIGHT, her shoulders low and head thrown sharply BACK, long tapering skull beak pointing diagonally UP LEFT, dodging underneath the swinging claws by a single hair's breadth. Make the tiny sliver of black air between the tip of the nearest talon and her mask the whole point of the picture; NOTHING touches or penetrates her mask. One small severed lock of white hair whips up in their wake. Her white hair streams forward LEFT against the backward fall of her body, showing inertia. Her two slender forked natural antlers swept behind to far right, close-fitting elongated ivory avian beast skull mask low over her brow, nose and eyes with an ink-black empty eye socket, deep forest green hood and sweeping dark cape. The face completely lost to shadow except a tiny wedge of warm wheat tan jaw. No facial features, no smile, no glowing eyes, no open mouth. No arms of hers, no weapons, no birds, no blood. The monster is ONLY a shadowy paw at the edge with its three unmistakable great curved talons, no head. Against a near-black plum ground, a couple of HUGE slashing strokes of violent orchid-purple and violet rushing diagonally behind the claws, ochre yellow claw edges, muted ivory and deep green. Very rough, loose, angry and fast like the second painting, no delicate finish. Push the dynamic arch of her backward recoil, no upright portrait.\nMatch the physical mark-making of the references. Broad loaded flat hog-bristle strokes, torn drybrush edges allowing black underpaint to breathe, scraped thick palette-knife ridges on just the lights. Fierce loose brush economy, massive simple flat silhouettes and negative space, a very few decisive bright marks. Strong read at 250 x 190 pixels. Leave some edges lost to the dark. No tiny details, gold dust, glowing particles, airbrush, graphic outlines, smooth digital shading, 3D or realism. One borderless artwork. Absolutely no text, numerals, signature, markings, symbols, icons, arrows, charts, panels, game interface, decorative framing or corners.",
+  "saved": "art/cards/reflex.png",
+  "px": [1439, 1093]
+}

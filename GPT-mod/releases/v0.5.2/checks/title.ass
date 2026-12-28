@@ -1,0 +1,28 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Top,Microsoft YaHei,28,&H00F2EBEA,&H00000000,&H00141414,&H00000000,-1,0,0,0,100,100,1,0,1,0,0,5,0,0,0,1
+Style: Sub,Microsoft YaHei,24,&H00F9F1ED,&H00000000,&H00141414,&H00000000,0,0,0,0,100,100,1,0,1,0,0,5,0,0,0,1
+Style: Tiny,Microsoft YaHei,19,&H00D3B8AB,&H00000000,&H00141414,&H00000000,0,0,0,0,100,100,1,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:25.50,Top,,0,0,0,,{\pos(320,30)}现版   {\fs22\c&HD7BEB1&}v0.5.1
+Dialogue: 0,0:00:00.00,0:00:25.50,Top,,0,0,0,,{\pos(960,30)\c&HBAE7FF&}试作   {\fs22\c&HBDDCFE&}v0.5.2
+Dialogue: 0,0:00:00.00,0:00:25.50,Tiny,,0,0,0,,{\pos(1180,690)}留白   /   双结
+Dialogue: 0,0:00:00.00,0:00:08.50,Sub,,0,0,0,,{\pos(113,690)\c&HBDDCFE&}原速   1.0×
+Dialogue: 0,0:00:08.50,0:00:25.50,Sub,,0,0,0,,{\pos(113,690)\c&HBDDCFE&}慢放   0.5×
+Dialogue: 0,0:00:00.00,0:00:01.47,Sub,,0,0,0,,{\pos(640,690)}打击     /     探身出掌
+Dialogue: 0,0:00:01.47,0:00:02.70,Sub,,0,0,0,,{\pos(640,690)}防御     /     合翼承力
+Dialogue: 0,0:00:02.70,0:00:05.98,Sub,,0,0,0,,{\pos(640,690)}连续出牌     /     防  防  攻  攻  防  攻
+Dialogue: 0,0:00:05.98,0:00:08.50,Sub,,0,0,0,,{\pos(640,690)}快速切换     /     攻  防  攻  攻  防
+Dialogue: 0,0:00:08.50,0:00:11.44,Sub,,0,0,0,,{\pos(640,690)}打击     /     探身出掌
+Dialogue: 0,0:00:11.44,0:00:13.90,Sub,,0,0,0,,{\pos(640,690)}防御     /     合翼承力
+Dialogue: 0,0:00:13.90,0:00:20.46,Sub,,0,0,0,,{\pos(640,690)}连续出牌     /     防  防  攻  攻  防  攻
+Dialogue: 0,0:00:20.46,0:00:25.50,Sub,,0,0,0,,{\pos(640,690)}快速切换     /     攻  防  攻  攻  防

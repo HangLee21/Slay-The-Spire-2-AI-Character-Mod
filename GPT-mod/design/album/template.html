@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>留白的旅行画册</title>
+<style>
+*{box-sizing:border-box}
+:root{--page:#fbf8f1;--ink:#322039;--dim:#6f5d70;--plum:#654078;--gold:#936643;--line:#d8cbd2;--serif:"Songti SC","Noto Serif SC","STSong","SimSun",serif;--sans:system-ui,"Microsoft YaHei",sans-serif}
+body,h1,h2,p,figure,blockquote{margin:0}
+body{color:var(--ink);font:15px/1.7 var(--sans);background:linear-gradient(136deg,#fbf7ef,#f6eff0 85%,#eee7f0) fixed;min-height:100svh}
+a,button,select{color:inherit;text-decoration:none;cursor:pointer;font:inherit}
+button{background:none;border:0;padding:0;touch-action:manipulation}button:disabled{opacity:.32;cursor:default}a:hover,button:hover:not(:disabled){color:var(--plum)}
+:focus-visible{outline:3px solid #ac79c2;outline-offset:5px}
+a,button{transition:color .18s,box-shadow .18s,background-color .18s}
+.shell{width:min(90%,1450px);margin-inline:auto}
+.bar,.book,.foot,.brand,nav,.chapter,.view,.paging,.back,.dlgbar,.actions,.sections{display:flex;align-items:center}
+.bar{height:clamp(70px,9vh,96px);border-bottom:1px solid var(--line);justify-content:space-between;gap:18px}
+.brand{gap:12px;font:700 18px/1.3 var(--serif);letter-spacing:.11em}
+.brand img{width:32px;height:43px;object-fit:contain}
+.brand span{font-family:var(--sans);font-weight:400;font-size:12px;color:var(--dim);letter-spacing:.08em;margin-left:5px;border-left:1px solid var(--line);padding-left:16px}
+nav{gap:clamp(12px,2vw,38px);font-size:14px;color:var(--dim);white-space:nowrap}
+nav a:hover{text-decoration:underline;text-underline-offset:7px}
+.book{justify-content:space-between;gap:clamp(26px,5vw,86px);min-height:calc(100svh - clamp(70px,9vh,96px) - 88px);padding-block:clamp(21px,4vh,56px)}
+aside{width:27%;flex-shrink:0;max-width:358px;align-self:center}
+.chapter{gap:12px;color:var(--gold);font:600 12px/1.3 var(--sans);letter-spacing:.22em}
+.chapter:before{content:"";width:28px;height:1px;background:#b68a61}
+h1{font-family:var(--serif);font-size:clamp(32px,3.35vw,57px);line-height:1.28;letter-spacing:.045em;margin:.5em 0 .64em;text-wrap:balance}
+.poem{white-space:pre-line;font-family:var(--serif);font-size:clamp(17px,1.5vw,24px);font-weight:600;line-height:1.94;color:#56315d}
+.note{margin:1.7em 0 2em;font-size:clamp(14px,1.05vw,16px);line-height:1.98;color:var(--dim);text-wrap:pretty}
+.go{display:inline-flex;align-items:center;gap:18px;background:#4a2d5b;color:#fff9f3;padding:11px 20px;border-radius:6px;letter-spacing:.04em;font-size:14px;box-shadow:0 5px 12px #44215314;font-weight:600}
+.go i{font-size:1.28em;font-style:normal;line-height:1}
+a.go:hover{background:#633c75;color:white}
+.view{width:68%;min-width:0;justify-content:center;flex-direction:column;gap:11px}
+.plates{width:100%;display:grid;gap:clamp(12px,1.65vw,26px);position:relative;justify-content:center;align-items:center}
+.plates button{display:block;min-width:0;position:relative}
+.plates img{width:100%;display:block;object-fit:contain}
+.plates .name{display:block;font-size:14px;margin-top:7px;line-height:1.45;color:#5c475d;text-align:left}
+.name b{font-size:10px;color:#936643;border-right:1px solid #cdb8b6;margin-right:10px;padding-right:10px;line-height:1;font-family:var(--sans);font-weight:550}
+.plates button:hover .name{color:#69307c}
+.quad,.pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vh,24px) clamp(16px,1.55vw,26px)}
+.quad{max-width:min(100%,calc((74svh - 90px)*1.3158));min-width:min(580px,100%)}
+.quad img,.pair img,.wide .panorama img{box-shadow:0 8px 20px -8px #36234252,0 0 0 1px #4a263419;border-radius:2px}
+.quad img{aspect-ratio:25 / 19}
+.pair{max-width:min(100%,calc(100svh - 40px));min-width:min(525px,100%)}
+.pair img{aspect-ratio:1058/1487}
+.quad button:hover img,.pair button:hover img,.panorama:hover img{box-shadow:0 10px 26px -6px #39264062,0 0 0 2px #fff,0 0 0 3px #967352}
+.wide,.sequence{display:flex;flex-direction:column;gap:16px}
+.panorama{width:100%}
+.panorama img{width:100%;max-height:55svh}
+.plates .strip{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:100%}
+.strip button{padding:4px;border-radius:2px}
+.strip button[aria-pressed=true]{outline:1.5px solid var(--plum)}
+.strip img{width:clamp(72px,8vw,106px);aspect-ratio:2/1;object-fit:cover}
+.sequence .strip{gap:6px;max-width:690px}
+.sequence .strip button{width:calc((100% - 8 * 6px) / 9);background:#eae1eb;border-radius:4px}
+.sequence .strip img{aspect-ratio:1;width:100%;height:auto;object-fit:contain}
+.sequence .panorama img,.hands,.toys{background:radial-gradient(ellipse at 48% 58%,#75658c,#413556 65%,#2b243a);border-radius:3px}
+.sequence .panorama img{height:clamp(220px,calc(80svh - 330px),520px);max-height:none}
+.small{grid-template-columns:repeat(6,minmax(0,1fr));align-content:center;gap:18px 12px;max-width:840px}
+.small img{aspect-ratio:1}
+.small .name,.icons .name,.hands .name,.toys .name{text-align:center;font-size:14px}
+.small button,.icons button{padding:7px 2px;border-radius:12px}
+.small button:hover,.icons button:hover{background:#fffcfccc;box-shadow:0 10px 24px -8px #35214420}
+@media(min-width:1001px){
+ .small[data-chapter=powers]{grid-template-columns:repeat(7,minmax(0,1fr))}
+ .small[data-chapter=powers] button:nth-child(15){grid-column:2}
+}
+.icons{grid-template-columns:repeat(4,minmax(0,1fr));width:100%;align-items:end}
+.icons button:first-child{grid-column:span 2;grid-row:span 3;align-self:center}
+.icons img{max-height:min(48vh,455px);object-position:center bottom}
+.icons button:not(:first-child) img{height:clamp(84px,min(10vw,14.2svh),153px)}
+.hands,.toys{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:30px 12px 0;align-items:end}
+.hands .name,.toys .name{font-size:15px;letter-spacing:.1em;margin:0 0 15px;color:#ede4f8;order:-1}
+.hands button:hover .name,.toys button:hover .name{color:#ffdb9a}
+.hands button,.toys button{display:flex;flex-direction:column;align-items:center}
+.hands img{aspect-ratio:743/2116;max-height:62svh;object-position:center bottom}
+.toys{padding-block:clamp(25px,10vw,118px);gap:0}
+.toys img{aspect-ratio:1}
+.hint{width:100%;font-size:12px;text-align:center;color:#796679;letter-spacing:.025em;margin-top:5px}
+.foot{border-top:1px solid var(--line);justify-content:space-between;padding-block:16px 21px;min-height:80px;gap:16px}
+.paging{gap:12px}.paging>button,.round{width:42px;height:42px;border:1px solid #c5b4c4;border-radius:50%;font-size:23px;display:grid;place-items:center}
+.paging button:not(:disabled):hover{background:#fffaf3;border-color:var(--plum)}
+select{appearance:auto;border:0;background:transparent;padding:5px 6px;color:var(--ink);max-width:220px}
+.sections{gap:6px;justify-content:center;flex:1}
+.sections button{position:relative;width:clamp(13px,2.1vw,33px);height:38px}
+.sections button:before{content:"";display:block;background:#d4c3ce;height:2px}
+.sections button[aria-current]:before{background:#775080;height:4px}
+.sections button:hover:before{background:#ae7c50}
+.back{gap:10px;color:var(--dim);font-size:13px;justify-content:flex-end;min-width:180px}
+#overlay{padding:0;background:#171420f9;color:#f9f3ff;width:100vw;max-width:100vw;height:100svh;max-height:100svh;margin:auto;border:0;overflow:auto}
+#overlay::backdrop{background:#171420}
+#overlay[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+#overlay button,#overlay a{color:inherit}
+#overlay .round{border-color:#ffffff3d}
+#overlay .round:hover{background:#ffffff1a}
+.dlgbar{padding:16px max(20px,4vw);gap:15px;justify-content:space-between}
+.dlgbar h2{font:600 21px/1.4 var(--serif);color:#fff0e6}
+.dlgbar .actions{gap:20px;font-size:14px}
+#large{display:block;min-height:0;min-width:0;width:100%;height:100%;object-fit:contain}
+#caption{max-width:48em;margin:auto;text-align:center;color:#eadff0;line-height:1.6}
+#dims{color:#baa9c9;font-size:13px;white-space:nowrap}
+#original{color:#f4cf9d}
+#overlay a:hover{text-decoration:underline}
+body:has(dialog[open]){overflow:hidden}
+[hidden]{display:none!important}
+@media(min-width:950px) and (max-height:820px){
+ .bar{height:60px}.foot{min-height:60px;padding-block:9px}.book{min-height:calc(100svh - 125px);padding-block:16px}
+ .note{margin:1.1em 0 1.3em}.quad,.pair{min-width:min(480px,100%)}.small{gap:9px;max-width:720px}.small button{padding:0}.small{gap:10px;max-width:min(100%,calc((97svh - 320px)*1.93))}
+ .strip img{max-height:40px}.sequence .strip img{max-height:55px}.sequence .strip button{max-width:62px}
+ .sequence .panorama img{height:clamp(216px,calc(100svh - 399px),383px)}
+ .hands img{max-height:59svh}
+}
+@media(max-width:1000px){
+ .shell{width:92%}.book{gap:31px}aside{width:30%}.note{line-height:1.78}h1{font-size:31px}
+ .small .name{font-size:12px}.small{grid-template-columns:repeat(5,minmax(0,1fr))}
+ .back{min-width:0}.brand span{display:none}.back .help{display:none}.icons img{max-height:39vh}
+}
+@media(max-width:760px){
+ .shell{width:min(91%,585px)}.bar{height:62px}.brand{font-size:15px;letter-spacing:.02em;gap:7px}.brand img{width:26px;height:36px}
+ nav{font-size:13px;gap:17px}nav a:last-child,.sections,.back,.help{display:none}
+ .book{flex-direction:column;align-items:stretch;justify-content:center;gap:20px;padding:24px 0;min-height:0}
+ aside,.view{width:100%;max-width:none}.chapter{font-size:10px}
+ h1{font-size:31px;margin:.22em 0 .34em}
+ .poem{font-size:17px;line-height:1.65;white-space:normal}
+ .note{font-size:14px;line-height:1.7;margin:.65em 0 .9em}
+ .go{padding:6px 13px;font-size:13px}
+ .quad,.pair{gap:12px}.plates .name{font-size:12px;margin-top:5px}
+ .foot{background:#fbf8f1ed;backdrop-filter:blur(12px);position:sticky;bottom:0;padding:9px 0 max(9px,env(safe-area-inset-bottom));min-height:62px}
+ .paging{width:100%;justify-content:space-between}.paging>button{width:38px;height:38px}
+ .small{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 3px}.small button{padding:1px}
+ .icons{gap:11px}.icons button:not(:first-child) img{height:82px}
+ .hands{padding:15px 2px 0}.toys{padding:38px 4px}.hands .name,.toys .name{margin-top:0;margin-bottom:9px}
+ .wide .strip button{width:17%;padding:2px}.strip{width:100%}.wide .strip img{width:100%}
+ .sequence .strip{gap:4px}.sequence .strip button{width:calc((100% - 5 * 4px) / 6);padding:1px}
+ .sequence .panorama img{height:290px}
+ .dlgbar{gap:10px;padding:12px 15px}.dlgbar h2{font-size:17px}.dlgbar .actions{font-size:13px;gap:12px}
+ #dims{display:none}#caption{font-size:13px}
+ #overlay .round{width:37px;height:37px;font-size:20px;flex-shrink:0}
+}
+@media(max-width:500px){nav .port{display:none}}
+@media(max-width:365px){.brand{font-size:14px}.bar{gap:7px}nav{gap:10px;font-size:12px}.name b{display:none}.note{font-size:13px}}
+</style>
+</head>
+<body>
+<header class="shell bar">
+  <a href="留白-初见.html" class="brand" title="回到港口"><img src="art/special/map.png" width="32" height="43" alt="">留白的旅行画册<span>十四处停靠 · v0.3.3</span></a>
+  <nav aria-label="从画册出发"><a class="port" href="留白-初见.html">回到港口</a><a href="留白-卡面集.html">卡面集</a><a href="留白-状态与诅咒.html">状态与诅咒</a><a href="留白-试牌手册.html">试牌手册</a></nav>
+</header>
+<main class="shell book">
+ <aside>
+  <div class="chapter" id="index"></div>
+  <h1 id="title" aria-live="polite"></h1>
+  <blockquote id="line" class="poem"></blockquote>
+  <p id="body" class="note"></p>
+  <a id="go" class="go"><span id="cta"></span><i aria-hidden="true">→</i></a>
+ </aside>
+ <section class="view" aria-label="本页画稿"><div id="plates" class="plates"></div><p class="hint" id="hint">点画面看大图</p></section>
+</main>
+<footer class="shell foot">
+ <div class="paging"><button id="prev" aria-label="上一页">←</button>
+   <select id="chapters" aria-label="画册目录"></select>
+   <button id="next" aria-label="下一页">→</button></div>
+ <div class="sections" aria-label="各页停靠点"></div>
+ <div class="back"><span class="help">← → 翻页　·　</span><a href="留白-卡面集.html">全部 __CARD_COUNT__ 张卡面 ↗</a></div>
+</footer>
+<dialog id="overlay" aria-labelledby="imgTitle">
+ <div class="dlgbar"><h2 id="imgTitle"></h2><span id="dims"></span>
+   <div class="actions"><a id="details">看卡牌</a><a id="original" target="_blank" rel="noopener">原图 ↗</a>
+   <button class="round" id="close" aria-label="关闭大图" autofocus>×</button></div></div>
+ <img id="large" alt="">
+ <div class="dlgbar">
+   <button id="prevImage" class="round" aria-label="上一幅">←</button>
+   <p id="caption"></p><button id="nextImage" class="round" aria-label="下一幅">→</button>
+ </div>
+</dialog>
+<script id="pages" type="application/json">/*ALBUM*/</script>
+<script>
+'use strict';
+const $=s=>document.querySelector(s),pages=JSON.parse($('#pages').textContent);
+const plate=$('#plates'),overlay=$('#overlay'),menu=$('#chapters'),large=$('#large');
+let n=0,j=0,pano=null,swatches=[];
+function num(k){return String(k+1).padStart(2,'0')}
+function button(label,callback){
+ const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',label);b.title=label;b.onclick=callback;return b
+}
+pages.forEach((p,i)=>{
+ const name=num(i)+'　'+p.title;
+ menu.add(new Option(name,String(i)));
+ $('.sections').append(button(name,()=>gotoPage(i)))
+})
+const imageSrc=a=>a.src+'?v='+a.key;
+function imageOf(a){
+ const x=new Image();
+ x.src=imageSrc(a);x.alt=a.name;x.draggable=false;
+ return x
+}
+function zoom(k){
+ j=k;const p=pages[n],list=p.panels,a=list[j];
+ large.alt=a.name;large.src=imageSrc(a);$('#imgTitle').textContent=a.name;
+ $('#original').href=a.src;$('#details').hidden=!a.url;$('#details').href=a.url||'#';
+ $('#dims').textContent=a.w+' × '+a.h;
+ $('#caption').textContent=a.note||p.title+'　'+(j+1)+' / '+list.length;
+ if(!overlay.open)overlay.showModal()
+}
+function card(k,primary=false){
+ const p=pages[n],a=p.panels[k],b=button('放大'+a.name,()=>zoom(k)),label=document.createElement('span');
+ if(primary)b.className='panorama';
+ label.className='name';
+ if(['quad','pair'].includes(p.layout)){const i=document.createElement('b');i.textContent=num(k);label.append(i)}
+ label.append(a.name);b.append(imageOf(a),label);return b
+}
+function showStill(k,focus=false){
+ j=k;
+ const next=card(k,true);
+ if(pano)pano.replaceWith(next);else plate.prepend(next);
+ pano=next;
+ swatches.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===k)));
+ if(focus)swatches[k]?.focus({preventScroll:true})
+}
+function gotoPage(i,update=true){
+ if(i<0||i>=pages.length)return;
+ if(overlay.open)overlay.close();
+ n=i;j=0;pano=null;swatches=[];
+ const p=pages[n];
+ document.title=p.title+' · 留白的旅行画册';
+ if(update&&location.hash!=='#'+p.key)location.hash='#'+p.key;
+ $('#index').textContent=num(n)+' / '+pages.length;
+ for(const k of ['title','body','line','cta'])$('#'+k).textContent=p[k];
+ $('#go').href=p.url;menu.value=String(n);
+ $('#prev').disabled=n===0;$('#next').disabled=n===pages.length-1;
+ Array.from($('.sections').children).forEach((b,k)=>{if(k===n)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
+ plate.replaceChildren();plate.className='plates '+p.layout;plate.dataset.chapter=p.key;
+ const film=['wide','sequence'].includes(p.layout);
+ if(film){
+   const rail=document.createElement('div');rail.className='strip';
+   p.panels.forEach((a,k)=>{
+     const b=button('查看'+a.name,()=>showStill(k));
+     b.append(imageOf(a));swatches.push(b);rail.append(b)
+   });
+   plate.append(rail);showStill(0)
+ }else p.panels.forEach((a,k)=>plate.append(card(k)));
+ $('#hint').textContent=film?'点下方小图切换画面　·　点大图放大':p.key==='powers'?'点徽记查看原画':'点画面看大图';
+ window.scrollTo({top:0,left:0,behavior:'instant'})
+}
+function route(){
+ const i=pages.findIndex(p=>p.key===location.hash.slice(1));
+ const k=i>=0?i:0;
+ if(k!==n||!plate.children.length)gotoPage(k,false)
+}
+function flip(delta){
+ if(overlay.open){
+    const count=pages[n].panels.length;
+    zoom((j+delta+count)%count)
+ } else gotoPage(n+delta)
+}
+menu.onchange=()=>gotoPage(Number(menu.value));
+$('#prev').onclick=()=>flip(-1);$('#next').onclick=()=>flip(1);
+$('#prevImage').onclick=()=>flip(-1);$('#nextImage').onclick=()=>flip(1);
+$('#close').onclick=()=>overlay.close();
+overlay.onclose=()=>{if(pano)showStill(j);large.removeAttribute('src')};
+document.addEventListener('keydown',e=>{
+ if(e.target===menu||e.altKey||e.ctrlKey||e.metaKey||e.isComposing)return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+   e.preventDefault();
+   const d=e.key==='ArrowRight'?1:-1;
+   if(!overlay.open&&swatches.includes(document.activeElement))
+     showStill((j+d+swatches.length)%swatches.length,true);
+   else flip(d)
+ }
+});
+window.addEventListener('hashchange',route);
+route();
+</script>
+</body>
+</html>

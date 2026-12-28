@@ -1,0 +1,157 @@
+    // Export the same live geometry used by the hover tip and the battle HUD.
+    private async Task StillSeals()
+    {
+        Clear();
+        _canvas.Size = new(192,192);
+        foreach (var (seal, name) in new[]{(Seal.Claw,"claw"),(Seal.Wing,"wing"),(Seal.Empty,"rest")})
+        {
+            var r=new KnotRibbon();
+            _set.AddChild(r.Root);
+            r.Root.Show();
+            r.Root.Scale=Vector2.One*3f;
+            r.Root.Position=new Vector2(96,96)-KnotRibbon.MainCenter*3f;
+            r.Present(new KnotReading(seal, Answer.None,Seal.Empty,false,false,false,false,false,0),true,_font);
+            r.Animate(1.2f);
+            await Render();
+            using var icon=_canvas.GetTexture().GetImage();
+            Check(icon.GetSize()==new Vector2I(192,192),"bad icon size");
+            Check(icon.SavePng(Path.Combine(_directory,name+".png"))==Error.Ok,"write "+name);
+            Clear();
+        }
+        // Four small filmstrips drawn directly into a transparent viewport.
+        // Each cell is a fresh knot at a sampled instant of the same answer.
+        const int tile=160;
+        _canvas.Size=new(8*tile,8*tile);
+        foreach (var (seal,answer,tag) in new[]{
+            (Seal.Claw,Answer.Continue,"cc"),(Seal.Wing,Answer.Continue,"ww"),
+            (Seal.Claw,Answer.Change,"cw"),(Seal.Wing,Answer.Change,"wc")})
+        {
+            var a=new KnotReading(seal, Answer.None,Seal.Empty,false,false,false,false,false,0);
+            var b=a with { Resolved=answer,Opened=1 };
+            for(int i=0;i<64;i++)
+            {
+                var r=new KnotRibbon();
+                _set.AddChild(r.Root); r.Root.Show();
+                const float size=2f;
+                r.Root.Scale=Vector2.One*size;
+                r.Root.Position=new Vector2(i%8*tile+tile/2,i/8*tile+tile/2)-KnotRibbon.MainCenter*size;
+                r.Present(a,true,_font); r.Animate(.65f);
+                r.Present(b,true,_font); r.Animate(i/60f);
+            }
+            await Render();
+            using var cells=_canvas.GetTexture().GetImage();
+            Check(cells.SavePng(Path.Combine(_directory,tag+".png"))==Error.Ok,tag);
+            Clear();
+        }
+        _canvas.Size=new(W,H);
+    }
+
+    private async Task PrepareAction(Seal old, bool strike)
+    {
+        var d=new Desk { PickMax=false, ForceAsync=false };
+        d.P.Give<L01>(); d.Deck(8);
+        await d.Start();
+        if(old==Seal.Claw)await d.Play<B01>(); else await d.Play<B02>();
+        await d.Finish();
+        await d.Start();
+        _ready=InkHooks.Reading;
+        Check(_ready.Ready && _ready.Previous==old && _ready.Next==Seal.Empty,"wrong old seal");
+        if(strike)await d.Play<B01>(); else await d.Play<B02>();
+        _opened=InkHooks.Reading;
+        var after=strike?Seal.Claw:Seal.Wing;
+        Check(_opened is {Ready:false, Opened:1} && _opened.Previous==old &&
+              _opened.Resolved==(old==after?Answer.Continue:Answer.Change) &&
+              _opened.Next==after && InkHooks.Cue.Name==(strike?"B01":"B02"),"unmatched answer");
+        await d.Finish();
+        await d.Start();
+        _transferred=InkHooks.Reading;
+        Check(_transferred.Ready && _transferred.Previous==after && _transferred.Next==Seal.Empty,"bad transfer");
+    }
+
+    private async Task Sequence(bool full)
+    {
+        const int fps=60, count=204, action=45, carry=148;
+        var modes = new[] { (Seal.Claw,true),(Seal.Wing,false),(Seal.Claw,false),(Seal.Wing,true) };
+        if (full) Directory.CreateDirectory(Path.Combine(_directory,"motion"));
+        for(int part=0;part<modes.Length;part++)
+        {
+            var (old,strike)=modes[part];
+            await PrepareAction(old,strike);
+            var result=_opened.Resolved;
+            var baseName=old==Seal.Claw?"爪结":"翼结";
+            string move=strike?"打击":"防御";
+            string caption=result==Answer.Change?"转意": "续写";
+            string reward=result==Answer.Change?"抽 1 张牌":strike?"尾击 4 点伤害":"多得 4 点格挡";
+            string ending=strike?"爪结":"翼结";
+            Color accent=old==Seal.Claw?new Color("FFDB9F"):new Color("AAE3D9");
+            var curtain=new Node2D();
+            _set.AddChild(curtain);
+            curtain.Draw+=()=>{
+                // Full-bleed, feathered left vignette. Quiet areas keep the compact silhouette legible.
+                for(int i=0;i<176;++i)curtain.DrawRect(new Rect2(i*4,0,4,720),new Color(.055f,.046f,.111f,.82f*(1-Mathf.SmoothStep(.51f,1,i/175f))));
+                curtain.DrawRect(new Rect2(0,0,W,54),new Color("16132933"));
+                curtain.DrawRect(new Rect2(0,664,W,56),new Color("1613296A"));
+                void Word(float x, float y, string line, int size, Color color)
+                {
+                    var pt=new Vector2(x-Mathf.Round(_font.GetStringSize(line,fontSize:size).X*.5f),y);
+                    curtain.DrawStringOutline(_font,pt,line,fontSize:size,size:4,modulate:new Color("120D2188"));
+                    curtain.DrawString(_font,pt,line,fontSize:size,modulate:color);
+                }
+                Word(308,114,$"{baseName}   ×   {move}",28,accent);
+                Word(309,695,"银  结     /     局  部  放  大",17,new Color("CDC0DC"));
+                Word(891,695,"留  白     /     战  斗  动  作",17,new Color("CDC0DC"));
+                for(int s=-1;s<=1;s+=2)
+                    curtain.DrawLine(new Vector2(308+s*114,104),new Vector2(308+s*180,104),new Color(accent,.65f),1,true);
+            };
+            var shot=new Shot(this,new(882,620),1.48f);
+            const float mag=4.05f;
+            var zoom=new KnotRibbon();
+            _set.AddChild(zoom.Root);
+            zoom.Root.Scale=Vector2.One*mag;
+            zoom.Root.Position=new Vector2(308,336)-new Vector2(59,50)*mag;
+            zoom.Root.Show();
+            zoom.Present(_ready,true,_font);
+            zoom.Animate(.65f);
+            var verse=new Node2D();
+            _set.AddChild(verse);
+            int frame=0;
+            verse.Draw+=()=>{
+                void Word(float y, string line,int size, Color c)
+                {
+                    var pt=new Vector2(308-Mathf.Round(_font.GetStringSize(line,fontSize:size).X*.5f),y);
+                    verse.DrawStringOutline(_font,pt,line,fontSize:size,size:4,modulate:new Color("110E2288"));
+                    verse.DrawString(_font,pt,line,fontSize:size,modulate:c);
+                }
+                string title=frame<action?"待解":frame<carry?caption:"下一回合";
+                string body=frame<action?"上回合留下"+baseName:frame<carry?reward:ending+"待解";
+                Word(554,title,38,new Color("FFF0D9"));
+                Word(599,body,23,accent);
+            };
+            for(frame=0;frame<count;frame++)
+            {
+                if(frame==action)
+                {
+                    var cue=InkHooks.Cue;
+                    shot.Joint.Call("cue_card",cue.Name,cue.Opened,cue.Answer,cue.Upgraded);
+                    shot.Ribbon.Present(_opened,true,_font);
+                    shot.BeginClip(strike?"Attack":"Guard");
+                    zoom.Present(_opened,true,_font);
+                    verse.QueueRedraw();
+                }
+                if(frame==carry)
+                {
+                    shot.NextTurn(); zoom.Present(_transferred,true,_font);
+                    verse.QueueRedraw();
+                }
+                Check(shot.Ribbon.Root.Visible && !shot.Ribbon.Tip.Visible,"HUD unexpectedly hidden");
+                if(full) await Save($"motion/{part*count+frame:0000}.png",first:frame==0);
+                else if(frame==0||frame==68||frame==118||frame==161||frame==198)
+                    await Save($"scene{part}-{frame}.png");
+                shot.Step(1d/fps);
+                zoom.Animate(1f/fps);
+            }
+            Clear();
+            GD.Print($"KNOT_CLIP {old} {move} {result} {ending} {count} frames at {fps} fps");
+        }
+    }
+

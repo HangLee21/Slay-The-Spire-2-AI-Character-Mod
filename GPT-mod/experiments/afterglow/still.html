@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101523">
+<link rel="icon" href="data:,">
+<title>留白 · 同帧对照</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;background:radial-gradient(ellipse at 20% 0,#292d40,transparent 65%),#101523;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif;color:#e6e9f1;--warm:#f6d6a2;--cool:#b8e4e6;--line:#41495f}
+main{width:min(94%,1280px,max(704px,calc((100svh - 260px)*2.12)));margin:auto;padding:22px 0}
+h1,h2,p,figure{margin:0}
+header,nav,.row,.tabs,footer{display:flex;align-items:center;gap:15px}nav{flex-wrap:wrap;gap:7px 16px}
+header,.row,footer{justify-content:space-between}
+h1,h2{font:600 30px/1.35 STKaiti,KaiTi,STSong,SimSun,serif;letter-spacing:.09em}
+h1{white-space:nowrap}h1 span{font-size:16px;font-weight:400;letter-spacing:.13em;padding:0 13px;border-left:1px solid var(--line);margin-left:13px;color:#d7deeb}
+a{color:var(--warm);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:5px}
+figure{position:relative;border-radius:13px;isolation:isolate;aspect-ratio:1280/603;overflow:hidden;background:#1a2436;box-shadow:0 10px 26px #070a1759,0 0 0 1px #ffffff27;cursor:ew-resize;touch-action:pan-y;user-select:none;--edge:46%}
+figure img{position:absolute;display:block;top:0;left:0;width:100%;height:auto;pointer-events:none}
+#before{clip-path:inset(0 calc(100% - var(--edge)) 0 0)}
+#rule{position:absolute;inset:0 auto 0 var(--edge);width:2px;transform:translateX(-1px);background:#fff8e4;box-shadow:0 0 12px #322c44;pointer-events:none}
+#rule svg{width:40px;position:absolute;left:-19px;top:calc(50% - 20px);filter:drop-shadow(0 3px 4px #17203988)}
+input,button{cursor:pointer;font:inherit}
+button{display:block;color:#bcc8da;border:1px solid #444f65;background:#151c2c;border-radius:8px;padding:7px 15px;white-space:nowrap}
+button:hover{background:#303950;color:white}
+:focus-visible,figure:focus-within{outline:2px solid var(--cool);outline-offset:4px}
+input{position:absolute;width:100%;height:100%;margin:0;inset:0;cursor:ew-resize;opacity:0}
+.tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:19px 0 11px}
+.tabs button{border-width:0 0 2px 0;background:transparent;border-radius:0;font-size:16px;padding:7px 5px;letter-spacing:.07em}
+.tabs [aria-pressed=true],.tabs button:hover{color:var(--warm);background:linear-gradient(transparent,#f6d6a20d);border-color:var(--warm)}
+.row{margin:14px 0 12px}
+.row button:first-child{color:var(--cool)}
+.row button:last-child{color:var(--warm)}
+.row button[aria-pressed=true]{border-color:currentColor}
+#note{font-size:16px;text-align:center}
+footer{padding-top:12px;margin-top:10px;border-top:1px solid var(--line);color:#b9c5d7;font-size:13px}
+output{margin-left:5px;font-variant-numeric:tabular-nums}
+@media(max-width:705px){header,footer{flex-wrap:wrap;gap:6px}h1{font-size:25px}h1 span{font-size:14px}nav a{font-size:14px}.tabs{gap:3px}.tabs button{font-size:14px;letter-spacing:0;padding:8px 0}.row{flex-wrap:wrap;gap:10px}.row button{font-size:14px;padding:6px 11px}#note{order:3;font-size:15px;text-align:left;width:100%}#rule svg{width:32px;left:-15px;top:calc(50% - 16px)}}
+@media(max-width:370px){.tabs button{font-size:12px}.row button{padding:6px}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>照影<span>同一瞬间</span></h1><nav><a href="照影对照.html">同步慢放 ↗</a><a href="留白-照影.mp4">看 25 秒演出 ↗</a></nav></header>
+<div class="tabs" aria-label="选择画面"></div>
+<figure>
+<img id="after" alt="照影，新版">
+<img id="before" alt="月落，上一版">
+<div id="rule"><svg viewBox="0 0 40 40" fill="none" stroke="#fff9e3" stroke-width="1.6"><circle cx="20" cy="20" r="18.5" fill="#1a2238df"/><path d="M16 14L10 20L16 26 M24 14L30 20L24 26" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<input type="range" aria-label="左右拖动查看两版同一帧" min="0" max="1000" value="460">
+</figure>
+<div class="row"><button id="old">月落 · 0.3.8</button><p id="note"></p><button id="fresh">照影 · 0.3.9</button></div>
+<footer><span>拖动画面看分界，点版本名看全图，再点一次回到对照。</span><span>Godot 离线录制　·　<output></output></span></footer>
+</main>
+<script>
+"use strict";
+const pairs=___SLIDES___;
+const one=s=>document.querySelector(s);
+const bar=one("input"), line=one("figure"), icons=one(".tabs"), left=one("#old"),right=one("#fresh");
+let x=460;
+function move(n){
+ x=Math.max(0,Math.min(1000,n));bar.value=x;
+ line.style.setProperty("--edge",x/10+"%");
+ one("#rule").hidden=x===0||x===1000;
+ left.setAttribute("aria-pressed",x===1000);right.setAttribute("aria-pressed",x===0);
+ bar.setAttribute("aria-valuetext","月落占 "+(x/10).toFixed(1)+"%，照影占 "+((1000-x)/10).toFixed(1)+"%");
+}
+function shot(i){
+ const [frame,title,note,pos,before,after]=pairs[i];
+ for(const b of icons.children)b.setAttribute("aria-pressed",Number(b.dataset.n)===i);
+ one("#before").src=before;one("#after").src=after;
+ one("#note").textContent=note;
+ one("output").value=(frame/60).toFixed(2)+" 秒";
+ move(pos);
+}
+pairs.forEach((p,i)=>{const b=document.createElement("button");b.textContent=p[1];b.dataset.n=i;b.onclick=()=>shot(i);icons.append(b)});
+bar.oninput=()=>move(+bar.value);
+left.onclick=()=>move(x===1000?500:1000);right.onclick=()=>move(x===0?500:0);
+shot(0);
+</script>
+</body>
+</html>

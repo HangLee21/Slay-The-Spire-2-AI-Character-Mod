@@ -1,0 +1,24 @@
+{
+  "id": "MALAISE",
+  "name": "萎靡",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "甲虫已经翻不过身，猎人伸出两个指头，轻轻抽走它的最后一点力气。",
+  "alt": "金褐色锹甲仰躺着，六足蜷起，一缕银蓝色细丝飘向猎人的指尖。",
+  "refs": [
+    "art/review/v05/studies/malaise.png"
+  ],
+  "prompt": "Use case: precise-object-edit. One small anatomy correction in this completed oil painting. In the lower half the hand-painted golden beetle lying on its back has only FOUR curled black jointed legs visible, with a big empty gap between the two pairs. Please insert exactly TWO missing middle insect legs in that empty gap, above the middle of the abdomen approximately at horizontal 39% of the picture, just to the LEFT of the blue wisp. One foreshortened and one a little longer. The same delicate hook-shaped ends, segmented, two articulations, just a few bristly black-brown strokes with tiny touches of ochre at the joints. One pair to join the other two pairs, for a visible total of SIX legs on this beetle. Leave all four existing legs, the two long curved mandibles on its head, its exact rotund golden shell, the floor, empty dark burgundy ground, hazy thread of silver-blue breath and dark gloved fingers exactly as they currently are. Keep this detail very restrained. No human anatomy changes and no other new elements. Retain all of the original imploring stillness, simple shapes and striking impasto brush marks. Keep this exact horizontal framing without text or graphic markings or border.",
+  "prior_prompts": [
+    "Use case: style-transfer. Make ONE original horizontal landscape illustration in our established small card painting series. Full bleed to all four edges, landscape 25:19, 1438 by 1094. Use the supplied paintings for the quality of the paint and character continuity only. Design for a tiny 250 x 190 viewing size. Large blocky shadows, sharp stylized silhouettes cut from fields of directional brushwork. A real loaded broad flat brush, thick raised palette-knife streaks, dry bristle breaks, scratched negative edges like woodcut, two or three rich colors against almost black. Bold brushstrokes can lose whole contours. Very few small accents, almost unfinished in the shadows. No text, borders, UI, frames, typography, logos, signatures or symbols. No photographic anatomy, 3D, airbrush, photorealism, digital glows, clutter, sparkles, particle effects or smooth generic fantasy art.\nMALAISE, the draining of strength. A pitifully small gesture. Close view from the side, almost at floor level. One once-mighty ochre and olive stag beetle lies HELPLESS ON ITS BACK in the lower middle of a field of bruised deep wine-purple shadow. One heavy rounded polished brass shell against the ground, head and two blunt pincer horns to the right, small dark segmented belly turned up, six jointed legs, paired and curled weakly into the air. Restrained thick ochre brush marks, only one notch of old gold on the shield. It is stylized and talismanic, not a zoological plate. Above and to LEFT only the end of the huntress's linen-wrapped wrist and ONE dark fingerless glove emerging from darkness. Two tiny honey-tan fingertips of the thumb and index loosely PINCH the last thread of the creature's strength. Rest of the fingers folded into shadow. One PALE ICE-BLUE ribbon the shape of the beetle's breath unwinds from between those curled legs, stretched at the middle like a single taut wisp, rises into the pinch and breaks just beneath the fingertips. As if taking the wind out of a toy. Two small, separated, almost touching shapes. Big empty purple-black pause around the frail blue thread, a little cool ultramarine pool of light under the heavy beetle. Absolutely still. Few rich tactile marks. No floating objects, poison, blood, weapons, swoosh, stars, brilliant rays, multiple hands, wind, flames, scenery, or faces. Reference 1 for chunky insect silhouette only, ref 2 for light and weight of paint, not color or objects. Nothing else."
+  ],
+  "prior_refs": [
+    "art/cards/noxious_fumes.png",
+    "art/cards/mirage.png"
+  ],
+  "saved": "art/cards/malaise.png",
+  "px": [
+    1486,
+    1058
+  ]
+}

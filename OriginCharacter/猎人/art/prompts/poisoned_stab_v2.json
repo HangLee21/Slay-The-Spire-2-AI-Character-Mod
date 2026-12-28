@@ -1,0 +1,21 @@
+{
+  "id": "POISONED_STAB",
+  "no": "61",
+  "name": "带毒刺击",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "feedback": "刀有点短了",
+  "brief": "护手移向左上，拉长从握柄到甲壳之间的银色刀刃。",
+  "alt": "细长刀尖刺入深蓝甲壳的缝隙，黄绿色毒液向上飞溅，青绿缠柄斜出画外。",
+  "refs": [
+    "art/cards/poisoned_stab.png"
+  ],
+  "prompt": "Use case: precise-object-edit. Input Image 1 is our finished oil painting to revise in place. Output one full bleed horizontal 25:19 illustration, same aspect ratio. Make one decisive proportional correction: give this dagger a MUCH LONGER, slender, wicked steel blade. The exposed blade between bronze guard and impact must visibly span at least twice (ideally 2.6 times) the grip length, not the current stub. Reposition the small bronze crossguard toward the TOP LEFT, about a quarter of the way along the diagonal of the composition. The forest green wrapped handle is short in frame with its pommel meeting or going out of the upper-left corner. The long, straight central ridge, silver bevel and dark flat of steel now run continuously through the center down to the poison at the junction between the two midnight-blue armour plates near the lower right at around 70% across and 73% down. Preserve the graceful bright chartreuse splash and three flecks of venom, plum ground with one rust-orange swipe, the scales and the same unblended broad impasto with short peaked paint ridges. Minimal graphic angular shapes, elegant silhouette, same light and palette. No hand, no second blade, no ornamental etching, no new objects, no typography, watermark or border.",
+  "saved": "art/cards/poisoned_stab_v2.png",
+  "px": [
+    1439,
+    1093
+  ],
+  "previous": "art/cards/poisoned_stab.png",
+  "sha256": "a36de148968f3cc60024ab494fb497504c22b57a6339a92db0d5b256d7550a0a"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "FOOTWORK",
+  "name": "灵动步法",
+  "type": "能力",
+  "tool": "OpenAI image_gen",
+  "brief": "保留原图绑腿的低视角，改用靴尖拨开的两道涟漪表现轻巧换步。",
+  "refs": [
+    "art/cards/survivor.png",
+    "art/cards/blade_dance.png"
+  ],
+  "prompt": "Paint an original standalone landscape oil illustration in the same hand as these two paintings. Match their aspect ratio 25:19 horizontal, about 1438 x 1093, full bleed. Image 1 is a reference for linen, simplicity and the actual thickness of paint. Image 2 gives the huntress's costume. Invent a new composition and subject crop.\n\nFootwork. The very lightest pivot on water. Look slightly down, a close crop showing ONLY the two lower shins and feet of one agile huntress. A strongly lit ivory linen-wrapped shin sweeps diagonally in from the top right, ending in a slim, soft soot-brown leather boot with a low flexible sole. The ball of the boot barely kisses a plane of intense lapis blue water a little left of lower center, toe pointing down and left, heel high. Two sweeping broken, flattened ellipses of thick pale aquamarine paint widen from that tiny contact. Her other foot, smaller and subdued in blue shadow, is already lifting and crossing behind at the upper left. A short loose end of linen flicks away from the bright ankle. All is balance and agility. The water is an almost abstract deep cobalt and ultramarine field with just those rings and one dark bent reflection, no horizon. Leave ample open blue around the point of contact. No waves, large splash or scenery. No person above the knees, no hands, no weapon.\n\nA few boldly grouped shapes easily readable at thumbnail size. Rough-edged opaque oil pigments dragged with a wide flat bristle brush, carved palette knife highlights and dry skips of dark ground. Strong directional strokes define anatomy and wrapping. Limit highlights to the linen and rings. No graphic outlines, glow, speckles, text, signature, borders, interface, or typography.",
+  "saved": "art/cards/footwork.png",
+  "alt": "缠着旧亚麻布的靴尖轻点蓝色水面，两圈浅青涟漪掠过倒影，另一只脚已经抬起。",
+  "px": [
+    1438,
+    1093
+  ]
+}

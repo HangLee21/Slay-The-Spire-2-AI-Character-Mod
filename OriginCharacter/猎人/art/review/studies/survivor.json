@@ -1,0 +1,17 @@
+{
+  "id": "SURVIVOR",
+  "name": "生存者",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "前臂从画面下方直上，握紧的拳头在中央。保留蓝底和从腕后裂开的青光。",
+  "refs": [
+    "本机游戏内 survivor 卡图（构图与色块参考，未收录原图）",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "One landscape 25:19 full-bleed oil illustration, no text, signature, UI, margin, logos, border or card frame. A painting that reads instantly when only 100 pixels wide.\nRef 1 is the subject, big shapes and placement guide. Re-illustrate it from blank ground. Ref 2 is strictly a sample of our paint handling, the physicality of heavy oils on a dark panel. Don't borrow its scene, figure, props or green palette.\nSURVIVOR. A short, stubborn upward gesture. Exactly ONE mortal human fist held up high, VERTICAL and central. It has to feel like resistance, not a punch aimed at the audience. Use the convincing compact geometry of a real clenched fist in three-quarter palm view: four fingers curled tightly INTO the palm, the thumb folds across them from screen LEFT. The bundled fingers turn away from us a little. The forearm emerges straight out of the lower edge at center; a section of dark warm umber-brown skin is exposed BELOW the wrist bindings. The uppermost knuckles sit a tenth of the way from the top of the picture. Fist occupies approximately the central 40 percent of picture width. Give it weight.\nTreat the buff-grey shapes of the hand in ref 1 as the hunter's very worn, overlapping linen combat hand wraps. A few large, taut, bone-ivory cloth planes around the thumb, clenched fingers and wrist, with soiled edges and one short frayed end. Deep brown creases, blue-black occlusion at the palm, slab of cool white paint across the high knuckles, a sliver of warm brown at the thumb. Solid, convincing anatomy, let fingers overlap naturally. Avoid a robot gauntlet, rock, sculpture, jewelry, metal plate, blood or decoration. No second arm, no head, no figure, no skull.\nThe entire setting is the flat depth of a cobalt storm. A DEEP PRUSSIAN BLUE upper field to a more open cerulean below. Behind the wrist a broken arc of cool turquoise light cracks outward into FOUR OR FIVE angular, thick, jagged mint strokes extending beyond the edges, irregular, some fast and broken, with a little light grazing the contour of the fist. Do not draw a geometric emblem or a glowing outline. Make those rifts of light with large, physical, unsmoothed smears of PALE AQUAMARINE OIL PAINT, dragged all the way to the edges. Keep almost all distracting detail out of those blue shadows. Bold as a woodcut in value, lusciously painted in color. A small defiant painting, economical and unsentimental.\nNo digital contour or general texture filter. Build the image with a few large dark shapes and opaque planes of pigment. Thick ridges where a loaded flat brush lifts. Let dry bristles leave broken edges. Work into wet paint with a knife in just a few places; let an edge disappear. Quiet areas matter. Resist the temptation to finish everything. No airbrush, cel shading, 3D, sparks, particles, decorative patterns or fantasy backdrop.",
+  "saved": "art/review/studies/survivor.png",
+  "px": [
+    1438,
+    1093
+  ]
+}

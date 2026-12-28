@@ -1,0 +1,306 @@
+{
+  "series": "静默猎手",
+  "round": 2,
+  "tool": "OpenAI image_gen",
+  "records": [
+    {
+      "id": "CLOAK_AND_DAGGER",
+      "no": "08",
+      "name": "斗篷与匕首",
+      "type": "技能",
+      "tool": "OpenAI image_gen",
+      "feedback": "感觉手有一点点奇怪",
+      "brief": "把缠布停在腕口，让拇指和四指从两侧扣住刀柄。",
+      "alt": "深棕皮手套从绿斗篷下探出，拇指抵在护手旁，刀锋横过暗紫色的阴影。",
+      "refs": [
+        "art/cards/cloak_and_dagger.png"
+      ],
+      "prompt": "Use case: precise-object-edit. One local correction to my full bleed horizontal 1438x1093 painted illustration in Image 1. Preserve the beautiful sweeping sage green folds, knife edge, bronze guard, violet-black gap, cropping and the bold thick flat brushwork exactly. Correct ONLY the awkward mitten-like hand at lower left: paint a believable slender adult woman's hand firmly holding the handle in a normal saber grip, side view. Her linen-wrapped wrist comes straight from under the cloak on the left. A glimpse of the dark handle butt at the little-finger side to the left, knuckles staggered in a gentle arc, four fingers actually curling around and disappearing behind the horizontal handle, one distinct bent thumb crossing down diagonally over the side of the index finger just by the bronze guard. No straight fingers hanging down, no visible row of fingertips or stumps. Leave the clean ivory linen strips on the wrist only. Use a single fitted dark umber leather glove with warm tawny planes of light; very few broad, dry angular strokes on the glove. Keep this shadowed area subdued. Don't add detail elsewhere. Only one hand, anatomically connected and elegant. Blade pointing right, glint brighter than the hand. This is a tight painterly icon, no photoreal skin, no bevels, no border or lettering, no signature.",
+      "saved": "art/cards/cloak_and_dagger_v2.png",
+      "px": [
+        1438,
+        1093
+      ],
+      "previous": "art/cards/cloak_and_dagger.png",
+      "sha256": "74ae0ae6f1c4d513ddbad347d3d7c291cbb9fc376087f65a8206daba4b0009a4"
+    },
+    {
+      "id": "SUPPRESS",
+      "no": "10",
+      "name": "压制",
+      "type": "攻击",
+      "tool": "OpenAI image_gen",
+      "feedback": "不够凶狠 还没有原版好",
+      "brief": "拉近草怪和骨面的距离，收紧拳头，把整幅画的力量压到一处。",
+      "alt": "猎人俯身一拳压住草怪，骨面下的黄眼斜挑，金色草屑从指节两旁迸开。",
+      "refs": [
+        "art/ancient/wraith_form.png",
+        "art/ancient/suppress.png"
+      ],
+      "prompt": "Use case: style-transfer. One new full bleed VERTICAL 606:852 impasto painted panel (about 1058x1487). A savage original interpretation of 'Suppress'. Image 1 is our approved benchmark for force, charcoal blacks, angular thick gestural paint, and stylized skull. Image 2 is the OLD timid pose to replace; use ONLY to identify the small straw creature and green hood. Discard its human face, inert horizontal arm and dangling-toy pose.\nDesign an explosive close shot from BELOW the beaten creature. The hooded hunter bears DOWN like a bird of prey from upper right, her masked head very large, tipped down to the left. One extremely narrow acid yellow slash in the deep black eye socket, horned ivory beaked bone skull fitted over face, two slim forked antlers swept back, white hair and torn green hood cutting diagonally up and out. No human features, no mouth. Bring the skull's point almost into contact with her prey. Her one foreshortened ash-black gloved fist, attached to a linen-wrapped muscular forearm, SLAMS the oversized straw creature face-first DOWN at the bottom left of the canvas, crushing its bundled crown in her grip. The creature is a dented conical wicker bale with two terrified pinprick eyes in the black gap and two thin black twig claws thrown UP, straw fibers and a few broad broken ochre shards burst sideways. No rope leash. One fist, clearly connecting forcefully with the prey. The rest of her body a great mass of diagonal green-black cloak behind, crop off the lower body. Tight wedge of burnt vermilion sky between dark figures, a scrape of saffron along the impact, tremendous black negative space. Graphic, sharp, ugly-beautiful, stripped to a few bold shapes, the rough broken brushwork and scraped tooth of Image 1. Strongly asymmetric composition that reads instantly even very small. No fine detail, no cute villain, no realistic skin, no glow or particles, no text, no frame, no watermark, no blood.",
+      "saved": "art/ancient/suppress_v2.png",
+      "px": [
+        1055,
+        1490
+      ],
+      "previous": "art/ancient/suppress.png",
+      "sha256": "5278b295d2f18ca81e617392f6a3ad4b68c894426c7a71036128a5ac93ce872d"
+    },
+    {
+      "id": "BACKFLIP",
+      "no": "12",
+      "name": "后空翻",
+      "type": "技能",
+      "tool": "OpenAI image_gen",
+      "feedback": "有一丢丢怪 形体动作不太好看",
+      "brief": "改画后翻刚刚展开的瞬间，让双手、肩背和脚尖连成一道弧。",
+      "alt": "猎人向后腾空，双臂伸过头顶，裸足一高一低，矛尖从落下的白发旁掠过。",
+      "refs": [
+        "art/review/第二轮/过程稿/12-后空翻.png"
+      ],
+      "prompt": "Precisely retouch the supplied painting. ONLY correct the anatomy of the TWO small bare hands at the lower left of the canvas. Each currently seems short one finger. Paint each hand with a human palm, one distinct shorter thumb and four slim, tapering fingers in a lightly spread, relaxed and graceful diving gesture, clearly separate at the tips. Match the warm ochre planes of light, dry angular brushwork and slender wrists. Let the farther hand fall into shadow like the original. Preserve the whole rest of the painting exactly: same horizontal 25:19 canvas, 1438 x 1093, same airborne backflip, same pointed bare feet, same long antlered ivory mask in profile and sweeping hair, same figure scale, position, same dark blue and mint palette, single low spear and every other stroke. Do not add anything. No text or borders.",
+      "prior_prompts": [
+        "Paint a fresh original horizontal, edge-to-edge oil painting of an airborne BACKFLIP. Landscape 25:19, approximately 1438 x 1093. Use reference 1 for this adult huntress's identity, reference 2 for the profile of her mask, reference 3 for deep blue and mint, reference 4 for the savage, economical knife work and great masses of dark. Invent a completely new full-body pose. No lettering, borders, card frame, interface or signature.\nA single breathtaking instant of rotation. Broadside view, like watching a champion gymnast execute a high, open backward layout over an incoming spear. Her WHOLE body is airborne, already rotating past horizontal. Find one long, supple bow from the outstretched fingertips at lower left, through her low upside-down hooded head and shoulders at left, slim ribcage rising to the high waist in the center, to two long, whiplike legs flying overhead to the right. Her chest and mask face the sky, her back faces the spear far below. One leg leads high in a long extension toward the upper right, the trailing knee is softly bent with the second bare foot lower on the right, beautifully separated. Arms reach past the ears in the direction of rotation, loose staggered hands clear of the face. Make it graceful and absolutely convincing, with a continuous spine, correctly bending knees, pointed bare feet. A generous clean gap of blue air under the arch. No standing backbend, no tuck, no hand support, no splits. Keep the entire silhouette, fingertips, hood, toes inside the picture.\nThe lit mask is the focal point. Her eyes and nose are hidden under a long sharp ivory bone half-mask with a dark cutout, two fine short forked antlers sprout from her moss-green hood. White locks and torn green mantle flare with angular momentum, distinct from the limbs. Warm light-brown skin, lean powerful arms, off-white linen strips spiraling around forearms and ankles, simple charcoal tunic and dark loose full trousers. Bare feet. One slim spear shoots straight from the right edge towards the left across the bottom, its pale blade missing her flying hair by a breath. No other objects.\nA single broken crest of mint and viridian paint whips up behind her feet and over the figure to describe the flip against fathomless midnight cobalt. Dramatic silence and menace. Work in chunky planes of thick opaque oil, ragged dry hog bristle strokes, angular palette knife lights, scumbled edges and huge unworked pools of near-black. A few bravura strokes tell the whole story at thumbnail size. Avoid polished realism, airbrush, 3D, smooth gradients, neon hoops, sparks, particles and fine detail."
+      ],
+      "prior_refs": [
+        [
+          "art/cards/dash_v2.png",
+          "art/cards/piercing_wail.png",
+          "art/cards/footwork.png",
+          "art/ancient/wraith_form.png"
+        ]
+      ],
+      "saved": "art/cards/backflip_v2.png",
+      "px": [
+        1486,
+        1058
+      ],
+      "previous": "art/cards/backflip.png",
+      "sha256": "615e9e6195f04776fcc1b72bf6eebf81eb229860c16f5f4ef8433d06026ccd9a"
+    },
+    {
+      "id": "BULLET_TIME",
+      "no": "14",
+      "name": "子弹时间",
+      "type": "技能",
+      "tool": "OpenAI image_gen",
+      "feedback": "可以取参考黑客帝国的表现形式",
+      "brief": "让一颗弹头擦过骨面，远近三道气纹把后仰的瞬间拉长。",
+      "alt": "猎人后仰躲避，白发垂向右下，三枚铜色弹头拖着环形气纹从她上方掠过。",
+      "refs": [
+        "art/review/第二轮/过程稿/14-子弹时间.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Edit ONLY the little black gloved hand very near the bottom edge at lower right of this horizontal 1438×1093 impasto painting, where it overlaps the tumbling white hair. This is a tiny anatomical fix. Currently the hand seems to have only three hook fingers. Paint the hunter's full graceful human hand instead: same size and same near-black fitted glove, natural, slightly dropped and trailing in slow motion. Show the back of the hand, FOUR long fingers of graduated length loosely together, fingertips relaxed and extended down-right, and a single shorter curved thumb slightly apart. Five digits total, not clawlike. Use a few quiet charcoal planes as in the existing painting, no jewelry. It is acceptable to bend the little finger a bit to keep it inside the frame. Keep the wrist unchanged. Preserve the image exactly everywhere else, particularly the glint on the three bullets, the ripples, tiny gap over the beaked bone mask, the profile, two antlers, green cloak, hair, dark teal backdrop, linen wraps and current cropping. Do not change the rest of the pose, palette, texture, lighting or composition. Same full-bleed landscape ratio. No letters, no border, no added elements.",
+      "prior_prompts": [
+        "Use case: style-transfer. Paint ONE original full bleed HORIZONTAL 25:19 oil illustration, no border, for the concept BULLET TIME. Image 1 defines our fantasy huntress, silhouette, costume, chunky paint and ruthless simplicity. Image 2 is the previous artwork: keep just its copper bullet material and petrol palette. Change the entire camera and composition. No hand touching a bullet.\nAn impossibly slow instant of evasion, as if a circling camera has stopped time. Tilted side view looking down the line of fire. Three burnished copper projectiles, ALL heading in exactly the same direction from LEFT to RIGHT, arrested at sharply different depths. Closest bullet large near the upper right, narrow rings of compressed air progressively expanding in the wake BEHIND it, tiny far bullet higher up. One smaller middle-distance copper bullet misses the tip of her bone mask by the width of a brushstroke. Behind them along the lower half of frame is our green-cloaked hunter, tightly cropped from the waist, executing a breathtaking arched BACKWARD dodge. Her waist enters from LOWER LEFT, chest up, shoulders lean way back, masked head tipped back at right, long ivory bone beak pointing UP at the bullet. Her white hair tumbles down to the right like a stopped waterfall; her dark moss cloak, two small forked antlers, a braced bandage-wrapped arm trailing low, one thin yellow eye within an almost black shadow. Do not show legs. Face hidden completely. No contact or injury. Only a few interrupted translucent celadon elliptical ripples painted with dry crescents receding in perspective, the wake of each bullet like a tunnel in the air. Vast near-black peacock green ground, time and depth expressed by the freeze of those three bright copper shapes against the calm figure, no clutter. Flat graphic simplified forms at card scale, chunky hand-applied oil planes, expressive impasto glints, scraped edges. Not a movie frame, no modern person, no buildings, no code, gun, clock, text, UI, chrome effects, signature, or blur."
+      ],
+      "prior_refs": [
+        [
+          "art/cards/dash_v2.png",
+          "art/cards/bullet_time.png"
+        ]
+      ],
+      "saved": "art/cards/bullet_time_v2.png",
+      "px": [
+        1438,
+        1093
+      ],
+      "previous": "art/cards/bullet_time.png",
+      "sha256": "47122b8e0e5503c4ab403983d45a94837983c334b8016e6f6bdf8079a75a2164"
+    },
+    {
+      "id": "GRAND_FINALE",
+      "no": "25",
+      "name": "华丽收场",
+      "type": "攻击",
+      "tool": "OpenAI image_gen",
+      "feedback": "感觉还没有原版好看",
+      "brief": "撤去脚下的巨刃，在散落的甲壳和残盔之间，向倒下的敌人行礼。",
+      "alt": "猎人一手按胸，一手展刃，披风在琥珀色逆光前扬起，红花瓣从破碎甲壳上方落下。",
+      "refs": [
+        "art/cards/grand_finale.png",
+        "art/ancient/wraith_form.png"
+      ],
+      "prompt": "Use case: style-transfer. New standalone HORIZONTAL 25:19 full bleed oil painting, a radical redesign titled Grand Finale, no words. Image 1 supplies ONLY the hunter's costume and the idea of a bow. Image 2 supplies beautiful violent brushwork, large expressive silhouettes and simplicity, not its palette. Replace the static side view and giant knife platform completely.\nIt is one silent instant AFTER the final attack. A bloodlessly dramatic, almost theatrical curtain call. From the audience's low frontal viewpoint the antlered hunter BOWS deeply toward us, centered, head down and sweeping forward, one black gloved hand crossing her chest in an elegant flourish, her other arm sweeping out high to frame right with the last narrow silver dagger extending her gesture. Beautiful coherent anatomy. Her long, loose, rich dark malachite cloak opens in a great ragged wing like one side of a stage curtain. Bone-white long beaked skull mask with empty shadow sockets and two slim forked antlers, short white locks pouring down either side; utterly unreadable face. No exposed facial features. A thin golden rim on hood and shoulders. She rises tall in the composition from the dark foreground, lower legs disappear into shadows. Beneath her along the bottom, the remains of beaten fantasy enemies form a low black jagged proscenium: a huge fallen cracked plum beetle shell, a split horned helmet, a limp ochre straw claw. Only simplified silhouettes along the very bottom, no gore. Against a velvety black cherry ground, a bold off-center disk of warm apricot stage light applied with a broad square brush, cut by her dark silhouette. Echo the sweeping arc of her final slash with a handful of widely spaced distinct vermilion rose petals in different sizes circling her, a couple large in the near foreground. The tragic beauty of taking a bow when no audience is left. Striking shapes with dark resting space and an unmistakable full gesture, unforgettable at thumbnail scale. Real rough oil impasto ridges with decisive palette-knife planes, flat, angular, weathered. Not glossy digital art. No giant sword platform, no geometric scenery, no sparkle specks, no text, no border, no logo.",
+      "saved": "art/cards/grand_finale_v2.png",
+      "px": [
+        1438,
+        1093
+      ],
+      "previous": "art/cards/grand_finale.png",
+      "sha256": "7b13547f65be71937ca21df64eba96d285aa4715809bc00cc81dc6ab66addadc"
+    },
+    {
+      "id": "ACROBATICS",
+      "no": "26",
+      "name": "杂技",
+      "type": "技能",
+      "tool": "OpenAI image_gen",
+      "feedback": "可以更好看一点",
+      "brief": "把原来静止的横劈叉改成单手侧翻，让飞刃擦过腾空的身体。",
+      "alt": "猎人一掌撑在断柱上，双脚向左甩起，三道紫刃从手边和身侧穿过。",
+      "refs": [
+        "art/cards/dash_v2.png",
+        "art/cards/piercing_wail.png",
+        "art/ancient/wraith_form.png"
+      ],
+      "prompt": "A new full-bleed oil painting in landscape 25:19, about 1438 x 1093. One masked adult huntress vaulting on a single palm between flying violet knives. This is a fresh composition from scratch. Reference 1 defines the huntress's character and green hood, reference 2 the white bone mask, reference 3 the reckless dry-brush energy and great ragged shapes of darkness. No typography, card frame, symbols, numbers, signature or UI.\nCatch the fraction of a second she twists OUT of danger. A diving one-handed side vault, extremely dynamic three-quarter front view, slightly from below. Her masked head hurtles toward us just RIGHT of center, eyes hidden, chin down, large and sharply lit. One straight braced arm from the near shoulder descends to her palm clearly bearing her weight on the tiny chipped flat top of a broken black stone pillar rising from the bottom center. Paint the weight and compression in the wrist and the five naturally spread, gripping fingers. Her FREE arm flings out to the right for balance, hand empty. Her lithe torso rakes up and away into depth to the left. Behind the high hips, BOTH long legs whip UP AND BACK TO THE LEFT in a tight, asymmetrical scissor sweep, one long, the other bent at the knee, smaller separated bare feet trailing at different heights. A clear sloping silhouette like a diving hawk, all limbs readable and within frame, never a stationary handstand or a wide straddle split. Her white hair and ragged moss-green mantle whip sideways. Dark charcoal tunic, full length dark trousers, warm wheat-brown skin, rough linen around forearms and ankles, barefoot. Two slim forked antlers, pointed ivory bone mask concealing her eyes and nose, a single fierce ochre glint in the black socket.\nThree deadly, long pointed violet throwing knives rip past at three depths, each with a pale lilac knife edge and one broad streak of scraped purple paint. One large blade surges through the lower-right foreground beneath the free arm, a second flicks narrowly under the trailing legs, a third skims above the antlers. Give each blade a clean sliver of air before the near miss. Do not pierce or obscure the body. No arrows. Make the viewer flinch. Dense aubergine-black void with a few slashing strokes of dark plum. Brightest notes on the bone face, the supporting palm, and flying edges.\nThe whole design must read at a glance. Real thick opaque paint, broad bristle clots, blunt palette knife cuts and broken, muscular dry strokes. Ruthlessly few shapes. Very dark and brooding, with great pools of still shadow. Avoid photorealism, anime, glossy rendering, fantasy armor, decorative trim, neon glow, airbrush, lens effects, particles, little debris and busy scenery.",
+      "saved": "art/cards/acrobatics_v2.png",
+      "px": [
+        1486,
+        1058
+      ],
+      "previous": "art/cards/acrobatics.png",
+      "sha256": "4e5b8d5104910253f5445c197beb2b0c4929e867971da2b49c331d9fd69ac166"
+    },
+    {
+      "id": "LEG_SWEEP",
+      "no": "28",
+      "name": "扫腿",
+      "type": "技能",
+      "tool": "OpenAI image_gen",
+      "feedback": "形体动作不太符合人体工学 不过设计很好看",
+      "brief": "把重心放回屈膝的支撑脚和撑地手掌之间，留住白发和金色的扫痕。",
+      "alt": "猎人一脚屈膝踩地，一手撑住地面，另一腿向左贴地扫出，金弧中挑起几根细草。",
+      "refs": [
+        "art/review/第二轮/过程稿/28-扫腿.png"
+      ],
+      "prompt": "Use case: precise-object-edit. A single tiny retouch in Image 1, an existing full-bleed 1439 by 1093 landscape impasto painting. Everything is finished except the small distant bare hand at the extreme UPPER RIGHT margin of the painting (her raised trailing arm beyond the cream wrist wrap). Please paint a graceful natural gesture instead of missing fingers there. Make it read as a relaxed, open human hand in perspective with one short thumb and FOUR fine tapered fingers close together, five digits including the thumb. The longest is the middle finger. Slender, light ocher, soft shade on the edges, tiny and understated. It must still be the same size at that upper-right corner. Match the simple stylized dry brushwork. Preserve absolutely everything else, including the OTHER hand planted on the ground (it is already correct), sweep posture and leg proportions, bare feet, white hair, bird skull, two bone antlers, green-black background, golden ground arc and bits of flying grass. No new content, no repainting of other areas or costume, same crop and same full bleed horizontal layout. No text, no frame.",
+      "prior_prompts": [
+        "Use case: identity-preserve. EDIT Image 1, a single existing full bleed HORIZONTAL 25:19 oil painting of the leg sweep. Keep the beloved design: exactly this low panoramic golden brush crescent skimming dry grass at the bottom, black pine ground, windswept green shapes above left, breaking straw at left, white hair curling overhead like a breaking wave, moss-green hood with ivory skull beak facing left, two small antlers, the same dark costume and color values. Preserve its loose, rough, angular flat planes of impasto.\nRedraw ONLY the anatomy of the woman to make a powerful, physically credible LOW martial arts sweep. Study a wushu front sweep from a low crouch. It must look like she can actually rotate under her own weight. Elevate her masked head, chest and pelvis a little to give her a visible torso and identifiable hip joint. Her hips sit low over a clearly visible planted PIVOT foot at center right, the supporting knee deeply flexed and bent up on the right, shin folding BACK under that knee so the ball of her bare pivot foot is visibly pressed to the ground under her seat. The other leg extends in one unbroken long line from her hip across the picture to the left, straight at the knee, leading with the heel and grazing the gold crescent. Let the bare sweeping foot be a natural SIDE VIEW with heel and toes, ankle slightly flexed, normal size. Wrap both ankles in linen above the bare feet. Make the difference between two legs unmistakable with warm side light on the folded shin. The upper body leans forward over a single firm open palm placed on the ground just in front and to the right of the hips, supporting shoulder nearly over the braced straight arm. Other arm sweeps up behind her to frame right as counterbalance. Two legs TWO feet, two arms only. Keep a clean dark triangle of air beneath the torso, separate the limbs. Athletic adult proportions, kinetic and elegant, no hyperextension. The hunter's face is entirely concealed. No shoes, socks, weapon, lens effect, lettering, border, stamp, or added scenery."
+      ],
+      "prior_refs": [
+        [
+          "art/cards/leg_sweep_v2.png"
+        ]
+      ],
+      "saved": "art/cards/leg_sweep_v3.png",
+      "px": [
+        1439,
+        1093
+      ],
+      "previous": "art/cards/leg_sweep_v2.png",
+      "sha256": "5d02d06d3f851c17a9d0e8ba44b6e8f76b83aa1106afbb064946614695dfcc3f"
+    },
+    {
+      "id": "DAGGER_THROW",
+      "no": "31",
+      "name": "投掷匕首",
+      "type": "攻击",
+      "tool": "OpenAI image_gen",
+      "feedback": "可以再嚣张一点",
+      "brief": "刀已经飞到眼前，她却扭过头去了。",
+      "alt": "猎人收腕转身，一柄带铜环的银紫飞刀沿对角线冲向左下角。",
+      "refs": [
+        "art/review/第二轮/过程稿/31-投掷匕首.png",
+        "art/cards/blade_dance.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Image 1 is the horizontal illustration being corrected. Retain this insolent no-look throw and the aubergine background. Use Image 2 ONLY for the character of the fast flying slender metal blade and the wild scrape of paint along a cutting edge. Paint one dramatic and unmistakable STRAIGHT steel throwing dagger flying from upper right towards the lower left. Fix the over-wide, bent petal-shaped object in the left two-thirds of Image 1: completely replace it with an AGGRESSIVELY diagonal, long and narrow, perfectly aligned steel shiv that is travelling so fast it almost slices the painting open. The ring pommel at x66%,y27%, the slim wrapped grip, small bronze collar, raised blade ridge and the point at x6%,y83% must all be on ONE CONTINUOUS perfectly straight axis, like a javelin. Thin needle-like steel, silver on one facet, purple on the other. Blade width about one-fifth its length, taper straight to the dangerously sharp tip still inside the canvas. A few long angled broken lavender impasto drag marks race along behind the edge. Nothing else flying. Preserve the purple negative space and the hunter on the far right completely: her turning AWAY, slight lift of chin, white hair, narrowed golden eye in a bone bird mask, olive cowl, forked antlers, cool lazy gesture with a relaxed wrist and black glove, body cut off by the right border. No smile. Heavy, broken-edged brushstrokes in broad planes of oil as both images. Graphic at a glance. NO extra knives or trails, no text, no frame, no watermark. Single 1439×1093 landscape painting.",
+      "prior_prompts": [
+        "Use case: style-transfer. Draw one new bold full-bleed HORIZONTAL 25:19 painting (1438 x 1093), a redesign of Image 1, Dagger Throw. Image 1 provides the purple palette and the single ring-pommel throwing knife. Image 2 supplies only the hunter's skull hood, slim antlers, white hair, wrapped forearm and angular hand-painted style. Theme: almost insolent, absolute confidence. Dramatically change the camera: we are the target. A GIANT single thrown silver knife with a brash foreshortened triangular tip hurtles almost into the viewer, tip aimed toward lower left, just inside the frame, deep lilac shadow on one plane, a hot white dragged stroke on the edge, handle and small brass ring receding toward center right. It should take up half the picture. Pull two decisive jagged violet speed strokes BEHIND the flight. Beyond the ring with a clear air gap, in the right third, the small but striking masked adult hunter has flicked this blade at us casually over one shoulder as she turns away, chin raised with a single contemptuous golden eye glancing back, face in pitch shadow, no smile. Her bandage-wrapped arm follows through with a relaxed downward flick of a dark gloved hand, fingers held loosely together, no pointing. Tousled chalk white hair, two slim bone antlers, moss hood. Three clear scales: huge knife, midground gesture, distant smaller head. Negative space is dark aubergine. FEW shapes. Thick visible strokes of a wide oil-loaded flat brush and scuffed dry strokes in the darks as in image 2, clean angular cut-paper silhouettes, graphic fantasy illustration that reads at 250px. No realistic face or skin, no grain overlay, no glitter or typography, no frame, no glow, no duplicate dagger, no target symbol."
+      ],
+      "prior_refs": [
+        [
+          "art/cards/dagger_throw.png",
+          "art/cards/dash_v2.png"
+        ]
+      ],
+      "saved": "art/cards/dagger_throw_v2.png",
+      "px": [
+        1487,
+        1058
+      ],
+      "previous": "art/cards/dagger_throw.png",
+      "sha256": "3edc5563dfb8ef80e9c54e3eb5ee46da8a31d9014b028659fac5aeea25a6d53d"
+    },
+    {
+      "id": "THE_HUNT",
+      "no": "45",
+      "name": "狩猎",
+      "type": "攻击",
+      "tool": "OpenAI image_gen",
+      "feedback": "可以更凶一点",
+      "brief": "压低眉骨，收紧下颌，让毒液沿着骨喙淌下来。",
+      "alt": "墨蓝背景前，长喙骨面下的黄眼收紧，猎人咬着牙，黄绿色毒液从骨喙滴落。",
+      "refs": [
+        "art/cards/the_hunt.png",
+        "art/cards/dash_v2.png",
+        "art/cards/piercing_wail.png",
+        "art/ancient/wraith_form.png"
+      ],
+      "prompt": "Repaint Image 1, The Hunt, as one much fiercer original impasto illustration. Same adult female hunter, same long sharp ivory bone mask, forest-green hood, two small forked antlers and white hair. Image 2 is the exact model for her costume and the swift hand-painted shapes. Image 3 shows the very simple warm tan lower face under the mask and chunky locks of hair. Image 4 is for the wild direction and weight of the brush marks and the acid yellow-green pigment only.\nExtreme head close-up, landscape 25:19, about 1438 x 1093, full bleed. Catch her a heartbeat before she pounces. She whips her head around toward us, chin tucked hard, glaring up at the prey from beneath a violently lowered angular brow. A foreshortened, off-axis three-quarter view, with the long pointed bone ridge cutting diagonally from the upper right toward the lower left. One great triangular slash of pitch black for the near socket under a razor-edged brow, pierced by a fiercely narrowed yellow eye stroke, unmistakable even at thumbnail size. Hide the far eye in the turn. Under the cheek piece reveal just a small jagged wedge of wheat-tan jaw in shade and a short off-white stroke of tightly gritted human teeth, corners pulled DOWN, pure contained fury. One or two broad white locks lash out behind her into the right edge. Crop the tops of the antlers, keep the mask tip in frame.\nThe other focal point is the VENOM. Really load a stiff coarse brush with searing yellow-lime paint and drag one bold viscous swath diagonally across the pale bone, from the cheek below the eye down along the sharp snout. Let the thick poison cling and run off in two or three heavy elongated drops silhouetted against deep black. A touched edge of chartreuse reflected under the cheek. Leave the crown of the skull warm ivory. Dark inky petrol-black field with generous empty shadow, a few deep blue-green directional scumbles. No flame or red.\nVery graphic, savage, economical, slightly unfinished traditional oil sketch. Make a handful of big, irregular, sharply directional shapes, with chunky bristle grooves, thick loaded edges, dry trailing ends, black shapes dissolving together. Match the sparse, dark, physical painting style of the references. No delicate rendering or crisp digital outlines. No realistic facial features, smile, grin, fangs, monstrous mouth, blood or gore. No arms, weapons, other figures, sparks, spray, extra effects, scenery, smooth gradients, 3D, words, signatures, borders, icons or interface.",
+      "saved": "art/cards/the_hunt_v2.png",
+      "px": [
+        1486,
+        1059
+      ],
+      "previous": "art/cards/the_hunt.png",
+      "sha256": "4245356c663a8c3b733506f0841cb67864a8d508c829b29553c05cc0586e5cd1"
+    },
+    {
+      "id": "PINPOINT",
+      "no": "48",
+      "name": "精密瞄准",
+      "type": "攻击",
+      "tool": "OpenAI image_gen",
+      "feedback": "有点单调",
+      "brief": "从一枚改为三枚，用忽远忽近的方孔钱画出同一道准线。",
+      "alt": "一根翠羽银针从左上穿过三枚翻转的方孔钱，针尖直指右下角。",
+      "refs": [
+        "art/cards/neutralize.png",
+        "art/cards/footwork.png",
+        "art/cards/dagger_spray.png"
+      ],
+      "prompt": "Paint one original, wordless dark fantasy card illustration about impossible marksmanship. Horizontal 25:19 canvas, about 1438 by 1093 pixels, full bleed. The three supplied images are references ONLY for the same painter's hand: the broken old gold planes and cold steel in image 1, inky negative space in image 2, bold foreshortening and silhouette rhythm in image 3. Use none of their scene subjects.\n\nA silver needle dart instantly threads the square holes in THREE airborne gold coins, all in a single throw. An exhilarating close-up as it dives from the far UPPER LEFT straight toward us into the near LOWER RIGHT. Freeze the split second just as the steel point clears the last coin. The long slim dart is dead straight from its vivid kingfisher teal feather vanes in the upper left to its powerful, elongated, faceted, tapering silver point in the lower right, with an icy ivory knife edge over a deep blue-black underside. Leave dark space around that deadly tip. This one bright, uninterrupted direction holds the entire painting together.\n\nThree very thin round antique Chinese cash coins are tumbling freely, each at a different slant, separated by air. Their dark SQUARE center cutouts all fall exactly on this one diagonal shaft. The needle passes through the clear opening of every coin with a hair's breadth to spare, never through solid gold. Let the rims occlude the rear shaft naturally. Strong depth and irregular spacing: a small shadow-bronze coin by the feathers, a medium more edge-on ochre coin near center, then a spectacular much larger luminous orange-gold tilted coin two thirds to the right, its face turning toward us, its square cutout clearly legible. Plain hammered coin faces with a simple raised lip; only a few bold planes of burnt sienna, yellow ochre and creamy gold catch the light, large portions lost in shadow. No inscriptions. The huge foreground tip extends well beyond the final hole into midnight blue.\n\nTraditional opaque oil impasto with loaded bristle sweeps and hard broken palette-knife highlights. Design for instant impact at tiny size. Deep indigo-black background, broad dark petrol-blue dry-brush strokes swept against the dart's direction. The teal feathers flick back in two torn, sharply shaped paint strokes. Keep large areas of quiet black. Express velocity entirely by scale, gesture and brush direction. No characters, hands, scenery, extra objects, sparks, flecks, effects, light trails, glow, crosshair, target, UI, letters, typography, signature, border, photographic finish, glossy 3D or vector outlines.",
+      "saved": "art/cards/pinpoint_v2.png",
+      "px": [
+        1438,
+        1093
+      ],
+      "previous": "art/cards/pinpoint.png",
+      "sha256": "64a40c1cc4bdb37c288c4cfd461e2950b1fc56514b887007249a7723eaa7869d"
+    },
+    {
+      "id": "FAN_OF_KNIVES",
+      "no": "52",
+      "name": "刀扇",
+      "type": "能力",
+      "tool": "OpenAI image_gen",
+      "feedback": "手部有点奇怪",
+      "brief": "用铜轴将五刃合成一柄折扇，手指只需稳住扇根。",
+      "alt": "黑手套扣住刀扇的铜轴，五片银绿刀刃展开，弧形反光掠过刀面。",
+      "refs": [
+        "art/cards/fan_of_knives.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Revise Image 1 in place. Keep the vibrant existing composition of this 25:19 full bleed horizontal impasto panel. Fix just the hand and the short black stems converging in the lower left corner of the fan. Replace the strange orange block fingers entirely. The five bright knives form one functional folding war fan with a single small aged brass pivot at the base and a dark handle beneath it. In the lower left corner paint the side view of a single elegant, naturally proportioned adult woman's gloved hand gripping that common base. A fitted charcoal-black glove covers the entire hand and fingertips, no exposed skin. Her one thumb, bent, rests visibly across the front of the fan just under the small round brass hinge, the other fingers naturally curl around the base BEHIND the fan, slight sliver of a folded index finger, relaxed and firmly supported. Show the connection to the cropped wrist and one pale linen wrap entering from the lower left. The grip must read at thumbnail size as one graceful shape. Keep the hand small and low. Retain FIVE large leaf-shaped silver and malachite blades in precisely this formation with the continuous broken cream highlight. Keep the hunter, yellow eye, green cowl, white hair and bone antlers untouched. Preserve the original vermilion and plum background strokes. Use the same bold, flat, angular dry brush oil painting with light and dark planes. No individual bare fingers laid along blades, no extra handles, no floating fingers, no marks, borders, type, or logo.",
+      "saved": "art/cards/fan_of_knives_v2.png",
+      "px": [
+        1438,
+        1094
+      ],
+      "previous": "art/cards/fan_of_knives.png",
+      "sha256": "89a5cb06692660c48baa9f4511820d6644d44b40f89ca79bec674ff994ea3003"
+    },
+    {
+      "id": "POISONED_STAB",
+      "no": "61",
+      "name": "带毒刺击",
+      "type": "攻击",
+      "tool": "OpenAI image_gen",
+      "feedback": "刀有点短了",
+      "brief": "护手移向左上，拉长从握柄到甲壳之间的银色刀刃。",
+      "alt": "细长刀尖刺入深蓝甲壳的缝隙，黄绿色毒液向上飞溅，青绿缠柄斜出画外。",
+      "refs": [
+        "art/cards/poisoned_stab.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Input Image 1 is our finished oil painting to revise in place. Output one full bleed horizontal 25:19 illustration, same aspect ratio. Make one decisive proportional correction: give this dagger a MUCH LONGER, slender, wicked steel blade. The exposed blade between bronze guard and impact must visibly span at least twice (ideally 2.6 times) the grip length, not the current stub. Reposition the small bronze crossguard toward the TOP LEFT, about a quarter of the way along the diagonal of the composition. The forest green wrapped handle is short in frame with its pommel meeting or going out of the upper-left corner. The long, straight central ridge, silver bevel and dark flat of steel now run continuously through the center down to the poison at the junction between the two midnight-blue armour plates near the lower right at around 70% across and 73% down. Preserve the graceful bright chartreuse splash and three flecks of venom, plum ground with one rust-orange swipe, the scales and the same unblended broad impasto with short peaked paint ridges. Minimal graphic angular shapes, elegant silhouette, same light and palette. No hand, no second blade, no ornamental etching, no new objects, no typography, watermark or border.",
+      "saved": "art/cards/poisoned_stab_v2.png",
+      "px": [
+        1439,
+        1093
+      ],
+      "previous": "art/cards/poisoned_stab.png",
+      "sha256": "a36de148968f3cc60024ab494fb497504c22b57a6339a92db0d5b256d7550a0a"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "BACKFLIP",
+  "no": "12",
+  "name": "后空翻",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "feedback": "有一丢丢怪 形体动作不太好看",
+  "brief": "改画后翻刚刚展开的瞬间，让双手、肩背和脚尖连成一道弧。",
+  "alt": "猎人向后腾空，双臂伸过头顶，裸足一高一低，矛尖从落下的白发旁掠过。",
+  "refs": [
+    "art/review/第二轮/过程稿/12-后空翻.png"
+  ],
+  "prompt": "Precisely retouch the supplied painting. ONLY correct the anatomy of the TWO small bare hands at the lower left of the canvas. Each currently seems short one finger. Paint each hand with a human palm, one distinct shorter thumb and four slim, tapering fingers in a lightly spread, relaxed and graceful diving gesture, clearly separate at the tips. Match the warm ochre planes of light, dry angular brushwork and slender wrists. Let the farther hand fall into shadow like the original. Preserve the whole rest of the painting exactly: same horizontal 25:19 canvas, 1438 x 1093, same airborne backflip, same pointed bare feet, same long antlered ivory mask in profile and sweeping hair, same figure scale, position, same dark blue and mint palette, single low spear and every other stroke. Do not add anything. No text or borders.",
+  "prior_prompts": [
+    "Paint a fresh original horizontal, edge-to-edge oil painting of an airborne BACKFLIP. Landscape 25:19, approximately 1438 x 1093. Use reference 1 for this adult huntress's identity, reference 2 for the profile of her mask, reference 3 for deep blue and mint, reference 4 for the savage, economical knife work and great masses of dark. Invent a completely new full-body pose. No lettering, borders, card frame, interface or signature.\nA single breathtaking instant of rotation. Broadside view, like watching a champion gymnast execute a high, open backward layout over an incoming spear. Her WHOLE body is airborne, already rotating past horizontal. Find one long, supple bow from the outstretched fingertips at lower left, through her low upside-down hooded head and shoulders at left, slim ribcage rising to the high waist in the center, to two long, whiplike legs flying overhead to the right. Her chest and mask face the sky, her back faces the spear far below. One leg leads high in a long extension toward the upper right, the trailing knee is softly bent with the second bare foot lower on the right, beautifully separated. Arms reach past the ears in the direction of rotation, loose staggered hands clear of the face. Make it graceful and absolutely convincing, with a continuous spine, correctly bending knees, pointed bare feet. A generous clean gap of blue air under the arch. No standing backbend, no tuck, no hand support, no splits. Keep the entire silhouette, fingertips, hood, toes inside the picture.\nThe lit mask is the focal point. Her eyes and nose are hidden under a long sharp ivory bone half-mask with a dark cutout, two fine short forked antlers sprout from her moss-green hood. White locks and torn green mantle flare with angular momentum, distinct from the limbs. Warm light-brown skin, lean powerful arms, off-white linen strips spiraling around forearms and ankles, simple charcoal tunic and dark loose full trousers. Bare feet. One slim spear shoots straight from the right edge towards the left across the bottom, its pale blade missing her flying hair by a breath. No other objects.\nA single broken crest of mint and viridian paint whips up behind her feet and over the figure to describe the flip against fathomless midnight cobalt. Dramatic silence and menace. Work in chunky planes of thick opaque oil, ragged dry hog bristle strokes, angular palette knife lights, scumbled edges and huge unworked pools of near-black. A few bravura strokes tell the whole story at thumbnail size. Avoid polished realism, airbrush, 3D, smooth gradients, neon hoops, sparks, particles and fine detail."
+  ],
+  "prior_refs": [
+    [
+      "art/cards/dash_v2.png",
+      "art/cards/piercing_wail.png",
+      "art/cards/footwork.png",
+      "art/ancient/wraith_form.png"
+    ]
+  ],
+  "saved": "art/cards/backflip_v2.png",
+  "px": [
+    1486,
+    1058
+  ],
+  "previous": "art/cards/backflip.png",
+  "sha256": "615e9e6195f04776fcc1b72bf6eebf81eb229860c16f5f4ef8433d06026ccd9a"
+}

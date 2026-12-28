@@ -1,0 +1,11 @@
+{
+  "id": "C15",
+  "prompt": "One finished full-bleed landscape illustration for Liubai's original deck, same wide 25:19 format. Hand-painted anime oil illustration faithful to this deck, bold directional bristle marks, pearl whites, restrained lavender shadows and luminous honey highlights. Strong negative space and simple dramatic shapes that read when tiny. Absolutely no captions, border, frame, lettering, watermark, collage, glossy 3D render or noisy sparks. Edit image 1 \"Wingbeat\". Keep the lift of her opened wings, high library window and one loose page in the sunbeam. Completely redraw her FACE using the beautiful anime face of image 2, her actual identity. Turn her face a little more toward viewer, a clear 3/4 view with both purple irises visible, her head mostly upright and the eyes looking up-left to follow the page. Short delicate oval face, small subtle anime nose, graceful lashes, pearl highlight in each eye, quiet delighted focus, barely curved CLOSED mouth. No projecting chin or open mouth. Natural short visible neck and anatomically relaxed shoulders. Both matching ivory horns attached to opposite sides of her crown, curled forelock between them, knot ornament over the pointed ear. Keep loose, flowing painterly locks and sleeves lifted by the updraft. Face is the central point of light.",
+  "paths": [
+    "../../卡面复审/改稿/C15.png",
+    "../../卡面复审/改稿/C01.png",
+    "../../GPT-mod/reference/gpt.png"
+  ],
+  "label": "C15",
+  "source": "exec-366e10af-31b5-4fc3-a46e-99740b92c6a4.png"
+}

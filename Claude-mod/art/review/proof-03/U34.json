@@ -1,0 +1,9 @@
+{
+  "id": "U34",
+  "file": "art/review/proof-03/U34.png",
+  "via": "built-in image_gen",
+  "prompt": "Use case: precise local paint correction to an existing fantasy oil illustration for a series. Image 1 is the exact painting to edit. Deliver the complete single full-bleed LANDSCAPE painting 1440x1094 pixels, 25:19 aspect. Preserve original hand-painted thick directional strokes, warm impasto, deep cool shadows, restrained anime facial rendering, proportions, clothing, color and existing details outside the edit. No text, lettering, borders, signatures, collage or UI. Repaint the paper in this still life to have ONE very physically convincing, raised old fold. A single sheet of thin supple warm ivory stationery on deep petrol velvet. CHANGE the cross to just ONE partially unfolded mountain crease running across the middle from left to right at a slight diagonal. Change to a lower, oblique, three-quarter viewing angle so we see unmistakable inverted shallow V profile at the right and left paper edges where the crease meets the edges. The two halves of the same sheet slope down from a ridge like a shallow pitched roof; the ridge is lifted 2 cm off the dark velvet, the two long outer edges rest on it. A small triangular hollow with a graduated dark shadow underneath the raised ridge visible on the near side. A thin, slightly frayed broken highlight along the fold catches raking candlelight from back left. Broad honey light on one plane and muted violet shadow on the other. Keep the small painted burnt-orange five petal blossom on the right of the lit half. Lots of dark quiet space around the paper, economical broad paint and restrained values. No grid, no extra paper layers, no thickness like a book, no props, no writing.",
+  "referenced_image_paths": [
+    "art/review/proof-02/U34.png"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "C01",
+  "prompt": "Revise the FIRST artwork, a user-provided original illustration of the white dragon lady Liubai for her card deck. One finished landscape full-bleed painting, exactly the first image’s wide 25:19 aspect, no border, text, symbols, logos, marks, or split views. Preserve its handmade oil painting language and visual simplicity. Broad confident directional bristle strokes and solid planes of broken color, soft lavender-violet shadows, pearl-white and buttery warm light, strong silhouette at tiny card size. Only a few crisp edges at focus. No glossy digital polish, noise filter, busy sparkles or hard black outlines. Redesign this single scene, preserving its violet vaulted hall with a warm arched window and a glint of gold. 'One more question' is a mischievous follow-up. A medium close-up of Liubai leaning in from the right with raised eyebrow, head inclined, looking to the left at an off-screen speaker with one inquisitive barely parted smile. Her right hand rises from a loose ivory bell sleeve on the LEFT side of the picture in clear SIDE view, index finger held straight UP to make one more point, other fingers naturally folded, thumb crossing over them. A single little golden answering ripple above the fingertip. The face and the raised finger are separated with comfortable air between. Do NOT point toward the camera or use foreshortening. Keep a small lavender folded wing behind her shoulder. Match the beautiful adult anime face of the woman in refs 2 and 3: soft almond amethyst eyes, tiny nose, flowing white hair, graceful ivory horns and knot tassel. Anatomy of reference 4. Keep a simple and graphic read. Additional images are ONLY reference for the identity, costume or brushwork as specified. Do not copy their scene or layout.",
+  "paths": [
+    "../../GPT-mod/art/cards/C01.png",
+    "../../GPT-mod/art/cards/U17.png",
+    "../../GPT-mod/art/cards/D01.png",
+    "../../GPT-mod/reference/gpt.png"
+  ],
+  "label": "C01",
+  "source": "exec-cca3381d-f329-4ea2-b544-58deb92ecd29.png"
+}

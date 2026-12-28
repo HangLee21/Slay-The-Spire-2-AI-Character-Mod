@@ -1,0 +1,218 @@
+    // A strand is an indexed strip, with a changing cross-section and one travelling
+    // reflection. The very thin outer vertices soften the silhouette at HUD scale.
+    private const int Rows = 26, Cols = 9;
+    private static readonly int[] Faces = StripIndices();
+    private static readonly Color Pearl = new("FFFAEF"), Shadow = new("59425F"),
+        Plum = new("94769D"), Honey = new("DB9A55"), Lagoon = new("539B9E"),
+        Moon = new("E0D3EE"), Glint = new("FFFFEF"), Dusk = new("493A59");
+    private readonly Vector2[] _ribbonPoints = new Vector2[(Rows+1)*Cols];
+    private readonly Color[] _ribbonColors = new Color[(Rows+1)*Cols];
+    private static int[] StripIndices()
+    {
+        var a=new int[Rows*(Cols-1)*6]; int n=0;
+        for(int j=0;j<Rows;j++)
+        for(int i=0;i<Cols-1;i++)
+        {
+            int p=j*Cols+i;
+            a[n++]=p; a[n++]=p+1; a[n++]=p+Cols;
+            a[n++]=p+Cols; a[n++]=p+1; a[n++]=p+Cols+1;
+        }
+        return a;
+    }
+
+    private void RibbonBand(CanvasItem layer, Vector2 a, Vector2 b, Vector2 c, Vector2 d,
+        float width, float scale, Seal dye, float opacity, float travel, bool light=false)
+    {
+        if(opacity<.005f || width<.03f) return;
+        Color core = dye==Seal.Claw ? Honey : Lagoon;
+        Color accent = Light(dye);
+        Color silk = dye==Seal.Claw ? Moon.Lerp(Silk,.44f) : Moon.Lerp(Cool,.54f);
+        Color back = dye==Seal.Claw ? Plum : new Color(.35f,.415f,.545f);
+        Color baseColor = light ? accent : Ink;
+        for(int i=0; i<=Rows; i++)
+        {
+            float t=i/(float)Rows, u=1f-t;
+            Vector2 pos=a.BezierInterpolate(b,c,d,t);
+            var tangent=((b-a)*(u*u)+(c-b)*(2*u*t)+(d-c)*(t*t)).Normalized();
+            var normal=new Vector2(-tangent.Y,tangent.X)*scale;
+            float puff=Mathf.Sqrt(Mathf.Max(0,4f*u*t));
+            float w=width*4f*u*t*(light?1f:.99f+.06f*Mathf.Sin(7*t));
+            float middle=w*(.03f-.43f*Mathf.Sin(t*5.6f));
+            float edge=(light?.27f:.8f)*puff;
+            float aa=.51f;
+            float shine=Mathf.Max(0,1-Mathf.Abs(t-travel)*4.1f);
+            float alpha=opacity*(i==0?0:i==Rows?.16f:1f);
+            int q=i*Cols;
+            void Vertex(float offset, Color tone, float f = 1f)
+            {
+                _ribbonPoints[q]=pos+normal*offset;
+                _ribbonColors[q++]=At(tone,alpha*f);
+            }
+            Vertex(-w-edge-aa,baseColor,0);
+            Vertex(-w-edge,baseColor,light?.15f:.94f);
+            Vertex(-w*.96f,light ? accent : Shadow);
+            Vertex(-w*.58f,light ? Pearl : back.Lerp(core,.23f+.57f*shine));
+            Vertex(middle,light ? Glint : silk.Lerp(Glint,shine));
+            Vertex(w*.55f,light?Glint:Pearl.Lerp(Moon,.27f+.24f*Mathf.Sin(t*8)).Lerp(Glint,shine));
+            Vertex(w*.96f,light ? accent : core.Lerp(accent,.39f));
+            Vertex(w+edge,baseColor,light?.18f:.92f);
+            Vertex(w+edge+aa,baseColor,0);
+        }
+        RenderingServer.CanvasItemAddTriangleArray(layer.GetCanvasItem(),Faces,_ribbonPoints,_ribbonColors);
+    }
+    private void Charm(Vector2 p, float size, Seal knot, bool available, bool main)
+    {
+        bool spent=main && _state.Resolved!=Answer.None;
+        float phase=spent && _release>0?1f-_release:0;
+        float life=spent ? Mathf.SmoothStep(.09f,.6f,_release) : 1;
+        float pulse = main?_ignite:_kindle;
+        float scale = size/45.5f*(1f+.03f*Mathf.Sin(Mathf.Pi*pulse));
+        if (knot==Seal.Empty) scale=.85f;
+        Ornament(Root,p,scale,knot,knot==Seal.Empty?.77f:available?1f:.53f+.47f*life,true,phase);
+        if(spent && _release<.22f) Finished(p,size);
+    }
+
+    // The texture is the original six-petal knot of the starting relic. Its
+    // hanging bead remains visible between the two side ribbons on both forms.
+    private void Ornament(CanvasItem layer, Vector2 p, float z, Seal knot,
+                          float opacity, bool moving, float phase)
+    {
+        bool blank=knot==Seal.Empty, folded=knot==Seal.Claw;
+        bool carry=phase>0 && _state.Resolved==Answer.Continue;
+        float breathe=moving?_time*1.6f:0;
+        float pull=carry?Mathf.Sin(Mathf.Pi*Mathf.SmoothStep(.02f,.78f,phase)):0;
+        float flex=phase>0&& !carry?Mathf.Sin(Mathf.Pi*Mathf.SmoothStep(.08f,.78f,phase)):0;
+        float wake=moving?(layer==Root && z>.92f?_ignite:_kindle):0;
+        float silkwave=phase>0?phase*1.8f-.18f:wake>0?1.4f*(1-wake)-.1f:-2f;
+        float drift=1.05f*Mathf.Sin(breathe-.55f);
+        float spring=1f+.075f*pull-.045f*flex;
+        Vector2 center=p+new Vector2(.52f*drift, (blank?-2f:folded?-8f:-1.6f)-1.0f*pull)*z;
+        Vector2 AtK(float x,float y)=>center+new Vector2(x*(1f-.045f*flex),y)*z;
+        if(!blank)
+        {
+            if(folded)
+            {
+                // Three long, fine tails. Their tips lag the ferrule and each other.
+                for(int n=-1;n<=1;n+=2)
+                {
+                    float lag=1.4f*Mathf.Sin(breathe-1.3f+n*.3f);
+                    float sweep=2.1f*pull+lag;
+                    RibbonBand(layer,AtK(3*n,3), AtK(14f*n+drift,12.5f),
+                        AtK(6*n+sweep,18f),AtK((18.8f+pull*2.35f)*n+lag,26f+1.2f*n+pull*2),
+                        3.65f,z,knot,opacity,silkwave);
+                }
+                float wave=1.85f*Mathf.Sin(breathe-2.1f);
+                RibbonBand(layer, AtK(-1,3),AtK(4+drift,15),AtK(-6.5f+wave,22.5f),
+                    AtK(2f+wave,35.0f+pull*1.9f),4.05f,z,knot,opacity,silkwave-.09f);
+            }
+            else
+            {
+                // Two fans fold from the same centre. The three strips on each side
+                // spread at different rates and leave small, clear negative spaces.
+                for(int n=-1;n<=1;n+=2)
+                {
+                    float lift=1.32f*Mathf.Sin(breathe-.8f+.25f*n)-pull*3.2f;
+                    float spread=1f+.073f*pull-.05f*flex;
+                    for(int row=2;row>=0;row--)
+                    {
+                        float tipX=(29.3f-4.25f*row)*spread;
+                        float tipY=-18.9f+row*13.9f+lift*(1-row*.27f);
+                        float wide=3.97f-.51f*row;
+                        RibbonBand(layer, AtK(4*n,1.3f+row*1.3f), AtK(14*n, -9.2f+row*8.3f),
+                            AtK(n*(21f-2.5f*row), .2f+row*8.7f+lift*.72f),
+                            AtK(tipX*n,tipY),wide,z,knot,opacity,silkwave-.08f*row);
+                    }
+                }
+            }
+        }
+        if(!GodotObject.IsInstanceValid(_clasp)) return;
+        float side=(blank?39.5f:folded?42.5f:39.5f)*z*spring;
+        var focus=center+new Vector2(.022f,.115f)*side;
+        float edgeSize=1.06f*z;
+        void Stamp(float x,float y,Color tint)=>layer.DrawTextureRect(_clasp,
+            Square(focus+new Vector2(x,y)*edgeSize,side*.5f),false,tint);
+        Color rim=At(Ink,opacity*.9f);
+        Stamp(-1,.35f,rim); Stamp(1,.35f,rim); Stamp(0,1.34f,rim); Stamp(0,-1,rim);
+        var tint=blank?new Color("D8CEE0"):folded?new Color(1.055f,1f,.93f):new Color(.90f,1.04f,1.05f);
+        Stamp(0,0,At(tint.Lerp(new Color(1.23f,1.15f,1.1f),pull*.5f),opacity));
+    }
+
+    private void AnswerTrail(Vector2 p, Seal from, float t)
+    {
+        if(t<=0 || t>=1) return;
+        float arch=Mathf.Sin(Mathf.Pi*t);
+        float ease=Mathf.SmoothStep(0,1,t);
+        if (_state.Resolved==Answer.Change)
+        {
+            // Two differently dyed threads exchange sides; a real projected,
+            // two-faced card rises out of the crossing point.
+            float turn = Mathf.SmoothStep(.12f,.73f,t);
+            float bend = 11f+14f*arch;
+            Vector2 cross=p+new Vector2(4+7*ease,5-18*ease);
+            for(int i=0;i<2;i++)
+            {
+                float sign=(i==0?-1f:1f)*(from==Seal.Claw?1f:-1f);
+                Vector2 a=p+new Vector2(sign*13,-1+10*(1-turn));
+                Vector2 b=p+new Vector2(sign*bend,-15+22*turn);
+                Vector2 c=cross+new Vector2(-sign*bend,15-22*turn);
+                Vector2 d=cross+new Vector2(-sign*(15+6*arch),-11*arch);
+                var dye=i==0?Seal.Claw:Seal.Wing;
+                RibbonBand(Root,a,b,c,d,1.52f*arch,1,dye,.91f*arch,ease,true);
+                Drop(a.BezierInterpolate(b,c,d,turn),3.8f*arch,At(Light(dye),arch));
+            }
+            float opacity=Mathf.SmoothStep(.09f,.29f,t)*(1-Mathf.SmoothStep(.71f,.99f,t));
+            if(opacity>.01f)
+            {
+                float phi = turn*Mathf.Pi;
+                var center=p+new Vector2(8+16*ease,6-31*ease-6*arch);
+                float size= .68f+.45f*arch;
+                var dx=new Vector2(Mathf.Cos(phi)*6.4f,0).Rotated(-.32f+.53f*turn)*size;
+                var dy=new Vector2(0,8.8f).Rotated(-.32f+.53f*turn)*size;
+                float depth=.09f*Mathf.Sin(phi);
+                void Leaf(float k,Color color)
+                {
+                    _point[0]=center-dx*k-dy*((1-depth)*k);
+                    _point[1]=center+dx*k-dy*((1+depth)*k);
+                    _point[2]=center+dx*k+dy*((1+depth)*k);
+                    _point[3]=center-dx*k+dy*((1-depth)*k);
+                    if(dx.LengthSquared()>.006f)Root.DrawColoredPolygon(_point,At(color,opacity));
+                }
+                Leaf(1.18f,Ink);
+                Leaf(1.00f,Pearl);
+                Leaf(.79f,turn<.5f?Dusk:from==Seal.Claw?Lagoon:Honey);
+                if(dx.Length()>2)Drop(center,3f*size,At(Pearl,opacity));
+                if(turn>.54f)Drop(center+new Vector2(-8,-5),arch*3.2f,At(Gilt,opacity));
+            }
+            return;
+        }
+        if(_state.Resolved!=Answer.Continue)return;
+        float rush=Mathf.SmoothStep(.02f,.80f,t);
+        for(int j=0; j<(from==Seal.Claw?3:2); j++)
+        {
+            float u=Mathf.Clamp(rush*1.18f-.085f*j,0,1);
+            float fade=Mathf.SmoothStep(0,.28f,u)*(1-Mathf.SmoothStep(.5f,1f,t));
+            float sign=j==0?-1f:1f;
+            if(fade<.01f)continue;
+            Vector2 a,b,c,d;
+            if(from==Seal.Claw)
+            {
+                // The downward cast is picked up by the tail as it sweeps right.
+                a=p+new Vector2(-5+8*j,2-1.5f*j);
+                b=a+new Vector2(-1f,28-3*j);
+                c=p+new Vector2(15+4.7f*j,32.4f-5*j);
+                d=p+new Vector2(26+4*j,16-11*j);
+            }
+            else
+            {
+                a=p+new Vector2(0,17);
+                b=p+new Vector2(sign*28,11);
+                c=p+new Vector2(sign*34,-4);
+                d=p+new Vector2(sign*31,-24);
+            }
+            var q=a.BezierInterpolate(b,c,d,u);
+            var f=a.BezierInterpolate(b,c,d,Mathf.Max(0,u-.78f));
+            RibbonBand(Root,f,f.Lerp(b,u),q.Lerp(c,u),q,(j==1?1.45f:1.13f)*arch,1,from,fade*.95f,u,true);
+            Drop(q,(j==0?4.5f:3.2f)*fade,At(Light(from),fade)); Drop(q,2.1f*fade,At(Pearl,fade));
+        }
+    }
+

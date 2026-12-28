@@ -1,0 +1,10 @@
+{
+  "id": "R13",
+  "prompt": "Revise the FIRST artwork, a user-provided original illustration of the white dragon lady Liubai for her card deck. One finished landscape full-bleed painting, exactly the first image’s wide 25:19 aspect, no border, text, symbols, logos, marks, or split views. Preserve its handmade oil painting language and visual simplicity. Broad confident directional bristle strokes and solid planes of broken color, soft lavender-violet shadows, pearl-white and buttery warm light, strong silhouette at tiny card size. Only a few crisp edges at focus. No glossy digital polish, noise filter, busy sparkles or hard black outlines. Design a more poetic, abstract concept of negative space: 'what is left unsaid'. Lose the literal cut-out portrait entirely. An overhead view of a single pale, nearly BLANK piece of warm ivory handmade paper at the edge of an old violet scriptorium desk, most of the canvas is paper. One single broken, tapering crescent of deep amethyst ink was just swept around the left and lower sides, leaving an immense luminous EMPTY center. Within the unpainted gap, the faintest suggestion of a white dragon's curved back or horn emerges only if one looks twice. A tiny real pearl-white scale caught in the wet ink at its vanishing tip is the sharp focal point, its short shadow a soft violet. One broad diagonal of warm window light. Keep over 60 percent of image empty warm ivory. Wabi-sabi, dreamlike, real expressive dry bristle strokes, impasto lilac edges. No people, faces, whole silhouettes, decals, letters, symbols, signature, decorative corners, explicit dragon drawing or clutter. Style of image 2. Additional images are ONLY reference for the identity, costume or brushwork as specified. Do not copy their scene or layout.",
+  "paths": [
+    "../../GPT-mod/art/cards/R13.png",
+    "../../GPT-mod/art/cards/R19.png"
+  ],
+  "label": "R13",
+  "source": "exec-74c40be2-ccb3-4eb0-81e9-a62380479bbd.png"
+}

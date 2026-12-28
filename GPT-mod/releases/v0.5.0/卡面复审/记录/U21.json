@@ -1,0 +1,11 @@
+{
+  "id": "U21",
+  "prompt": "Revise the FIRST artwork, a user-provided original illustration of the white dragon lady Liubai for her card deck. One finished landscape full-bleed painting, exactly the first image’s wide 25:19 aspect, no border, text, symbols, logos, marks, or split views. Preserve its handmade oil painting language and visual simplicity. Broad confident directional bristle strokes and solid planes of broken color, soft lavender-violet shadows, pearl-white and buttery warm light, strong silhouette at tiny card size. Only a few crisp edges at focus. No glossy digital polish, noise filter, busy sparkles or hard black outlines. Recompose the original lavender tidal sand and curved white foam sweeping back into the deep blue water. Replace the entire giant monster footprint by the actual heroine's elegant pearl-white closed-toe high-heeled shoe, worn on one anatomically correct adult female foot in side profile. A very low side close-up of a single foot at the shore, delicately stepping out of shallow retreating water, toe touching wet mirrorlike sand, slender heel just lifted trailing two drops. Pointed toe faces left, single narrow stiletto heel on right, little ivory knot over her ankle strap, a sliver of ruffled soft ivory skirt moving out of the upper-right of the painting. Soft broken reflection beneath it and ONE loose page washing up at left, warm lilac dusk light as in the first image. The ankle and shoe should match the model in image 2. No other legs in crop, no paw print, no claws, no words. Additional images are ONLY reference for the identity, costume or brushwork as specified. Do not copy their scene or layout.",
+  "paths": [
+    "../../GPT-mod/art/cards/U21.png",
+    "../../GPT-mod/reference/gpt.png",
+    "../../GPT-mod/art/cards/B01.png"
+  ],
+  "label": "U21",
+  "source": "exec-fc6c24f8-5665-48e1-83c7-547ff783858b.png"
+}

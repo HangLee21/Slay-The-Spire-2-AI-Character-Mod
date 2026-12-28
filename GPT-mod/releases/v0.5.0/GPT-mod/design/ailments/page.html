@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>留白 · 状态与诅咒</title>
+<style>/* STYLE */</style>
+</head>
+<body>
+<header class="shell mast">
+  <a class="home" href="留白-初见.html" title="返回初见">留白</a>
+  <h1>状态与诅咒</h1>
+  <nav aria-label="其他画册">
+    <a href="留白-卡面集.html">卡面集</a>
+    <a href="留白-旅行画册.html">旅行画册</a>
+  </nav>
+</header>
+<main class="shell">
+  <div class="tools">
+    <div class="filters" role="group" aria-label="筛选类别">
+      <button data-filter="all" aria-pressed="true">全部 <small>36</small></button>
+      <button data-filter="status" aria-pressed="false">状态 <small>18</small></button>
+      <button data-filter="curse" aria-pressed="false">诅咒 <small>18</small></button>
+      <button data-filter="token" aria-pressed="false">战斗选项 <small>5</small></button>
+    </div>
+    <span id="count" role="status">36 种 · 38 幅</span>
+    <label class="search">
+      <input type="search" id="query" placeholder="查牌名、效果或来源" aria-label="查牌名、效果、来源或编号" autocomplete="off" spellcheck="false">
+    </label>
+  </div>
+  __DRAFT__
+  <noscript>放大看图与筛选需要启用本地 JavaScript。</noscript>
+  <section data-group="status" aria-labelledby="statusTitle">
+    <div class="heading">
+      <h2 id="statusTitle">战斗状态</h2>
+      <p>战斗中出现</p>
+      <span class="how">点图放大　← → 翻页　Esc 返回</span>
+    </div>
+    <div id="series">
+      <div class="foreword">
+        <p class="eyebrow">三联画</p>
+        <h3>凋萎</h3>
+        <p class="foreword-copy">__EFFECT__</p>
+        <p class="origin">来自__SOURCE__</p>
+      </div>
+      <div class="stages">__TRIPTYCH__</div>
+    </div>
+    <div class="thumbs">__STATUS__</div>
+  </section>
+  <section data-group="token" aria-labelledby="tokenTitle">
+    <div class="heading">
+      <h2 id="tokenTitle">战斗选项</h2>
+      <p>计入状态。选中后生效，不加入永久牌组。</p>
+    </div>
+    <div class="thumbs">__TOKEN__</div>
+  </section>
+  <section data-group="curse" aria-labelledby="curseTitle">
+    <div class="heading">
+      <h2 id="curseTitle">诅咒</h2>
+      <p>可加入永久牌组</p>
+    </div>
+    <div class="thumbs">__CURSE__</div>
+  </section>
+  <div id="empty" hidden>
+    <h2>没有匹配的画</h2>
+    <p>换个牌名，或试着按来源查找。</p>
+    <button id="reset">查看全部</button>
+  </div>
+</main>
+<footer class="shell colophon">
+  <span>留白 · 状态与诅咒</span>
+  <span>原画共 38 幅。「凋萎」三阶合计一种牌。</span>
+</footer>
+<dialog id="viewer" aria-labelledby="title" aria-describedby="effect">
+  <div class="spread">
+    <div class="bar">
+      <span id="position"></span>
+      <button id="close" aria-label="关闭大图" title="关闭大图（Esc）" autofocus>×</button>
+    </div>
+    <div class="detail">
+      <div class="canvas">
+        <img id="painting" alt="">
+        <p id="missing" hidden></p>
+      </div>
+      <aside aria-live="polite" aria-atomic="true">
+        <p id="category"></p>
+        <h2 id="title"></h2>
+        <div id="steps" role="group" aria-label="切换凋萎阶段" hidden>
+          <button data-step="1" aria-pressed="false">第一阶</button>
+          <button data-step="2" aria-pressed="false">第二阶</button>
+          <button data-step="3" aria-pressed="false">第三阶</button>
+        </div>
+        <p id="effect"></p>
+        <p id="choice" hidden>这是战斗选项，选中后生效，不加入永久牌组。</p>
+        <dl>
+          <dt>来源举例</dt><dd id="source"></dd>
+          <dt>编号</dt><dd id="identifier"></dd>
+        </dl>
+        <a id="original" target="_blank" rel="noopener">打开原图 ↗</a>
+      </aside>
+    </div>
+    <div class="paging">
+      <button id="previous" aria-label="上一幅">←　上一幅</button>
+      <span class="how">方向键翻页　Esc 返回</span>
+      <button id="next" aria-label="下一幅">下一幅　→</button>
+    </div>
+  </div>
+</dialog>
+<script id="data" type="application/json">__DATA__</script>
+<script>/* SCRIPT */</script>
+</body>
+</html>

@@ -1,0 +1,681 @@
+{
+  "revision": "夜莺 0.2.1 · 离线固定牌序 · 追加敌情仅供比较",
+  "sources": {
+    "Claude-mod/design/卡牌设计稿.json": "76faae97f6323abcf2e85206de6967dc8a2008a15f39ca321def637abb373494",
+    "Claude-mod/design/decks.json": "37dbed8ea14f09a03bfcafd3a39027ff862e210f43b655358f99b7fe2459b5d0",
+    "Claude-mod/web/engine.js": "dd5a2c19cc6165b1cc83f2c968b2e7cbf19e6ffd94502f615514c9d4eeeb8148",
+    "Claude-mod/web/table.js": "0ea47693f4232c505508eda74a7b40add939339b0e6eb3b3a707bc7dd421232e",
+    "GPT-mod/design/data/cards.json": "1ec0d3b9ed426daf52701ffa0f578b57fc12ff9476c2a92c42f934d0386c0db6",
+    "GPT-mod/design/training/second_turn.cjs": "2b34ced392b891f82257c6382b3812064ba48cd3455970c7bedaf8c92883c913"
+  },
+  "rows": [
+    {
+      "up": "none",
+      "move": "wait",
+      "mode": "standard",
+      "remaining": 26,
+      "damage": 15,
+      "block": 20,
+      "lost": 0,
+      "hand": 9,
+      "bonus": 4,
+      "won": false,
+      "tick": 2,
+      "songs": 1
+    },
+    {
+      "up": "none",
+      "move": "B01",
+      "mode": "standard",
+      "remaining": 26,
+      "damage": 16,
+      "block": 20,
+      "lost": 0,
+      "hand": 7,
+      "bonus": 2,
+      "won": false,
+      "tick": 0,
+      "songs": 1
+    },
+    {
+      "up": "none",
+      "move": "C17",
+      "mode": "standard",
+      "remaining": 26,
+      "damage": 10,
+      "block": 27,
+      "lost": 0,
+      "hand": 7,
+      "bonus": 2,
+      "won": false,
+      "tick": 0,
+      "songs": 1
+    },
+    {
+      "up": "U15",
+      "move": "wait",
+      "mode": "standard",
+      "remaining": 24,
+      "damage": 19,
+      "block": 20,
+      "lost": 0,
+      "hand": 9,
+      "bonus": 4,
+      "won": false,
+      "tick": 2,
+      "songs": 1
+    },
+    {
+      "up": "U15",
+      "move": "B01",
+      "mode": "standard",
+      "remaining": 24,
+      "damage": 18,
+      "block": 20,
+      "lost": 0,
+      "hand": 7,
+      "bonus": 2,
+      "won": false,
+      "tick": 0,
+      "songs": 1
+    },
+    {
+      "up": "U15",
+      "move": "C17",
+      "mode": "standard",
+      "remaining": 24,
+      "damage": 12,
+      "block": 27,
+      "lost": 0,
+      "hand": 7,
+      "bonus": 2,
+      "won": false,
+      "tick": 0,
+      "songs": 1
+    },
+    {
+      "up": "C17",
+      "move": "wait",
+      "mode": "standard",
+      "remaining": 26,
+      "damage": 15,
+      "block": 20,
+      "lost": 0,
+      "hand": 10,
+      "bonus": 6,
+      "won": false,
+      "tick": 2,
+      "songs": 1
+    },
+    {
+      "up": "C17",
+      "move": "B01",
+      "mode": "standard",
+      "remaining": 26,
+      "damage": 16,
+      "block": 20,
+      "lost": 0,
+      "hand": 8,
+      "bonus": 3,
+      "won": false,
+      "tick": 0,
+      "songs": 1
+    },
+    {
+      "up": "C17",
+      "move": "C17",
+      "mode": "standard",
+      "remaining": 26,
+      "damage": 10,
+      "block": 30,
+      "lost": 0,
+      "hand": 8,
+      "bonus": 3,
+      "won": false,
+      "tick": 0,
+      "songs": 1
+    },
+    {
+      "up": "B01",
+      "move": "wait",
+      "mode": "standard",
+      "remaining": 26,
+      "damage": 15,
+      "block": 20,
+      "lost": 0,
+      "hand": 9,
+      "bonus": 4,
+      "won": false,
+      "tick": 2,
+      "songs": 1
+    },
+    {
+      "up": "B01",
+      "move": "B01",
+      "mode": "standard",
+      "remaining": 26,
+      "damage": 19,
+      "block": 20,
+      "lost": 0,
+      "hand": 7,
+      "bonus": 2,
+      "won": false,
+      "tick": 0,
+      "songs": 1
+    },
+    {
+      "up": "B01",
+      "move": "C17",
+      "mode": "standard",
+      "remaining": 26,
+      "damage": 10,
+      "block": 27,
+      "lost": 0,
+      "hand": 7,
+      "bonus": 2,
+      "won": false,
+      "tick": 0,
+      "songs": 1
+    },
+    {
+      "up": "none",
+      "move": "wait",
+      "mode": "lethal",
+      "remaining": 6,
+      "damage": 15,
+      "block": 20,
+      "lost": 0,
+      "hand": 9,
+      "bonus": 4,
+      "won": false,
+      "tick": 2,
+      "songs": 1
+    },
+    {
+      "up": "none",
+      "move": "B01",
+      "mode": "lethal",
+      "remaining": 6,
+      "damage": 16,
+      "block": 20,
+      "lost": 0,
+      "hand": null,
+      "bonus": null,
+      "won": true,
+      "tick": 0,
+      "songs": 1
+    },
+    {
+      "up": "none",
+      "move": "C17",
+      "mode": "lethal",
+      "remaining": 6,
+      "damage": 10,
+      "block": 27,
+      "lost": 0,
+      "hand": 7,
+      "bonus": 2,
+      "won": false,
+      "tick": 0,
+      "songs": 1
+    },
+    {
+      "up": "U15",
+      "move": "wait",
+      "mode": "lethal",
+      "remaining": 4,
+      "damage": 16,
+      "block": 20,
+      "lost": 0,
+      "hand": null,
+      "bonus": null,
+      "won": true,
+      "tick": 2,
+      "songs": 1
+    },
+    {
+      "up": "U15",
+      "move": "B01",
+      "mode": "lethal",
+      "remaining": 4,
+      "damage": 16,
+      "block": 20,
+      "lost": 0,
+      "hand": null,
+      "bonus": null,
+      "won": true,
+      "tick": 0,
+      "songs": 1
+    },
+    {
+      "up": "U15",
+      "move": "C17",
+      "mode": "lethal",
+      "remaining": 4,
+      "damage": 12,
+      "block": 27,
+      "lost": 0,
+      "hand": 7,
+      "bonus": 2,
+      "won": false,
+      "tick": 0,
+      "songs": 1
+    },
+    {
+      "up": "C17",
+      "move": "wait",
+      "mode": "lethal",
+      "remaining": 6,
+      "damage": 15,
+      "block": 20,
+      "lost": 0,
+      "hand": 10,
+      "bonus": 6,
+      "won": false,
+      "tick": 2,
+      "songs": 1
+    },
+    {
+      "up": "C17",
+      "move": "B01",
+      "mode": "lethal",
+      "remaining": 6,
+      "damage": 16,
+      "block": 20,
+      "lost": 0,
+      "hand": null,
+      "bonus": null,
+      "won": true,
+      "tick": 0,
+      "songs": 1
+    },
+    {
+      "up": "C17",
+      "move": "C17",
+      "mode": "lethal",
+      "remaining": 6,
+      "damage": 10,
+      "block": 30,
+      "lost": 0,
+      "hand": 8,
+      "bonus": 3,
+      "won": false,
+      "tick": 0,
+      "songs": 1
+    },
+    {
+      "up": "B01",
+      "move": "wait",
+      "mode": "lethal",
+      "remaining": 6,
+      "damage": 15,
+      "block": 20,
+      "lost": 0,
+      "hand": 9,
+      "bonus": 4,
+      "won": false,
+      "tick": 2,
+      "songs": 1
+    },
+    {
+      "up": "B01",
+      "move": "B01",
+      "mode": "lethal",
+      "remaining": 6,
+      "damage": 16,
+      "block": 20,
+      "lost": 0,
+      "hand": null,
+      "bonus": null,
+      "won": true,
+      "tick": 0,
+      "songs": 1
+    },
+    {
+      "up": "B01",
+      "move": "C17",
+      "mode": "lethal",
+      "remaining": 6,
+      "damage": 10,
+      "block": 27,
+      "lost": 0,
+      "hand": 7,
+      "bonus": 2,
+      "won": false,
+      "tick": 0,
+      "songs": 1
+    },
+    {
+      "up": "none",
+      "move": "wait",
+      "mode": "heavy",
+      "remaining": 26,
+      "damage": 15,
+      "block": 20,
+      "lost": 1,
+      "hand": 9,
+      "bonus": 4,
+      "won": false,
+      "tick": 2,
+      "songs": 1
+    },
+    {
+      "up": "none",
+      "move": "B01",
+      "mode": "heavy",
+      "remaining": 26,
+      "damage": 16,
+      "block": 20,
+      "lost": 1,
+      "hand": 7,
+      "bonus": 2,
+      "won": false,
+      "tick": 0,
+      "songs": 1
+    },
+    {
+      "up": "none",
+      "move": "C17",
+      "mode": "heavy",
+      "remaining": 26,
+      "damage": 10,
+      "block": 27,
+      "lost": 0,
+      "hand": 7,
+      "bonus": 2,
+      "won": false,
+      "tick": 0,
+      "songs": 1
+    },
+    {
+      "up": "U15",
+      "move": "wait",
+      "mode": "heavy",
+      "remaining": 24,
+      "damage": 19,
+      "block": 20,
+      "lost": 1,
+      "hand": 9,
+      "bonus": 4,
+      "won": false,
+      "tick": 2,
+      "songs": 1
+    },
+    {
+      "up": "U15",
+      "move": "B01",
+      "mode": "heavy",
+      "remaining": 24,
+      "damage": 18,
+      "block": 20,
+      "lost": 1,
+      "hand": 7,
+      "bonus": 2,
+      "won": false,
+      "tick": 0,
+      "songs": 1
+    },
+    {
+      "up": "U15",
+      "move": "C17",
+      "mode": "heavy",
+      "remaining": 24,
+      "damage": 12,
+      "block": 27,
+      "lost": 0,
+      "hand": 7,
+      "bonus": 2,
+      "won": false,
+      "tick": 0,
+      "songs": 1
+    },
+    {
+      "up": "C17",
+      "move": "wait",
+      "mode": "heavy",
+      "remaining": 26,
+      "damage": 15,
+      "block": 20,
+      "lost": 1,
+      "hand": 10,
+      "bonus": 6,
+      "won": false,
+      "tick": 2,
+      "songs": 1
+    },
+    {
+      "up": "C17",
+      "move": "B01",
+      "mode": "heavy",
+      "remaining": 26,
+      "damage": 16,
+      "block": 20,
+      "lost": 1,
+      "hand": 8,
+      "bonus": 3,
+      "won": false,
+      "tick": 0,
+      "songs": 1
+    },
+    {
+      "up": "C17",
+      "move": "C17",
+      "mode": "heavy",
+      "remaining": 26,
+      "damage": 10,
+      "block": 30,
+      "lost": 0,
+      "hand": 8,
+      "bonus": 3,
+      "won": false,
+      "tick": 0,
+      "songs": 1
+    },
+    {
+      "up": "B01",
+      "move": "wait",
+      "mode": "heavy",
+      "remaining": 26,
+      "damage": 15,
+      "block": 20,
+      "lost": 1,
+      "hand": 9,
+      "bonus": 4,
+      "won": false,
+      "tick": 2,
+      "songs": 1
+    },
+    {
+      "up": "B01",
+      "move": "B01",
+      "mode": "heavy",
+      "remaining": 26,
+      "damage": 19,
+      "block": 20,
+      "lost": 1,
+      "hand": 7,
+      "bonus": 2,
+      "won": false,
+      "tick": 0,
+      "songs": 1
+    },
+    {
+      "up": "B01",
+      "move": "C17",
+      "mode": "heavy",
+      "remaining": 26,
+      "damage": 10,
+      "block": 27,
+      "lost": 0,
+      "hand": 7,
+      "bonus": 2,
+      "won": false,
+      "tick": 0,
+      "songs": 1
+    }
+  ],
+  "guest": [
+    {
+      "cards": [
+        "C14",
+        "B02",
+        "B01"
+      ],
+      "block": 9,
+      "sung": 2,
+      "hand": [
+        "U15",
+        "C18",
+        "C14"
+      ]
+    },
+    {
+      "cards": [
+        "B02",
+        "C14",
+        "B01"
+      ],
+      "block": 5,
+      "sung": 1,
+      "hand": [
+        "U15",
+        "C18",
+        "B02"
+      ]
+    }
+  ],
+  "permutations": [
+    {
+      "order": [
+        "U15",
+        "C17",
+        "U25"
+      ],
+      "songDamage": 10,
+      "songEnergy": 0,
+      "songDraw": 2,
+      "damage": 15,
+      "energy": 4,
+      "hand": 9
+    },
+    {
+      "order": [
+        "U15",
+        "U25",
+        "C17"
+      ],
+      "songDamage": 10,
+      "songEnergy": 1,
+      "songDraw": 0,
+      "damage": 15,
+      "energy": 5,
+      "hand": 7
+    },
+    {
+      "order": [
+        "C17",
+        "U15",
+        "U25"
+      ],
+      "songDamage": 10,
+      "songEnergy": 0,
+      "songDraw": 2,
+      "damage": 15,
+      "energy": 4,
+      "hand": 9
+    },
+    {
+      "order": [
+        "C17",
+        "U25",
+        "U15"
+      ],
+      "songDamage": 5,
+      "songEnergy": 1,
+      "songDraw": 2,
+      "damage": 10,
+      "energy": 5,
+      "hand": 9
+    },
+    {
+      "order": [
+        "U25",
+        "U15",
+        "C17"
+      ],
+      "songDamage": 10,
+      "songEnergy": 1,
+      "songDraw": 0,
+      "damage": 15,
+      "energy": 5,
+      "hand": 7
+    },
+    {
+      "order": [
+        "U25",
+        "C17",
+        "U15"
+      ],
+      "songDamage": 5,
+      "songEnergy": 1,
+      "songDraw": 2,
+      "damage": 10,
+      "energy": 5,
+      "hand": 9
+    }
+  ],
+  "auditions": [
+    {
+      "move": "R05",
+      "heard": [
+        "U15",
+        "C17"
+      ],
+      "damage": 10,
+      "block": 20,
+      "tick": 2,
+      "energy": 1,
+      "nextDraw": 2,
+      "nextEnergy": 0
+    },
+    {
+      "move": "U15",
+      "heard": [
+        "C17",
+        "U25"
+      ],
+      "damage": 19,
+      "block": 6,
+      "tick": 0,
+      "energy": 0,
+      "nextDraw": 2,
+      "nextEnergy": 1
+    },
+    {
+      "move": "C17",
+      "heard": [
+        "U15",
+        "U25"
+      ],
+      "damage": 10,
+      "block": 18,
+      "tick": 0,
+      "energy": 1,
+      "nextDraw": 0,
+      "nextEnergy": 1
+    },
+    {
+      "move": "U25",
+      "heard": [
+        "U15",
+        "C17"
+      ],
+      "damage": 10,
+      "block": 11,
+      "tick": 0,
+      "energy": 2,
+      "nextDraw": 2,
+      "nextEnergy": 0
+    }
+  ]
+}

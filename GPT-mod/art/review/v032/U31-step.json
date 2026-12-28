@@ -1,0 +1,10 @@
+{
+  "id": "U31-step",
+  "method": "image_gen",
+  "refs": [
+    "art/review/v032/U31.png",
+    "reference/gpt.png"
+  ],
+  "prompt": "Use case: stylized-concept. One surgical edit to our original oil painting number one. Preserve its exact 25:19 landscape aspect, composition, sunrise, lavender palette, paint texture, white layered dress and knot shoes, suspended dark iron kettlebell on the LEFT with the single white scaled tail gripping it. Viewpoint near the ground. Fix the anatomy and orientation of BOTH legs below the hem on the RIGHT: she faces screen RIGHT, away from the weight. BOTH high-heeled ivory pumps point decisively right and slightly away, heels on the LEFT, toes on the RIGHT. Show a clean side / rear three-quarter view of her two ankles, taut calves and the backs of her silver-white shoes, one foot a step ahead towards the right edge with margin. Both shoes grounded with credible shadows and two normal feet. Turn the sweeping skirt folds with the feet. Her one dragon tail grows from BEHIND her lower back above the crop at the upper right, sweeps BEHIND her body towards screen LEFT, and grips the weight exactly as painted. Feet face right; tail points the opposite way, trailing back left. Avoid showing front of either shin or foot, avoid any tail BETWEEN the legs, extra legs, extra weight or added objects. Do not flip the total picture. The second image is only her character design turnaround, not the painting style. Preserve the first painting's visible impasto and wisteria dawn; no frame, text, numbers, panel or UI. Full bleed, landscape 1438 by 1093.",
+  "saved": "art/review/v032/U31-step.png"
+}

@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>12</LangVersion>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <AssemblyName>Liubai.LetterChecks</AssemblyName>
+    <NuGetAudit>false</NuGetAudit>
+    <RestoreSources>$(MSBuildThisFileDirectory)</RestoreSources>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="*.cs;../Letters/AfterTheSpire.cs;../Letters/HalfTicket.cs" />
+    <EmbeddedResource Include="../../design/data/story.json" LogicalName="story" />
+    <EmbeddedResource Include="../../design/data/decks.json" LogicalName="decks" />
+    <EmbeddedResource Include="../../design/data/items.json" LogicalName="items" />
+    <EmbeddedResource Include="../Letters/events.json" LogicalName="events.source" />
+    <EmbeddedResource Include="../Letters/extra.json" LogicalName="extra.source" />
+    <EmbeddedResource Include="../Localization/zhs/events.json" LogicalName="zhs.events" />
+    <EmbeddedResource Include="../Localization/zhs/relics.json" LogicalName="zhs.relics" />
+    <EmbeddedResource Include="../Localization/eng/events.json" LogicalName="eng.events" />
+    <EmbeddedResource Include="../Localization/eng/relics.json" LogicalName="eng.relics" />
+  </ItemGroup>
+</Project>

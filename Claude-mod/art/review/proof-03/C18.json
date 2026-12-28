@@ -1,0 +1,9 @@
+{
+  "id": "C18",
+  "file": "art/review/proof-03/C18.png",
+  "via": "built-in image_gen",
+  "prompt": "Precise localized correction of the supplied original painting. Output one full-bleed landscape card illustration in exactly 25:19 aspect ratio, about 1440 x 1094. Image 1 is the edit target. Preserve the painter's style exactly, the bold directional impasto oil-brush marks, copper-orange light against deep cool shadows, deliberate strokes and crisp small silhouette accents. No borders, lettering, frames, watermarks or UI. Preserve the scene, colors, subject identity, scale, expression, crop and all unstated details as closely as possible. Only retouch the specified hand, keeping a single anatomically correct thumb and four fingers, natural joint bends, finger lengths, gravity and occlusion. In the top left is the back of a young woman's relaxed hand delicately smoothing the ivory sleeve of her other forearm. Correct only the FINGERTIPS on that upper hand. The ring finger (second from the left) must NO LONGER disappear behind the raised cloth fold: shift it gently toward the middle finger, turning it to match the diagonal direction of adjacent fingers, with a well-formed pink nail and fully visible rounded tip RESTING ON TOP of that ivory cuff in the viewer's foreground. Repose all four fingers together in a graceful fan and a soft descending knuckle arc with slim negative spaces. The little finger is shortest and lightly lifted above the cloth on the left. The warm thumb is on the hidden far side of this hand. Make a short muted auburn contact shadow underneath each touching fingertip, softly indenting one fold. Preserve the original precise lacing, the brass eyelets, ruffles, one curl of copper hair and the hanging pocketwatch. Keep the composition a crop of sleeve and hand only.",
+  "referenced_image_paths": [
+    "art/cards/C18.png"
+  ]
+}

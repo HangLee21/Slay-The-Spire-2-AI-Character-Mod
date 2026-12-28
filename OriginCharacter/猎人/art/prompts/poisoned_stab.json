@@ -1,0 +1,18 @@
+{
+  "id": "POISONED_STAB",
+  "name": "带毒刺击",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "沿用《打击》的环首短匕，转过刀锋，把力道收在甲壳缝里溅起的一钩毒液上。",
+  "alt": "绿柄短匕斜刺入两片深蓝甲壳之间，黄绿色毒液溅起，沿缝隙分流。",
+  "refs": [
+    "art/cards/strike_silent.png",
+    "art/cards/envenom.png"
+  ],
+  "prompt": "Use case: style-transfer. Make ONE original horizontal landscape illustration in our established small card painting series. Full bleed to all four edges, landscape 25:19, 1438 by 1094. Use the supplied paintings for the quality of the paint and character continuity only. Design for a tiny 250 x 190 viewing size. Large blocky shadows, sharp stylized silhouettes cut from fields of directional brushwork. A real loaded broad flat brush, thick raised palette-knife streaks, dry bristle breaks, scratched negative edges like woodcut, two or three rich colors against almost black. Bold brushstrokes can lose whole contours. Very few small accents, almost unfinished in the shadows. No text, borders, UI, frames, typography, logos, signatures or symbols. No photographic anatomy, 3D, airbrush, photorealism, digital glows, clutter, sparkles, particle effects or smooth generic fantasy art.\nPOISONED STAB. The steel has just gone in and the poison races ahead of it. Keep the old brass ring-pommel, bottle green wrapping and small crossguard of knife in reference 1 and the thick yellow-green venom of reference 2. Compose anew. An extremely bold silhouette of that small stabbing dagger, pommel just inside the UPPER LEFT of frame, grip leading diagonally DOWN and RIGHT, the keened S-curve edge driven deep into the gap between two enormous overlapping hard midnight-blue chitin plates entering from bottom right. The tip is buried. Only the creature's armored back is seen, cropped to a few big cobalt scallops with cold rims. At the exact puncture a single acid yellow-green thick curl of poison splashes UP in the shape of a hook, its torn point and two fat splinters of fluid hanging in the air. A thin streak of that same fluorescent chartreuse trickles down the seam, forking once. Strong dark negative space around the handle and glitter of venom. An aubergine-black background with one backhand stroke of muted copper-orange to throw the green into relief. The splash is the eye of this composition. Nothing evenly outlined, just spectacular rough cuts of pale lemon and blue. No person, no hand, no human or animal skin, no fang, no blood, no literal wound, no face or scenery. A true gesture painting.",
+  "saved": "art/cards/poisoned_stab.png",
+  "px": [
+    1439,
+    1093
+  ]
+}

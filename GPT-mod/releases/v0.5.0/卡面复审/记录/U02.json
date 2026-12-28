@@ -1,0 +1,10 @@
+{
+  "id": "U02",
+  "prompt": "Revise the FIRST artwork, a user-provided original illustration of the white dragon lady Liubai for her card deck. One finished landscape full-bleed painting, exactly the first image’s wide 25:19 aspect, no border, text, symbols, logos, marks, or split views. Preserve its handmade oil painting language and visual simplicity. Broad confident directional bristle strokes and solid planes of broken color, soft lavender-violet shadows, pearl-white and buttery warm light, strong silhouette at tiny card size. Only a few crisp edges at focus. No glossy digital polish, noise filter, busy sparkles or hard black outlines. The title is lingering echo around a roof beam. Keep the exact diagonally rising square wooden beam and high violet vaulted hall of image 1. Transform its two unconnected white sound rings into ONE continuous Chinese white spirit dragon formed from a stroke of translucent calligraphic mist that coils twice around that same diagonal wooden beam, correctly occluded as it passes behind the timber. At upper RIGHT, a graceful small dragon head in profile emerges from the leading end of the luminous stroke, pointing RIGHT out along the beam. A single glimmer of an eye, two ivory antler shapes, simple white mane flowing back into mist, trailing end tapered like a fine brushstroke. Readable serpentine shape, two clear curls, no disconnected rings, no bat wings, no legs or claws. Match the softness of the vapor dragon on the right side of reference 2, not its woman. Only the beam, soaring hall and one dragon echo. No humans. Additional images are ONLY reference for the identity, costume or brushwork as specified. Do not copy their scene or layout.",
+  "paths": [
+    "../../GPT-mod/art/cards/U02.png",
+    "../../GPT-mod/art/cards/R24.png"
+  ],
+  "label": "U02",
+  "source": "exec-aa7fb6c6-ce27-47ab-a318-d2209033d6eb.png"
+}

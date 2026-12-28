@@ -1,0 +1,9 @@
+{
+  "id": "U13",
+  "file": "art/review/proof-03/U13.png",
+  "via": "built-in image_gen",
+  "prompt": "Use case: identity-preserving editorial reframe of the provided illustration. Image 1 is the original to edit. Output ONE full bleed painting on exactly the same LANDSCAPE 25:19 canvas, approximately 1440 wide × 1094 tall, matching source aspect. LIGHTING-ONLY RETOUCH. Use the image exactly as painted, keep composition, character silhouette, hairstyle, profile, pose, hand-painted thick detailed strokes and full night lighting unchanged. Make the dark profile readable on a tiny card through a restrained sliver of pale silvery blue moonlight from the left that catches her brow, bridge and tip of her nose, upper lip, chin and the lower edge of her eyelid; add one tiny reflected warm fleck in the amber eye. The raised light level on the face should separate it clearly from the blue background yet leave it subdued in cool shadows. Do not flood her face with yellow light. Make her faraway sideward gaze feel shy, a quiet bit of embarrassment. Her glowing flushed ear, warm backlight from the wall lamp, copper hair streaming to the right, empty colonnade disappearing to left all remain exactly as in original. One small flyaway may lift from her lips. No front view, no change of direction. Retain the same original adult character, face, orange flower and black bow with two ivory tassels on her own left temple, flowing copper hair, costume and colours. Same painterly anime oil-on-panel quality, decisive thick directional brush strokes, rich cool shadow masses and restrained golden impasto. No UI, borders, letters, watermarks or caption. Quiet space at top is natural painted background continuing to the edges, never a band.",
+  "referenced_image_paths": [
+    "art/cards/U13.png"
+  ]
+}

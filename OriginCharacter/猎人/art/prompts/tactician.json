@@ -1,0 +1,18 @@
+{
+  "id": "TACTICIAN",
+  "name": "战术大师",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "骑士落定，投下的鹿影却已越过整张地图，直逼敌方的城堡。",
+  "alt": "金褐色地图左下角立着墨绿的马头棋子，延伸出的巨鹿剪影张口逼近右侧的象牙色车。",
+  "refs": [
+    "art/cards/calculated_gamble.png",
+    "art/cards/tracking.png"
+  ],
+  "prompt": "Use case: illustration-story. One new, original, static hand-painted dark fantasy illustration. Entire landscape canvas 25:19 (around 1438 x 1094), full bleed. The supplied paintings are our references ONLY for brushwork and shape language. Invent this entirely new composition.\nThe tactician's feint. A striking visual metaphor told by cast shadows on a strategist's table, seen from a very high oblique angle. A single solid dark malachite CHESS KNIGHT on a round base, an angular horse bust, strong readable equine profile facing RIGHT. It occupies the lower-left third; a single broad gold stroke catches its cheek and mane. It stands on a rumpled, luminous saffron-ochre field map with a curled edge. A slanting lamp OUTSIDE the lower left casts ONE impossibly long dark shadow attached to the base of this small knight, leading across the golden map to the upper right. Surprise: the shadow flares into the huge unbroken flat purple-black silhouette of a charging STAG'S HEAD in profile, antlers branching backward, muzzle pointed toward a much smaller enemy ivory rook standing at the right. The stag exists ONLY as this long dark shadow on the map surface. Let that shadow be an emphatic bold brush shape. Gold and burnt-orange light, almost-black indigo corners and a quiet empty ochre paper field. At most a faint dark meandering river wash on the old paper, no lines of writing, no lettering, no compass, no checkered pattern. Exactly two physical chess pieces, the horse and the much smaller ivory castle. No dice, no people, no hands. Spare, brooding, intelligent and forceful. Flat simple tabletop shapes and astonishing scale in the shadow.\nMatch the physical mark-making of the references. Broad loaded flat hog-bristle strokes, torn drybrush edges allowing black underpaint to breathe, scraped thick palette-knife ridges on just the lights. Fierce loose brush economy, massive simple flat silhouettes and negative space, a very few decisive bright marks. Strong read at 250 x 190 pixels. Leave some edges lost to the dark. No tiny details, gold dust, glowing particles, airbrush, graphic outlines, smooth digital shading, 3D or realism. One borderless artwork. Absolutely no text, numerals, signature, markings, symbols, icons, arrows, charts, panels, game interface, decorative framing or corners.",
+  "saved": "art/cards/tactician.png",
+  "px": [
+    1438,
+    1093
+  ]
+}

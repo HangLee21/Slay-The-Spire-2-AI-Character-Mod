@@ -1,0 +1,18 @@
+{
+  "id": "KNIFE_TRAP",
+  "name": "刀刃陷阱",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "误触机关的小甲虫刚要振翅，刀刃组成的铁颚已从两侧咬向它。",
+  "refs": [
+    "art/cards/snakebite.png",
+    "art/cards/dagger_spray.png"
+  ],
+  "prompt": "Use case: stylized-concept. New standalone full-bleed horizontal dark-fantasy painting of a snapping knife trap. Aspect ratio 25:19, about 1438x1094. Both reference paintings are only for the fierce painterly medium and visual simplicity. Invent a radically different composition.\nStraight overhead at very close range, tilted off axis. A huge iron spring trap snaps in from the LEFT and RIGHT edges, twin curved blackened-iron jaws with a few enormous opposing triangular steel knife blades pointing INWARD, almost interlocking. See two massive black iron arcs with simple bronze pivot pins. One blade from each side almost touches the center. Readable as a crude iron hunting trap, not a mouth. Between the closing jaws at dead center: a SINGLE small, bright golden-yellow beetle lifting its two hard gold wing covers to flee. Tiny jet-black head, black legs, two yellow wing cases spread in a V. It is still untouched in the dark gap. The insect is a very simple bold golden silhouette, about one-fifth the width of the frame. A short length of broken chain recoils out of a lower corner. The threat is immediate. Paint two or three wild streaks of speed behind the heavy jaws.\nPalette of midnight blue steel on nearly black blue, shards of cold pale ice on cutting edges, one concentrated spot of pure intense cadmium yellow in the center. Bold physical impasto of dry dragged bristles, choppy palette knife highlights, lots of exposed black ground. Very few details and few broad strokes per shape. Graphic and powerful at 250 pixels. Omit all scenery. No blood or injury, no flesh, no snake, no mushrooms, no falling or flying knives, no extra critters, no humans. No realism, decorative metalwork, particles, sparkles, glows, glossy digital rendering, lettering, logos, card frame, UI, watermark or multiple panels.",
+  "saved": "art/cards/knife_trap.png",
+  "alt": "两副冷蓝色铁颚从斜对角逼向中央，一只金色甲虫在刀尖之间张开翅膀，右下方的铁链已经绷断。",
+  "px": [
+    1439,
+    1093
+  ]
+}

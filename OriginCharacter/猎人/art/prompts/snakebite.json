@@ -1,0 +1,18 @@
+{
+  "id": "SNAKEBITE",
+  "name": "蛇咬",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "用半弯黑弧拖着毒蛇迎面扑下，把亮色集中在毒牙和一滴将落的毒液上。",
+  "alt": "金褐色斜笔衬出一条张口的墨绿毒蛇，近侧象牙色獠牙尖挂着黄绿色毒液。",
+  "refs": [
+    "art/cards/piercing_wail.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Use case: stylized-concept. Paint one new standalone landscape fantasy illustration, aspect ratio 25:19, about 1438 by 1094 pixels, full bleed. Both inputs are references ONLY for the hands-on paint technique, economical silhouette and fierce movement of this series. Do not reuse their figures, skulls, antlers, birds or compositions.\nSNAKEBITE. Freeze a single ink-black pit viper in a sudden downward strike. Extreme foreshortening, seen in three-quarter profile. A strong thick curved neck whips in from the upper left, bends in one broad hook, then the big wedge of a head punches diagonally down toward the lower right, mouth flung wide open. The dark, almost black throat is a huge negative shape between the jaws. Two long backward-curving warm ivory fangs hang from the FRONT of the upper jaw, one behind the other. A single fat yellow-green bead of venom hangs on the near fang just short of falling. A small, ruthless citron slit eye. Make the head and fangs enormous and readable, the whole expression wild and abrupt. No victim, no tongue, no little teeth or rows of reptile scales. Shape the snake mostly with black, a couple of petrol-blue and deep jade planes, and one broken ochre ridge light. A bold sweep of burnt ochre and raw golden yellow slants through the ground behind the head, the corners fall into umber black.\nKeep it very simple and very physical, like the second painting's wild strokes. Chunky, swift strokes of stiff flat hog bristle, overlapping wedges of opaque oil, broken scumbles of exposed dark ground, a few sharp thick palette-knife impasto lights. Dramatic dark and light cutout shapes. Instantly recognizable at 250 by 190. No polished digital rendering, smooth gradients, realism, detail clutter, particles, aura, lettering, signature, logos, borders, panels, framing or interface. Only the painting.",
+  "saved": "art/cards/snakebite.png",
+  "px": [
+    1437,
+    1094
+  ]
+}

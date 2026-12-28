@@ -1,0 +1,20 @@
+{
+  "id": "ABRASIVE",
+  "name": "磨蚀",
+  "type": "能力",
+  "tool": "OpenAI image_gen",
+  "brief": "从缠臂中伸出的硬刺刮断敌刃，表现灵巧格挡后的反伤。",
+  "refs": [
+    "art/cards/survivor.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Use case: stylized-concept. Create one original standalone full-bleed fantasy oil painting. Horizontal landscape, 25:19 ratio very close to 4:3. Clear and forceful even as a 250 x 190 thumbnail.\nAbrasive. Image 1 informs the linen wrappings and the anatomy of the fist ONLY. Image 2 informs the ferocity of the brushwork. Entirely new composition, no water, no ghost, no face. Intimate close-up of a single wiry huntress's forearm braced horizontally from the lower LEFT toward a small clenched fist at the far RIGHT, knuckles up. Warm lightly tanned skin, frayed ivory linen bindings. A tough dark olive wild briar coils tightly around the arm, shielding it with a row of five massive hooked thorns, pale yellow-green cutting tips silhouetted upward. From the top edge a cold steel sword has slammed into those thorns at the center and snapped in two, a small silver shard tumbling away. Let a tiny dash of fiery orange paint mark the strike. The thorns are the star. Endow the moving forearm with tremendous weight. Sparse deep peacock blue and midnight teal field with two bright turquoise paint slashes behind the spines.\nMatch the attached references in physical paint handling. Heavily loaded palette knife, palpable broken ridges, coarse bristle scrapes and dry edges. Carve out angular planes with a few decisive strokes, deep quiet shadows and an unmistakable silhouette. A single punchy visual idea. Absolutely no letters, text, numerals, logos, frames, borders, interface, panels, collage, signatures or watermark. Avoid smooth vector outlines, airbrushing, photorealism, rendered CGI, fine clutter and cinematic special effects.",
+  "saved": "art/cards/abrasive.png",
+  "alt": "长刺藤蔓缠绕着包扎过的前臂，一截钢刃在刺尖上迸碎。",
+  "px": [
+    1438,
+    1093
+  ],
+  "no": "66",
+  "sha256": "c10891336a174afd36233a9dca57c61640d2f107a799114851a58d4458d44851"
+}

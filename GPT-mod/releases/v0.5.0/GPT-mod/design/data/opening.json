@@ -1,0 +1,81 @@
+{
+  "pressure": [
+    {
+      "intent": 5,
+      "hands": 252,
+      "full": 251,
+      "both": 249,
+      "optimal": 249
+    },
+    {
+      "intent": 7,
+      "hands": 252,
+      "full": 231,
+      "both": 229,
+      "optimal": 125
+    },
+    {
+      "intent": 10,
+      "hands": 252,
+      "full": 226,
+      "both": 225,
+      "optimal": 173
+    },
+    {
+      "intent": 12,
+      "hands": 252,
+      "full": 166,
+      "both": 121,
+      "optimal": 121
+    },
+    {
+      "intent": 15,
+      "hands": 252,
+      "full": 126,
+      "both": 81,
+      "optimal": 81
+    }
+  ],
+  "rewards": [
+    {
+      "add": "skip",
+      "name": "跳过",
+      "size": 14,
+      "hands": 2002,
+      "swarm": 686,
+      "kill": 1000,
+      "cover": 905,
+      "guard": 1536
+    },
+    {
+      "add": "C02",
+      "name": "扫尾",
+      "size": 15,
+      "hands": 3003,
+      "swarm": 1687,
+      "kill": 1471,
+      "cover": 1295,
+      "guard": 2107
+    },
+    {
+      "add": "C08",
+      "name": "掠雪",
+      "size": 15,
+      "hands": 3003,
+      "swarm": 861,
+      "kill": 2001,
+      "cover": 1301,
+      "guard": 2107
+    },
+    {
+      "add": "C16",
+      "name": "贴地",
+      "size": 15,
+      "hands": 3003,
+      "swarm": 861,
+      "kill": 1366,
+      "cover": 1426,
+      "guard": 2367
+    }
+  ]
+}

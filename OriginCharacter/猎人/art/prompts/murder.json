@@ -1,0 +1,20 @@
+{
+  "id": "MURDER",
+  "name": "谋杀",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "brief": "群鸦越聚越密，黑色羽翼在血色天光中收成一把悬刀。",
+  "alt": "朱红天幕下，黑色匕首的刀柄与振翅的鸦群连成一体，刀尖旁飘下一根羽毛。",
+  "refs": [
+    "art/ancient/wraith_form.png",
+    "art/cards/blade_of_ink.png"
+  ],
+  "prompt": "Create one original full-bleed landscape illustration for a small fantasy card, aspect ratio 25:19 (approximately 4:3 horizontal). Paint edge to edge. The supplied images are our own paintings and serve as medium and design references. Make an entirely new composition.\n\nA murder of crows becomes a murder weapon. A stark visual double meaning. A huge unmistakable black assassin's dagger hangs nearly vertically in the CENTER, poised point-down, slightly tilted toward lower left. Long dark leaf blade with an ice-silver cutting edge, a single sharp notch, short swept guard like wings and chunky black wrapped grip. Make the dagger the dominant solid silhouette. Its pommel at upper center BREAKS APART INTO a tight ascending flock of black crows with clearly cut hooked beaks and splayed wings, sweeping outward across the top. Two or three large distinct airborne birds and a few smaller distant ones. They should seem to have gathered and fused into that one deadly blade. A single small black feather drifting near the tip, bright negative space all around the point. An uncompromising flat field of deep dried crimson opening to a vermilion-coral glow behind the knife in broad, rough vertical impasto. One tiny cold streak of almost-white mint on the edge is the only other color. Forceful, spare, ominously still, full of dread. No blood, droplets, hands, bodies or depiction of injury. The first reference is only for bold silhouette energy, second only for the transformation between painted marks and a blade. One dagger only, no people or horns.\n\nArt direction: an actual thick oil painting with tactile ridges and sharp loaded palette-knife cuts, scumbled bristle marks and planes of opaque color built to describe form. Simplify with confidence: a few large connected shapes, fierce silhouette, dark quiet passages between the lights, deliberate edge variation. Make this legible at 250 by 190 pixels. Keep the crucial forms clear of the outermost 10 percent. No glossy digital rendering, photo realism, anime, 3D, VFX bloom, confetti, particle noise or dense filigree. No writing, signature, typography, frame, border, UI or collage. Only the painting.",
+  "saved": "art/cards/murder.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "no": "82",
+  "sha256": "c290258ab5ea2283c6244f0fc2a5efa3ab2ba08792044297d384a643f77d9d1b"
+}

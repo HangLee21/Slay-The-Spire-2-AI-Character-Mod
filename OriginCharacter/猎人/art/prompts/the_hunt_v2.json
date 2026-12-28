@@ -1,0 +1,24 @@
+{
+  "id": "THE_HUNT",
+  "no": "45",
+  "name": "狩猎",
+  "type": "攻击",
+  "tool": "OpenAI image_gen",
+  "feedback": "可以更凶一点",
+  "brief": "压低眉骨，收紧下颌，让毒液沿着骨喙淌下来。",
+  "alt": "墨蓝背景前，长喙骨面下的黄眼收紧，猎人咬着牙，黄绿色毒液从骨喙滴落。",
+  "refs": [
+    "art/cards/the_hunt.png",
+    "art/cards/dash_v2.png",
+    "art/cards/piercing_wail.png",
+    "art/ancient/wraith_form.png"
+  ],
+  "prompt": "Repaint Image 1, The Hunt, as one much fiercer original impasto illustration. Same adult female hunter, same long sharp ivory bone mask, forest-green hood, two small forked antlers and white hair. Image 2 is the exact model for her costume and the swift hand-painted shapes. Image 3 shows the very simple warm tan lower face under the mask and chunky locks of hair. Image 4 is for the wild direction and weight of the brush marks and the acid yellow-green pigment only.\nExtreme head close-up, landscape 25:19, about 1438 x 1093, full bleed. Catch her a heartbeat before she pounces. She whips her head around toward us, chin tucked hard, glaring up at the prey from beneath a violently lowered angular brow. A foreshortened, off-axis three-quarter view, with the long pointed bone ridge cutting diagonally from the upper right toward the lower left. One great triangular slash of pitch black for the near socket under a razor-edged brow, pierced by a fiercely narrowed yellow eye stroke, unmistakable even at thumbnail size. Hide the far eye in the turn. Under the cheek piece reveal just a small jagged wedge of wheat-tan jaw in shade and a short off-white stroke of tightly gritted human teeth, corners pulled DOWN, pure contained fury. One or two broad white locks lash out behind her into the right edge. Crop the tops of the antlers, keep the mask tip in frame.\nThe other focal point is the VENOM. Really load a stiff coarse brush with searing yellow-lime paint and drag one bold viscous swath diagonally across the pale bone, from the cheek below the eye down along the sharp snout. Let the thick poison cling and run off in two or three heavy elongated drops silhouetted against deep black. A touched edge of chartreuse reflected under the cheek. Leave the crown of the skull warm ivory. Dark inky petrol-black field with generous empty shadow, a few deep blue-green directional scumbles. No flame or red.\nVery graphic, savage, economical, slightly unfinished traditional oil sketch. Make a handful of big, irregular, sharply directional shapes, with chunky bristle grooves, thick loaded edges, dry trailing ends, black shapes dissolving together. Match the sparse, dark, physical painting style of the references. No delicate rendering or crisp digital outlines. No realistic facial features, smile, grin, fangs, monstrous mouth, blood or gore. No arms, weapons, other figures, sparks, spray, extra effects, scenery, smooth gradients, 3D, words, signatures, borders, icons or interface.",
+  "saved": "art/cards/the_hunt_v2.png",
+  "px": [
+    1486,
+    1059
+  ],
+  "previous": "art/cards/the_hunt.png",
+  "sha256": "4245356c663a8c3b733506f0841cb67864a8d508c829b29553c05cc0586e5cd1"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "FAN_OF_KNIVES",
+  "name": "刀扇",
+  "type": "能力",
+  "tool": "OpenAI image_gen",
+  "brief": "猎人侧身回首，一束短刀在眼下豁然展成寒光凛冽的扇面。",
+  "refs": [
+    "art/cards/the_hunt.png",
+    "art/cards/piercing_wail.png"
+  ],
+  "prompt": "Use case: stylized-concept. New standalone full-bleed horizontal fantasy painting of a fan of knives, aspect ratio 25:19, about 1438x1094. Use the two original paintings for their brushwork and the same huntress character. Compose a new kinetic moment, radically different framing.\nAn extreme oblique close-up. LARGE IN THE FOREGROUND, six separate short silver throwing knives clamped together by their very short black handles in one fist near the bottom left have just snapped open like a folding fan across the image from mid left to far right. Their broad, simple, pointed leaf-shaped steel blades are painted in two facets each, pale mint white on one side and inky verdigris on the other, with black triangular gaps between the six distinct tips. The six blades form one great tilted semicircle, like the flight feathers of a wing. No paper or fabric between them. One smear of light across the arc. The fist is small, foreshortened in a dark fingerless glove with only warm light-tan knuckles showing. No throwing, the knives ARE STILL HELD.\nBehind the fan in the upper LEFT, our huntress is turning suddenly to the RIGHT. The blades partly obscure the ivory long, pointed, bird-beast skull mask fitted under her dark pine green hood. Only a single narrow yellow eye slit in a black socket peers sharply over the knives, solemn. Entire human face hidden. Two slender branched antlers cropped by the top edge. A few broad brushstrokes of white hair stream left. Keep the hood and mask in deep shade, much darker than the blades. The negative space behind the steel is a flat bold expanse of rich burnt persimmon orange cut through with a single dark aubergine sweep.\nConfident primitive dark impasto, rough stiff flat bristle strokes in thick gouache, visible broken dry paint, scumbled shadows. Very simple and flat, few bold shapes, read clearly at 250px. No detailed rendering, realism, visible human face, open mouth, screaming, poison, flying birds, sparkles, particles, digital glow, ornamental marks, lettering, numbers, logos, card border, watermark, UI, or collage.",
+  "saved": "art/cards/fan_of_knives.png",
+  "alt": "猎人从骨面具下望过五片扇形排开的银绿刀刃，弧光横掠刀面，身后是橙红色的粗笔。",
+  "px": [
+    1438,
+    1094
+  ]
+}

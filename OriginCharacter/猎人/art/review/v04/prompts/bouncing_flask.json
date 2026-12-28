@@ -1,0 +1,18 @@
+{
+  "id": "BOUNCING_FLASK",
+  "name": "弹跳药瓶",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "让药瓶撞上硬甲后反跳，沿途甩出一折朱红药液，串起连续命中的轨迹。",
+  "alt": "深蓝底上，盛着朱红药液的圆玻璃瓶飞向左上，两道红弧在右下的甲片上交汇。",
+  "refs": [
+    "art/cards/neutralize.png",
+    "art/cards/survivor.png"
+  ],
+  "prompt": "Create ONE original full bleed static oil painting, landscape 25:19, ideally 1438 x 1093. Use image 1 as a reference for the chunky hand-painted materials, image 2 for the specific bristly impasto brushwork of motion. Use only the painting technique, none of their objects, scenes or figures.\nSubject: the instant a round glass poison flask skips off the hard shell of a creature and springs back up. The extraordinary focal point is one big fat round bottle spinning in the air above center-left, tilted sideways with its short open neck facing the upper left. A single weathered brass collar, very thick icy blue glass, an irregular slant of vivid hot persimmon-red liquid sloshing inside. The open neck throws out one small red splash. The sense of a BOUNCE is everything. A long broken vermilion trail arches in from high on the right, kinks sharply against one dark overlapping armored shell ridge in the bottom right corner, then ricochets sharply back up toward the bottle. A few strong loose blood-orange and cream flicks of paint where it hit. No damage to the flask. Keep the shell as a cropped suggestion in the bottom quarter.\nCompose in three bold shapes against a plain field of deeply saturated ultramarine brushed into dark indigo. The glass and its blaze of scarlet liquid must read at postage stamp size. Distinct physical flat bristle strokes follow the form in thick overlapping planes, crisp broken white knife scrapes on glass, areas of dry dragged pigment and lost contours. A dark, punchy, almost primitive fantasy illustration. Simplify ruthlessly.\nNo hand, no person, no whole monster or face, no skull, no additional vials, no smoke, no starbursts or cartoon impact marks, no tiny debris, no sparkles, no soft glow, no photorealism, no glossy 3D render, no typography, labels, signature, UI or frame. Single landscape painting all the way to all edges.",
+  "saved": "art/cards/bouncing_flask.png",
+  "px": [
+    1486,
+    1058
+  ]
+}

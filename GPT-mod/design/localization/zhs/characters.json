@@ -1,0 +1,19 @@
+{
+  "LIUBAI-LIU_BAI.title": "留白",
+  "LIUBAI-LIU_BAI.shortTitle": "留白",
+  "LIUBAI-LIU_BAI.titleObject": "留白",
+  "LIUBAI-LIU_BAI.description": "一条收集半句话的白龙。\n以攻击或技能收笔，在下回合续写或转意。",
+  "LIUBAI-LIU_BAI.possessiveAdjective": "她的",
+  "LIUBAI-LIU_BAI.pronounObject": "她",
+  "LIUBAI-LIU_BAI.pronounPossessive": "她的",
+  "LIUBAI-LIU_BAI.pronounSubject": "她",
+  "LIUBAI-LIU_BAI.aromaPrinciple": "我愿意忘掉那场火。可他最后说的话，也是在火里说的。",
+  "LIUBAI-LIU_BAI.goldMonologue": "一袋买船，一袋买帆……剩下的，够两个人在岸边吃一碗面吗？",
+  "LIUBAI-LIU_BAI.eventDeathPrevention": "等一等。我答应过，要把信送到。",
+  "LIUBAI-LIU_BAI.bestiaryQuote": "把尾巴画得这么短？我得再去看它一眼。",
+  "LIUBAI-LIU_BAI.banter.alive.endTurnPing": "慢慢想。我帮你挡着。",
+  "LIUBAI-LIU_BAI.banter.dead.endTurnPing": "……替我把话说完。",
+  "LIUBAI-LIU_BAI.cardsModifierDescription": "留白的卡牌现在会出现在奖励和商店中。",
+  "LIUBAI-LIU_BAI.cardsModifierTitle": "留白的卡牌",
+  "LIUBAI-LIU_BAI.unlockText": "留白在第一次启用模组时即可选择。"
+}

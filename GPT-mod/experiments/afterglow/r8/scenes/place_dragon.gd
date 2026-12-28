@@ -1,0 +1,349 @@
+extends "res://Liubai/scenes/place_shore.gd"
+## The spine crosses from behind the shoulder to the front of the gown.
+## Both draw planes derive their contours from one arc-length spine.
+const DRAGON_MUZZLE:=Vector2(137.,961.)
+const DRAGON_NAPE:=Vector2(709.,697.)
+var muzzle:=Vector2.ZERO
+var nape:=Vector2.ZERO
+var first_bone:=Vector2.ZERO
+var tip_drift:=Vector2.ZERO
+var _thread_tip:=Vector2.ZERO
+var stride:=0.
+var parting:=Vector2.ZERO
+var joining:=Vector2.ZERO
+var _wing_flash:=0.
+const AIR_PAINT:Texture2D=preload("res://Liubai/art/glow/corona.png")
+
+# Six connected arcs guide the spine. Resample in world units so each
+# scale stays on the same vertebra when the character lunges.
+const LAST:=152
+const DEPTH_CUT:=84
+const DIV:=18
+var _wind_path:=PackedVector2Array()
+var _wind_side:=PackedVector2Array()
+var _guide:=PackedVector2Array()
+var _travel:=PackedFloat32Array()
+var _span:=0.
+
+func _guide_length(keys:PackedVector2Array) -> float:
+    var total:=0.
+    var p:=keys[0]
+    _guide.resize(6*DIV+1)
+    _travel.resize(_guide.size())
+    _guide[0]=p
+    for arc in 6:
+        var j:=arc*3
+        for i in range(1,DIV+1):
+            var v:=keys[j].bezier_interpolate(keys[j+1],keys[j+2],keys[j+3],float(i)/DIV)
+            total+=p.distance_to(v)
+            _guide[arc*DIV+i]=v
+            _travel[arc*DIV+i]=total
+            p=v
+    return total
+
+func _skeleton(keys:PackedVector2Array) -> void:
+    # Keep projected length by letting the far loop open or close.
+    _span=_guide_length(keys)
+    for pass_index in 2:
+        var gather:=clampf((_span-826.)*.53,-54.,54.)
+        for i in range(4,12):
+            keys[i].x+=gather*(.53 if i==4 or i==11 else 1.)
+        _span=_guide_length(keys)
+    parting=keys[3]
+    joining=_guide[DIV]
+    _wind_path.resize(LAST+1)
+    _wind_side.resize(LAST+1)
+    var j:=1
+    for i in LAST+1:
+        var distance:=i*_span/LAST
+        while j<6*DIV and _travel[j]<distance:j+=1
+        var weight:=inverse_lerp(_travel[j-1],_travel[j],distance)
+        _wind_path[i]=_guide[j-1].lerp(_guide[j],weight)
+    for i in LAST+1:
+        var tangent:=_wind_path[mini(i+1,LAST)]-_wind_path[maxi(0,i-1)]
+        _wind_side[i]=tangent.normalized().orthogonal()
+    front_join=_wind_path[DEPTH_CUT]
+    tip_drift=_wind_path[LAST]
+
+# Submit broad and fine strokes separately, with scales between them.
+var _wisps:=PackedVector2Array()
+var _mist_uv:=PackedVector2Array()
+var _mist_color:=PackedColorArray()
+var _mist_tris:=PackedInt32Array()
+
+func _clear_mist() -> void:
+    _wisps.clear()
+    _mist_uv.clear()
+    _mist_color.clear()
+    _mist_tris.clear()
+
+func _paint_mist() -> void:
+    if not _mist_tris.is_empty():
+        _mesh(AIR_PAINT,_wisps,_mist_uv,_mist_color,_mist_tris)
+
+func _cloud_stroke(index:int,span:float,lift:float,radius:float,k:float,tint:Color) -> void:
+    if k<.002:return
+    var steps:=roundi(span*LAST)
+    var base:=_wisps.size()
+    var seed:=2.46*index
+    var phase:=_time*(1.89+.13*index)-seed
+    var fine:=radius<6.
+    for i in steps+1:
+        var s:=float(i)/steps
+        var fall:=smoothstep(0.,.19,s)*(1.-.8*smoothstep(.60,1.,s))
+        var fray:=sin(phase-10.*s)+.41*cos(phase*1.62-18.*s+seed)
+        var ripple:=lift*fall+fall*(4.+3.*s)*fray
+        var center:=_wind_path[i]+_wind_side[i]*ripple
+        var width:=radius*smoothstep(0.,.14,s)*(1.-.94*smoothstep(.38,1.,s))*(.79+.189*sin(23.*s-phase))
+        var u:=.014+.951*s
+        var x:=24.+1174.*u
+        var y:=1067.+185.*pow(maxf(0.,.543-u),2.12)+98.*pow(maxf(0.,u-.527),2.1)
+        var half:=57. if fine else 51.
+        var v:=k*(1.-.08*s)*smoothstep(0.,.08,s)*(1.-smoothstep(.80,1.,s))
+        for j in 2:
+            var side:=1.-2.*j
+            _wisps.append(center+_wind_side[i]*width*side)
+            _mist_uv.append(Vector2(16.+x/1254.,(y-side*half)/1254.))
+            _mist_color.append(Color(tint,v))
+    for vertex in _quad_grid(1,steps):
+        _mist_tris.append(base+vertex)
+
+func _radius(u:float) -> float:
+    var girth:=19.+2.8*smoothstep(.013,.23,u)-8.5*smoothstep(.25,.50,u)
+    girth+=4.*smoothstep(.49,.684,u)
+    return girth*(1.-.965*smoothstep(.677,1.,u))
+
+func _plates(k:float,near:bool) -> void:
+    var pts:=PackedVector2Array()
+    var tex:=PackedVector2Array()
+    var col:=PackedColorArray()
+    const CROSS:=10
+    var start:=DEPTH_CUT-11 if near else 0
+    var stop:=LAST if near else DEPTH_CUT+11
+    for i in range(start,stop+1):
+        var u:=float(i)/LAST
+        var w:=_radius(u)
+        var phase:=u*17.-_time*1.46
+        var depth:=smoothstep(.27,.446,u)*(1.-smoothstep(.48,.632,u))
+        var opacity:=(.753+.228*smoothstep(.48,.64,u)-.56*depth+.063*sin(phase)+.047*_wing_flash)*smoothstep(0.,.073,u)*(1.-smoothstep(.95,1.,u))
+        # Cross the gate gradually. A hard layer cut shows up against the door.
+        var transition:=smoothstep(DEPTH_CUT-11.,DEPTH_CUT+11.,float(i))
+        opacity*=transition if near else (1.-transition)
+        for j in CROSS+1:
+            var v:=float(j)*2./CROSS-1.
+            pts.append(_wind_path[i]+_wind_side[i]*(w*v))
+            tex.append(Vector2(14.+u*_span/826.,.5-.5*v))
+            col.append(Color(.5-.5*_wind_side[i].y,w/26.,depth,opacity*k))
+    if not near:first_bone=pts[CROSS/2]
+    var tris:=_quad_grid(CROSS,stop-start).duplicate()
+    # Back mane and tail train grow from overlapping vertebrae. The tips
+    # inherit the curve and trail the motion of the roots.
+    var locks:PackedInt32Array
+    if near:
+        locks=PackedInt32Array([96,99,104,110,112,126,134,138,140,142,143,144,145,147,149])
+    else:
+        locks=PackedInt32Array([3,4,6,8,11,12,17,19,21,25,30,31,33,39,43,45,50,56,57,61,66])
+    for i in locks:
+        var tail:=i>=134
+        var fan:=sin(i*2.71)
+        var phase:=_time*1.86-i*.135
+        var brush:=.72+.26*sin(i*1.48)
+        var reach:=brush*(16. if tail else 13.)
+        var loft:=brush*(24. if tail else 19.)*(fan if tail else 1.)
+        var size:=brush*(13. if tail else 8.)
+        var base:=pts.size()
+        const STEPS:=18
+        for j in STEPS+1:
+            var f:=float(j)/STEPS
+            var bone:=i+f*reach
+            var a:=mini(floori(bone),LAST-1)
+            var out:=-_wind_side[a].lerp(_wind_side[a+1],minf(1.,bone-a))
+            var p:=_wind_path[a].lerp(_wind_path[a+1],bone-a)
+            if bone>LAST:
+                # Continue the turn through the free end, with a softer
+                # bend than the tail bone and a lag that grows to the tip.
+                var length:=(bone-LAST)*_span/LAST
+                var yaw:=(bone-LAST)*(.063+.042*sin(phase-2.*f))
+                p=_wind_path[LAST]+out.orthogonal().rotated(-yaw*.5)*length
+                out=out.rotated(-yaw)
+            var width:=size*pow(1.-f, .68)*(.86+.17*cos(TAU*f+phase))
+            var crest:=_radius(minf(1.,bone/LAST))*(.78+.10*fan)
+            var curl:=loft*f+brush*(6.*sin(phase-f*3.)*f-6.*sin(f*TAU))
+            if tail:
+                crest*=fan
+                curl+=10.*f*f*sin(phase-3.*f+fan)
+            p+=out*(crest+curl)
+            for side in 2:
+                pts.append(p+out*width*(1.-2.*side))
+                tex.append(Vector2(18.+f,float(side)))
+                col.append(Color(1.,.98,.98,k*(.84 if tail else .48)*(1.-.41*f)))
+        for index in _quad_grid(1,STEPS):tris.append(base+index)
+    _mesh(PLUMES,pts,tex,col,tris)
+
+func _tendril(pin:Vector2,heading:float,length:float,t:float,k:float,light:float) -> void:
+    const N:=17
+    var p:=pin
+    var pts:=PackedVector2Array()
+    var uv:=PackedVector2Array()
+    var cols:=PackedColorArray()
+    for i in N+1:
+        var u:=float(i)/N
+        var yaw:=heading+(.23*sin(2.68*t-3.3*u)+.1*sin(4.2*t-3.*u))*u
+        var axis:=Vector2.from_angle(yaw)
+        if i>0:p+=axis*length/N
+        for j in 2:
+            var offset:=axis.orthogonal()*length*(.68-j)*.665
+            var coord:=(F_TRESSES.position+F_TRESSES.size*Vector2(u,j))/PLUMES.get_size()+Vector2(6.,0.)
+            pts.append(p+offset)
+            uv.append(coord)
+            var a:=k*(1.-.58*u)*smoothstep(0.,.154,u)
+            cols.append(Color(light*.946,light,light*1.113,a))
+    _mesh(PLUMES,pts,uv,cols,_quad_grid(1,N))
+
+func _whisper(p:Vector2,t:float,k:float) -> void:
+    for j in 2:
+        var a:=p+Vector2(2.+5.*j,-j*2.)
+        var b:=a+Vector2(-13.,7.-3.*j)
+        var c:=a+Vector2(-29.,-3.+6.*sin(t*2.9-j*.3))
+        var d:=a+Vector2(-23.-8.*j,-22.-11.*j+6.*sin(t*2.9-.72-j*.33))
+        _silk(a,b,c,d,.87-.19*j,FILM,k*(.941-.29*j))
+
+func _answer_thread(k:float) -> void:
+    if _reply==0 or _echo>=.882:return
+    var forward:=_reply==1
+    var hue:=HONEY if forward else AURORA
+    var t:=_echo
+    var lit:=_air(t,.015,.13,.47,.863)*k
+    var head:=_swing(t/.49)
+    var vanish:=_swing((t-.211)/.636)
+    var a:=muzzle
+    var b:=a+Vector2(55.,-17.)
+    var c:=Vector2(191.,-234.)
+    var d:=Vector2(163.+.82*stride,-156.) if forward else Vector2(85.,-159.)
+    c.x+=.82*stride
+    if not forward:
+        a=Vector2(95.+.82*stride,-115.)
+        b=Vector2(161.+.82*stride,-265.)
+        c=Vector2(195.+.82*stride,-321.)
+        d=muzzle
+    _thread_tip=a.bezier_interpolate(b,c,d,head)
+    _silk(a,b,c,d,2.63,hue,lit,head,vanish,28)
+    _silk(a,b+Vector2(11.,-10.),c+Vector2(-7.,11.),d,1.11,hue,lit*.81,head,vanish,27)
+    _light(_thread_tip,Vector2(19.,17.),hue,lit*.68)
+    _spark(_thread_tip,8.+_pulse_warm*2.,hue,lit,.47+t*.96)
+    for i in 13:
+        var u:=head-(i+1)*.032
+        if u<vanish:continue
+        var loc:=a.bezier_interpolate(b,c,d,u)
+        var offset:=Vector2(4.*sin(i*1.82),i*1.41*_seed(i+94)*sin(t*31.+i))
+        _scale(loc+offset,u*4.,2.52,lit*(1.-i/14.),hue)
+    if forward:
+        var out:=_swing((t-.414)/.284)
+        var far:=_swing((t-.542)/.293)
+        _silk(d,d+Vector2(10.,43.),d+Vector2(39.,33.),d+Vector2(64.,0.),1.43,hue,lit,out,far,17)
+    else:
+        _light(muzzle,Vector2(45.,28.),hue,_beat(t,.34,.5,.81)*k*.59,-.38)
+
+var fingers:=Vector2.ZERO
+var touch:=0.
+var attend:=0.
+var bow:=0.
+var finger_memory:=Vector2(71.,-234.)
+var front_join:=Vector2.ZERO
+func clear_landscape() -> void:
+    super()
+    touch=0.
+    bow=0.
+    attend=0.
+    finger_memory=Vector2(70.,-233.)
+
+func greet(idling:bool,dt:float) -> void:
+    var waiting:=idling and (mask&(1<<Sign.WARDEN))!=0
+    var age:=_age[Sign.WARDEN]
+    var moment:=fmod(age+dt,6.45)
+    if not moving or _amt(Sign.WARDEN)<.001:
+        touch=0.
+        attend=0.
+        bow=0.
+        return
+    if not waiting:
+        attend=move_toward(attend,0.,dt*5.8)
+        touch=0.
+        bow=move_toward(bow,0.,dt*7.)
+    else:
+        attend=move_toward(attend,1.,dt*1.85)
+        touch=_air(moment,.34,1.19,1.58,2.47)*_swing(attend)*_amt(Sign.WARDEN)
+        # The neck starts descending before the hand reaches its mark.
+        # Only follow the fingertips over the last few pixels of the bow.
+        var lean:=_air(moment,.73,1.22,1.55,2.07)*_swing(attend)
+        bow=maxf(move_toward(bow,0.,dt*5.),lean)
+
+func _watcher(near:=false) -> void:
+    var show:=_amt(Sign.WARDEN)
+    if show<.001:return
+    var t:=_time
+    var age:=_age[Sign.WARDEN]
+    var born:=_swing(age/.796)
+    var nod:=_beat(age,.416,.74,1.29)
+    var inhale:=sin(t*1.77)
+    var exhale:=sin(t*1.77-.82)
+    var nudge:=_pulse_warm-_pulse_cool*.64
+    var sway:=sin(t*1.174-.42)
+    var awake:=_fade*show
+    var k:=awake*(1.-.091*_dense)
+    var rush:=maxf(smoothstep(2.,135.,stride),1.-_swing(attend))
+    _wing_flash=maxf(rush,.87*_pulse_warm+.49*_pulse_cool)
+    var h:=(.077-.003*_dense)*(.94+.06*born)
+    var angle:=-.19+.07*exhale-.10*bow+.21*rush+.057*nudge
+    var tome:=_amt(Sign.TOME)
+    var wall:=_amt(Sign.RAMPART)
+    var home:=Vector2(72.+9.*sway+8.*nudge,-256.+7.*inhale+5.*nod-10.*tome)
+    muzzle=home.lerp(finger_memory+Vector2(-1.,-3.),bow)
+    muzzle+=Vector2(.62*stride+22.*rush+29.*(1.-born),-23.*rush-10.*(1.-born))
+    var face_bone:=Transform2D(angle,Vector2(h,h),0.,muzzle)
+    face_bone.origin-=face_bone.basis_xform(DRAGON_MUZZLE)
+    nape=face_bone*DRAGON_NAPE
+    var shoulder:=Vector2(.57*stride+3.+7.*exhale,-315.+6.*sway-13.*rush-6.*tome)
+    var tangent:=Vector2(-64.,-6.+8.*exhale)
+    var wave:=1.58*t
+    var door:=_amt(Sign.DOOR)
+    var flank:=Vector2(.53*stride-166.+8.*sin(wave-1.4),-222.+16.*sin(wave-1.8)-15.*door)
+    var down:=Vector2(-18.+6.*sin(wave-1.9),54.)
+    var bend:=Vector2(.5*stride-116.+9.*sin(wave-2.9),-92.+9.*sin(wave-2.65)-21.*door)
+    var turn:=Vector2(58.,8.+12.*sin(wave-2.59))
+    var sweep:=Vector2(.58*stride+14.+19.*sin(wave-3.14),-112.+10.*sin(wave-3.56)+24.*rush-8.*wall)
+    var across:=Vector2(55.,-4.+12.*sin(wave-3.66))
+    var curl:=Vector2(.52*stride+145.+11.*sin(wave-4.31)+17.*tome,-81.+11.*sin(wave-4.59)+13.*tome-27.*wall)
+    var flick:=Vector2(32.,-7.+8.*sin(wave-4.96))
+    var tip:=curl+Vector2(13.+18.*sin(wave-5.4),-64.+15.*sin(wave-5.74)+8.*tome)
+    var wind:=Vector2(-24.,-16.+6.*sway+8.*rush)
+    _skeleton(PackedVector2Array([nape,nape+wind,shoulder-tangent*.86,shoulder,
+        shoulder+tangent*1.36,flank-down,flank,flank+down*1.51,bend-turn,bend,
+        bend+turn,sweep-across,sweep,sweep+across*1.21,curl-flick*1.61,curl,
+        curl+flick*1.5,tip+Vector2(28.,9.+11.*sin(wave-5.3)),tip]))
+    var mist:=k*(1.-.07*_dense)
+    if near:
+        _plates(mist*(1.-.64*rush),true)
+        return
+    _clear_mist()
+    _cloud_stroke(0,1.,4.,37.,mist*.24,Color(.853,.805,.987))
+    _cloud_stroke(1,.96,-17.,23.,mist*.28,Color(1.,.867,.88))
+    _cloud_stroke(2,.84,18.,22.,mist*.24,Color(.769,.826,1.))
+    _paint_mist()
+    _plates(mist*1.04,false)
+    _clear_mist()
+    _cloud_stroke(3,1.,-3.,11.,mist*.23,Color(1.,.972,.955))
+    _cloud_stroke(4,.78,15.,3.15,mist*.26,Color(1.,.893,.799))
+    _cloud_stroke(5,.64,-24.,4.5,mist*.332,Color(1.,.927,.862))
+    _cloud_stroke(6,.97,-9.,3.4,mist*.232,Color(1.,.919,.84))
+    _paint_mist()
+    _tendril(shoulder+Vector2(11.,-3.),2.55+.149*exhale,83.,t-.87,mist*(.29+.32*_wing_flash),1.)
+    _tendril(nape+Vector2(-1.,-6.),3.44+.16*sway,103.,t-.6,mist*.72,.989)
+    _tendril(face_bone*Vector2(887.,503.),-.32+.15*exhale,90.,t-.12,mist*.56,.987)
+    _tendril(face_bone*Vector2(832.,608.),.06+.136*sway,72.,t+.41,mist*.43,.964)
+    _fixed(FACE,Rect2(Vector2.ZERO,FACE.get_size()),muzzle,DRAGON_MUZZLE,Vector2(h,h),
+        angle,Color(.998,.975,.982,k*1.04),4.)
+    _whisper(face_bone*Vector2(187.,958.),t,k*.29)
+    _star_drift(shoulder+Vector2(0.,71.),107.,47.,k*.407,false,7)
+    _answer_thread(awake)
+

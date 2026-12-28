@@ -1,0 +1,11 @@
+{
+  "id": "M01",
+  "prompt": "One finished full-bleed landscape illustration for Liubai's original deck, same wide 25:19 format. Hand-painted anime oil illustration faithful to this deck, bold directional bristle marks, pearl whites, restrained lavender shadows and luminous honey highlights. Strong negative space and simple dramatic shapes that read when tiny. Absolutely no captions, border, frame, lettering, watermark, collage, glossy 3D render or noisy sparks. Repaint image 1 of two adult friends sheltering together from a downpour under ONE of the white dragon maiden's wings. Pull the camera back a little for a complete two-person composition, allowing extra room on the left. Correct Wanyin's bust, shoulders and arms. On the LEFT Wanyin (auburn with orange flower and ivory tassels, image 2 for clothing) has full adult anatomy, chest turned slightly toward us, neck seated over the collarbones, both shoulders with clear sloping contours visibly spreading a total of about two head-widths, an ivory embroidered mantle covering the breadth of her shoulders, two navy upper sleeves clearly attached, forearms loosely folded over raised knees, hands tucked into cuffs. They have similar build and age. Her head tilts right so it nearly touches her friend's. Make them look at each other affectionately, very natural, relaxed. On RIGHT, keep Liubai's beautiful face, paired white horns, ear knot, white dress. Their shoulders touch but remain distinct. Preserve the teardrop at far left wingtip, cool rainy forest behind, puddle edge at bottom and soft warm reflected light. No food or extra people.",
+  "paths": [
+    "../../卡面复审/改稿/M01.png",
+    "../../../../../Claude-mod/art/cards/D01.png",
+    "../../GPT-mod/reference/gpt.png"
+  ],
+  "label": "M01",
+  "source": "exec-adcdae79-284c-4c28-852d-f485fce323df.png"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "CLOAK_AND_DAGGER",
+  "no": "08",
+  "name": "斗篷与匕首",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "feedback": "感觉手有一点点奇怪",
+  "brief": "把缠布停在腕口，让拇指和四指从两侧扣住刀柄。",
+  "alt": "深棕皮手套从绿斗篷下探出，拇指抵在护手旁，刀锋横过暗紫色的阴影。",
+  "refs": [
+    "art/cards/cloak_and_dagger.png"
+  ],
+  "prompt": "Use case: precise-object-edit. One local correction to my full bleed horizontal 1438x1093 painted illustration in Image 1. Preserve the beautiful sweeping sage green folds, knife edge, bronze guard, violet-black gap, cropping and the bold thick flat brushwork exactly. Correct ONLY the awkward mitten-like hand at lower left: paint a believable slender adult woman's hand firmly holding the handle in a normal saber grip, side view. Her linen-wrapped wrist comes straight from under the cloak on the left. A glimpse of the dark handle butt at the little-finger side to the left, knuckles staggered in a gentle arc, four fingers actually curling around and disappearing behind the horizontal handle, one distinct bent thumb crossing down diagonally over the side of the index finger just by the bronze guard. No straight fingers hanging down, no visible row of fingertips or stumps. Leave the clean ivory linen strips on the wrist only. Use a single fitted dark umber leather glove with warm tawny planes of light; very few broad, dry angular strokes on the glove. Keep this shadowed area subdued. Don't add detail elsewhere. Only one hand, anatomically connected and elegant. Blade pointing right, glint brighter than the hand. This is a tight painterly icon, no photoreal skin, no bevels, no border or lettering, no signature.",
+  "saved": "art/cards/cloak_and_dagger_v2.png",
+  "px": [
+    1438,
+    1093
+  ],
+  "previous": "art/cards/cloak_and_dagger.png",
+  "sha256": "74ae0ae6f1c4d513ddbad347d3d7c291cbb9fc376087f65a8206daba4b0009a4"
+}

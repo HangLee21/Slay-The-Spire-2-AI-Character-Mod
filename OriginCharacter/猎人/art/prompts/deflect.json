@@ -1,0 +1,18 @@
+{
+  "id": "DEFLECT",
+  "name": "偏折",
+  "type": "技能",
+  "tool": "OpenAI image_gen",
+  "brief": "借一把短匕截住飞箭，在刃口用一道折返的金色笔触画出偏转。",
+  "alt": "深蓝底上，缠布的手斜举短匕，一支从右上方袭来的羽箭触及刀背，金黄色的折线向左弹开。",
+  "refs": [
+    "art/cards/strike_silent.png",
+    "art/cards/defend_silent.png"
+  ],
+  "prompt": "Paint DEFLECTION as a striking, spare still image of a single kinetic instant. Reference one is the knife design and the paint handling, reference two is how to express impact in the fewest flat yellow strokes. Invent a new arrangement. An adult hunter's one fist wrapped in old ivory linen, glimpsed small from bottom RIGHT, grips one simple recurved steel dagger with a tiny brass guard. The broad silver knife blade goes diagonally up toward upper LEFT. One incoming slender gold arrow from the upper right has just skimmed off the upper edge of the cold steel at mid-frame. At the strike point a narrow streak of cadmium yellow paint REBOUNDS up towards the left edge at an abrupt shallow angle. Make the ricochet instantly legible as a sharp asymmetrical bent V of warm yellow ochre, hitting then skipping off the blade. One brilliant ivory fleck on the contact point and just two thick flying paint chips, the rest absolutely spare. The knife edge is a stout chipped silver-white knife-loaded stroke, the blade's broad side blue-black in shadow. Dagger tip, grip, point of impact all within the middle 80 percent of the canvas. Deep matt ultramarine blue to almost black empty field, roughly brushed. Only this one cropped fist, one dagger and one deflected arrow. No faces, no green cloak, no full human figure, no second dagger, no scenery, no star symbol, no ornamental flourishes, no fine sparks. Landscape four to three full painted canvas.\nStandalone original hand-painted dark fantasy card illustration, landscape aspect 25:19, 1438 x 1094, one uninterrupted full-bleed canvas. Match the supplied works' physical oil paint, their bold flat shape design and emotional restraint. Broad flat stiff brush, dry scumbled pigment exposing dark ground, a few thick knife-loaded impasto cuts, expressive unfinished contours, big unlit areas. Minimal and stylized, dramatic graphic read even 250px wide. No realism, fine surface detail, digital polish, smooth shading, airbrush gradients, glow, glitter, confetti, frame, text, logo, UI, numbers, signature or panels.",
+  "saved": "art/cards/deflect.png",
+  "px": [
+    1455,
+    1081
+  ]
+}

@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>留白 · 0.2 版改稿对照</title>
+<style>:root{
+  --ink:#352746;--dim:#6e617d;--plum:#644294;--deep:#4d3275;--line:#ded6e9;--wash:#f1ebf9;
+  --serif:"STZhongsong","Songti SC","SimSun",serif;
+  --sans:"Microsoft YaHei UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+body,h1,h2,p{margin:0}
+body{min-height:100svh;font:15px/1.65 var(--sans);background:linear-gradient(#f1ecf9,#f8f6fc 460px);color:var(--ink);font-variant-numeric:tabular-nums;-webkit-text-size-adjust:100%}
+body:has(dialog[open]){overflow:hidden}
+[hidden]{display:none!important}
+.icons{position:absolute;inset:0 auto auto 0;width:0;height:0;overflow:hidden}
+.icon{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;flex:none}
+a,button,select,input{color:inherit;font:inherit;text-decoration:none;min-width:0;-webkit-tap-highlight-color:transparent}
+button,a,select,.show{cursor:pointer;touch-action:manipulation}
+button,a{display:inline-flex;align-items:center;justify-content:center;gap:7px;transition:background .16s,color .16s,box-shadow .16s}
+button,select,input{border:1px solid var(--line);background:white;border-radius:9px;min-height:39px;padding:6px 13px;font-size:14px;line-height:1.35}
+button{appearance:none}
+button:disabled{cursor:default;opacity:.5}
+select{padding-right:5px}
+:focus-visible{outline:3px solid #9976bd;outline-offset:3px}
+:focus:not(:focus-visible){outline:none}
+.shell{width:min(1376px,calc(100% - 84px));margin-inline:auto}
+header{background:#fff;border-bottom:1px solid #e5deed}
+.mast,h1,nav,.rail,.summary,.switch,.show,.actions,.heading,.caption,.peerList,footer,.detailHead,.detailTitle,.pager,.compareBar{display:flex;align-items:center;gap:12px}
+.mast,.summary,.detailHead,.peers>.rail,footer{justify-content:space-between}
+.mast{min-height:78px}
+h1,h2{font-family:var(--serif);letter-spacing:.055em;line-height:1.35}
+h1{color:var(--deep);font-size:29px;white-space:nowrap}
+.home{gap:12px}
+.crest{width:53px;height:45px;color:var(--plum)}
+h1 span{color:var(--dim);padding-left:14px;border-left:1px solid #cbbdda;font:500 16px/1 var(--sans);letter-spacing:.16em}
+nav{align-self:stretch}
+nav button{border:0;border-radius:0;background:transparent;align-self:stretch;color:var(--dim);font-size:15px;position:relative;font-weight:600;padding-inline:20px}
+nav button[aria-current]{color:var(--plum)}
+nav button[aria-current]:after{content:"";position:absolute;inset:auto 10px 0;border-radius:10px;height:3px;background:currentColor}
+.gallery{background:var(--plum);color:#fff;font-size:14px;padding:8px 16px;border-radius:10px;font-weight:600}
+.gallery .icon,.go .icon{width:16px;height:16px}
+main{padding-top:25px}
+.rail{flex-wrap:wrap}
+.grow{flex:1}
+.switch{padding:3px;gap:2px;background:#fff;border:1px solid var(--line);border-radius:11px}
+.switch button{border:0;background:transparent;min-height:33px;color:var(--dim);border-radius:8px;gap:6px;padding-inline:14px;white-space:nowrap}
+.switch button span{font:500 13px/1 system-ui;opacity:.86}
+.switch button[aria-pressed=true]{background:var(--plum);color:white}
+#query{width:186px}
+#query::placeholder{color:#80738e}
+#mobileGroup{display:none}
+#blind{margin-top:12px}
+.show{position:relative;font-size:14px;color:var(--dim);gap:7px}
+.show input{position:absolute;inset:0;opacity:0;margin:0;min-height:0;cursor:pointer}
+.show span{width:32px;height:19px;border-radius:16px;background:#c9bfd7;position:relative;pointer-events:none}
+.show span:after{content:"";width:13px;height:13px;border-radius:50%;background:white;position:absolute;top:3px;left:3px;box-shadow:0 1px 3px #38274f4d;transition:transform .18s}
+.show input:checked+span{background:var(--plum)}
+.show input:checked+span:after{transform:translateX(13px)}
+.show input:focus-visible+span{outline:3px solid #9976bd;outline-offset:3px}
+.summary,footer{font-size:13px;color:var(--dim)}
+.summary{margin:16px 0 15px;flex-wrap:wrap;gap:5px 16px}
+.counts{display:flex;align-items:center;gap:6px 16px;flex-wrap:wrap}
+#tallJump{gap:5px;padding:3px 8px;color:var(--plum);font-size:13px;line-height:1.5;border:1px solid #d9cce9;background:#faf7ff;min-height:30px}
+#tallJump .icon{width:16px;height:16px}
+#tallJump .icon:last-child{width:13px}
+#counter strong{font:600 21px/1 Georgia,serif;color:var(--deep);vertical-align:-1px}
+#counter i{font-style:normal;margin-inline:6px;color:#b1a4c4}
+.sheets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:19px;align-items:stretch}
+.sheet,.miniatures,.empty{border:1px solid var(--line);background:white;border-radius:17px;box-shadow:0 5px 18px #35264709}
+.sheet{display:grid;align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:19px;padding:19px}
+.sheet.changed{grid-column:1/-1;grid-template-columns:minmax(0,2.35fr) minmax(305px,1fr);padding:clamp(16px,1.52vw,24px);gap:clamp(24px,2.3vw,38px)}
+.drawings,#stage{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(10px,1.12vw,18px)}
+.changed .drawings,#stage[data-mode=pair]{grid-template-columns:repeat(2,minmax(0,1fr))}
+.frame{display:grid;place-items:center;width:100%;aspect-ratio:25/19;background:#f0ecf4;border-radius:9px;overflow:hidden;box-shadow:0 0 0 1px #301b4924,0 3px 9px #301b4912;transition:box-shadow .16s}
+.frame img{display:block;width:100%;height:100%;min-width:0;min-height:0;object-fit:contain}
+.proof,[data-plate],.thumb{display:block;width:100%;background:none;border:0;padding:0;cursor:zoom-in;min-height:0}
+.caption{justify-content:center;color:var(--dim);font-size:14px;line-height:1.4;margin-top:10px;gap:8px}
+.caption .icon{width:14px;height:14px;opacity:.75}
+.caption:before{content:"";width:6px;height:6px;border-radius:50%;background:#ada3bb}
+.now .caption{font-weight:600;color:var(--plum)}
+.now .caption:before{background:var(--plum)}
+.report{min-width:0;padding-right:clamp(0px,.5vw,9px)}
+.heading,.actions,.peerList,.detailTitle{flex-wrap:wrap}
+.heading{gap:9px}
+h2{font-size:clamp(21px,1.8vw,27px);text-wrap:balance}
+.number{font:600 13px/1 var(--sans);color:var(--plum);letter-spacing:.08em;margin-right:12px;vertical-align:.2em}
+.type{font-size:13px;color:var(--dim)}
+.actions{margin:10px 0 13px;gap:12px}
+.tag{font-size:13px;font-weight:550;padding:2px 9px;color:var(--plum);background:var(--wash);border-radius:5px}
+.kept .tag{color:#34655e;background:#e5f3ed}
+.large,.groupLink,.go{color:var(--plum);border:0;padding:3px 0;min-height:30px;background:transparent;gap:5px;font-size:13px}
+.large .icon,.groupLink .icon{width:16px;height:16px}
+.notes{display:grid;gap:8px;font-size:14px;line-height:1.8;overflow-wrap:anywhere;text-wrap:pretty}
+.notes p{display:grid;grid-template-columns:2em minmax(0,1fr);gap:12px}
+.notes b{color:var(--plum);font-weight:600}
+.notes p:first-child,.notes p:first-child b{color:var(--dim)}
+.portraitLink{display:flex;width:100%;gap:10px;padding:7px 10px;margin-top:12px;background:#faf8fe;color:var(--dim);border-color:#e2d8ef;font-size:13px}
+.portraitLink span{display:flex;align-items:center;gap:4px}
+.portraitLink img{width:27px;height:38px;object-fit:contain;border-radius:3px}
+.portraitLink b{color:var(--deep);font-size:14px}
+.portraitLink .icon{width:15px;margin-left:auto;color:var(--plum)}
+.peers{margin-top:17px;border-top:1px solid #ede7f4;padding-top:9px;font-size:13px;color:var(--dim)}
+.peerList{gap:8px;margin-top:6px}
+.peer{gap:8px;border-radius:8px;padding:3px 9px 3px 3px;min-height:35px;font-size:13px;color:var(--ink)}
+.pairChip{display:inline-flex;align-items:stretch;max-width:100%}
+.pairChip .peer{border-radius:8px 0 0 8px}
+.sideBySide{white-space:nowrap;flex:none;gap:4px;background:#f8f5fc;color:var(--plum);border:1px solid var(--line);border-left:0;border-radius:0 8px 8px 0;padding:3px 8px}
+.sideBySide .icon{width:13px;height:13px}
+.sideBySide:hover,.sideBySide:focus-visible{color:var(--deep);background:var(--wash)}
+.peer img{display:block;width:37px;height:28px;object-fit:contain;border-radius:5px}
+.kept h2{font-size:20px}
+.kept .actions{margin:7px 0 9px}
+.kept .peers{margin-top:10px;padding-top:5px}
+.miniatures{--thumb:96px;display:grid;grid-template-columns:repeat(auto-fit,var(--thumb));justify-content:center;align-content:start;align-items:start;gap:22px 15px;padding:24px}
+.thumb .frame{border-radius:4px}
+.thumb span:not(.frame,.missing){display:block;line-height:1.4;margin-top:6px;font-size:13px;color:var(--deep)}
+.empty{padding:50px 16px;text-align:center;grid-column:1/-1}
+.miniatures .empty{border:0;box-shadow:none}
+.empty button{margin-top:12px;color:var(--deep)}
+.missing{font-size:12px;color:var(--dim)}
+footer{gap:10px;flex-wrap:wrap;padding:23px 0 36px}
+footer button{background:transparent;border:0;color:var(--plum)}
+#floatTop{position:fixed;right:15px;bottom:18px;width:42px;height:42px;padding:6px;border-radius:50%;background:#fff;color:var(--plum);box-shadow:0 5px 16px #301b4929}
+dialog{padding:0;width:min(1490px,96vw);max-width:none;max-height:96vh;max-height:96svh;border:0;border-radius:17px;color:var(--ink);background:white;box-shadow:0 15px 90px #210e3b50;overscroll-behavior:contain}
+dialog::backdrop{background:rgb(29 18 49/.72)}
+.detailHead{position:sticky;top:0;border-bottom:1px solid #e8e0f1;background:white;z-index:1;padding:14px 24px}
+.detailTitle{gap:4px 18px}
+.detailTitle h2{font-size:23px}
+.pager{gap:8px;flex:none;color:var(--dim);font-size:13px}
+.pager button{width:38px;padding:0}
+.pager .close{margin-left:8px;background:var(--wash);border-color:transparent;color:var(--plum)}
+.detailBody{padding:14px 24px 23px}
+.compareBar{justify-content:center;flex-wrap:wrap;margin-bottom:15px;gap:8px 18px;color:var(--dim);font-size:13px}
+#stage{width:min(100%,max(420px,calc((100svh - 235px) * 1.31579)));margin:auto}
+#stage[data-mode=pair]{width:min(100%,max(760px,calc((100svh - 235px) * 2.63158)))}
+#stage .frame{border-radius:5px}
+dialog[data-shape=tall]{width:min(1090px,96vw)}
+[data-shape=tall] #stage .frame{aspect-ratio:var(--portrait-ratio)}
+[data-shape=tall] #stage{width:min(100%,max(260px,calc((96svh - 247px) * var(--portrait-ratio))))}
+[data-shape=tall] #stage[data-mode=pair]{width:min(100%,max(480px,calc((96svh - 290px) * var(--portrait-ratio) * 2 + 12px)));grid-template-columns:repeat(2,minmax(0,1fr))}
+[data-shape=tall] .detailNotes{max-width:760px}
+.compareBar .formats .icon{width:16px;height:16px}
+#stage:not([data-mode=pair]) [data-plate]{cursor:pointer}
+#stage:not([data-mode=pair]) .caption{display:none}
+.detailNotes{display:flex;justify-content:center;align-items:start;gap:20px 35px;max-width:1100px;margin:17px auto 0}
+.detailNotes .notes{flex:1}
+.detailNotes .peers{margin:0;padding:0;border:0;max-width:44%}
+.detailNotes .peers>.rail{gap:20px}
+@media (hover:hover){
+  button:not(:disabled):not(.proof,.thumb,[data-plate],[aria-pressed=true],.large,.groupLink):hover{color:var(--deep);background:#f5f1fa}
+  .gallery:hover{background:var(--deep)}
+  .large:hover,.groupLink:hover,.go:hover{color:var(--deep);text-decoration:underline;text-underline-offset:4px}
+  .proof:hover .frame,.thumb:hover .frame,#stage[data-mode=pair] button:hover .frame{box-shadow:0 0 0 2px #fff,0 0 0 4px #a486c4,0 5px 15px #37195522}
+}
+@media(max-width:1150px){
+  .shell{width:calc(100% - 48px)}
+  .sheet.changed{grid-template-columns:minmax(0,2fr) minmax(285px,1fr);gap:20px}
+  .switch button{padding-inline:10px}
+  .kept{display:flex;flex-direction:column;align-items:stretch}
+  .kept .drawings{max-width:340px;margin-inline:auto;width:100%}
+  #query{width:155px}
+  #facets{gap:8px}
+}
+@media(max-width:940px){
+  .sheet.changed{grid-template-columns:minmax(0,1fr);gap:14px}
+  .changed .report{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px}
+  .changed .actions{margin:0}
+  .changed .notes,.changed .peers{grid-column:1/-1}
+  .changed .portraitLink{grid-column:1/-1;margin-top:0}
+  .changed .peers{margin-top:0;padding-top:6px}
+  .home,h1,nav{gap:8px}
+  .home{font-size:25px}
+  .crest{width:44px}
+  nav button{padding-inline:12px}
+  #groups{display:none}
+  #mobileGroup{display:block}
+  #query{width:185px}
+  .grow{display:none}
+  .detailNotes{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+  .detailNotes .peers{max-width:none}
+}
+@media(max-width:730px){
+  .shell{width:calc(100% - 30px)}
+  .mast{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 12px;padding-top:9px;min-height:auto}
+  .gallery{padding:7px 12px;font-size:13px;gap:5px}
+  h1 span{padding-left:9px;font-size:14px;letter-spacing:.08em}
+  nav{grid-row:2;grid-column:1/-1;justify-content:center;height:44px}
+  nav button{padding-inline:20px;font-size:14px}
+  .sheets{grid-template-columns:minmax(0,1fr);gap:14px}
+  main{padding-top:15px}
+  #facets{display:grid;grid-template-columns:auto auto minmax(92px,1fr);gap:7px}
+  #query{width:100%}
+  select,input{font-size:13px;padding-left:7px}
+  .summary{margin:12px 0}
+  .counts{gap:6px 10px}
+  #tallJump{font-size:12px;padding:5px 7px;gap:3px}
+  .changed .report{display:block}
+  .heading{gap:7px}
+  h2{font-size:21px}
+  .changed .actions{margin:6px 0 8px}
+  .sheet,.sheet.changed{padding:13px;gap:13px}
+  .frame{border-radius:6px}
+  .caption{font-size:13px;margin-top:8px}
+  .report{padding:0}
+  .notes{font-size:14px;gap:6px;line-height:1.7}
+  .notes p{gap:10px}
+  .changed .peers{margin-top:10px}
+  .miniatures{padding:17px 10px;gap:17px 11px}
+  #blind{gap:7px}
+  #blind button{padding:6px 9px;font-size:13px}
+  .show{font-size:13px}
+  #floatTop{bottom:10px;right:10px}
+  dialog,dialog[data-shape=tall]{width:calc(100vw - 14px);max-height:96svh;border-radius:13px}
+  .detailHead,.detailBody{padding:12px}
+  .detailHead{gap:7px}
+  .detailTitle h2{font-size:18px}
+  .number{font-size:12px;margin-right:8px}
+  .pager{gap:4px}
+  .pager button{width:33px;min-height:34px}
+  .pager .close{margin-left:2px}
+  .go{font-size:12px;min-height:22px;padding:0}
+  .compareBar{margin-bottom:12px;gap:6px}
+  .compareBar #tip{width:100%;text-align:center}
+  .compareBar .switch{width:100%}
+  .compareBar button{flex:1}
+  [data-shape=tall] #stage{width:min(100%,max(200px,calc((100svh - 270px) * var(--portrait-ratio))))}
+  [data-shape=tall] .detailNotes{margin-top:12px}
+  #stage[data-mode=pair]{grid-template-columns:minmax(0,1fr)}
+  #stage .caption{margin-top:5px}
+  footer{font-size:12px}
+}
+@media(max-width:450px){
+  #blind button{padding:6px}
+  #blind #shuffle .icon{display:none}
+  #blind .show{margin-left:auto}
+  .miniatures[data-four=true]{grid-template-columns:repeat(2,var(--thumb))}
+}
+@media(max-width:385px){
+  .shell{width:calc(100% - 22px)}
+  .home{font-size:22px}
+  .crest{width:35px}
+  .gallery{padding:7px 9px}
+  h1 span{font-size:13px}
+  #facets{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #query{grid-column:1/-1}
+  .pager span{display:none}
+  .miniatures{gap:12px 8px;padding:12px 7px}
+  #blind{display:grid;grid-template-columns:1fr 1fr}
+  #blind .switch button{flex:1}
+  #blind .show{margin-inline:auto}
+  #blind #shuffle .icon{display:inline}
+  .show{min-height:32px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <symbol id="pair" viewBox="0 0 24 24"><rect x="2" y="5" width="8" height="14" rx="2"/><rect x="14" y="5" width="8" height="14" rx="2"/></symbol>
+    <symbol id="portrait" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="m5 17 5-5 3 3 2-2 4 4M13 8h2m-1-1v2"/></symbol>
+    <symbol id="eye" viewBox="0 0 24 24"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3.5"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M13 4h7v7M9 15 20 4M9 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="zoom" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+    <symbol id="left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="swap" viewBox="0 0 24 24"><path d="m6 4-4 4 4 4M2 8h18M18 12l4 4-4 4m4-4H4"/></symbol>
+    <symbol id="shuffle-icon" viewBox="0 0 24 24"><path d="M3 6h2c6 0 7 12 12 12h4m-3-3 3 3-3 3M3 18h2c2 0 3-1 5-3M14 9c1-2 2-3 4-3h3m-3-3 3 3-3 3"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V4m-7 7 7-7 7 7"/></symbol>
+  </defs>
+</svg>
+<header>
+  <div class="shell mast">
+    <h1>
+      <a class="home" href="留白-初见.html" aria-label="留白，返回主页" title="返回留白主页">
+        <svg class="crest" viewBox="0 0 64 54" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round">
+          <path d="M22 14q-10 0-17-11 0 19 15 24m22-13Q52 14 59 3q0 19-15 24" fill="#ece4f9"/>
+          <path d="M10 13q3 3 7 4m37-4q-3 3-7 4" stroke-width="1.6"/>
+          <g transform="translate(32 25)" stroke-width="2.7" stroke-linecap="round">
+            <ellipse rx="7.8" ry="19.2" transform="rotate(-30)"/>
+            <ellipse rx="7.8" ry="19.2" transform="rotate(30)"/>
+            <ellipse rx="7.8" ry="19.2" transform="rotate(90)"/>
+            <path d="M-7 14q-2 8-9 10m23-10q2 8 9 10"/>
+            <path d="M0-6 5 0 0 6-5 0Z" fill="#cdbcee" stroke-width="1.7"/>
+          </g>
+        </svg>
+        留白
+      </a>
+      <span>改稿对照</span>
+    </h1>
+    <nav aria-label="浏览方式">
+      <button data-tab="sheets" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#pair"/></svg>逐张对照</button>
+      <button data-tab="small"><svg class="icon" aria-hidden="true"><use href="#eye"/></svg>小图辨认</button>
+    </nav>
+    <a class="gallery" href="留白-卡面集.html">查看卡面集<svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+  </div>
+</header>
+<main class="shell">
+  <section class="tools" aria-label="筛选画稿">
+    <div class="rail" id="facets">
+      <div class="switch" id="groups" role="group" aria-label="改稿类别"></div>
+      <select id="mobileGroup" aria-label="改稿类别"></select>
+      <div class="grow"></div>
+      <select id="kind" aria-label="牌型"><option value="">全部牌型</option><option>攻击</option><option>技能</option><option>能力</option></select>
+      <input id="query" type="search" aria-label="查牌名或编号" placeholder="查牌名或编号" autocomplete="off" spellcheck="false">
+    </div>
+    <div class="rail" id="subset" hidden>
+      <button id="exitSubset"><svg class="icon" aria-hidden="true"><use href="#left"/></svg>返回列表</button>
+      <strong>易混牌对照</strong>
+    </div>
+    <div class="rail" id="blind" hidden>
+      <div class="switch" role="group" aria-label="整组版本">
+        <button data-edition="old">旧稿</button><button data-edition="now">定稿</button>
+      </div>
+      <select id="size" aria-label="小图宽度">
+        <option value="64">64 像素</option><option value="96" selected>96 像素</option><option value="128">128 像素</option>
+      </select>
+      <button id="shuffle"><svg class="icon" aria-hidden="true"><use href="#shuffle-icon"/></svg>打乱</button>
+      <label class="show"><input type="checkbox" id="names"><span></span>显示牌名</label>
+    </div>
+  </section>
+  <div class="summary">
+    <div class="counts">
+      <p id="counter" role="status"></p>
+      <button id="tallJump" hidden><svg class="icon" aria-hidden="true"><use href="#portrait"/></svg><span id="tallCount"></span><svg class="icon" aria-hidden="true"><use href="#right"/></svg></button>
+    </div>
+    <p id="help"></p>
+  </div>
+  <section id="list" aria-label="画稿列表"></section>
+  <noscript>启用本地 JavaScript 后即可比较画稿。</noscript>
+  <footer><span id="total"></span><button id="top">回到页首 <svg class="icon" aria-hidden="true"><use href="#up"/></svg></button></footer>
+</main>
+<button id="floatTop" title="回到页首" aria-label="回到页首" hidden><svg class="icon" aria-hidden="true"><use href="#up"/></svg></button>
+<dialog id="detail" aria-labelledby="detailTitle"></dialog>
+<script type="application/json" id="artData">[{"id":"B01","name":"打击·探爪","type":"攻击","group":"保留","changed":false,"problem":"伸向镜头的手最容易被误读成缺指，先确认拇指方向和遮挡。","solution":"左掌朝前，拇指在画面左侧，四指张开。掌根沿袖口接回肩膀，用这张作为近景参照。","compare":["C01","B03"],"now":"61df48bcdef97c53","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"B02","name":"防御·拢翼","type":"技能","group":"形体","changed":true,"problem":"旧翼球几乎被头塞满，很难想象肩膀和膝盖还能放在哪里。","solution":"改成正面屈膝，肩膀、袖口和着地的鞋尖都从翼缝中露出来。她仍在偷看，箭尖撞上一点薄荷色的光。","compare":["B04","U16","R06"],"now":"12e8fe13a5e39083","old":"b2b11a17e77c3fec","w":1438,"h":1093,"folder":"cards"},{"id":"B03","name":"佯攻","type":"攻击","group":"形体","changed":true,"problem":"下巴下方的两团袖子像两只没接到手臂上的拳头，翼根也藏住了。","solution":"从背后看她虚晃一招，翼根落在肩胛，袖子垂在肘下。翼尖还没碰到，木偶已经往后歪了。","compare":["B01","U03"],"now":"57c3cfed0424c1ba","old":"c44c6217fac06614","w":1438,"h":1093,"folder":"cards"},{"id":"B04","name":"翼下藏锋","type":"技能","group":"保留","changed":false,"problem":"同样画紫色翼膜，小图容易和拢翼、先古牌混淆。","solution":"保留低机位。近处靴子和贴地的一枚爪尖交代伏击，其他两张的视线都在高处。","compare":["B02","U07","A01"],"now":"2354fe4d007335be","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"C01","name":"追问","type":"攻击","group":"两项","changed":true,"problem":"直冲镜头的食指像一截长管，眨眼的神情又和《探爪》挨得太近。","solution":"将食指朝前的透视缩短，另外三指收起，拇指横在旁边。她睁眼看着指尖的一点光。","compare":["B01","U03"],"now":"8f03146003fae80f","old":"5c4c9b525296bc40","w":1438,"h":1093,"folder":"cards"},{"id":"C02","name":"扫尾","type":"攻击","group":"保留","changed":false,"problem":"大尾巴铺满前景，容易把站姿和尾巴的来处盖住。","solution":"后脚的鞋跟还能在右边看见，前脚向左撑开，尾根与裙腰相接。横扫的长弧把两个小黑球一起带了出去。","compare":["C09","M03"],"now":"04140cbfbe0298bd","old":null,"w":1438,"h":1093,"folder":"review/v032"},{"id":"C03","name":"抢白","type":"攻击","group":"辨识","changed":true,"problem":"脸在右、物件在左，天平缩到边角后只剩张嘴的侧脸。","solution":"把天平挪到中间，腾起的砝码落在亮处。留白从左边插了一句话，秤砣都跳起来了。","compare":["U27","R16"],"now":"1d49a1e016e2eb7e","old":"4bf458f4e45e9820","w":1438,"h":1093,"folder":"cards"},{"id":"C04","name":"裂帛","type":"攻击","group":"保留","changed":false,"problem":"撕裂、扯断和撕纸共用一个动作。","solution":"布的裂口斜穿整张画，两边卷起，天光从中间照进来。左上的金环还在拉紧布角。","compare":["C13","U05"],"now":"0bf08253ba7d16ad","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"C05","name":"飞剪","type":"攻击","group":"两项","changed":true,"problem":"两面翼膜在下巴处打结，下面直接露出峡谷，身体像凭空消失了。","solution":"换成侧向俯冲，露出颈、肩和腰。把交叉点移到身前的两道风刃上，缩小后还能看出两次攻击。","compare":["C15","U06"],"now":"1c307338cb4a935f","old":"9a05fb836f751151","w":1438,"h":1093,"folder":"cards"},{"id":"C06","name":"叩门打击","type":"攻击","group":"保留","changed":false,"problem":"门环、绳结和铜铃都在画面正中。","solution":"圆环套在厚木门上，碰到铜钉的位置有一点火星。袖子从左下角退场，圆心仍能看见木纹。","compare":["U08","R08"],"now":"1c674f2b81cd4365","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"C07","name":"削鳞","type":"攻击","group":"保留","changed":false,"problem":"飞出去的鳞片单看很像《落鳞》。","solution":"保留从水边向上飞的轨迹和刀口下的尾巴。一边刚挨了一下，另一边的鳞已经弹远。","compare":["T01","U26"],"now":"01b513cec8834e5c","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"C08","name":"掠雪","type":"攻击","group":"两项","changed":true,"problem":"侧面直飞时只剩一只鞋，和《白龙过隙》几乎是左右翻转。","solution":"改看她从身前向远处转弯。两只鞋一前一后，左翼尖掠过雪地，留下一道深蓝色长弧。","compare":["R25","C15"],"now":"2f39e8d0879cddaf","old":"3797f7ad8f468fd3","w":1438,"h":1093,"folder":"review/v032"},{"id":"C09","name":"回钩","type":"攻击","group":"保留","changed":false,"problem":"同一条尾巴做动作，要分清是向外扫还是往回带。","solution":"尾尖靠着地板弯成钩，把一张粉纸兜在里面。能从钩口看到走廊尽头的台阶。","compare":["C02","U28"],"now":"fe3c0f597dd70ca2","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"C10","name":"霜牙","type":"攻击","group":"两项","changed":true,"problem":"咬住冰柱时，鼻尖和上唇挤到一起，缩小后又是一张侧脸贴近一件东西。","solution":"直接画冰牙咬开铜盾的一瞬间。牙尖与铜边的缺口吻合，落下的一小块铜片把动作接完。","compare":["U27","U03","U12"],"now":"13b674f90412cf0d","old":"d6c67ff9f75d15ca","w":1438,"h":1093,"folder":"cards"},{"id":"C11","name":"折返","type":"技能","group":"两项","changed":true,"problem":"纸燕碰到耳尖，人却把下巴压在肩上。张嘴眨眼的表情比燕子更抢眼。","solution":"缩小人脸，露出颈口，把燕尾分成两叉。看栈道上拐回来的那道光，正好走到耳边。","compare":["R16","U11"],"now":"ba2889c22cd55abe","old":"a06984fe1f5cf0ca","w":1438,"h":1093,"folder":"cards"},{"id":"C12","name":"吹雪","type":"技能","group":"形体","changed":true,"problem":"圆脸几乎和肩膀等宽，鼓腮、缩颈和内聚的眼神挤在一起。","solution":"让左前臂搭住船舷，闭眼轻轻吹一口气。船边却卷起一整片雪浪，大和小的反差留在动作里。","compare":["U27","R24"],"now":"f180bfcd1ef5d72a","old":"08b77844ce5631fd","w":1438,"h":1093,"folder":"cards"},{"id":"C13","name":"半句话","type":"技能","group":"形体","changed":true,"problem":"纸上方露出发顶和角，纸下方却透出整片营地，身子无处可接。","solution":"取走悬空的头。只留被撕成两半的封蜡、翘起的纸角和底下的几星炭火。","compare":["R13","U35"],"now":"0023329298925fb7","old":"31ec9919d8f6cc81","w":1438,"h":1093,"folder":"cards"},{"id":"C14","name":"蜕衣","type":"技能","group":"形体","changed":true,"problem":"回头看衣服时，画在近耳上的花结跑到了她自己的右鬓。","solution":"保留朝右回身的动作，花结随左鬓藏到远侧。稍稍抬起下巴，仍让藤花下的空衣裳占据大半画面。","compare":["R06","U22"],"now":"6df02daad319ac7e","old":"b8758d3ab66e12d5","w":1438,"h":1093,"folder":"cards"},{"id":"C15","name":"振翼","type":"技能","group":"两项","changed":true,"problem":"正面悬空的裙摆缩短了腿，和《压风》《晨练》《换骨》排在一起很难单看动作辨认。","solution":"改为在书塔内斜向上飞，两只鞋分开，腰和腿舒展开。两张纸上升，一张飘落，呼应抽二弃一。","compare":["U06","U31","R09"],"now":"2827ef75a3671981","old":"36786ad2a672af0d","w":1438,"h":1093,"folder":"review/v032"},{"id":"C16","name":"贴地","type":"技能","group":"形体","changed":true,"problem":"两团袖子和一对圆眼睛挤在画底，看不到身体是如何贴地的。","solution":"把镜头降到石板上，脸贴着右手，另一只手臂往前伸，背和尾巴向走廊深处延伸。机关线只比角尖高一点。","compare":["U07","C20"],"now":"6fe3809cec2a93e4","old":"e1ecc7ce83f8dd4a","w":1438,"h":1093,"folder":"cards"},{"id":"C17","name":"换气","type":"技能","group":"两项","changed":true,"problem":"鼻尖上的泡泡让双眼都挤向鼻根，水面的半张脸和趴在地上的半张脸也相似。","solution":"换到水下看她闭目吐气，气泡离开嘴唇朝右上浮起。耳、颈、肩构成一条舒展的侧面轮廓。","compare":["C16","R24"],"now":"353ce860367969ca","old":"4536def2306396cb","w":1438,"h":1093,"folder":"cards"},{"id":"C18","name":"鳞雨","type":"技能","group":"两项","changed":true,"problem":"旧稿看不清布角在哪儿受力。第一次改稿把手画清了，和《换骨》却又成了同一副仰脸张臂的姿势。","solution":"从上面看，一边系在绳上，另一边用双手拉住。深紫的布里已经接住一片，第二片正从我们眼前落下。","compare":["R09","U14","T01"],"now":"ebd1ed8567c0c478","old":"94555d42b6048b20","w":1438,"h":1093,"folder":"cards"},{"id":"C19","name":"伏山","type":"技能","group":"形体","changed":true,"problem":"下巴挤在膝盖上，胳膊藏进裙褶，肩和骨盆间的距离看不清，花结也戴到了右边。","solution":"侧坐在崖沿，手臂搭在屈起的双膝上，抬头看山。白裙和远山仍是两个相呼应的三角形。","compare":["R21","U16"],"now":"c34e6715c39c0c90","old":"c44c2128ae6cac04","w":1438,"h":1093,"folder":"cards"},{"id":"C20","name":"侧身","type":"技能","group":"两项","changed":true,"problem":"交叠的手像贴在双肩上，脸旁飞过的信又和《回信》太像。","solution":"从上方看转身，手提住裙角，长矛擦身而过。斜向地砖和转动的下摆一起交代闪避方向。","compare":["R16","C16"],"now":"670019c492151cc0","old":"ad22262c52768ac2","w":1438,"h":1093,"folder":"cards"},{"id":"U01","name":"裂冰","type":"攻击","group":"形体","changed":true,"problem":"倒过来的大眼睛和两颊挤在一起，还得看清角尖究竟戳到了哪里。","solution":"把下巴与高领分开，合起一只眼。流苏垂向冰面，裂缝就在另一边的角尖下张开。","compare":["R14","R21"],"now":"4229131f72cc5636","old":"638c854b74d6ebb0","w":1438,"h":1093,"folder":"cards"},{"id":"U02","name":"绕梁","type":"攻击","group":"两项","changed":true,"problem":"倒挂时脚踝和尾根挤在一起，缩小后最先想到的也是《倒悬》。","solution":"仰视粗木梁，让两道回声一前一后绕过梁身。倒挂的身影留给《倒悬》，抛出的金色绳圈留给《抛绳》。","compare":["R14","M02"],"now":"ed15239f15ee327e","old":"bd092928d2ad12ec","w":1438,"h":1093,"folder":"cards"},{"id":"U03","name":"借势","type":"攻击","group":"辨识","changed":true,"problem":"旧稿肩膀贴着软垫，眨眼的表情比撞击更醒目。","solution":"用肩膀和前臂顶起有铜边的圆盾，木桩正被撞歪。看得出这次伤害借了格挡的力。","compare":["B01","C01","C10"],"now":"eefab2b8c5ed4f32","old":"4147d682cb8ed083","w":1438,"h":1093,"folder":"cards"},{"id":"U04","name":"破晓","type":"攻击","group":"保留","changed":false,"problem":"背对镜头的小人很容易和门前的背影看成同一张。","solution":"日轮从地平线升到两只袖子之间，横着切开云层。《长夜将尽》的门缝则是直的。","compare":["R02","R20"],"now":"115630523d10e14f","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"U05","name":"断线","type":"攻击","group":"保留","changed":false,"problem":"三张都以绳子为主角。","solution":"两头断丝之间留一截最暗的山谷。与编紧的结、抛出的整圈绳子对看，断处一眼可见。","compare":["R08","M02"],"now":"13a2f45b4e049094","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"U06","name":"压风","type":"攻击","group":"两项","changed":true,"problem":"头和翼太大，腿短、手肘不清，形体像布偶。缩小后又只见正面张翼。","solution":"改看背后的一次下拍，双翼从肩胛分出，翼尖带的风扫弯整排芦苇。和《振翼》的上升方向相反。","compare":["C15","R09","U31"],"now":"7492da549f99e75a","old":"61f0b998198c680f","w":1438,"h":1093,"folder":"review/v032"},{"id":"U07","name":"藏锋不露","type":"攻击","group":"辨识","changed":true,"problem":"旧稿的亮点很小，缩图只有一张趴在袖口上的脸，太像《贴地》。","solution":"让一只垂落的宽袖占据左半边，金色短刃从深色衬里探出。看金色直刃就能与《翼下藏锋》的白色弯爪分开。","compare":["C16","B04","U22"],"now":"731fba3f6bd1cba0","old":"5dc8395fe8f59d9b","w":1438,"h":1093,"folder":"cards"},{"id":"U08","name":"余响打击","type":"攻击","group":"保留","changed":false,"problem":"都是一口钟，重点在动静差别。","solution":"从下往上看，尾尖还在钟身上，钟摆已经偏到一侧。《落雪无声》则要看压住钟舌的雪。","compare":["R15","C06"],"now":"31ca41514f7202e7","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"U09","name":"摘星","type":"攻击","group":"两项","changed":true,"problem":"小星星在缩图里快成了角上的一点反光。脸和两肩挤成一个圆团。","solution":"让四芒星悬在一边角尖上，比眼睛还显眼。留白歪着头，笑得小心翼翼。","compare":["U23","U33"],"now":"331ef29e299ec45f","old":"5fdd201eff88ec19","w":1438,"h":1093,"folder":"cards"},{"id":"U10","name":"裂谷","type":"攻击","group":"保留","changed":false,"problem":"俯视会缩短腿，要分清缩短的透视和缺腿。","solution":"靠近裂口的脚往前探，另一只鞋收在裙下，两边有落影。巨大的深色裂口从脚下向画外张开。","compare":["R21","C19"],"now":"043e0039ce2dc6ba","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"U11","name":"掀帘","type":"攻击","group":"保留","changed":false,"problem":"门边只露出一张笑脸，检查是不是头下方没地方接身体。","solution":"颈口、头发都被门边切住，身体可以留在门后。挑起粉帘的是角尖，取下这只角，布就该落下来了。","compare":["U17","C11"],"now":"f001bf46c4b5a6a9","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"U12","name":"咬尾","type":"攻击","group":"形体","changed":true,"problem":"尾尖正好断在嘴角，像从嘴里长出来。两眼也为了盯着尾尖挤向鼻根。","solution":"让尾尖横着从唇间穿过，再露一小截白尖。视线顺着尾巴落到封好的信上，悄悄松开肩膀。","compare":["C10","U33"],"now":"8340abe9ab0c2d6a","old":"bdb881d077611f77","w":1438,"h":1093,"folder":"cards"},{"id":"U13","name":"回雪","type":"攻击","group":"两项","changed":true,"problem":"俯视的圆裙几乎吞掉了上身。绕一整圈的白色雪弧，缩小后太像港湾与风眼。","solution":"把圆环打开，改看峡谷里一近两远的三道雪刃，和三次随机攻击相呼应。","compare":["R17","R22"],"now":"09632ede7f57132f","old":"ffbfe7ae1c1b5570","w":1438,"h":1093,"folder":"cards"},{"id":"U14","name":"抖落","type":"技能","group":"保留","changed":false,"problem":"看背影时花结的左右容易画错，两袖也容易看成多出的肢体。","solution":"背朝我们，花结在画面左侧，双肩同时耸起。两封有封蜡的信向两边分开，像把烦心事抖出去。","compare":["C18","R16"],"now":"de7f2b625679ef4b","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"U15","name":"偷闲","type":"技能","group":"保留","changed":false,"problem":"只露半张脸，和躲在尾巴后面或趴着睡的姿势接近。","solution":"杯把、杯沿和碟边都完整，热气刚好擦过眯起的一只眼。两只袖子平放在桌面上。","compare":["U16","U32"],"now":"35f957884d6f35d3","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"U16","name":"越冬","type":"技能","group":"保留","changed":false,"problem":"白头发、弯翼、蜷尾挤在一起，容易像一只没身体的小团子。","solution":"能看见肩侧弯翼和落在雪边的袖口。树根撑开的暗洞占了大半，留白正越过尾巴看外头的第一株嫩芽。","compare":["B02","R11"],"now":"f77693685bc57142","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"U17","name":"霜镜","type":"技能","group":"形体","changed":true,"problem":"两腮和下巴都挤成圆弧，下唇快碰到鼻尖，表情压过了结霜的镜面。","solution":"拉开颈肩，把霜落在鼻尖。她歪头眯起一眼看自己，镜中的白结仍在画面左边。","compare":["R22","U09"],"now":"f62f7afbc2270252","old":"7fb85b55cdfc10ce","w":1438,"h":1093,"folder":"cards"},{"id":"U18","name":"留一手","type":"技能","group":"形体","changed":true,"problem":"纸边的袖子重叠在腰下，很难顺着肩膀找到拿牌的手。","solution":"露出左肩，上臂下垂，前臂折回身后。四指从袖口伸出压着红纸，大拇指藏在纸背。","compare":["U12","M03"],"now":"29b310b675bffaae","old":"0182678641bb562b","w":1438,"h":1093,"folder":"cards"},{"id":"U19","name":"逆风","type":"技能","group":"两项","changed":true,"problem":"鼓着腮帮对着一片叶子，看起来又在吹气。","solution":"退远到能看见全身，前膝弯起，双脚同向抵住石桥。风把裙摆吹成了帆，叶子正好贴在额头上。","compare":["C12","U27","R24"],"now":"b6364e335e5fe17b","old":"20e3e3c549c0282c","w":1438,"h":1093,"folder":"review/v032"},{"id":"U20","name":"照夜","type":"技能","group":"保留","changed":false,"problem":"悬着的物件很容易只剩一块亮斑。","solution":"尾尖扣住提梁，方灯笼下正好亮起三张纸。提梁、灯框和桌面都能接上。","compare":["U25","R19"],"now":"83d66066770acce7","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"U21","name":"退潮","type":"技能","group":"保留","changed":false,"problem":"退去的水线、卷雪和港湾原本都有一条白色曲线。","solution":"沙上有一个三趾脚印，印里比周围暗。白沫尚未盖过脚趾，纸片已被水带走。","compare":["U13","R17"],"now":"a156094097bf7571","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"U22","name":"袖中风","type":"技能","group":"保留","changed":false,"problem":"放大的袖子会不会看成张开的嘴，或手臂没有来处。","solution":"环形袖口的花结和垂穗还在，远处露出眼睛和半边翅膀。两张纸被卷向近处，画面只需这一个风口。","compare":["U07","C14"],"now":"b66752846fbd3bad","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"U23","name":"细嚼慢咽","type":"技能","group":"形体","changed":true,"problem":"单侧脸颊鼓得盖住下颌，咀嚼的表情看着有点疼。","solution":"收回下颌线。把偷吃的笑点放到少了一大口的鳞片饼干上。","compare":["R24","U09"],"now":"89c7eef5e5dec94d","old":"8b4b8bb9399127b0","w":1438,"h":1093,"folder":"cards"},{"id":"U24","name":"抄近路","type":"技能","group":"两项","changed":true,"problem":"旧地图的破洞只露出脑袋，人物和纸面的前后关系看不出。","solution":"把地图折成一座山谷。紫色的路还在拐弯，一座小金桥已经从这头搭到那头。","compare":["C13","R13"],"now":"76491df2202a677e","old":"1bed63fbc4d9312f","w":1438,"h":1093,"folder":"cards"},{"id":"U25","name":"化雪","type":"技能","group":"保留","changed":false,"problem":"一滴水悬在半空，发亮处容易看成浮鳞。","solution":"雪沿压着水滴上缘，水滴里倒过来一座塔。尖端朝上，下面是水面的倒影。","compare":["U20","U26"],"now":"98cf2c6405ea6885","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"U26","name":"换鳞","type":"技能","group":"保留","changed":false,"problem":"换鳞和逆鳞都要画尾巴局部，容易只剩紫白鳞片。","solution":"这里看缺口，翘起的亮鳞正要补进去。尾身向右上伸，和《逆鳞》那根迎面来的矛错开。","compare":["U28","T01"],"now":"371fdd9dd3906c38","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"U27","name":"白息","type":"技能","group":"保留","changed":false,"problem":"都是侧脸呼气，最怕四张缩小后只剩相同的嘴形。","solution":"让这张独占暗色负空间。人物和蜡烛隔得很远，中间只连一丝白气，烛火偏向左边。","compare":["C12","R24","R16"],"now":"7ee9907644118e8c","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"U28","name":"逆鳞","type":"能力","group":"辨识","changed":true,"problem":"逆生的那片鳞混在白尾里，缩图像《回钩》，又像飘在空中的《落鳞》。","solution":"把顺鳞压暗，银白逆鳞单独翘起，正抵住矛尖。鳞根下有一线珊瑚色。","compare":["C09","U26","T01"],"now":"75344f57315a2c02","old":"ea9f3ca31fba3747","w":1438,"h":1093,"folder":"cards"},{"id":"U29","name":"旧伤成甲","type":"能力","group":"保留","changed":false,"problem":"又是尾巴特写，检查缩小后缝线会不会消失。","solution":"深色补片上的两条粗金线交成叉，铁锤留在后面。能看见伤处已经被缝牢。","compare":["U26","U28"],"now":"1a82b27f98927ada","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"U30","name":"风读","type":"能力","group":"辨识","changed":true,"problem":"脸在上、书在下，翻书和《重读》的动作很近，画边还有一条没来由的流苏。","solution":"让风从窗外吹进来，把一页书掀到直立。青叶停在书页的弧里，读者留在画外。","compare":["R23","A02","U32"],"now":"86e65d9ca9b575a1","old":"d697c992e4f40f29","w":1438,"h":1093,"folder":"cards"},{"id":"U31","name":"晨练","type":"能力","group":"两项","changed":true,"problem":"起跳时小腿太短。四张牌都能读成一位悬在半空的白裙小人。","solution":"让双脚落地，用尾巴举一只黑铁壶铃。地上的投影和壶铃间留出空隙，看得出尾巴真在发力。","compare":["C15","U06","R09"],"now":"81cb5928ba7f3c2e","old":"0df0b64fe021e5d3","w":1438,"h":1093,"folder":"review/v032"},{"id":"U32","name":"枕书","type":"能力","group":"保留","changed":false,"problem":"睡着的姿势容易把肩、颈和脑袋压扁。","solution":"整张脸侧靠在合上的书脊旁，一侧肩膀和袖子搭在桌边。书压住发梢，一角书签还露在外面。","compare":["R11","R23"],"now":"7f0f2fcba77163a8","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"U33","name":"腹稿","type":"能力","group":"形体","changed":true,"problem":"鼓起的脸挤掉了脖子，笔抵着嘴唇，卷轴和角之间也留了缝。","solution":"稍稍扬起下巴，轻轻叼笔望向窗外。那卷还没写完的稿子恰好架在两只角上。","compare":["U09","U32"],"now":"dc6d7c3e328252bb","old":"7016b13739962d5a","w":1438,"h":1093,"folder":"cards"},{"id":"U34","name":"掉书袋","type":"能力","group":"保留","changed":false,"problem":"小书袋只有一个口子，缩成手牌时会不会看成袖口。","solution":"袋子挂在梯子横档上，花结居中，底下的裂口有一枚小鳞片掉向尾尖。","compare":["T01","U07"],"now":"74fec99a0f401811","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"U35","name":"偏锋","type":"能力","group":"保留","changed":false,"problem":"纸面占了整幅，得让看画的人先找着落笔处。","solution":"尾尖卷着杆，笔侧压下拖出整道紫色弧线。一只眼睛从大画板上头瞄下来，身体在板后。","compare":["R13","U30"],"now":"e9e39240e09e3b01","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"R01","name":"万籁俱寂","type":"攻击","group":"保留","changed":false,"problem":"直直顶在嘴边的尾尖会不会被看成牙，或像《咬尾》一样叼在嘴里。","solution":"正脸直视，尾尖竖在合起的唇外，一直能顺着鳞片看到画面下沿。两侧的拱廊也安静下来。","compare":["U12","U33"],"now":"12fcfb9c46bfdd94","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"R02","name":"白虹贯日","type":"攻击","group":"形体","changed":true,"problem":"后腿完全消失在短裙下面，起跳时像只剩一条腿，右侧鬓角还多了一枚花结。","solution":"前脚刚刚蹬离石台，后脚向左后方收起。露出两侧脚踝，保留划过金日的那一笔白虹。","compare":["C15","R10"],"now":"187a49cdaaa44d71","old":"c50f3b5e6f98a411","w":1438,"h":1093,"folder":"cards"},{"id":"R03","name":"倾盆","type":"攻击","group":"形体","changed":true,"problem":"桶沿上只搭着一截空袖，和人隔了整只桶，手臂很难够到。","solution":"把木桶架上转轴，肩肘顺势压下，双手一起扣住后沿。亮水从身前直泼下来。","compare":["R04","U03"],"now":"bc48ec0bec9c8fbb","old":"6f31be7b76b07b79","w":1438,"h":1093,"folder":"cards"},{"id":"R04","name":"溃堤","type":"攻击","group":"保留","changed":false,"problem":"水花很亮，得分清是从上面泼下来，还是从中间冲出来。","solution":"拱洞和断堤一层层向后退，水从正中涌到镜头前。堤上的小背影交代了浪头有多大。","compare":["R03","U10"],"now":"d39ee50be5b51365","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"R05","name":"借来的明天","type":"攻击","group":"保留","changed":false,"problem":"头顶的金色亮块很容易和星星、太阳混在一起。","solution":"月亮明显少了一块，尾尖举着正好能嵌进去的三角。她回头看的方向也对着缺口。","compare":["U09","U04"],"now":"979d76fd75d7aeba","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"R06","name":"剥茧","type":"攻击","group":"辨识","changed":true,"problem":"横向裹成一团、缝里探个头，第一眼更像防御和越冬。","solution":"让茧从树枝上垂下来，尾尖把外层丝带向右拉开。裂口和绷紧的丝线交代剥开的动作。","compare":["B02","U16","C14"],"now":"7b580c19088c6e4f","old":"a76e0844c28efd29","w":1438,"h":1093,"folder":"cards"},{"id":"R07","name":"雪盲","type":"攻击","group":"形体","changed":true,"problem":"两个袖筒隔着整张脸对在一起，找不到前臂从哪儿弯过来。","solution":"单臂举起，手背朝外遮额，宽袖从手肘落下。雪光照着下巴，眼皮藏在手投下的一小块阴凉里。","compare":["U22","U27"],"now":"b8122cc151ac212b","old":"e948f435a4792634","w":1438,"h":1093,"folder":"cards"},{"id":"R08","name":"旧誓","type":"攻击","group":"保留","changed":false,"problem":"圆形的绳结与门环占的位置接近。","solution":"绳结压住一小片旧纸，能看到绳股从两端穿过。中央是实心，和门环里的空洞相反。","compare":["U05","C06"],"now":"9405d92ae27ae937","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"R09","name":"换骨","type":"技能","group":"两项","changed":true,"problem":"旧稿的壳只剩底角一点，像踩在岩石上，张翼的白裙正面像也和三张牌相撞。","solution":"壳口的锯齿横过整个前景，留白坐在里面，双手一高一低扣住壳沿。角尖还顶着一片碎壳。","compare":["C15","U06","U31"],"now":"eb88022b4362e403","old":"6e1d10e12b4f9618","w":1438,"h":1093,"folder":"cards"},{"id":"R10","name":"登云梯","type":"技能","group":"形体","changed":true,"problem":"前腿太短，上身和双臂向前挤，踩云的脚显得没有重量。右鬓的花结也戴反了。","solution":"一步跨上云阶，前脚踩实、后脚蹬起，两臂反向摆动。打开颈肩，花结收回远侧。","compare":["R02","C15"],"now":"2050b960dceaf2ed","old":"5cf0a86a686d01a8","w":1438,"h":1093,"folder":"review/v032"},{"id":"R11","name":"龙眠","type":"技能","group":"保留","changed":false,"problem":"睡成一团容易把屈起的腿和尾根接到错误的地方。","solution":"俯看能沿肩、腰、髋追到蓬起的双膝。尾巴从外圈绕到面颊下，铺成一个圆窝，行囊还在凳子上。","compare":["U16","U32"],"now":"aa2367132171cd74","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"R12","name":"故纸堆","type":"技能","group":"保留","changed":false,"problem":"两只角从一堆纸底下支出来，要看纸堆能否真的藏住人。","solution":"纸从近处堆到桌子深处，额头以下全被遮住。两页纸直立挂在角上，像一双兔耳。","compare":["R13","U33"],"now":"bbf2369780b44fce","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"R13","name":"留白","type":"技能","group":"辨识","changed":true,"problem":"同名稀有牌只放了几张空白纸和一支笔，缩小后比《半句话》和《偏锋》更难认。","solution":"用藤紫墨色绕出没有上色的剪影。角、呆毛、翼和卷尾都由纸的本色连在一起，真正把留白画在了纸上。","compare":["C13","U35"],"now":"76bb3e7fd3c7d4ae","old":"2e7785688d98cb38","w":1438,"h":1093,"folder":"cards"},{"id":"R14","name":"倒悬","type":"技能","group":"两项","changed":true,"problem":"倒挂的脑袋同《裂冰》都在左上角，粉纸又和眼角粘连，看不清她要找什么。","solution":"她仰卧在右边的桥沿，手臂顺着桥面放下，头发向下垂。左边一张纸翻出粉色折角，恰好飞过眼前。","compare":["U01","U33"],"now":"3974c0107c159534","old":"a4a542d6a1eeb1a7","w":1438,"h":1093,"folder":"cards"},{"id":"R15","name":"落雪无声","type":"技能","group":"保留","changed":false,"problem":"两张钟的颜色相近，得看雪花是否足够醒目。","solution":"钟没有倾斜，雪花挡在垂直的钟舌旁。放小后白色雪花仍比暗铜钟先亮出来。","compare":["U08","U25"],"now":"94473c96da0f6220","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"R16","name":"回信","type":"技能","group":"两项","changed":true,"problem":"信封快戳进鼻尖，嘴和鼻子贴到了一起。和《折返》并看，两张都像纸往脸上撞。","solution":"直接画飞出邮箱的红蜡封。后面压着两封信，尾尖去接第一封，下面松开了一枚鳞。","compare":["C11","U14","U27"],"now":"5b495334d10cba13","old":"f8ffe0008ed67247","w":1438,"h":1093,"folder":"cards"},{"id":"R17","name":"避风港","type":"技能","group":"保留","changed":false,"problem":"环形海面和风眼在远看时容易被归到一处。","solution":"月牙一样的尾巴把海浪挡在外面，暗水上只剩一只小纸船。《风眼》的亮处在瞳孔里。","compare":["R22","U13","M04"],"now":"816ddd598d8677ce","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"R18","name":"龙骨长城","type":"能力","group":"保留","changed":false,"problem":"城头小人容易太幼，或看不清墙和鳞的关系。","solution":"双袖稳稳搭在墙垛上，身子藏在墙内。近大远小的鳞片一直排到山的另一头，远看先认长城。","compare":["U26","R17"],"now":"a1848379a0ed33b7","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"R19","name":"一字千钧","type":"能力","group":"保留","changed":false,"problem":"水滴和墨滴单看都是圆的，笔尖也会和《偏锋》相似。","solution":"笔直垂下，墨珠已经沉到纸上，两边石台之间的纸承着重量往下弯。","compare":["U35","U25"],"now":"c9da4cd9e61cb63a","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"R20","name":"长夜将尽","type":"能力","group":"保留","changed":false,"problem":"和《破晓》同是背影面对天光。","solution":"人站在两扇高门之间，双翼向左右推开。光只漏一条竖缝，从头顶一直照到脚边。","compare":["U04","R02"],"now":"e9b9911b5e5a0f53","old":null,"w":1438,"h":1093,"folder":"review/v032"},{"id":"R21","name":"薄冰","type":"能力","group":"两项","changed":true,"problem":"长裙与远山叠成一个白三角，后脚的支撑和冰上的裂纹都不够清楚。","solution":"把镜头降到冰面。一只鞋跟站稳，另一只鞋尖刚刚试探，青色裂缝从接触点岔开。","compare":["C19","U01"],"now":"1cd7041b26bdf142","old":"a458c4e0b4fe4ca0","w":1438,"h":1093,"folder":"cards"},{"id":"R22","name":"风眼","type":"能力","group":"保留","changed":false,"problem":"眼睛放这么大，检查是否还有眼睑、鼻梁与耳饰作为参照。","solution":"画边截进眉骨和鼻梁，旋风是映在眼里的倒影。睫毛边一粒小种子正好停在风里。","compare":["U17","R17"],"now":"7a2c4cf405053fc8","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"R23","name":"重读","type":"能力","group":"保留","changed":false,"problem":"脸藏在书后，书一多就难分清谁是主角。","solution":"小书摊在大书上，两条同色书签错开。这里只见两个完全相同、尺寸不同的翻页形状。","compare":["U30","U32"],"now":"eaa11958de4420de","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"R24","name":"吞云吐雾","type":"能力","group":"形体","changed":true,"problem":"鼓得太满的脸颊切断了下巴和脖子的线条。","solution":"侧脸轻轻呼气，让云团自己长出龙头。拿掉近侧右鬓本不该露出的花结。","compare":["U23","U27"],"now":"b682f902f376e570","old":"06cd212cff2f36f5","w":1438,"h":1093,"folder":"cards"},{"id":"R25","name":"白龙过隙","type":"能力","group":"形体","changed":true,"problem":"腰身连着飘带和尾巴，两只脚都找不到。肩到肘也被挤成一小团。","solution":"用两根暗柱框出水平掠过的身影。尾巴在上，鞋尖在下，双脚错开，长裙和身体平行。","compare":["C08","C15"],"now":"bc0747d3171c27ec","old":"23514f4ea91aa4c6","w":1438,"h":1093,"folder":"cards"},{"id":"A01","name":"一翼遮天","type":"技能","group":"形体","changed":true,"problem":"遮住天空的翼骨在快到背部时断开，横画右下的小人也只剩一只角。","solution":"翼骨从肩胛弯上去，光从翼膜里透下来。右下角的留白露出两只角，低头看看那只值得动用整扇翅膀的小纸船。","compare":["B04","M01"],"now":"2d8f67985ab10824","old":"a75da8f2957c9240","w":1438,"h":1093,"folder":"cards","tall":{"changed":true,"problem":"竖画里一只角和呆毛混在一起，近侧肩膀多出一道弧，翼骨又接得太靠下。","solution":"把呆毛留在两角中间，收清肩线，翼骨从发后高高抬起。脚下的纸船和云海上方的破拱仍在。","now":"c8272f6b4bc5eeab","old":"463acd9a1de239ab","w":1058,"h":1487,"folder":"ancient"}},{"id":"A02","name":"未完之书","type":"能力","group":"保留","changed":false,"problem":"也是摊开的书，要和《风读》分开。","solution":"从书脊延伸出的最后一页一直通往远处的亮门。纸变成了能走的路，书扣还开着。","compare":["U30","R23"],"now":"388ca0a0d45a528d","old":null,"w":1438,"h":1093,"folder":"cards","tall":{"changed":false,"problem":"检查竖画里纸路有没有断在拱门前，书和尾尖有没有被画边截断。","solution":"最下面还有书脊、搭扣和一截白尾。往上，纸页顺着拱廊转了几道弯才消失在亮处。","now":"3c49b161efbb9896","old":null,"w":1058,"h":1487,"folder":"ancient"}},{"id":"M01","name":"遮雨","type":"技能","group":"保留","changed":false,"problem":"两个人挤进树洞，检查肩膀、手肘和伞一样的翅膀是否相接。","solution":"近侧翼从肩后沿着树洞伸过去，翼尖还滴着水。披黄斗篷的小旅客正好坐在干的那一边。","compare":["A01","M04"],"now":"b74564d13ca1b4bc","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"M02","name":"抛绳","type":"技能","group":"形体","changed":true,"problem":"脸下面只有一团短袖，人在断桥边怎么支住自己、怎么抛绳都不清楚。","solution":"俯卧在石面，一边屈肘支撑，一手扣住桥沿。尾巴压住金色绳结，绳圈飞向披黄斗篷的同伴。","compare":["M01","M05"],"now":"0263dac2c4a252fb","old":"a5dbddae80b45633","w":1438,"h":1093,"folder":"review/v032"},{"id":"M03","name":"指路","type":"攻击","group":"两项","changed":true,"problem":"尾根原本像从肚子里长出来。改从背后看，又和《留一手》有了几乎相同的回眸。","solution":"把镜头推到同伴眼前。左边的白尾巴在红心上点了一下，小旅客仰头跟着看。","compare":["U18","M05"],"now":"e95526bd10a36ecf","old":"47f36f0134b219a2","w":1438,"h":1093,"folder":"cards"},{"id":"M04","name":"同舟","type":"能力","group":"保留","changed":false,"problem":"小船能否容下两位乘客，尾巴从船舷哪边探出来。","solution":"两人都在纸折的内侧，尾巴从靠船尾的一端翻出来。船头高高抬起，正在越过一堵青浪。","compare":["M01","R17"],"now":"d468870f3e59b526","old":null,"w":1438,"h":1093,"folder":"cards"},{"id":"M05","name":"接力","type":"技能","group":"形体","changed":true,"problem":"尾巴原本正对金色端盖，像从卷筒里面长出来。右耳上的花结也戴反了。","solution":"让尾尖从后面翻过卷筒，细尖落在紫色筒身上。补齐露在尾巴上方的侧脸、高领与肩线，近侧耳朵不戴结。","compare":["M03","C09"],"now":"d476a684cd50f2fa","old":"0ec0c1f86eef7d73","w":1438,"h":1093,"folder":"cards"},{"id":"T01","name":"落鳞","type":"技能","group":"保留","changed":false,"problem":"单独一片鳞会不会在暗背景上看成纸。","solution":"上沿亮，下沿带一丝青，背后留水拱和倒影。全套只有它将一枚鳞片放到这么大。","compare":["C07","U26"],"now":"2ee8929ecfdae250","old":null,"w":1438,"h":1093,"folder":"cards"}]</script>
+<script>(function review() {
+  'use strict';
+  const $ = selector => document.querySelector(selector);
+  const all = selector => Array.from(document.querySelectorAll(selector));
+  const escape = text => text.replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+  const icon = key => `<svg class="icon" aria-hidden="true"><use href="#${key}"/></svg>`;
+  const cards = JSON.parse($('#artData').textContent);
+  const byId = new Map(cards.map(card => [card.id, card]));
+  const count = cards.filter(c => c.changed).length;
+  const portraits = cards.filter(c => c.tall);
+  const portraitCount = portraits.filter(c => c.tall.changed).length;
+  const groups = {'已改':'已改', '形体':'仅形体', '辨识':'仅辨识', '两项':'两项', '保留':'保留', '全部':'全部'};
+  const active = {tab:'sheets', category:count ? '已改' : '全部', subset:null, order:cards, edition:'now'};
+  const detail = $('#detail');
+  const list = $('#list');
+  let shown = [], route = [], focused = null, focusedArt = null, previous = null;
+
+  const inGroup = (c, key) => key === '全部' || (key === '已改' ? c.changed : key === c.group);
+  const normalize = value => value.normalize('NFKC').toLowerCase().replace(/[\s·]/g, '');
+  const variant = (card, edition) => card.changed && edition === 'old' ? 'old' : 'now';
+  function image(card, edition, lazy=true, tall=false) {
+    const art = tall ? card.tall : card;
+    const version = variant(art, edition);
+    const folder = version === 'old'
+      ? (tall ? 'review/v02/ancient' : 'review/v02')
+      : art.folder;
+    return `<img alt="" decoding="async" loading="${lazy ? 'lazy' : 'eager'}" width="${art.w}" height="${art.h}" src="art/${folder}/${card.id}.png?v=${art[version]}">`;
+  }
+  function filter() {
+    if (active.subset) return active.order.slice();
+    const kind = $('#kind').value;
+    const q = active.tab === 'small' ? '' : normalize($('#query').value);
+    const matching = active.order.filter(c => inGroup(c,active.category) && (!kind || c.type === kind)
+      && (!q || normalize(c.id + c.name).includes(q)));
+    if (active.tab === 'sheets') matching.sort((a,b) => Number(b.changed) - Number(a.changed));
+    return matching;
+  }
+  function controls() {
+    const groupNames = Object.keys(groups);
+    const nums = key => cards.filter(c => inGroup(c,key)).length;
+    $('#groups').innerHTML = groupNames.map(key => `<button data-category="${key}">${groups[key]} <span>${nums(key)}</span></button>`).join('');
+    $('#mobileGroup').innerHTML = groupNames.map(key => `<option value="${key}">${groups[key]} · ${nums(key)}</option>`).join('');
+    const extra = `另有 ${portraits.length} 张先古竖画，改稿 ${portraitCount} 张`;
+    $('#tallCount').textContent = extra;
+    $('#total').textContent = `留白 · 0.2 版共 ${cards.length} 张横版卡面，改稿 ${count} 张，保留 ${cards.length-count} 张`
+      + (portraits.length ? '。' + extra + '。' : '');
+  }
+  function peers(card, compare=false) {
+    if (!card.compare.length) return '';
+    const jumps = card.compare.map(id => {
+      const other = byId.get(id);
+      const jump = `<button class="peer" data-open="${id}" data-from="${card.id}" aria-label="查看${escape(other.name)}的对照">${image(other,'now')}${escape(other.name)}</button>`;
+      if (!compare) return jump;
+      const label = `并排看《${escape(card.name)}》和《${escape(other.name)}》在新版中的卡面`;
+      return `<span class="pairChip">${jump}<a class="sideBySide" href="留白-卡面集.html#${card.id}-${id}" target="_blank" rel="noopener" title="${label}" aria-label="${label}（新窗口）">并排${icon('out')}</a></span>`;
+    }).join('');
+    return `<div class="peers"><div class="rail"><span>易混牌</span><button class="groupLink" data-subset="${card.id}">${icon('eye')}整组辨认</button></div><div class="peerList">${jumps}</div></div>`;
+  }
+  const name = c => `<span class="number">${c.id}</span>${escape(c.name)}`;
+  function portraitLink(c) {
+    if (!c.tall) return '';
+    const old = c.tall.changed ? image(c,'old',true,true) : '';
+    const label = c.tall.changed ? '新旧对照' : '保留原画';
+    return `<button class="portraitLink" data-tall="${c.id}" aria-label="查看${escape(c.name)}的先古竖画，${label}">
+      <span>${old}${image(c,'now',true,true)}</span><b>先古竖画</b>${label}${icon('right')}</button>`;
+  }
+  function notes(c) {
+    const row = (label, value) => value ? `<p><b>${label}</b>${escape(value)}</p>` : '';
+    return `<div class="notes">${row(c.changed?'问题':'观察',c.problem)}${row(c.changed?'改法':'保留',c.solution)}</div>`;
+  }
+  function sheet(c, i) {
+    const picture = version => {
+      const label = version === 'old' ? '旧稿' : '定稿';
+      return `<button class="proof ${version}" data-open="${c.id}" data-view="${version}" aria-label="放大${escape(c.name)}${label}">
+        <span class="frame">${image(c,version,i>1)}</span>
+        <span class="caption">${label}${icon('zoom')}</span></button>`;
+    };
+    const group = {形体:'形体', 辨识:'辨识', 两项:'形体与辨识', 保留:'保留原画'}[c.group];
+    return `<article class="sheet ${c.changed?'changed':'kept'}">
+      <div class="drawings">${c.changed ? picture('old') : ''}${picture('now')}</div>
+      <div class="report">
+        <div class="heading"><h2>${name(c)}</h2><span class="type">${escape(c.type)}</span></div>
+        <div class="actions"><span class="tag">${group}</span><button class="large" data-open="${c.id}" data-view="pair">${icon(c.changed?'pair':'zoom')}${c.changed?'放大对照':'放大查看'}</button></div>
+        ${notes(c)}${portraitLink(c)}${peers(c)}
+      </div>
+    </article>`;
+  }
+  function thumb(c, i) {
+    const named = $('#names').checked;
+    const text = named ? escape(c.name) : `第 ${i+1} 张`;
+    return `<button class="thumb" data-open="${c.id}" data-view="${active.edition}" aria-label="${text}，查看对照">
+      <span class="frame">${image(c,active.edition)}</span>${named ? `<span>${text}</span>` : ''}</button>`;
+  }
+  function render() {
+    const small = active.tab === 'small';
+    for (const b of all('[data-tab]')) {
+      if (b.dataset.tab === active.tab) b.setAttribute('aria-current','page');
+      else b.removeAttribute('aria-current');
+    }
+    $('#facets').hidden = !!active.subset;
+    $('#subset').hidden = !active.subset;
+    $('#blind').hidden = !small;
+    $('#query').hidden = small;
+    $('#tallJump').hidden = small || !portraits.length;
+    $('#mobileGroup').value = active.category;
+    for (const b of all('[data-category]')) b.setAttribute('aria-pressed',String(b.dataset.category === active.category));
+    for (const b of all('[data-edition]')) b.setAttribute('aria-pressed',String(b.dataset.edition === active.edition));
+    shown = filter();
+    $('#shuffle').disabled = shown.length < 2;
+    $('#counter').innerHTML = `0.2 版 · 显示 <strong>${shown.length}</strong> 张${active.subset ? '' : ` <i>/</i> 本批 ${cards.length} 张`}`;
+    $('#help').textContent = small
+      ? '点击小图揭晓牌名。切换旧稿与定稿时位置不变，保留牌沿用原画。'
+      : '点击画面对比当时的旧稿和定稿。新版可在卡面集查看。';
+    list.className = small ? 'miniatures' : 'sheets';
+    list.dataset.four = String(shown.length === 4 && $('#size').value === '96');
+    list.style.setProperty('--thumb',`${$('#size').value}px`);
+    list.innerHTML = shown.length
+      ? shown.map(small ? thumb : sheet).join('')
+      : '<div class="empty"><p>没有符合条件的卡面。</p><button id="clear">查看全部</button></div>';
+  }
+  function setTab(tab) {
+    active.tab = tab;
+    active.subset = null;
+    active.order = cards;
+    active.edition = 'now';
+    $('#names').checked = false;
+    render();
+    window.scrollTo(0,0);
+  }
+  function openGroup(card) {
+    if (!active.subset) previous = {...active, scroll:window.scrollY, names:$('#names').checked};
+    if (detail.open) detail.close();
+    active.tab = 'small';
+    active.subset = card.id;
+    active.order = [card,...card.compare.map(k => byId.get(k))];
+    active.edition = 'now';
+    $('#names').checked = false;
+    shuffle();
+    window.scrollTo(0,0);
+    $('#exitSubset').focus({preventScroll:true});
+  }
+  function exitGroup() {
+    if (!previous) return;
+    const {scroll,names,...saved} = previous;
+    Object.assign(active,saved);
+    $('#names').checked = names;
+    render();
+    window.scrollTo(0,scroll);
+    previous = null;
+  }
+  function shuffle() {
+    active.order = active.order.slice();
+    for (let i=active.order.length-1; i>0; i--) {
+      const j = Math.floor(Math.random()*(i+1));
+      [active.order[i],active.order[j]] = [active.order[j],active.order[i]];
+    }
+    render();
+  }
+
+  function switchDetail(view) {
+    const mode = focusedArt.changed ? view : 'now';
+    const stage = $('#stage');
+    stage.dataset.mode = mode;
+    for (const b of all('[data-mode-button]')) b.setAttribute('aria-pressed',String(b.dataset.modeButton === mode));
+    for (const b of all('[data-plate]')) {
+      b.hidden = mode !== 'pair' && mode !== b.dataset.plate;
+      const action = mode === 'pair' ? `单看${b.dataset.plate==='old'?'旧稿':'定稿'}` : `切换到${mode==='old'?'定稿':'旧稿'}`;
+      b.setAttribute('aria-label',action);
+    }
+    $('#tip').textContent = !focusedArt.changed ? '保留原画' : mode==='pair' ? '点击任一幅可单独查看。' : '点击画面切换旧稿与定稿。';
+  }
+  function inspect(card, view='pair', tall=false) {
+    focused = card;
+    focusedArt = tall ? card.tall : card;
+    // 翻竖画只在两张先古间切换，不能把它们混进横卡列表或盲认题库。
+    if (!tall && !route.includes(card)) route = shown.includes(card) ? shown : cards;
+    const sequence = tall ? portraits : route;
+    const format = card.tall ? `<div class="switch formats" role="group" aria-label="画幅">
+      <button data-format="wide" aria-pressed="${!tall}">横版卡面</button>
+      <button data-format="tall" aria-pressed="${tall}">${icon('portrait')}先古竖画</button></div>` : '';
+    const plate = (v, label) => `<button data-plate="${v}" class="${v}">
+      <span class="frame">${image(card,v,false,tall)}</span><span class="caption">${label}</span></button>`;
+    const changes = focusedArt.changed ? `<div class="switch" role="group" aria-label="查看版本">
+      <button data-mode-button="old">旧稿</button><button data-mode-button="pair">${icon('pair')}对照</button><button data-mode-button="now">定稿</button></div>` : '';
+    const heading = `<div class="detailTitle"><h2 id="detailTitle">${name(card)}</h2>
+      <a class="go" href="留白-卡面集.html#${card.id}" target="_blank" rel="noopener">查看新版${icon('out')}</a></div>`;
+    const nav = sequence.length > 1 ? `<button data-step="-1" aria-label="上一张">${icon('left')}</button>
+      <span>${sequence.indexOf(card)+1} / ${sequence.length}</span><button data-step="1" aria-label="下一张">${icon('right')}</button>` : '';
+    detail.dataset.shape = tall ? 'tall' : 'wide';
+    detail.style.setProperty('--portrait-ratio',String(focusedArt.w/focusedArt.h));
+    detail.innerHTML = `<div class="detailHead">${heading}<div class="pager">${nav}<button class="close" aria-label="关闭" id="closeDetail" autofocus>${icon('close')}</button></div></div>
+      <div class="detailBody">
+        <div class="compareBar">${format}${changes}<span id="tip"></span></div>
+        <div id="stage">${focusedArt.changed ? plate('old','旧稿')+plate('now','定稿') : `<div class="frame">${image(card,'now',false,tall)}</div>`}</div>
+        <div class="detailNotes">${notes(focusedArt)}${tall ? '' : peers(card,true)}</div>
+      </div>`;
+    switchDetail(view);
+    if (!detail.open) detail.showModal();
+    else $('#closeDetail').focus({preventScroll:true});
+    detail.scrollTop=0;
+  }
+  function openCard(card, view, source, tall=false) {
+    if (!card) return;
+    route = source ? [source, ...source.compare.map(k => byId.get(k))] : shown.includes(card) ? shown : cards;
+    inspect(card,view || 'pair',tall && !!card.tall);
+  }
+  function step(delta) {
+    const tall = detail.dataset.shape === 'tall';
+    const sequence = tall ? portraits : route;
+    if (sequence.length<2) return;
+    const card = sequence[(sequence.indexOf(focused)+delta+sequence.length)%sequence.length];
+    inspect(card,focusedArt.changed ? $('#stage').dataset.mode : 'pair',tall);
+    $(`[data-step="${delta}"]`).focus({preventScroll:true});
+  }
+
+  document.addEventListener('error', event => {
+    const img = event.target;
+    if (img.tagName!=='IMG') return;
+    const message = document.createElement('span');
+    message.className = 'missing';
+    message.textContent = '图片缺失';
+    img.replaceWith(message);
+  },true);
+  document.addEventListener('click', event => {
+    if (event.target===detail) {
+      const box = detail.getBoundingClientRect();
+      if (event.clientX<box.left || event.clientX>box.right || event.clientY<box.top || event.clientY>box.bottom) detail.close();
+      return;
+    }
+    const button = event.target.closest('button');
+    if (!button) return;
+    const d = button.dataset;
+    if (d.tab) return setTab(d.tab);
+    if (d.category) { active.category=d.category; return render(); }
+    if (d.edition) { active.edition=d.edition; return render(); }
+    if (d.subset) return openGroup(byId.get(d.subset));
+    if (d.tall) return openCard(byId.get(d.tall),'pair',null,true);
+    if (d.format) {
+      if (detail.dataset.shape !== d.format) {
+        inspect(focused,'pair',d.format==='tall');
+        $(`[data-format="${d.format}"]`).focus({preventScroll:true});
+      }
+      return;
+    }
+    if (d.open) return openCard(byId.get(d.open),d.view,byId.get(d.from));
+    if (d.step) return step(Number(d.step));
+    if (d.modeButton) return switchDetail(d.modeButton);
+    if (d.plate) {
+      const current = $('#stage').dataset.mode;
+      const next = current==='pair' ? d.plate : current==='old' ? 'now' : 'old';
+      switchDetail(next);
+      $(`[data-plate="${next}"]`).focus({preventScroll:true});
+      return;
+    }
+    switch (button.id) {
+      case 'clear':
+        active.category='全部';
+        $('#kind').value=$('#query').value='';
+        render();
+        break;
+      case 'shuffle': shuffle(); break;
+      case 'tallJump': openCard(portraits[0],'pair',null,true); break;
+      case 'exitSubset': exitGroup(); break;
+      case 'closeDetail': detail.close(); break;
+      case 'top': case 'floatTop': window.scrollTo(0,0); break;
+    }
+  });
+  detail.addEventListener('keydown',e => {
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    if (e.key==='ArrowLeft' || e.key==='ArrowRight') {
+      e.preventDefault();
+      step(e.key==='ArrowLeft'?-1:1);
+    }
+  });
+  $('#query').addEventListener('input',render);
+  for (const id of ['kind','names','size']) $('#'+id).addEventListener('change',render);
+  $('#mobileGroup').addEventListener('change',e => { active.category=e.target.value; render(); });
+  window.addEventListener('scroll',() => { $('#floatTop').hidden=window.scrollY<550; },{passive:true});
+  controls();
+  render();
+  function followLink() {
+    const key = location.hash.slice(1).toUpperCase();
+    const card = byId.get(key.replace(/-TALL$/,''));
+    if (card) openCard(card,'pair',null,key.endsWith('-TALL'));
+    else if (detail.open) detail.close();
+  }
+  window.addEventListener('hashchange',followLink);
+  followLink();
+})();
+</script>
+</body>
+</html>
