@@ -1,5 +1,12 @@
 # 留白  ·  一条记得上回合的龙
 
+
+**[下载留白 v0.5.2](https://github.com/HangLee21/Slay-The-Spire-2-AI-Character-Mod/releases/download/characters-1/Liubai-v0.5.2.zip)** · [双结构建指南](releases/v0.5.2/README.md) · [132 张卡面定稿](releases/v0.5.0/卡面定稿/说明.md)
+
+## 早期开发记录
+
+下文保留原有版本说明。部分历史链接指向开发机的输出目录，当前版本请使用上方入口。
+
 **[云回正式版 v0.4.0](outputs/01a2b030-759f-7ff0-b2a3-fcf665cf1a74/云回正式版/说明.md)**　[正式版源码与构建](releases/v0.4.0/GPT-mod/prototype/README.md)　[白龙记忆与沙漏试打](experiments/reflection/留白·白龙记忆.html)　[模拟记录](experiments/reflection/README.md)　[双结试牌](experiments/weave/留白·双结试牌.html)　[十张改牌与白龙对照](experiments/weave/README.md)　[第一版接结](experiments/reknot/留白·接结试牌.html)
 
 本次发布的源码和资源独立保存在 releases/v0.4.0，根目录 prototype 保留原开发版本。接结仅供离线对照。

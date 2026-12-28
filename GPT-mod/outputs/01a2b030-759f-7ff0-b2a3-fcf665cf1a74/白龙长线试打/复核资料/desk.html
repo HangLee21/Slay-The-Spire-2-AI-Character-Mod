@@ -1,0 +1,62 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:;">
+<title>留白 · 双结吐息</title><style>{{css}}</style></head><body>
+<header><a href="#turn"><img id="brand" alt="">留白</a><span>白龙形态　 /　 设计试打</span><nav><a href="#rules">看牌文</a><a href="#turn">出一手牌</a><a href="#long">八回合对照 ↓</a></nav></header>
+<main>
+<section id="rules" class="headline">
+<div class="art"><img id="portrait" alt=""><p class="strap"><b>3</b> 稀有能力　/　虚无　·　升级移除虚无</p><h1>白龙形态 <i>·</i> 双结吐息</h1>
+<p class="line">主动打出攻击或技能时，解结，然后重新系结。<br>爪结与翼结每回合首次解开时才点亮并给予奖励。<br><span id="effect"></span></p></div>
+<div class="example"><small>这一手想试什么</small>
+<select id="scenario" aria-label="选择试打局面"></select>
+<p id="hint"></p>
+<div class="options"><button id="pathA" class="primary">示例牌序</button><button id="pathB">交换顺序</button></div>
+</div></section>
+<section id="turn" class="play">
+<div class="bar"><strong>白龙已在场</strong><label>上回合 <select id="old" aria-label="上回合留下的结"><option>翼</option><option>爪</option><option value="">空结</option></select></label>
+<span id="relic"></span><label><input type="checkbox" id="night"> 长夜将尽</label>
+<label>龙息 <select id="value" aria-label="龙息计法"><option value="-6">每费 6 伤</option><option value="4">每结 4 伤</option><option value="6">每结 6 伤</option></select></label><span class="space"></span><button id="undo">撤回</button><button id="new">重来</button></div>
+<div class="hud">
+<div class="flow"><span id="energy"></span><div><small>本轮能量</small><strong id="current"></strong></div></div>
+<div class="lamp" id="claw"><img alt=""><div><strong>爪结</strong><small></small></div></div>
+<div class="lamp" id="wing"><img alt=""><div><strong>翼结</strong><small></small></div></div>
+<div class="closing"><span id="amount"></span><button class="primary" id="end">收笔</button></div>
+</div>
+<div id="hand"></div>
+<div class="history"><span id="sequence"></span><p id="event" role="status"></p></div>
+<div class="tableframe"><table id="instant"><thead><tr><th>同一手牌</th><th>即时伤害</th><th>格挡</th><th>额抽</th><th>解结</th><th>龙息</th><th>总伤</th><th>下轮手牌</th></tr></thead><tbody></tbody></table></div>
+<div class="minor" id="tldr"></div></section>
+<details><summary>结的奖励怎么给？</summary>
+<p>先看手上已有的结，再看刚打出的攻击或技能。打击接爪结是续写，追加 4 点尾击。防御接翼结也是续写，得到 4 格挡。换一种牌是转意，抽 1 张。牌完整结算后，才按它系下一个结。没有旧结时只系不解。</p>
+<p><b>双结吐息</b>的限制跟着解开的结走，和下一枚新结无关。亮过的结仍可再解，仍计入解结次数，也会触发贴地、抢白、长夜将尽等牌文。六瓣结或双生龙结的奖励每种结只给一次。下一回合两边都可重新点亮。一次都没有解开就没有吐息。</p>
+<p><b>每费 6 伤</b>看本回合第一次解开每种结的那张牌，按当时实际支付的能量计算。零费牌仍点亮银结，拿到奖励，但给这一边留下 0 点吐息。之后再用高费牌解开同一种结，不能补上这次伤害。换成每结 4 伤或 6 伤，就只看点亮了几种。</p>
+<p><b>收束</b>是上一轮离线试案，限制跟着每张实体牌走，双生龙结的额外奖励按续写和转意分别限一次。<b>无形态</b>只按上回合留下的结解一次。表中三行独立走同一串牌名。首个无法继续的步骤会注明。桌面上可打的牌、手牌与能量跟随双结吐息。</p>
+<p>这是一个回合的对照，形态已在场，按 3 费、5 张手牌起步。点牌或按数字键出牌，Z 撤回。点「收笔」后保留最后一手方便比较，表中格挡按当前回合获得量显示。下方长局另计形态本身的 3 费。</p>
+</details>
+<section id="long"><small>每副 256 种牌序　/　固定策略　/　独立训练场</small>
+<h2>白龙开出来后，每回合换到了什么？</h2>
+<p>第一回合把白龙拿在手里，付 3 费打出。表里只看第 2 至第 8 回合的每回合均值，所有数字都已减去同一副牌不带白龙时的表现。牌组张数均不含白龙。格挡包含溢出，抽牌不含正常抽 5 张。</p>
+<div class="filters"><select id="buff" aria-label="压力测试条件"><option value="">六瓣结</option><option value="T">双生龙结</option><option value="N">六瓣结与长夜将尽</option></select>
+<select id="metric" aria-label="比较收益"><option value="d">额外伤害</option><option value="draw">额外抽牌</option><option value="b">额外格挡</option><option value="opened">额外解结</option><option value="life">少掉的生命</option></select>
+<select id="swap" aria-label="长局龙息计法"><option value="-6">每费 6 伤</option><option value="4">每结 4 伤</option><option value="6">每结 6 伤</option></select><span id="rate"></span></div>
+<div class="tableframe"><table id="report"><thead><tr><th>牌组</th><th>上版收束</th><th>双结吐息</th><th>两版之差</th></tr></thead><tbody></tbody></table></div>
+<p class="minor" id="memo"></p>
+<details><summary>看牌组与测试方法</summary><div id="decklist"></div>
+<p>两边把相同的普通牌按相同顺序洗好。开白龙的一边首张固定为形态，占一个起手位置。所有牌均未升级，初始空结。木偶每回合依次攻击 12、14、16、18、20、20、22、24。双方生命调高以完整走完八回合，统计实际受伤。每次先打零费牌，格挡不足则优先技能，足够则优先攻击，同类按手牌顺序。长夜测试中，双方都预置长夜将尽。</p>
+<p>目前只测单体木偶，群体伤害在多怪战里会更高。此表只统计变身后的七个完整回合，没有模拟找不到白龙、抓牌机会、最优解、其他模组或通关率。上次试打只统计第 2 至 4 回合。</p></details>
+</section>
+<section class="why" id="shuffle"><small>六瓣结　/　白龙洗进牌堆　/　256 种牌序</small><h2>要是第三、四回合才抽到呢？</h2>
+<p>把一张未升级的白龙洗进同一副普通牌。只要手里有白龙并且付得起，就优先打出。下表比较整场累计伤害相对无形态的变化，包含付 3 费当轮，也包含抽到时费用不够、白龙因虚无而消耗的对局。最后一列为三种吐息方案共有的额外失血，正数表示挨打更重。</p>
+<label class="scrub"><strong id="rlabel"></strong><input id="round" type="range" aria-label="看第几回合的累计结果" min="1" max="8" value="8" step="1"><small>拖动看每一轮</small></label>
+<div class="tableframe"><table id="shuffled"><thead><tr><th>牌组</th><th>已开白龙</th><th>上版收束</th><th>每结 4 伤</th><th>每结 6 伤</th><th>每费 6 伤</th><th>额外失血</th></tr></thead><tbody></tbody></table></div>
+<p class="minor">同一手牌只改收笔伤害，木偶生命足够高，出牌与受伤不变。攻击意图、费用和体力设置同上。每张普通牌仍保持原先相对顺序，白龙的插入位置在 256 组里均匀分布。牌组张数均不含白龙形态。</p>
+<details><summary>如果玩家改成高费优先，结果会变多少？</summary>
+<p>这张表跟随上方回合滑块。前两列先出零费，后两列先看本轮还缺不缺格挡，再在优先牌型中选费用最高的。每一列都减去了使用相同策略、相同普通牌序的无形态伤害。这只是两种固定顺序，不能当作最优打法。</p>
+<div class="tableframe"><table id="tendency"><thead><tr><th>牌组</th><th>零费先打 · 每结 4</th><th>零费先打 · 每费 6</th><th>高费优先 · 每结 4</th><th>高费优先 · 每费 6</th></tr></thead><tbody></tbody></table></div>
+</details></section>
+<section class="why"><h2>拆开牌组张数与费用</h2>
+<p>下面单独沿用上次收束试案的第 2 至 4 回合。保持配比，把同一副牌复制成更厚的牌组，再单独提高两种零费牌的费用。</p>
+<div class="tableframe"><table id="isolate"><thead><tr><th>对照条件</th><th>每回合多打</th><th>多抽</th><th>多解结</th></tr></thead><tbody></tbody></table></div>
+<p class="minor">改成 1 费只用于分开检验费用和厚度。没有改变实际卡牌，也没有改变上面的试牌规则。</p></section>
+</main><footer>留白　/　单文件离线试打　·　仅用于讨论，未修改游戏或存档。<a href="#turn">再打一手 ↑</a></footer>
+<script>{{engine}}</script><script>{{cards}}</script><script>{{model}}</script><script>const ART={{images}}, RECORD={{record}}, SPLIT={{control}}, NAT={{natural}}, POL={{policy}};</script><script>{{view}}</script>
+</body></html>

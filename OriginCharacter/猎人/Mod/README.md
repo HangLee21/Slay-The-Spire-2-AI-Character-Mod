@@ -1,5 +1,7 @@
 # 静默猎手 · 林间刃影
 
+[下载林间刃影 v1.0.0](https://github.com/HangLee21/Slay-The-Spire-2-AI-Character-Mod/releases/download/characters-1/SilentBrush-v1.0.0.zip)
+
 本地美术 Mod，版本 v1.0.0。按《杀戮尖塔 2》v0.115.0 的资源路径构建，使用游戏自带的 GodotSharp 和 Harmony，无额外前置依赖。清单标记 `affects_gameplay: false`，不注册新牌，不改数值、文字、角色皮肤或存档。
 
 ## 试玩

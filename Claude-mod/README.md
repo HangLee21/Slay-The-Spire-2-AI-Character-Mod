@@ -1,5 +1,7 @@
 # Claude 大小姐 · 橙花怀表
 
+原画、卡表和制包脚本随源码提供。下文提及的旧版备份与本地输出目录保留在开发机。
+
 **晚音 v0.3.5 · 第六轮定稿**　[第六轮复审](晚音-第六轮复审.html)　·　[94 张游戏选图](晚音-第六轮卡表.json)　·　[旧版备份](output/ClaudeLady-before-nightingale-v0.3.4/)
 
 本次仅替换[《夜莺形态》](art/review/proof-06/R26.png)的卡面，沿用 v0.3.4 的其余 93 张和全部牌效。原生包按第六轮卡表的 file 字段取图，含《只许你来》。22 张宽图在临时导入目录按 25∶19 居中取景，原图保持完整。运行 `python -B tests/reviewed_art.py` 可逐张比对复审页内的原图指纹。
@@ -14,7 +16,7 @@
 
 用浏览器离线打开，点「同屏」看整套，选「原画」和「改稿」对比打击、防御与 SUSPENDED。进度存在当前浏览器，换设备前请先「导出记录」。轻量版导出原图时，如有提示，选择本项目的 `art` 文件夹。安装 Python 3.11 和 Node.js 22 以上后，可在本目录运行 `python tools/card_review.py`，用相邻的 CardReview 重新生成卡表和审阅页。
 
-**游戏测试版 v0.3.5**　[下班试打清单](design/第一次赴约.md)　·　[本地安装包](output/ClaudeLady-v0.3.5.zip)　·　[三个游戏文件](dist/ClaudeLady/)
+**游戏测试版 v0.3.5**　[下班试打清单](design/第一次赴约.md)　·　[本地安装包](https://github.com/HangLee21/Slay-The-Spire-2-AI-Character-Mod/releases/download/characters-1/ClaudeLady-v0.3.5.zip)　·　[三个游戏文件](dist/ClaudeLady/)
 
 **联机彩蛋**　[《西边第三扇窗》选人演示](晚音与留白-窗边回信.html)　·　[触发规则与联机试法](design/第一次赴约.md#西边第三扇窗)　·　[给留白龙娘的手稿](design/给留白的龙娘-西边第三扇窗.md)
 

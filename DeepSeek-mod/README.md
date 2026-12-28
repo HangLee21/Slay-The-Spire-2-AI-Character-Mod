@@ -1,6 +1,8 @@
 # DeepSeek · 深深的潮线饭铺
 
-**原生 Mod 试玩版 v0.1.0**　[安装包](output/DeepSeekFish-v0.1.0.zip)　·　[第一局怎么玩](试玩说明.md)　·　[代码和复核方法](prototype/README.md)
+原画、卡表和制包脚本随源码提供。下文提及的旧版备份与本地输出目录保留在开发机。
+
+**原生 Mod 试玩版 v0.1.0**　[安装包](https://github.com/HangLee21/Slay-The-Spire-2-AI-Character-Mod/releases/download/characters-1/DeepSeekFish-v0.1.0.zip)　·　[第一局怎么玩](试玩说明.md)　·　[代码和复核方法](prototype/README.md)
 
 [**打开轻量画册与试牌桌**](深深-轻量画册.html)　·　[单文件画册](深深-卡牌设计册.html)　·　[高清原画室](深深-原画室.html)　·　[深深的设计手记](深深-角色设计手记.md)　·　[人物小传](深深-你那份是三.md)
 

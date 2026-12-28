@@ -1,6 +1,14 @@
 # Slay the Spire 2 · AI 角色工坊
 
-这里收录三个原创角色、一套猎人卡面和一套离线审阅工具。每个角色保留自己的源码、原画、设计文档和测试。
+[**下载安装包**](https://github.com/HangLee21/Slay-The-Spire-2-AI-Character-Mod/releases/tag/characters-1) · [构建留白](GPT-mod/releases/v0.5.2/README.md) · [使用审阅器](CardReview/README.md)
+
+| 留白 · 白龙形态 | 晚音 · 夜莺形态 | 深深 · 蓝鲸形态 | 猎人 · 群蛇形态 |
+| :---: | :---: | :---: | :---: |
+| ![白龙形态](GPT-mod/releases/v0.5.0/卡面定稿/art/cards/R26.png) | ![夜莺形态](Claude-mod/art/review/proof-06/R26.png) | ![蓝鲸形态](DeepSeek-mod/art/cards/R26.png) | ![群蛇形态](OriginCharacter/猎人/art/cards/serpent_form.png) |
+
+## 选一个角色
+
+从 Releases 选取对应压缩包，关闭游戏并备份存档后，将模组文件夹解压到游戏的 `mods` 下。以留白为例，解压后应能直接看到 `mods/Liubai/Liubai.json`、同名 DLL 和 PCK。各项目的游戏版本和依赖以包内 JSON 为准。
 
 | 项目 | 版本 | 从这里开始 |
 | --- | --- | --- |
@@ -18,4 +26,4 @@
 
 ## 工程范围
 
-这里是非官方玩家项目。构建原生模组需要自行安装游戏、相应依赖和开发工具。仓库保留可编辑文件、画稿及代表性预览。历史文档中的本机路径、构建输出、打包快照及部分大体积离线审稿页不随源码分发。
+这是非官方玩家项目。构建原生模组需要自行安装游戏、相应依赖和开发工具。仓库保留可编辑文件、画稿及代表性预览。历史文档中的本机路径、构建输出、打包快照及部分大体积离线审稿页不随源码分发。
