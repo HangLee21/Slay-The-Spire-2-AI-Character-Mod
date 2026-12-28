@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src blob: data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>卡面审阅器 · 制作审阅页</title>
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:dark;--bg:#0f1916;--muted:#a2b9ad;--line:#354c41;--green:#b9ddb4;--gold:#efd9aa;--paper:#edece2;--serif:"Noto Serif SC","Songti SC",SimSun,serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--paper);font:14px/1.6 "Microsoft YaHei","PingFang SC",sans-serif}h1,h2,p,figure{margin:0}h1,h2{font-family:var(--serif)}h1{font-size:32px;letter-spacing:.09em;color:#f5ebce}h2{font-size:21px;letter-spacing:.04em}main{max-width:1080px;margin:auto;padding:36px 4vw 26px}
+header,.badge,nav,.row,.pick,.button,footer,.result,.hgroup,summary,.scope,.fields>label>span{display:flex;align-items:center}header,footer,.result,.row{justify-content:space-between;gap:16px}header{margin:0 0 30px;padding-bottom:18px;border-bottom:1px solid var(--line)}header svg{width:45px}.badge{gap:16px}.scope{gap:9px;font-size:13px;color:var(--green)}.scope:before{content:'';background:var(--green);border-radius:50%;width:7px;height:7px}
+p,small,footer{color:var(--muted)}.sub,small,footer{font-size:13px}
+.work{display:grid;grid-template-columns:minmax(0,1.16fr) minmax(0,1fr);gap:clamp(26px,5vw,64px)}
+nav{gap:24px;border-bottom:1px solid var(--line);margin:0 0 24px}button,input,select,.button{font:inherit;color:inherit;border:none}button,.button{cursor:pointer}nav button{color:var(--muted);font-size:16px;padding:0 0 13px;background:none;border-bottom:2px solid transparent}nav button[aria-pressed=true]{color:var(--gold);border-color:currentColor}
+input[type=text],select{width:100%;display:block;min-width:0;margin-top:6px;border:1px solid #445e52;padding:9px 11px;background:#111c19;border-radius:6px;outline-offset:1px}input::placeholder{color:#8da296}:focus-visible,.pick:focus-within{outline:2px solid var(--gold);outline-offset:3px}
+.fields{display:grid;grid-template-columns:1.15fr 1fr;gap:12px;margin-bottom:20px}.fields label{min-width:0}.fields>label>span{justify-content:space-between}
+.pick{position:relative;justify-content:center;gap:8px;cursor:pointer;padding:10px;border:1px dashed #527161;border-radius:7px;background:#15241f;color:#d0dfce}
+.pick:hover{border-color:#b1d3b9;background:#192d24}.pick input{width:1px;height:1px;opacity:0;position:absolute}.pick svg{width:23px;flex:none}.pick span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hero{min-height:128px;flex-direction:column;gap:4px;margin:8px 0 14px}.hero svg{width:36px;color:var(--green)}.hero>span{font-size:16px}
+.hgroup{gap:12px;justify-content:space-between;margin-bottom:8px}.pick small{font-size:12px}
+summary{cursor:pointer;gap:7px;color:#decfae;list-style:none}summary:before{content:'＋';font-size:16px}details[open] summary:before{content:'－'}
+details{border-block:1px solid var(--line);padding:13px 0;margin:20px 0}details .hgroup,.config p{margin:14px 0 7px}details>p{margin-bottom:8px}
+.ghost{font-size:12px;color:var(--muted);background:transparent;padding:2px 5px;text-decoration:underline;text-underline-offset:3px}
+.switch{display:flex;align-items:center;gap:7px;cursor:pointer}.switch input{accent-color:var(--green);width:16px;height:16px;margin:0}
+aside{align-self:start;padding:22px;background:#14231e;border-radius:12px;border:1px solid #324a3e}
+aside .row{margin-bottom:14px}.tray{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px;margin-bottom:20px}figure img{display:block;aspect-ratio:var(--ratio,25 / 19);width:100%;object-fit:contain;border-radius:5px;background:#0c1411}
+figcaption{font-size:13px;margin-top:5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}figcaption i{color:var(--gold);font-family:Georgia,serif;margin-right:7px}
+.empty{display:grid;place-items:center;align-content:center;gap:16px;background:radial-gradient(ellipse at center,#223e30,transparent 74%);min-height:268px;text-align:center}
+.empty svg{width:68%;max-width:250px}#about{white-space:pre-line;overflow-wrap:anywhere}
+.result{margin-top:18px;gap:12px}.button{padding:11px 17px;justify-content:center;gap:8px;background:var(--green);color:#122019;border-radius:6px;text-decoration:none;font-size:15px;font-weight:600;flex:1}.button:hover{background:#d3edc9}.button:disabled{opacity:.5;cursor:default}
+.button svg{width:19px}#download{background:var(--gold)}#status{overflow-wrap:anywhere;font-size:13px;margin-top:12px;min-height:21px}#status.error{color:#ffbf9a}
+#progress{appearance:none;width:100%;height:5px;border:none;accent-color:var(--green)}
+footer{margin-top:28px;padding-top:16px;border-top:1px solid var(--line);flex-wrap:wrap;gap:6px}
+[hidden]{display:none!important}
+@media(max-width:775px){main{max-width:580px;padding:22px 5vw}.work{grid-template-columns:1fr;gap:22px}.empty{min-height:154px}.empty svg{width:128px}header{margin-bottom:22px}h1{font-size:26px}.badge{gap:10px}.scope{display:none}.tray{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:449px){.fields{grid-template-columns:1fr}.badge svg{width:35px}.tray{grid-template-columns:repeat(2,minmax(0,1fr))}aside{padding:15px}.button{padding-inline:10px;font-size:14px}h1{font-size:24px}.sub,small{font-size:12px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div class="badge"><svg viewBox="0 0 72 84" fill="none" aria-hidden="true"><path d="M17 21 5 27 24 76 54 65" fill="#21372e" stroke="#81ad94" stroke-width="2.5"/><path d="m16 12 40-5 9 60-40 5z" fill="#193026" stroke="#efddb6" stroke-width="2.7"/><path d="m38 19 6 15 12 3-11 6-3 16-6-15-12-3 11-6z" fill="#efddb6"/></svg>
+ <div><h1>卡面审阅器</h1><p class="sub">把一组插画做成可勾选、可批注的单文件审阅页</p></div></div>
+ <span class="scope">离线使用，图片只在本机处理</span>
+</header>
+<div class="work">
+<section>
+ <nav aria-label="制作方式"><button aria-pressed="true" id="folderMode">从图片生成</button><button aria-pressed="false" id="tableMode">读取卡表</button></nav>
+ <div id="simple">
+  <div class="fields">
+    <label>项目名称<input type="text" id="title" placeholder="默认使用文件夹名" maxlength="90"></label>
+    <label>审阅轮次<input type="text" id="round" placeholder="例如 第二轮复审" value="首轮审阅" maxlength="50"></label>
+  </div>
+ </div>
+ <div id="config" class="config" hidden>
+  <div class="hgroup"><span>项目卡表</span><button class="ghost" id="sample">下载示例</button></div>
+  <label class="pick"><input type="file" id="manifest" accept=".json"><span>选择卡表 JSON</span></label>
+  <p class="sub">图片路径从卡表所在目录算起。请在下方选择这个目录，只读卡表列出的图片。</p>
+ </div>
+ <div class="hgroup"><span id="dirTitle">本轮图片</span><button class="ghost" id="clearFolder" hidden>重选</button></div>
+ <label class="pick hero">
+  <input type="file" webkitdirectory multiple id="dir" aria-label="选择图片目录">
+  <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 26V6h10l3 4h13v16z"/><path d="M4 24l7-7 5 5 7-6 6 7"/><circle cx="17" cy="15" r="2"/></svg>
+  <span>选择图片文件夹</span><small>支持 PNG、JPG、WebP，包含子目录</small>
+ </label>
+ <details id="options">
+  <summary>复审与项目设置</summary>
+  <div id="extra">
+   <label>项目标识<input type="text" id="projectId" placeholder="默认沿用项目名称" maxlength="120"></label>
+   <p class="sub">同一项目保持标识一致，新一轮请改轮次。不同 Mod 请使用不同的标识。</p>
+   <div class="hgroup"><span>上版图片</span><button class="ghost" id="clearOld" hidden>移除</button></div>
+   <label class="pick"><input type="file" id="older" webkitdirectory multiple><span>选择上版文件夹（可选）</span></label>
+   <p class="sub">按相对路径和文件名配对，允许更换扩展名。</p>
+  </div>
+  <div class="hgroup"><span>上轮记录</span><button class="ghost" id="clearVotes" hidden>移除</button></div>
+  <label class="pick"><input type="file" id="votes" accept=".json"><span>选择上轮导出的 JSON（可选）</span></label>
+  <p class="sub">沿用已通过且内容相同的画稿，把上次的修改意见放在图下。</p>
+ </details>
+ <label class="switch"><input id="compress" type="checkbox">轻量版 · 压缩预览，导出原图时需重新选择源文件</label>
+</section>
+<aside>
+ <div class="row"><h2 id="heading">卡面预览</h2><small id="count">等待选图</small></div>
+ <div class="empty" id="empty">
+  <svg viewBox="0 0 260 156" fill="none" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">
+   <g transform="rotate(-16 74 86)" stroke="#668472"><rect x="26" y="22" width="89" height="118" rx="5" fill="#182a23"/><path d="M33 110l24-49 13 22 19-40 20 69Z" fill="#28483a"/><circle cx="53" cy="46" r="8"/></g>
+   <g transform="rotate(16 188 86)" stroke="#7d9d83"><rect x="145" y="22" width="89" height="118" rx="5" fill="#182a23"/><path d="M189 114V57m0 12 19-21m-19 39-22-27m22 36 24-19"/><path d="M176 114h26"/></g>
+   <rect x="79" y="10" width="102" height="133" rx="5" fill="#1a3329" stroke="#d6bd8c"/><rect x="86" y="17" width="88" height="119" rx="3" stroke="#716947"/><circle cx="130" cy="76" r="27" stroke="#99865d"/><path d="m130 32 6 36 26 8-26 8-6 36-6-36-26-8 26-8z" fill="#e6d1a4"/>
+  </svg>
+  <p>选好图片后，这里会展示前六张。</p>
+ </div>
+ <div class="tray" id="tray" hidden></div>
+ <p id="about">下载后双击 HTML 即可审阅。给同伴分享时，发这一个文件就够了。</p>
+ <div class="result">
+  <button class="button" id="make" disabled>生成审阅页 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+  <a id="download" class="button" hidden>下载 HTML</a>
+ </div>
+ <progress id="progress" hidden></progress><div id="status" role="status"></div>
+</aside>
+</div>
+<footer><span>默认嵌入原图，可离线勾选打包。换设备前请另存审阅记录。</span><span>Card Review　·　离线版</span></footer>
+</main>
+<script>/*KIT*/</script>
+<script>const pageTemplate=/*PAGE*/;</script>
+<script>/*BUILDER*/</script>
+</body>
+</html>
