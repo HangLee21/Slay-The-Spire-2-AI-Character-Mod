@@ -2,6 +2,10 @@
 
 原画、卡表和制包脚本随源码提供。下文提及的旧版备份与本地输出目录保留在开发机。
 
+**晚音 v0.6.4 · 回廊赴约**　[下载安装包](https://github.com/HangLee21/Slay-The-Spire-2-AI-Character-Mod/releases/download/claudelady-v0.6.4/ClaudeLady-v0.6.4.zip)　·　[在回廊里看她](releases/v0.6.4/预览/回廊.png)　·　[互动说明与源码构建](releases/v0.6.4/README.md)
+
+晚音换上了新的选角立绘。点一下她的脸，趁她还没收扇再点一次。怀表与钟楼共用三刻。此版带有 94 张牌的战斗演出，保留了 v0.3.5 的牌效。
+
 **晚音 v0.3.5 · 第六轮定稿**　[第六轮复审](晚音-第六轮复审.html)　·　[94 张游戏选图](晚音-第六轮卡表.json)　·　[旧版备份](output/ClaudeLady-before-nightingale-v0.3.4/)
 
 本次仅替换[《夜莺形态》](art/review/proof-06/R26.png)的卡面，沿用 v0.3.4 的其余 93 张和全部牌效。原生包按第六轮卡表的 file 字段取图，含《只许你来》。22 张宽图在临时导入目录按 25∶19 居中取景，原图保持完整。运行 `python -B tests/reviewed_art.py` 可逐张比对复审页内的原图指纹。

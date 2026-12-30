@@ -1,0 +1,17 @@
+{
+  "id": "ClaudeLady",
+  "name": "Claude 大小姐 · 橙花怀表",
+  "author": "Claude-mod",
+  "description": "一枚只走三刻的怀表。一场不许迟到的约会。新增可选角色 Claude 大小姐、专属卡牌、遗物与药水。支持简中与英文。",
+  "version": "v0.6.4",
+  "has_pck": true,
+  "has_dll": true,
+  "min_game_version": "0.115.0",
+  "dependencies": [
+    {
+      "id": "BaseLib",
+      "min_version": "3.4.10"
+    }
+  ],
+  "affects_gameplay": true
+}

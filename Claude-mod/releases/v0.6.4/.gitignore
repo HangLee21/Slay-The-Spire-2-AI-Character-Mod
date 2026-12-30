@@ -1,0 +1,7 @@
+/build/
+/tools/
+/checks/*.log
+/checks/*.json
+/art/*.png
+/build-prep.ps1
+**/__pycache__/

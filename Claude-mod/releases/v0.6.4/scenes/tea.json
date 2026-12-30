@@ -1,0 +1,9 @@
+{
+  "face": {"name":"看她一眼","key":"shy","words":"……你的座位在那边。别看我。","poses":[[0,"blink"],[125,"shy"],[320,"fan"],[1320,"listen"],[1510,"fan"],[1800,"shy"],[2040,"idle"]]},
+  "watch": {"name":"拨一刻","key":"calm","words":"第一刻。你来早了。","poses":[[0,"blink"],[85,"shy"],[1040,"idle"]],"second":"第二刻。……还不坐下吗？"},
+  "tea": {"name":"茶还温着","key":"sleep","words":"不烫了。第二杯……是给你的。","poses":[[0,"shy"],[190,"blink"],[315,"sip"],[1330,"listen"],[1880,"idle"]]},
+  "flower": {"name":"碰一碰橙花","key":"alarm","words":"别摘。……我自己来。","poses":[[0,"blink"],[110,"idle"],[280,"blink"],[370,"shy"],[1160,"fan"],[2140,"shy"],[2420,"idle"]]},
+  "chair": {"name":"回廊风","key":"joy","words":"风还没停。……你站过来一点。","poses":[[0,"shy"],[198,"blink"],[360,"listen"],[1620,"idle"]]},
+  "chime": {"name":"赴约","key":"joy","words":"第三刻。……这次，算你准时。","poses":[[0,"blink"],[103,"shy"],[416,"fan"],[748,"listen"],[3020,"fan"],[3460,"shy"],[3850,"idle"]]},
+  "again": {"name":"再看一眼","key":"stamp","words":"再看一眼，这封请柬就退回去了。","poses":[[0,"fan"],[380,"listen"],[650,"fan"],[2600,"shy"],[2890,"idle"]]}
+}

@@ -13,7 +13,7 @@
 | 项目 | 版本 | 从这里开始 |
 | --- | --- | --- |
 | 留白 · 双结 | v0.5.2 | [角色设计手记](留白-角色设计手记.md) · [双结基础工程](GPT-mod/releases/v0.5.0/GPT-mod) · [新版攻防动作](GPT-mod/releases/v0.5.2/动作说明.md) |
-| 晚音 · 橙花怀表 | v0.3.5 | [项目导览](Claude-mod/README.md) · [原生模组](Claude-mod/prototype) |
+| 晚音 · 橙花怀表 | [v0.6.4 下载](https://github.com/HangLee21/Slay-The-Spire-2-AI-Character-Mod/releases/download/claudelady-v0.6.4/ClaudeLady-v0.6.4.zip) | [选角演出与构建](Claude-mod/releases/v0.6.4/README.md) · [项目导览](Claude-mod/README.md) |
 | 深深 · 潮线饭铺 | v0.1.0 | [项目导览](DeepSeek-mod/README.md) · [第一局怎么玩](DeepSeek-mod/试玩说明.md) |
 | 静默猎手 · 林间刃影 | v1.0.0 | [93 张卡面的映射与构建](OriginCharacter/猎人/Mod/README.md) |
 | 卡面审阅器 | 离线工具 | [使用方法](CardReview/README.md) · [源码](CardReview/src) |

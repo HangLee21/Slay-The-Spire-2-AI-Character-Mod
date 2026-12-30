@@ -1,0 +1,201 @@
+{
+  "drop": [
+    "res://ClaudeLady/art/world/select-blink.png",
+    "res://ClaudeLady/art/world/select-fan.png",
+    "res://ClaudeLady/art/world/select-listen.png",
+    "res://ClaudeLady/art/world/select-shy.png",
+    "res://ClaudeLady/art/world/select-sip.png"
+  ],
+  "art": {
+    "art/operetta/arbour.png": {
+      "w": 1254,
+      "h": 1254,
+      "limit": 0,
+      "sha": "684e6b8d3600a11b969a70b4afe7ea507200b6cae4ceb39c5bb2c8ad6ba5165c"
+    },
+    "art/operetta/aria.png": {
+      "w": 1254,
+      "h": 1254,
+      "limit": 0,
+      "sha": "758852fdcd400c939160fa95d5b1426bcafe3cf1986201b523a79596e26af973"
+    },
+    "art/operetta/encore.png": {
+      "w": 1254,
+      "h": 1254,
+      "limit": 0,
+      "sha": "504ab1534bb3068f942e65b21532cc0d478f9c8860b44d001031c1fe3f762dd9"
+    },
+    "art/operetta/liberty.png": {
+      "w": 1254,
+      "h": 1254,
+      "limit": 0,
+      "sha": "0a172a53fb90b11c466715dccceb4b1e9a7ed152d8d3592a49ea9ada10e97cfa"
+    },
+    "art/operetta/petals.png": {
+      "w": 1254,
+      "h": 1254,
+      "limit": 0,
+      "sha": "333a63f97baa9fd7d611394843c004a13b9293f997b7e8c4f06315f28f02ef41"
+    },
+    "art/operetta/porcelain.png": {
+      "w": 1254,
+      "h": 1254,
+      "limit": 0,
+      "sha": "c7c72a687c9597735ddd47b9713ceb9e407ca527953bdc104bef68ae91ffb3e5"
+    },
+    "art/operetta/salon.png": {
+      "w": 1254,
+      "h": 1254,
+      "limit": 0,
+      "sha": "b8f758c743e600903f8d1cf981e75ff0e623b223aa9a5bba11126d757be445b5"
+    },
+    "art/operetta/theatre.png": {
+      "w": 1254,
+      "h": 1254,
+      "limit": 0,
+      "sha": "704f8cb6b05ef34774ddc9bf67ef7a13bf187ea3229f058838bf111aab32e23a"
+    },
+    "art/rig/cadence.png": {
+      "w": 1254,
+      "h": 1254,
+      "limit": 0,
+      "sha": "60910518aaea5620c64af7bde262de2e2bac29b053523e3f4508437121d713d9"
+    },
+    "art/rig/cape.png": {
+      "w": 1254,
+      "h": 1254,
+      "limit": 0,
+      "sha": "f5ee0d7a1b689f2bb4a68a27ade3cdb7702178a36cc99ac8df9ac5b70817f471"
+    },
+    "art/rig/couture.png": {
+      "w": 1254,
+      "h": 1254,
+      "limit": 0,
+      "sha": "7f52b3522c41acfb740d77a726111b959c8fe187cbaa367e3e03beac3091f54f"
+    },
+    "art/rig/fob.png": {
+      "w": 1024,
+      "h": 1536,
+      "limit": 0,
+      "sha": "d10bac38207c73c39d1a717e89fafb9e770406a0047d98d6dbaa377eb0cc523a"
+    },
+    "art/rig/gauntlets.png": {
+      "w": 1254,
+      "h": 1254,
+      "limit": 0,
+      "sha": "184f6d95c93aee0dab2ba57a63915132774b3373f41499016a195a700f62bacd"
+    },
+    "art/rig/night.png": {
+      "w": 1254,
+      "h": 1254,
+      "limit": 0,
+      "sha": "0661cf799fe5afa3b9921b1fee6f534ee0b4f443bab923701195f7bd4f4c60cd"
+    },
+    "art/rig/palm.png": {
+      "w": 1254,
+      "h": 1254,
+      "limit": 0,
+      "sha": "36da87be3476b67671a03468bfdd74bd9c7928cc47a9d9fd02b682a99a63fd90"
+    },
+    "art/rig/silk.png": {
+      "w": 1254,
+      "h": 1254,
+      "limit": 0,
+      "sha": "e350b1d50c823ba955230af60219fa04866448470fedf4c986fb13ae1281d0b5"
+    },
+    "art/rig/visages.png": {
+      "w": 1254,
+      "h": 1254,
+      "limit": 0,
+      "sha": "5b3c4ecf01ce5bb18b3dcd8299eeb918e84263e7c3b773e01f730fb459be047e"
+    },
+    "art/terrace/arm.png": {
+      "w": 384,
+      "h": 400,
+      "limit": 0,
+      "sha": "ecd1a48b9ea7084f7e7e941e41a57cd56a0f2e0f43c56752278debd5276885d5"
+    },
+    "art/terrace/bodice.png": {
+      "w": 1199,
+      "h": 1312,
+      "limit": 0,
+      "sha": "e52dc94cf2e5104206996c1cd96502027bf6591447c1e2c83a9d7ef168169427"
+    },
+    "art/terrace/curls.png": {
+      "w": 1536,
+      "h": 1024,
+      "limit": 0,
+      "sha": "973f4eb0f4fd0f3d1703481fe7666eb3d4f3fbb365c3acf0adc068880a333ee8"
+    },
+    "art/terrace/glance.png": {
+      "w": 1254,
+      "h": 1254,
+      "limit": 0,
+      "sha": "f2072628dc47ea17797e744c5bf86bd7840af6d9f247f9982c0202c30663e4d0"
+    },
+    "art/terrace/gown.png": {
+      "w": 1180,
+      "h": 1024,
+      "limit": 0,
+      "sha": "42edca5e4e931f1df2acf792864fa64b1bfe413bd267c613c22c8d0c56807ce2"
+    },
+    "art/terrace/guard.png": {
+      "w": 256,
+      "h": 312,
+      "limit": 0,
+      "sha": "9dd341ab9c21390a7148165f88bd5a583a4f9f487a8833bb19cedda402ea4f9b"
+    },
+    "art/terrace/hold.png": {
+      "w": 256,
+      "h": 312,
+      "limit": 0,
+      "sha": "e522bbcd64aa739269fbf4ef13e35edeae98ac306bd000906529ffa5c0cb2223"
+    },
+    "art/terrace/lace.png": {
+      "w": 1122,
+      "h": 1402,
+      "limit": 0,
+      "sha": "b143bb2c399238f4aff0e7b5610128117fa273634b21b4848a57a0daec32aaa1"
+    },
+    "art/terrace/promenade.png": {
+      "w": 1122,
+      "h": 1402,
+      "limit": 0,
+      "sha": "f5003911a4bd3464c41aaa85b32606894fddc2359162ce105af6963347070b97"
+    },
+    "art/world/select.png": {
+      "w": 1672,
+      "h": 941,
+      "limit": 0,
+      "sha": "cba8a91644001873c0a49459bb8610a6de5ee011e0e4956b33ac70004eb2c63e"
+    }
+  },
+  "scenes": [
+    "scenes/atelier.gd",
+    "scenes/atelier.gdshader",
+    "scenes/backdrop.gd",
+    "scenes/battle.tscn",
+    "scenes/brush.gd",
+    "scenes/contact.gd",
+    "scenes/fan.json",
+    "scenes/filigree.gd",
+    "scenes/fold.gdshader",
+    "scenes/motion/atlas.json",
+    "scenes/motion/chain.gd",
+    "scenes/motion/layers.gd",
+    "scenes/motion/skin.gd",
+    "scenes/nocturne.gd",
+    "scenes/petals.gd",
+    "scenes/salon.gd",
+    "scenes/score.json",
+    "scenes/select.tscn",
+    "scenes/solo.gd",
+    "scenes/stage.gd",
+    "scenes/tea.json",
+    "scenes/terrace/amber.gdshader",
+    "scenes/terrace/cape.gdshader",
+    "scenes/terrace/light.gd",
+    "scenes/terrace/pleat.gdshader",
+    "scenes/terrace/wardrobe.gd"
+  ]
+}
